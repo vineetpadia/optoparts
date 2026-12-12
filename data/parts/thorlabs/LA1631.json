@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1631",
+  "vendor": "thorlabs",
+  "part_number": "LA1631",
+  "title": "N-BK7 Plano-Convex Lens, Ø1\", f = 450 mm, Uncoated",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1631",
+    "url": "https://www.thorlabs.com/item/la1631",
+    "currency": "USD",
+    "unit_price": 28.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 28.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:32:00Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 450.0,
+    "bfl_mm": 448.4,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 232.6,
+        "thickness_mm": 2.4,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la1631",
+      "retrieved_at": "2026-12-12T20:32:05Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1631/la1631-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:32:05Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 450.0,
+      "efl_traced_mm": 450.079,
+      "bfl_stated_mm": 448.4,
+      "bfl_traced_mm": 448.496,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

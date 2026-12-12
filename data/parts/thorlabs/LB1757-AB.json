@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB1757-AB",
+  "vendor": "thorlabs",
+  "part_number": "LB1757-AB",
+  "title": "N-BK7 Bi-Convex Lens, Ø1\", f = 30 mm, AR Coated: 400 - 1100 nm",
+  "category": "lens",
+  "family": "N-BK7 Bi-Convex Lenses (AR Coating: 400 - 1100 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB1757-AB",
+    "url": "https://www.thorlabs.com/item/lb1757-ab",
+    "currency": "USD",
+    "unit_price": 44.94,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 44.94
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:38:39Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 29.9,
+    "bfl_mm": 27.2,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 29.5,
+        "thickness_mm": 7.7,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -29.5,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb1757-ab",
+      "retrieved_at": "2026-12-12T21:38:44Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1757-ab/ctn022736-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:38:44Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 29.9,
+      "efl_traced_mm": 29.869,
+      "bfl_stated_mm": 27.2,
+      "bfl_traced_mm": 27.213,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

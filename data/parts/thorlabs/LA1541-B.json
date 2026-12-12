@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1541-B",
+  "vendor": "thorlabs",
+  "part_number": "LA1541-B",
+  "title": "N-BK7 Plano-Convex Lens, Ø30.0 mm, f = 200 mm, AR Coating: 650 - 1050 nm",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (AR Coating: 650 - 1050 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1541-B",
+    "url": "https://www.thorlabs.com/item/la1541-b",
+    "currency": "USD",
+    "unit_price": 44.18,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 44.18
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:40:10Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,           MFG APPR.     DD      12/09/2009"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 30.0,
+    "efl_mm": 199.3,
+    "bfl_mm": 197.5,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 103.0,
+        "thickness_mm": 2.8,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la1541-b",
+      "retrieved_at": "2026-12-12T20:40:15Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1541-b/19311-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:40:15Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 199.3,
+      "efl_traced_mm": 199.304,
+      "bfl_stated_mm": 197.5,
+      "bfl_traced_mm": 197.458,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

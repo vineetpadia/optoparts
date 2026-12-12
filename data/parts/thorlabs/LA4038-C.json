@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4038-C",
+  "vendor": "thorlabs",
+  "part_number": "LA4038-C",
+  "title": "f = 450 mm, Ø2\" UVFS Plano-Convex Lens, ARC: 1050 - 1700 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, AR Coated: 1050 - 1700&nbsp;nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4038-C",
+    "url": "https://www.thorlabs.com/item/la4038-c",
+    "currency": "USD",
+    "unit_price": 268.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 268.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:02:31Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 450.0,
+    "bfl_mm": 446.8,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 206.3,
+        "thickness_mm": 4.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la4038-c",
+      "retrieved_at": "2026-12-12T21:02:36Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4038-c/la4038-c-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:02:36Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 450.0,
+      "efl_traced_mm": 449.982,
+      "bfl_stated_mm": 446.8,
+      "bfl_traced_mm": 446.828,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

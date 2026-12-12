@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC2873-B",
+  "vendor": "thorlabs",
+  "part_number": "LC2873-B",
+  "title": "N-SF11 Plano-Concave Lens, f = -18.0 mm, Ø9 mm, AR Coating: 650-1050 nm",
+  "category": "lens",
+  "family": "N-SF11 Plano-Concave Lenses, AR Coated 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC2873-B",
+    "url": "https://www.thorlabs.com/item/lc2873-b",
+    "currency": "USD",
+    "unit_price": 38.77,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 38.77
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:18:57Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,               MFG APPR.     PM      12/23/2009"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 9.0,
+    "efl_mm": -18.0,
+    "bfl_mm": -19.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -14.0,
+        "thickness_mm": 2.5,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc2873-b",
+      "retrieved_at": "2026-12-12T21:19:02Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2873-b/5446-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:19:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -18.0,
+      "efl_traced_mm": -17.841,
+      "bfl_stated_mm": -19.3,
+      "bfl_traced_mm": -19.242,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4015",
+  "vendor": "thorlabs",
+  "part_number": "LA4015",
+  "title": "f = 850.0 mm, Ø1/2\" UV Fused Silica, Plano-Convex Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4015",
+    "url": "https://www.thorlabs.com/item/la4015",
+    "currency": "USD",
+    "unit_price": 77.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 77.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:59:16Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 850.0,
+    "bfl_mm": 848.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 386.7,
+        "thickness_mm": 1.9,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la4015",
+      "retrieved_at": "2026-12-12T20:59:21Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4015/la4015-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:59:21Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 850.0,
+      "efl_traced_mm": 843.472,
+      "bfl_stated_mm": 848.7,
+      "bfl_traced_mm": 842.169,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

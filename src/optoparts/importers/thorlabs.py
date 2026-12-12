@@ -117,7 +117,11 @@ def fix_encoding(txt: str) -> str:
 
 _NUM = r"(\d+(?:\.\d+)?)"
 _CRYSTALS = ["UV FUSED SILICA", "FUSED SILICA", "CALCIUM FLUORIDE", "CAF2", "ZINC SELENIDE",
-             "ZNSE", "SAPPHIRE", "GERMANIUM", "SILICON", "MAGNESIUM FLUORIDE", "BARIUM FLUORIDE"]
+             "ZNSE", "ZINC SULFIDE", "SAPPHIRE", "GERMANIUM", "SILICON", "MAGNESIUM FLUORIDE",
+             "BARIUM FLUORIDE"]
+# Glass codes shorter than 4 characters are only accepted from this list (short tokens are
+# otherwise too easily confused with drawing/revision codes). Older drawings say "BK7".
+_SHORT_GLASSES = {"BK7", "SF2", "SF5", "SF6", "SF8"}
 
 
 def find_materials(txt: str) -> list[str]:
@@ -129,7 +133,8 @@ def find_materials(txt: str) -> list[str]:
             found.append((m.start(), c))
     for m in re.finditer(r"(?<![\w-])([A-Z]{1,4}-?[A-Z]*\d+[A-Z0-9]*)(?![\w-])", up):
         tok = m.group(1)
-        if len(tok) >= 4 and re.match(r"[A-Z]", tok) and materials.resolve(tok):
+        if ((len(tok) >= 4 or tok in _SHORT_GLASSES) and re.match(r"[A-Z]", tok)
+                and materials.resolve(tok)):
             found.append((m.start(), tok))
     found.sort()
     out: list[str] = []
@@ -163,10 +168,58 @@ def diameter_from_title(title: str) -> float | None:
     return float(m.group(1)) if m else None
 
 
+def _half_ulp(s: str) -> float:
+    """Half a unit in the last printed place of a decimal string."""
+    return 0.5 * 10 ** -(len(s.split(".")[1]) if "." in s else 0)
+
+
+def _is_inch_of(inch: str, mm: str) -> bool:
+    """True if the printed value `inch` is the inch conversion of the printed value `mm`."""
+    return abs(float(inch) * 25.4 - float(mm)) <= 25.4 * _half_ulp(inch) + _half_ulp(mm) + 1e-9
+
+
+def _cols_overlap(a: tuple[int, int], b: tuple[int, int], slack: int = 3) -> bool:
+    return a[0] - slack < b[1] and b[0] - slack < a[1]
+
+
+def _bare_dims(txt: str) -> list[float]:
+    """Older drawings: bare numbers, dual dimensioning with the inch value printed directly above
+    its mm value ("ALL DIMENSIONS ARE IN THE FORM [in] / mm"). Inch values are dropped, otherwise
+    e.g. the inch value of a radius (R77.3 -> 3.04) is mistaken for a thickness."""
+    lines = txt.splitlines()
+    toks = [[(m.group(1), m.group(2), m.span(2)) for m in
+             re.finditer(r"(?<![\w.])(R?)(\d+\.\d+)(?![\w.])", ln)] for ln in lines]
+    vals = []
+    for i, row in enumerate(toks):
+        for r, v, span in row:
+            if r:
+                continue
+            below = [t for j in (i + 1, i + 2) if j < len(toks) for t in toks[j]]
+            if any(_cols_overlap(span, s2) and _is_inch_of(v, v2) for _, v2, s2 in below):
+                continue
+            vals.append(float(v))
+    return vals
+
+
+def _paired_dims(txt: str) -> tuple[list[float], list[float]]:
+    """Dimension labels anywhere on the sheet printed as an mm value with its inch conversion
+    directly below ("1.5mm" over "0.06in"). Such pairs are unmistakably figure dimensions, even
+    when pdftotext places them beside the NOTES block. Returns (lengths, radii)."""
+    lines = txt.splitlines()
+    lengths, radii = [], []
+    for i, ln in enumerate(lines[:-1]):
+        for m in re.finditer(r"(?<![\w.])(R?)(\d+(?:\.\d+)?)\s*mm\b", ln):
+            for m2 in re.finditer(r"(?<![\w.])(\d*\.\d+)\s*in\b", lines[i + 1]):
+                if _cols_overlap(m.span(), m2.span()) and _is_inch_of(m2.group(1), m.group(2)):
+                    (radii if m.group(1) else lengths).append(float(m.group(2)))
+                    break
+    return lengths, radii
+
+
 def _mm_values(txt: str) -> list[float]:
     vals = [float(x) for x in re.findall(r"(?<![R\d.])" + _NUM + r"\s*mm", txt)]
     if not vals:  # older drawings: bare numbers, dual inch/mm dimensioning
-        vals = [float(x) for x in re.findall(r"(?<![R\w.])(\d+\.\d+)(?![\w.])", txt)]
+        vals = _bare_dims(txt)
     return vals
 
 
@@ -179,17 +232,23 @@ def _field(txt: str, pattern: str) -> float | None:
     return float(m.group(1)) if m else None
 
 
+def _spec_name(q: str) -> str:
+    return re.sub(r"\s*AND\s*", "&", re.sub(r"[.]", "", q.upper())).replace(" ", "")
+
+
 def parse_coating_bands(txt: str) -> list[CoatingBand]:
     bands = []
     unit = {"nm": 1.0, "µm": 1000.0, "um": 1000.0, "μm": 1000.0}
-    pat = (r"(R\w*|T\w*)\s*:?\s*([<>])\s*" + _NUM + r"\s*%\s*(?:FROM|@|AT)?\s*" + _NUM +
+    # "Ravg: >97% FROM ...", "Rs avg. and Rp avg. >99% FROM 750-1100 nm"
+    q_pat = r"(?:R|T)\w*(?:\s+avg\.?)?"
+    pat = (r"(" + q_pat + r"(?:\s+and\s+" + q_pat + r")?)\s*:?\s*([<>])\s*" + _NUM + r"\s*%\s*(?:FROM|@|AT)?\s*" + _NUM +
            r"\s*(nm|µm|μm|um)?\s*(?:-|TO)\s*" + _NUM + r"\s*(nm|µm|μm|um)")
     for m in re.finditer(pat, txt, re.I):
         q, op, val, lo, ulo, hi, uhi = m.groups()
         uhi_f = unit[uhi]
         ulo_f = unit[ulo] if ulo else uhi_f
         bands.append(CoatingBand(min_nm=float(lo) * ulo_f, max_nm=float(hi) * uhi_f,
-                                 spec=f"{q.upper()}{op}{val}%"))
+                                 spec=_spec_name(q) + f"{op}{val}%"))
     # "HR 2-20 μm, Ravg: >98%"  (band first, then spec)
     pat2 = (r"HR\s*" + _NUM + r"\s*(nm|µm|μm|um)?\s*-\s*" + _NUM + r"\s*(nm|µm|μm|um)\s*,?\s*"
             r"(R\w*)\s*:?\s*([<>])\s*" + _NUM + r"\s*%")
@@ -370,9 +429,13 @@ def _edge_hits(surfs: list[Surface], dims: list[float], diameter: float, tol: fl
 def parse_lens(item: dict, txt: str) -> tuple[LensSpec, Coating, dict]:
     title = _desc(item).get("Title") or ""
     lt = lens_type_from_title(title)
+    if lt == "achromatic-doublet" and "air-spaced" in (title + " " + " ".join(breadcrumb(item))).lower():
+        lt = None  # no radii on these drawings; the cemented-doublet model does not apply
     if lt is None:
         raise ValueError(f"unsupported lens type: {title}")
-    efl = _field(txt, r"FOCAL LENGTH\s*:?\s*f?\s*=?\s*(-?\d+(?:\.\d+)?)\s*mm")
+    # "mm?": some drawings misprint "f=35.1m"; harmless, since the value must still be
+    # reproduced by the ray trace (a true metre value would simply fail verification).
+    efl = _field(txt, r"FOCAL LENGTH\s*:?\s*f?\s*=?\s*(-?\d+(?:\.\d+)?)\s*mm?\b")
     bfl = _field(txt, r"BACK FOCAL LENGTH[^:]*:\s*(?:bf\s*=\s*)?(-?\d+(?:\.\d+)?)\s*mm")
     wl = design_wavelength(txt)
     if efl is None or wl is None:
@@ -387,6 +450,9 @@ def parse_lens(item: dict, txt: str) -> tuple[LensSpec, Coating, dict]:
     figure = drawing_area(txt)
     mm = _mm_values(figure)
     radii = _radii(figure)
+    p_len, p_rad = _paired_dims(txt)
+    mm += [v for v in p_len if v not in mm]
+    radii += [v for v in p_rad if v not in radii]
     glasses = find_materials(txt)
     if not glasses:
         raise ValueError("no recognised material on drawing")
@@ -395,7 +461,7 @@ def parse_lens(item: dict, txt: str) -> tuple[LensSpec, Coating, dict]:
     ca = _field(txt, r"CLEAR APERTURE\s*:?\s*>\s*" + _NUM + r"\s*mm")
     kind, bands = coating_from_title(title)
     coating = Coating(kind=kind, bands=bands,
-                      text=(re.search(r"COATING\s*:([^\n]*)", txt) or [None, None])[1])
+                      text=(re.search(r"COATING(?:\s*\(S\d\))?\s*:([^\n]*)", txt) or [None, None])[1])
     if coating.text:
         coating.text = coating.text.strip()
     spec = LensSpec(lens_type=lt, diameter_mm=diameter, efl_mm=efl, bfl_mm=bfl, design_wavelength_nm=wl,
@@ -409,10 +475,18 @@ def parse_mirror(item: dict, txt: str) -> tuple[MirrorSpec, Coating, dict]:
     shape = "concave" if "concave" in t else "convex" if "convex" in t else "flat"
     if any(w in t for w in ("parabolic", "elliptical", "d-shaped", "right-angle", "prism", "cylindrical")):
         raise ValueError(f"unsupported mirror geometry: {title}")
-    radii = _radii(txt)
-    mm = _mm_values(txt)
-    dia = re.search(r"Ø\s*(\d+(?:\.\d+)?)\s*(?:\"|in|mm)", title)
-    diameter = max(v for v in mm if v not in radii) if mm else None
+    # Dimensions come from the figure (tolerances in the notes, e.g. "+0.0mm/-0.1mm", are not
+    # dimensions), plus mm/inch label pairs that pdftotext placed beside the notes.
+    figure = drawing_area(txt)
+    radii, mm = _radii(figure), _mm_values(figure)
+    if not mm:
+        radii, mm = _radii(txt), _mm_values(txt)
+    p_len, p_rad = _paired_dims(txt)
+    mm += [v for v in p_len if v not in mm]
+    radii += [v for v in p_rad if v not in radii]
+    diameter = diameter_from_title(title)
+    if diameter is None:
+        diameter = max(v for v in mm if v not in radii) if mm else None
     if diameter is None:
         raise ValueError("no diameter on drawing")
     roc = None
@@ -439,7 +513,7 @@ def parse_mirror(item: dict, txt: str) -> tuple[MirrorSpec, Coating, dict]:
     if not bands:
         raise ValueError("no reflectance bands on drawing")
     aoi = re.search(r"AOI\s*:?\s*" + _NUM + r"\s*(?:°|DEG)?\s*(?:TO|-)\s*" + _NUM, txt, re.I)
-    ctext = re.search(r"COATING\s*:\s*([^\n]*)", txt)
+    ctext = re.search(r"COATING(?:\s*\(S\d\))?\s*:\s*([^\n]*)", txt)
     kind = ctext.group(1).strip().split("  ")[0].lower().replace(" ", "-") if ctext else "unknown"
     acc = re.search(r"(?:SURFACE ACCURACY|SURFACE FLATNESS)[^:]*:\s*(λ/\d+)", txt)
     subs = find_materials(txt)
@@ -449,7 +523,7 @@ def parse_mirror(item: dict, txt: str) -> tuple[MirrorSpec, Coating, dict]:
                       surface_accuracy=acc.group(1) if acc else None, clear_aperture_mm=ca)
     coating = Coating(kind=kind, bands=bands,
                       aoi_deg=(float(aoi.group(1)), float(aoi.group(2))) if aoi else None,
-                      text=ctext.group(1).strip() if ctext else None)
+                      text=re.split(r"\s{3,}", ctext.group(1).strip())[0] if ctext else None)
     return spec, coating, checks
 
 

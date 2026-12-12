@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB1212-B",
+  "vendor": "thorlabs",
+  "part_number": "LB1212-B",
+  "title": "N-BK7 Bi-Convex Lens, Ø9.0 mm, f = 20.0 mm, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "N-BK7 Bi-Convex Lenses (AR Coating: 650 - 1050 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB1212-B",
+    "url": "https://www.thorlabs.com/item/lb1212-b",
+    "currency": "USD",
+    "unit_price": 38.77,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 38.77
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:36:09Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,                   MFG APPR.     DD      12/09/2009"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 9.0,
+    "efl_mm": 19.9,
+    "bfl_mm": 19.0,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 20.1,
+        "thickness_mm": 2.8,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -20.1,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb1212-b",
+      "retrieved_at": "2026-12-12T21:36:14Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1212-b/4670-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:36:14Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 19.9,
+      "efl_traced_mm": 19.919,
+      "bfl_stated_mm": 19.0,
+      "bfl_traced_mm": 18.974,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

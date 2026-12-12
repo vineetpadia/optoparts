@@ -27,8 +27,26 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 |----------|--------|---------|
 | Thorlabs | spherical singlets (plano-convex/concave, bi-convex/concave, menisci), cemented achromatic doublets | flat and spherical concave (metallic and dielectric) |
 
-Run `optoparts stats` for live counts. Planned next: Edmund Optics, Newport, aspheres,
-air-spaced doublets, mounted variants, filters/beamsplitters, Zemax `.zmf` importer.
+Run `optoparts stats` for live counts.
+
+### Roadmap (vendors ranked by feasibility of *polite, legal, priced* access)
+
+1. **Newport/MKS**: public commerce API with prices, prescriptions and per-item Zemax files
+2. **Thorlabs**: cross-check every drawing parse against the per-item Zemax file
+3. **OptoSigma US**: family tables with price + f, f_b, r, t_c, t_e
+4. **Edmund Optics**: pending permission or a data feed (bot protection on .com)
+5. **Eksma, Lambda Research, Knight Optical**
+6. Part types: aspheres, air-spaced doublets, mounted lenses, cylindrical lenses, OAPs,
+   filters, beamsplitters, windows, prisms, waveplates
+
+Excluded by policy: vendors whose catalog is quote-only (no online price).
+
+## Contributing
+
+* New vendor = new module in `src/optoparts/importers/` producing validated `Part` records.
+  Respect robots.txt, use `optoparts.http.fetch` (rate limiting + cache), never bypass bot
+  protection, and verify geometry against an independent stated quantity.
+* Don't commit vendor files (PDF/ZMX); store only derived facts plus source URLs.
 
 ## Install
 
@@ -55,6 +73,7 @@ Tools:
 | `search_parts` | filter by category, lens type, focal length ± %, diameter, wavelength coverage, material, max price, text |
 | `get_part` | full record: prescription, coating bands, offer, sources, verification checks |
 | `simulate_system` | sequential real ray trace of parts + gaps: EFL, image distance, RMS/max spot, Airy radius, vignetting, afocal beam output, BOM and total price |
+| `export_system` | export a system to Zemax `.zmx` or a runnable Optiland script (verified against Optiland to <1e-6) |
 | `refractive_index` | n(λ) for ~1250 glasses and crystals |
 | `database_stats` | coverage and price-snapshot age |
 

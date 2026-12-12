@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4374",
+  "vendor": "thorlabs",
+  "part_number": "LB4374",
+  "title": "f = 1000.0 mm, Ø1\" UV Fused Silica Bi-Convex Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4374",
+    "url": "https://www.thorlabs.com/item/lb4374",
+    "currency": "USD",
+    "unit_price": 94.04,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 94.04
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:51:05Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 1000.0,
+    "bfl_mm": 999.3,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 919.8,
+        "thickness_mm": 2.2,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -919.8,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb4374",
+      "retrieved_at": "2026-12-12T21:51:10Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4374/3412-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:51:10Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1000.0,
+      "efl_traced_mm": 1003.544,
+      "bfl_stated_mm": 999.3,
+      "bfl_traced_mm": 1002.789,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

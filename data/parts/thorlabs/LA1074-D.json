@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1074-D",
+  "vendor": "thorlabs",
+  "part_number": "LA1074-D",
+  "title": "N-BK7 Plano-Convex Lens, Ø1/2\", f = 20 mm, ARC: 1.65-3.0 µm",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (AR Coating: 1.65 - 3.0 µm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1074-D",
+    "url": "https://www.thorlabs.com/item/la1074-d",
+    "currency": "USD",
+    "unit_price": 62.28,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 62.28
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:47:05Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1650.0,
+        "max_nm": 3000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<1.0% FROM 1650-3000nm, AOI: 0°, ON OUTER OPTICAL SURFACES             DRAWING"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 19.9,
+    "bfl_mm": 17.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 10.3,
+        "thickness_mm": 4.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la1074-d",
+      "retrieved_at": "2026-12-12T20:47:10Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1074-d/ttn031779-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:47:10Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 19.9,
+      "efl_traced_mm": 19.93,
+      "bfl_stated_mm": 17.3,
+      "bfl_traced_mm": 17.293,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4148-633",
+  "vendor": "thorlabs",
+  "part_number": "LA4148-633",
+  "title": "f = 50 mm, Ø1\" UVFS Plano-Convex Lens, 633 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, V-Coated: 532 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4148-633",
+    "url": "https://www.thorlabs.com/item/la4148-633",
+    "currency": "USD",
+    "unit_price": 138.32,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 138.32
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:56:16Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 633.0,
+        "max_nm": 633.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VAR R<0.25% PER SURFACE FOR 633 nm                       DRAWN        YB       26/NOV/19         PLANO CONVEX LENS, -633 nm COAT"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 50.2,
+    "bfl_mm": 46.2,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 23.0,
+        "thickness_mm": 5.8,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la4148-633",
+      "retrieved_at": "2026-12-12T20:56:21Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4148-633/ctn014998-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:56:21Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.2,
+      "efl_traced_mm": 50.168,
+      "bfl_stated_mm": 46.2,
+      "bfl_traced_mm": 46.191,
+      "edge_thickness_dims_matched": 0,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

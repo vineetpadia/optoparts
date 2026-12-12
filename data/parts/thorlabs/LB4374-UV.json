@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4374-UV",
+  "vendor": "thorlabs",
+  "part_number": "LB4374-UV",
+  "title": "f = 1000.0 mm, Ø1\" UV Fused Silica Bi-Convex Lens, AR Coating: 245 - 400 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, UV AR Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4374-UV",
+    "url": "https://www.thorlabs.com/item/lb4374-uv",
+    "currency": "USD",
+    "unit_price": 115.36,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 115.36
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:55:40Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI                               NAME           DATE                25.4mm f=1000.0mm UVFS"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 1000.0,
+    "bfl_mm": 999.3,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 919.8,
+        "thickness_mm": 2.2,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -919.8,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb4374-uv",
+      "retrieved_at": "2026-12-12T21:55:45Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4374-uv/4330-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:55:45Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1000.0,
+      "efl_traced_mm": 1003.544,
+      "bfl_stated_mm": 999.3,
+      "bfl_traced_mm": 1002.789,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4573-B",
+  "vendor": "thorlabs",
+  "part_number": "LC4573-B",
+  "title": "Ø6 mm, f = -10 mm, UV Fused Silica Plano-Concave Lens, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, AR Coating 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4573-B",
+    "url": "https://www.thorlabs.com/item/lc4573-b",
+    "currency": "USD",
+    "unit_price": 109.96,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 109.96
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:22:47Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 6.0,
+    "efl_mm": -10.0,
+    "bfl_mm": -11.4,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -4.6,
+        "thickness_mm": 2.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 5.4,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc4573-b",
+      "retrieved_at": "2026-12-12T21:22:52Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4573-b/ctn023885-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:22:52Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -10.0,
+      "efl_traced_mm": -10.034,
+      "bfl_stated_mm": -11.4,
+      "bfl_traced_mm": -11.405,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

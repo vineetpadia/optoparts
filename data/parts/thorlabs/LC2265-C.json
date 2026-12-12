@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC2265-C",
+  "vendor": "thorlabs",
+  "part_number": "LC2265-C",
+  "title": "N-SF11 Plano-Concave Lens, f = -15.0 mm, Ø1/2\", AR Coating: 1050-1700 nm",
+  "category": "lens",
+  "family": "N-SF11 Plano-Concave Lenses, AR Coated 1050 - 1700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC2265-C",
+    "url": "https://www.thorlabs.com/item/lc2265-c",
+    "currency": "USD",
+    "unit_price": 41.63,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 41.63
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:19:42Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 1050-1700nm, AOI: 0°,    DRAWN        MG       28/AUG/13                 PCC LENS, -C COAT"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -15.0,
+    "bfl_mm": -16.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -11.7,
+        "thickness_mm": 3.0,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc2265-c",
+      "retrieved_at": "2026-12-12T21:19:47Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2265-c/5438-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:19:47Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -15.0,
+      "efl_traced_mm": -14.91,
+      "bfl_stated_mm": -16.7,
+      "bfl_traced_mm": -16.591,
+      "edge_thickness_dims_matched": 0,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4293-532",
+  "vendor": "thorlabs",
+  "part_number": "LB4293-532",
+  "title": "f = 1000 mm, Ø2\" UV Fused Silica Bi-Convex Lens, 532 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, V-Coated: 532 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4293-532",
+    "url": "https://www.thorlabs.com/item/lb4293-532",
+    "currency": "USD",
+    "unit_price": 321.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 321.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:01:05Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 1003.5,
+    "bfl_mm": 1002.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 919.6,
+        "thickness_mm": 3.7,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -919.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb4293-532",
+      "retrieved_at": "2026-12-12T22:01:10Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4293-532/ctn023342-e0w.pdf",
+      "retrieved_at": "2026-12-12T22:01:10Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1003.5,
+      "efl_traced_mm": 1003.552,
+      "bfl_stated_mm": 1002.3,
+      "bfl_traced_mm": 1002.283,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

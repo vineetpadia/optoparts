@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4232",
+  "vendor": "thorlabs",
+  "part_number": "LC4232",
+  "title": "f = -100.0 mm, Ø1/2\" UV Fused Silica Plano-Concave Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4232",
+    "url": "https://www.thorlabs.com/item/lc4232",
+    "currency": "USD",
+    "unit_price": 92.16,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 92.16
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:22:37Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -100.0,
+    "bfl_mm": -102.4,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": -46.0,
+        "thickness_mm": 3.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc4232",
+      "retrieved_at": "2026-12-12T21:22:43Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4232/3499-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:22:43Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -100.338,
+      "bfl_stated_mm": -102.4,
+      "bfl_traced_mm": -102.738,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

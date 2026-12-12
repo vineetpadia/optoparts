@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:25:18Z"
+    "retrieved_at": "2026-12-12T20:35:05Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -57,12 +57,12 @@
     {
       "kind": "storefront-api",
       "url": "https://www.thorlabs.com/item/la1131",
-      "retrieved_at": "2026-12-12T20:25:18Z"
+      "retrieved_at": "2026-12-12T20:35:05Z"
     },
     {
       "kind": "drawing-pdf",
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1131/3249-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:25:18Z"
+      "retrieved_at": "2026-12-12T20:35:05Z"
     }
   ],
   "checks": {
@@ -71,6 +71,7 @@
       "efl_traced_mm": 49.923,
       "bfl_stated_mm": 46.3,
       "bfl_traced_mm": 46.429,
+      "edge_thickness_dims_matched": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true

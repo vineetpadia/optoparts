@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4232-C",
+  "vendor": "thorlabs",
+  "part_number": "LC4232-C",
+  "title": "Ø1/2\", f = -100 mm, UV Fused Silica Plano-Concave Lens, ARC: 1050 - 1700 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, AR Coating 1050 - 1700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4232-C",
+    "url": "https://www.thorlabs.com/item/lc4232-c",
+    "currency": "USD",
+    "unit_price": 114.09,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 114.09
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:26:47Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -100.3,
+    "bfl_mm": -102.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -46.0,
+        "thickness_mm": 3.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc4232-c",
+      "retrieved_at": "2026-12-12T21:26:52Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4232-c/ctn023972-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:26:52Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.3,
+      "efl_traced_mm": -100.335,
+      "bfl_stated_mm": -102.7,
+      "bfl_traced_mm": -102.735,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

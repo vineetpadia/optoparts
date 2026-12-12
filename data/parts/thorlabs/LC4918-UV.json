@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4918-UV",
+  "vendor": "thorlabs",
+  "part_number": "LC4918-UV",
+  "title": "Ø1/2\" Plano-Concave Lens, f = -200.00 mm, ARC: 245 - 400 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, UV AR-Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4918-UV",
+    "url": "https://www.thorlabs.com/item/lc4918-uv",
+    "currency": "USD",
+    "unit_price": 118.22,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 118.22
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:28:32Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI                                                                www.thor labs.com"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -200.0,
+    "bfl_mm": -202.7,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": -92.0,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc4918-uv",
+      "retrieved_at": "2026-12-12T21:28:37Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4918-uv/4349-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:28:37Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -200.0,
+      "efl_traced_mm": -200.677,
+      "bfl_stated_mm": -202.7,
+      "bfl_traced_mm": -203.42,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

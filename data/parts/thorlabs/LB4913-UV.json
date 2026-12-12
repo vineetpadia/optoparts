@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4913-UV",
+  "vendor": "thorlabs",
+  "part_number": "LB4913-UV",
+  "title": "f = 125.0 mm, Ø1\" UV Fused Silica Bi-Convex Lens, AR Coating: 245 - 400 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, UV AR Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4913-UV",
+    "url": "https://www.thorlabs.com/item/lb4913-uv",
+    "currency": "USD",
+    "unit_price": 125.18,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 125.18
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:54:35Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 125.0,
+    "bfl_mm": 123.8,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 114.5,
+        "thickness_mm": 3.4,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -114.5,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb4913-uv",
+      "retrieved_at": "2026-12-12T21:54:40Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4913-uv/4322-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:54:40Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 125.0,
+      "efl_traced_mm": 125.463,
+      "bfl_stated_mm": 123.8,
+      "bfl_traced_mm": 124.292,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

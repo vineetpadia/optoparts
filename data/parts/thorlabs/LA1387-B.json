@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1387-B",
+  "vendor": "thorlabs",
+  "part_number": "LA1387-B",
+  "title": "N-BK7 Plano-Convex Lens, Ø1.5\", f = 100 mm, AR Coating: 650 - 1050 nm",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (AR Coating: 650 - 1050 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1387-B",
+    "url": "https://www.thorlabs.com/item/la1387-b",
+    "currency": "USD",
+    "unit_price": 50.18,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 50.18
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:49:25Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 38.1,
+    "efl_mm": 100.0,
+    "bfl_mm": 96.0,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 51.7,
+        "thickness_mm": 6.1,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la1387-b",
+      "retrieved_at": "2026-12-12T20:49:30Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1387-b/ttn200728-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:49:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 100.0,
+      "efl_traced_mm": 100.039,
+      "bfl_stated_mm": 96.0,
+      "bfl_traced_mm": 96.017,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

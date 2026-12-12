@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1708-780",
+  "vendor": "thorlabs",
+  "part_number": "LA1708-780",
+  "title": "f = 200 mm, Ø1\", N-BK7 Plano-Convex Lens, 780 nm V-Coat",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (High Power, V-Coated: 780 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1708-780",
+    "url": "https://www.thorlabs.com/item/la1708-780",
+    "currency": "USD",
+    "unit_price": 38.13,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 38.13
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:33:15Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 780.0,
+        "max_nm": 780.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VAR R<0.25% PER SURFACE FOR 780nm      APPROVAL      DD       05/JAN/11 MATERIAL                              REV"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 199.32,
+    "bfl_mm": 197.49,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 103.0,
+        "thickness_mm": 2.8,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/la1708-780",
+      "retrieved_at": "2026-12-12T20:33:20Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1708-780/21799-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:33:20Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 199.32,
+      "efl_traced_mm": 199.304,
+      "bfl_stated_mm": 197.49,
+      "bfl_traced_mm": 197.458,
+      "edge_thickness_dims_matched": 0,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

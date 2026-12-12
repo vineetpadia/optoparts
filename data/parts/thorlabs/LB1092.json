@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB1092",
+  "vendor": "thorlabs",
+  "part_number": "LB1092",
+  "title": "N-BK7 Bi-Convex Lens, Ø1/2\", f = 15.0 mm, Uncoated",
+  "category": "lens",
+  "family": "N-BK7 Bi-Convex Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB1092",
+    "url": "https://www.thorlabs.com/item/lb1092",
+    "currency": "USD",
+    "unit_price": 30.74,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 30.74
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:33:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 15.0,
+    "bfl_mm": 13.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 14.6,
+        "thickness_mm": 4.7,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -14.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb1092",
+      "retrieved_at": "2026-12-12T21:33:54Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1092/3350-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:33:54Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 15.0,
+      "efl_traced_mm": 14.945,
+      "bfl_stated_mm": 13.3,
+      "bfl_traced_mm": 13.306,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

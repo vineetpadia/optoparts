@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4291-1550",
+  "vendor": "thorlabs",
+  "part_number": "LC4291-1550",
+  "title": "Ø8 mm, f = -12 mm, UV Fused Silica Plano-Concave Lens, 1550 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, V-Coated: 1550 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4291-1550",
+    "url": "https://www.thorlabs.com/item/lc4291-1550",
+    "currency": "USD",
+    "unit_price": 119.99,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 119.99
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:21:42Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1550.0,
+        "max_nm": 1550.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 8.0,
+    "efl_mm": -12.0,
+    "bfl_mm": -13.4,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -5.5,
+        "thickness_mm": 2.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 7.2,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lc4291-1550",
+      "retrieved_at": "2026-12-12T21:21:47Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4291-1550/ctn023788-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:21:47Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -12.0,
+      "efl_traced_mm": -11.997,
+      "bfl_stated_mm": -13.4,
+      "bfl_traced_mm": -13.368,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

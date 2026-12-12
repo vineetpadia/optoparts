@@ -130,3 +130,12 @@ def test_mirror_bands():
                                      ("\u00d82\" x", 50.8), ("\u00d86 mm Lens", 6.0)])
 def test_diameter_from_title(title, d):
     assert T.diameter_from_title(title) == d
+
+
+def test_mirror_diameter_comes_from_title_not_largest_number():
+    item = {"descriptionsWithFallbacksTL": [
+        {"reviewType": "Title", "content": "\u00d81\" Silver-Coated Concave Mirror, f = 50.0 mm"}]}
+    txt = ("   6.8mm REF\n   6.0mm\n      R100.0mm\n   25.4mm\nNOTES/SPECIFICATIONS:\n"
+           "COATING: PROTECTED SILVER\n Ravg: >97% FROM 450nm - 2\u00b5m\n f= 50.0mm\n")
+    spec, coating, checks = T.parse_mirror(item, txt)
+    assert spec.diameter_mm == 25.4 and spec.roc_mm == 100.0 and spec.thickness_mm == 6.0

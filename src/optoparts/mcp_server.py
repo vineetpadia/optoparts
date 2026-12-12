@@ -5,7 +5,7 @@ from typing import Any, Literal
 
 from mcp.server.mcpserver import MCPServer
 
-from . import materials, optics, store
+from . import export, materials, optics, store
 
 INSTRUCTIONS = """\
 optoparts: an open database of purchasable optical parts (lenses, mirrors) with verified
@@ -94,6 +94,42 @@ def simulate_system(
                                  "currency": x["part"]["offer"]["currency"]} for x in els]
     res["total_price"] = round(sum(x["price"] for x in res["bill_of_materials"]), 2)
     return res
+
+
+@mcp.tool()
+def export_system(
+    elements: list[dict[str, Any]],
+    wavelength_nm: float,
+    source: dict[str, Any],
+    format: Literal["zmx", "optiland"],
+    image_distance_mm: float | None = None,
+) -> dict:
+    """Export a system of database parts for detailed analysis in another optical design tool.
+
+    elements / source / image_distance_mm: same as simulate_system (in light order, each
+      {"part_id", "gap_before_mm", "flipped"}). Without image_distance_mm the image surface is
+      placed at the paraxial focus.
+    format: 'zmx' = Zemax OpticStudio sequential lens file (legacy .ZMX text; save `content` to
+      the returned filename and open it in OpticStudio); 'optiland' = standalone Python script
+      for the open-source Optiland package (pip install optiland; run it or import build()).
+    Stop on the first surface, entrance pupil = beam diameter there; mirrors use negative
+    thicknesses after reflection (Zemax convention); clear apertures become circular apertures.
+    Returns {"format", "filename", "content"}.
+    """
+    els = []
+    for i, e in enumerate(elements):
+        d = store.get(e["part_id"])
+        if d is None:
+            raise ValueError(f"unknown part {e['part_id']!r}")
+        els.append({"part": d, "gap_before_mm": 0.0 if i == 0 else float(e.get("gap_before_mm", 0.0)),
+                    "flipped": bool(e.get("flipped", False))})
+    if format == "zmx":
+        content = export.to_zmx(els, wavelength_nm, source, image_distance_mm=image_distance_mm)
+    elif format == "optiland":
+        content = export.to_optiland_python(els, wavelength_nm, source, image_distance_mm=image_distance_mm)
+    else:
+        raise ValueError("format must be 'zmx' or 'optiland'")
+    return {"format": format, "filename": export.filename_for(els, format), "content": content}
 
 
 @mcp.tool()

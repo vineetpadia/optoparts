@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4592",
+  "vendor": "thorlabs",
+  "part_number": "LB4592",
+  "title": "f = 60.0 mm, Ø2\" UV Fused Silica Bi-Convex Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4592",
+    "url": "https://www.thorlabs.com/item/lb4592",
+    "currency": "USD",
+    "unit_price": 399.11,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 399.11
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T21:50:55Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 60.0,
+    "bfl_mm": 54.4,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 52.6,
+        "thickness_mm": 15.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -52.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/lb4592",
+      "retrieved_at": "2026-12-12T21:51:00Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4592/3413-e0w.pdf",
+      "retrieved_at": "2026-12-12T21:51:00Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 60.0,
+      "efl_traced_mm": 60.172,
+      "bfl_stated_mm": 54.4,
+      "bfl_traced_mm": 54.563,
+      "edge_thickness_dims_matched": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}
