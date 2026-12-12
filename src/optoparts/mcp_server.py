@@ -1,0 +1,118 @@
+"""MCP server: lets AI agents search purchasable optics and simulate systems built from them."""
+from __future__ import annotations
+
+from typing import Any, Literal
+
+from mcp.server.mcpserver import MCPServer
+
+from . import materials, optics, store
+
+INSTRUCTIONS = """\
+optoparts: an open database of purchasable optical parts (lenses, mirrors) with verified
+prescriptions and real prices, plus a ray tracer.
+
+Typical workflow: search_parts -> get_part -> simulate_system -> iterate.
+* Every part is purchasable online at the listed price (price snapshot date included).
+* Lens prescriptions were parsed from vendor drawings and verified by ray tracing against
+  the stated focal length / back focal length.
+* Units: mm, nm, prices in the listed currency.
+"""
+
+mcp = MCPServer(name="optoparts", instructions=INSTRUCTIONS)
+
+
+@mcp.tool()
+def search_parts(
+    category: Literal["lens", "mirror"] | None = None,
+    lens_type: Literal["plano-convex", "plano-concave", "bi-convex", "bi-concave", "positive-meniscus",
+                       "negative-meniscus", "achromatic-doublet"] | None = None,
+    mirror_shape: Literal["flat", "concave", "convex"] | None = None,
+    efl_mm: float | None = None,
+    efl_tolerance_pct: float = 5.0,
+    diameter_mm: float | None = None,
+    wavelength_nm: float | None = None,
+    material: str | None = None,
+    max_price: float | None = None,
+    text: str | None = None,
+    sort: Literal["price", "efl"] = "price",
+    limit: int = 20,
+) -> dict:
+    """Search purchasable lenses and mirrors.
+
+    efl_mm: focal length (negative for diverging lenses; ROC/2 for mirrors).
+    diameter_mm: e.g. 12.7 (1/2"), 25.4 (1"), 50.8 (2").
+    wavelength_nm: only parts whose coating (or bare material) covers this wavelength.
+    text: words that must all appear in title/part number.
+    """
+    return store.search(category=category, lens_type=lens_type, mirror_shape=mirror_shape, efl_mm=efl_mm,
+                        efl_tolerance_pct=efl_tolerance_pct, diameter_mm=diameter_mm,
+                        wavelength_nm=wavelength_nm, material=material, max_price=max_price,
+                        text=text, sort=sort, limit=limit)
+
+
+@mcp.tool()
+def get_part(part_id: str) -> dict:
+    """Full record for a part id like 'thorlabs:AC254-050-A': prescription, coating, offer, sources, checks."""
+    d = store.get(part_id)
+    if d is None:
+        raise ValueError(f"unknown part {part_id!r}; use search_parts")
+    return d
+
+
+@mcp.tool()
+def simulate_system(
+    elements: list[dict[str, Any]],
+    wavelength_nm: float,
+    source: dict[str, Any],
+    image_distance_mm: float | None = None,
+    focus: Literal["paraxial", "best"] = "best",
+) -> dict:
+    """Ray-trace a sequential on-axis system built from database parts.
+
+    elements: in light order, each {"part_id": str, "gap_before_mm": float, "flipped": bool}.
+      gap_before_mm is the air gap from the previous element's last surface vertex (for the first
+      element it is ignored). flipped=true reverses the part (e.g. plano-convex flat side first).
+      Lenses are stored in their recommended orientation (curved side toward collimated light).
+      Mirrors reverse the beam; subsequent gaps continue along the reflected beam (fold geometry
+      is unfolded; tilt aberrations are not modelled).
+    source: {"type":"collimated","beam_diameter_mm":D,"field_angle_deg":0}
+         or {"type":"point","distance_mm":d,"na":0.1}
+    image_distance_mm: fixed image plane distance after the last surface; otherwise focus is
+      'best' (min RMS spot) or 'paraxial'.
+    Returns EFL (collimated input), image distance, RMS/max spot radius (um), Airy radius, NA,
+    vignetting, or for afocal systems the output beam diameter/divergence.
+    """
+    els = []
+    for i, e in enumerate(elements):
+        d = store.get(e["part_id"])
+        if d is None:
+            raise ValueError(f"unknown part {e['part_id']!r}")
+        els.append({"part": d, "gap_before_mm": 0.0 if i == 0 else float(e.get("gap_before_mm", 0.0)),
+                    "flipped": bool(e.get("flipped", False))})
+    res = optics.simulate(els, wavelength_nm, source, image_distance_mm=image_distance_mm, focus=focus)
+    res["bill_of_materials"] = [{"id": x["part"]["id"], "price": x["part"]["offer"]["unit_price"],
+                                 "currency": x["part"]["offer"]["currency"]} for x in els]
+    res["total_price"] = round(sum(x["price"] for x in res["bill_of_materials"]), 2)
+    return res
+
+
+@mcp.tool()
+def refractive_index(material: str, wavelength_nm: float) -> dict:
+    """Refractive index of a glass/crystal (Schott, Ohara, CDGM, Hoya, Sumita catalogs + common crystals)."""
+    m = materials.get(material)
+    return {"material": m.name, "wavelength_nm": wavelength_nm, "n": m.n(wavelength_nm),
+            "valid_range_nm": [m.range_um[0] * 1000, m.range_um[1] * 1000], "source": "refractiveindex.info (CC0)"}
+
+
+@mcp.tool()
+def database_stats() -> dict:
+    """Counts of parts by type, vendors covered and oldest price snapshot."""
+    return store.stats()
+
+
+def main() -> None:
+    mcp.run("stdio")
+
+
+if __name__ == "__main__":
+    main()

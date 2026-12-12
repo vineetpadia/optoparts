@@ -1,0 +1,134 @@
+"""Git-friendly part store (one JSON file per part) with in-memory search."""
+from __future__ import annotations
+
+import json
+import re
+from functools import lru_cache
+from pathlib import Path
+
+from . import materials
+from .schema import Part
+
+PARTS_DIR = Path(__file__).resolve().parents[2] / "data" / "parts"
+
+
+def _path(part: Part) -> Path:
+    safe = re.sub(r"[^A-Za-z0-9._-]", "_", part.part_number)
+    return PARTS_DIR / part.vendor / f"{safe}.json"
+
+
+def save(part: Part) -> Path:
+    p = _path(part)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(part.model_dump_json(indent=2) + "\n")
+    load_all.cache_clear()
+    return p
+
+
+@lru_cache(maxsize=1)
+def load_all() -> tuple[dict, ...]:
+    out = []
+    for f in sorted(PARTS_DIR.glob("*/*.json")):
+        d = json.loads(f.read_text())
+        Part.model_validate(d)  # refuse to serve invalid records
+        out.append(d)
+    return tuple(out)
+
+
+def get(part_id: str) -> dict | None:
+    pid = part_id.lower()
+    for d in load_all():
+        if d["id"].lower() == pid:
+            return d
+    return None
+
+
+def covers_wavelength(d: dict, wl: float) -> bool:
+    c = d.get("coating") or {}
+    bands = c.get("bands") or []
+    if d["category"] == "lens":
+        if c.get("kind") == "uncoated" or not bands:
+            try:
+                return all(materials.get(m).range_um[0] * 1000 <= wl <= materials.get(m).range_um[1] * 1000
+                           for m in d["lens"].get("materials") or [])
+            except KeyError:
+                return False
+        for b in bands:
+            lo, hi = b["min_nm"], b["max_nm"]
+            if lo == hi:  # V-coat: narrow band around design wavelength
+                lo, hi = lo * 0.98, hi * 1.02
+            if lo <= wl <= hi:
+                return True
+        return False
+    return any(b["min_nm"] <= wl <= b["max_nm"] for b in bands)
+
+
+def summary(d: dict) -> dict:
+    s = {"id": d["id"], "title": d["title"], "category": d["category"],
+         "price": d["offer"]["unit_price"], "currency": d["offer"]["currency"],
+         "price_retrieved_at": d["offer"]["retrieved_at"], "in_stock": d["offer"].get("in_stock"),
+         "url": d["offer"]["url"]}
+    if d["category"] == "lens":
+        L = d["lens"]
+        s.update(lens_type=L["lens_type"], efl_mm=L["efl_mm"], diameter_mm=L["diameter_mm"],
+                 materials=L.get("materials"))
+    else:
+        M = d["mirror"]
+        s.update(shape=M["shape"], efl_mm=M.get("efl_mm"), diameter_mm=M["diameter_mm"],
+                 substrate=M.get("substrate"))
+    c = d.get("coating") or {}
+    s["coating"] = c.get("kind")
+    s["coating_bands"] = [f"{b['min_nm']:g}-{b['max_nm']:g} nm {b['spec']}" for b in c.get("bands", [])]
+    return s
+
+
+def search(category: str | None = None, lens_type: str | None = None, mirror_shape: str | None = None,
+           efl_mm: float | None = None, efl_tolerance_pct: float = 5.0,
+           diameter_mm: float | None = None, diameter_tolerance_mm: float = 0.6,
+           wavelength_nm: float | None = None, material: str | None = None,
+           max_price: float | None = None, text: str | None = None,
+           sort: str = "price", limit: int = 20) -> dict:
+    hits = []
+    for d in load_all():
+        if category and d["category"] != category:
+            continue
+        spec = d.get("lens") or d.get("mirror")
+        if lens_type and (d["category"] != "lens" or d["lens"]["lens_type"] != lens_type):
+            continue
+        if mirror_shape and (d["category"] != "mirror" or d["mirror"]["shape"] != mirror_shape):
+            continue
+        f = spec.get("efl_mm")
+        if efl_mm is not None:
+            if f is None or abs(f - efl_mm) > abs(efl_mm) * efl_tolerance_pct / 100:
+                continue
+        if diameter_mm is not None and abs(spec["diameter_mm"] - diameter_mm) > diameter_tolerance_mm:
+            continue
+        if wavelength_nm is not None and not covers_wavelength(d, wavelength_nm):
+            continue
+        if material:
+            mats = (d.get("lens") or {}).get("materials") or [(d.get("mirror") or {}).get("substrate") or ""]
+            if not any(material.lower().replace("-", "") in (m or "").lower().replace("-", "") for m in mats):
+                continue
+        if max_price is not None and d["offer"]["unit_price"] > max_price:
+            continue
+        if text:
+            hay = (d["title"] + " " + d["part_number"] + " " + (d.get("family") or "")).lower()
+            if not all(t in hay for t in text.lower().split()):
+                continue
+        hits.append(d)
+    if sort == "efl" and efl_mm is not None:
+        hits.sort(key=lambda d: abs(((d.get("lens") or d.get("mirror")).get("efl_mm") or 1e9) - efl_mm))
+    else:
+        hits.sort(key=lambda d: d["offer"]["unit_price"])
+    return {"total": len(hits), "results": [summary(d) for d in hits[:limit]]}
+
+
+def stats() -> dict:
+    parts = load_all()
+    by: dict[str, int] = {}
+    for d in parts:
+        k = d["category"] + ":" + (d["lens"]["lens_type"] if d["category"] == "lens" else d["mirror"]["shape"])
+        by[k] = by.get(k, 0) + 1
+    vendors = sorted({d["vendor"] for d in parts})
+    oldest = min((d["offer"]["retrieved_at"] for d in parts), default=None)
+    return {"parts": len(parts), "vendors": vendors, "by_type": by, "oldest_price_snapshot": oldest}

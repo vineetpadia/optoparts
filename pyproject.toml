@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optoparts"
+version = "0.1.0"
+description = "Open, agent-friendly database of purchasable optical parts with verified prescriptions, plus an MCP server and ray tracer"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pydantic>=2", "pyyaml", "mcp>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+optoparts = "optoparts.cli:main"
+optoparts-mcp = "optoparts.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

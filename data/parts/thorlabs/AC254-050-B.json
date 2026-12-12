@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC254-050-B",
+  "vendor": "thorlabs",
+  "part_number": "AC254-050-B",
+  "title": "f = 50.0 mm, Ø1\" Achromatic Doublet, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC254-050-B",
+    "url": "https://www.thorlabs.com/item/ac254-050-b",
+    "currency": "USD",
+    "unit_price": 110.91,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 110.91
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T20:25:18Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg <0.5% FROM 650-1050nm, 0 AOI,             PROJECTION"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.4,
+    "efl_mm": 50.1,
+    "bfl_mm": 45.0,
+    "design_wavelength_nm": 855.0,
+    "surfaces": [
+      {
+        "radius_mm": 33.6,
+        "thickness_mm": 7.5,
+        "material": "N-LAK22"
+      },
+      {
+        "radius_mm": -27.1,
+        "thickness_mm": 1.8,
+        "material": "N-SF6HT"
+      },
+      {
+        "radius_mm": -125.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-LAK22",
+      "N-SF6HT"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.thorlabs.com/item/ac254-050-b",
+      "retrieved_at": "2026-12-12T20:25:18Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-050-b/7406-e0w.pdf",
+      "retrieved_at": "2026-12-12T20:25:18Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.1,
+      "efl_traced_mm": 50.097,
+      "bfl_stated_mm": 45.0,
+      "bfl_traced_mm": 45.0,
+      "wavelength_nm": 855.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

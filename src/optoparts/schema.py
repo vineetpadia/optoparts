@@ -1,0 +1,125 @@
+"""Open schema for purchasable optical parts.
+
+Conventions
+-----------
+* Lengths in mm, wavelengths in nm, prices in the stated ISO currency.
+* Lens surfaces are listed in the order light meets them in the part's reference
+  orientation (for plano-convex: curved side first, i.e. the orientation that focuses
+  a collimated beam with least spherical aberration). Radius sign: positive when the
+  centre of curvature lies after the surface (+z). ``None`` = flat.
+* Every part MUST carry a real, purchasable price. Quote-only items are rejected.
+"""
+from __future__ import annotations
+
+from datetime import datetime
+from typing import Literal
+
+from pydantic import BaseModel, Field, field_validator, model_validator
+
+SCHEMA_VERSION = 1
+
+
+class Source(BaseModel):
+    kind: Literal["storefront-api", "drawing-pdf", "zemax", "manual"]
+    url: str
+    retrieved_at: datetime
+
+
+class PriceTier(BaseModel):
+    min_quantity: int = Field(ge=1)
+    unit_price: float = Field(gt=0)
+
+
+class Offer(BaseModel):
+    """A real, purchasable listing. Construction fails for quote-only items."""
+    vendor: str
+    sku: str
+    url: str
+    currency: str = Field(min_length=3, max_length=3)
+    unit_price: float = Field(gt=0, description="Price for quantity 1 (or min quantity)")
+    tiers: list[PriceTier] = []
+    buyable: bool
+    in_stock: bool | None = None
+    retrieved_at: datetime
+
+    @field_validator("buyable")
+    @classmethod
+    def _must_be_buyable(cls, v: bool) -> bool:
+        if not v:
+            raise ValueError("item is not purchasable online (quote-only items are excluded)")
+        return v
+
+
+class CoatingBand(BaseModel):
+    min_nm: float
+    max_nm: float
+    spec: str = Field(description="e.g. 'Ravg>97%', 'Ravg<0.5%'")
+
+
+class Coating(BaseModel):
+    kind: str = Field(description="uncoated | broadband-AR | V-coat | protected-silver | protected-aluminum | ...")
+    bands: list[CoatingBand] = []
+    aoi_deg: tuple[float, float] | None = None
+    text: str | None = None
+
+
+class Surface(BaseModel):
+    radius_mm: float | None = Field(description="None = flat")
+    thickness_mm: float = Field(ge=0, description="Axial distance to next surface of this part (0 for last)")
+    material: str = Field(description="Medium after this surface, 'AIR' after the last")
+
+
+class LensSpec(BaseModel):
+    lens_type: str = Field(description="plano-convex | plano-concave | bi-convex | bi-concave | "
+                                       "positive-meniscus | negative-meniscus | achromatic-doublet")
+    diameter_mm: float = Field(gt=0)
+    efl_mm: float = Field(description="Stated effective focal length at design wavelength")
+    bfl_mm: float | None = None
+    design_wavelength_nm: float
+    surfaces: list[Surface]
+    clear_aperture_mm: float | None = None
+    edge_thickness_mm: float | None = None
+    materials: list[str] = []
+
+    @model_validator(mode="after")
+    def _surfaces_ok(self):
+        if len(self.surfaces) < 2:
+            raise ValueError("a lens needs at least two surfaces")
+        if self.surfaces[-1].material.upper() != "AIR":
+            raise ValueError("last surface must exit into AIR")
+        return self
+
+
+class MirrorSpec(BaseModel):
+    shape: Literal["flat", "concave", "convex"]
+    diameter_mm: float = Field(gt=0)
+    roc_mm: float | None = Field(None, gt=0, description="Radius of curvature magnitude; None for flat")
+    efl_mm: float | None = Field(None, description="ROC/2 for spherical mirrors")
+    thickness_mm: float | None = None
+    substrate: str | None = None
+    surface_accuracy: str | None = None
+    clear_aperture_mm: float | None = None
+
+
+class Part(BaseModel):
+    schema_version: int = SCHEMA_VERSION
+    id: str = Field(description="'<vendor>:<part number>'")
+    vendor: str
+    part_number: str
+    title: str
+    category: Literal["lens", "mirror"]
+    family: str | None = None
+    offer: Offer
+    coating: Coating | None = None
+    lens: LensSpec | None = None
+    mirror: MirrorSpec | None = None
+    sources: list[Source]
+    checks: dict = Field(default_factory=dict, description="Automated consistency checks performed at import")
+
+    @model_validator(mode="after")
+    def _spec_matches_category(self):
+        if self.category == "lens" and self.lens is None:
+            raise ValueError("lens part without lens spec")
+        if self.category == "mirror" and self.mirror is None:
+            raise ValueError("mirror part without mirror spec")
+        return self

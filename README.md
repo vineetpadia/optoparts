@@ -1,0 +1,98 @@
+# optoparts
+
+An open, agent-friendly database of **purchasable** optical parts, with verified optical
+prescriptions, real prices, an MCP server and a built-in ray tracer, so AI agents can find
+parts, design a system out of them, simulate it, and produce a bill of materials.
+
+```
+agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─▶ iterate ─▶ BOM with prices
+```
+
+## Principles
+
+1. **Only parts you can actually buy.** Every record has a real, positive unit price from
+   the vendor's live store and must be purchasable online. Quote-only items are rejected
+   by the schema (`Offer` validation), not just filtered.
+2. **Prescriptions are verified, not trusted.** Geometry parsed from vendor drawings is
+   accepted only if a ray trace reproduces the focal length *and* back focal length printed
+   on the same drawing. Ambiguous parses are refused.
+3. **Provenance on every record**: source URLs and retrieval timestamps for price and geometry.
+4. **Polite collection**: honours robots.txt crawl delays (30 s for thorlabs.com), identifies
+   itself, caches everything, and never touches paths disallowed by robots.txt.
+5. **Open**: code Apache-2.0, data CC-BY-4.0, glass data CC0 (refractiveindex.info).
+
+## Current coverage
+
+| Vendor   | Lenses | Mirrors |
+|----------|--------|---------|
+| Thorlabs | spherical singlets (plano-convex/concave, bi-convex/concave, menisci), cemented achromatic doublets | flat and spherical concave (metallic and dielectric) |
+
+Run `optoparts stats` for live counts. Planned next: Edmund Optics, Newport, aspheres,
+air-spaced doublets, mounted variants, filters/beamsplitters, Zemax `.zmf` importer.
+
+## Install
+
+```bash
+python -m venv .venv && .venv/bin/pip install -e '.[dev]'
+```
+
+Requires `pdftotext` (poppler-utils) for importing drawings.
+
+## Use from an agent (MCP)
+
+```json
+{
+  "mcpServers": {
+    "optoparts": { "command": "/path/to/optoparts/.venv/bin/optoparts-mcp" }
+  }
+}
+```
+
+Tools:
+
+| tool | purpose |
+|------|---------|
+| `search_parts` | filter by category, lens type, focal length ± %, diameter, wavelength coverage, material, max price, text |
+| `get_part` | full record: prescription, coating bands, offer, sources, verification checks |
+| `simulate_system` | sequential real ray trace of parts + gaps: EFL, image distance, RMS/max spot, Airy radius, vignetting, afocal beam output, BOM and total price |
+| `refractive_index` | n(λ) for ~1250 glasses and crystals |
+| `database_stats` | coverage and price-snapshot age |
+
+Example `simulate_system` call (a 1:1 relay of two achromats):
+
+```json
+{"elements": [{"part_id": "thorlabs:AC254-050-A"},
+              {"part_id": "thorlabs:AC254-050-A", "flipped": true, "gap_before_mm": 86.8}],
+ "wavelength_nm": 587.6,
+ "source": {"type": "collimated", "beam_diameter_mm": 10}}
+```
+
+## CLI
+
+```bash
+optoparts import-thorlabs LA1 AC254 CM254      # import listings matching storefront queries
+optoparts stats
+optoparts search --category lens --efl 100 --wavelength 633 --max-price 60
+optoparts serve                                # MCP over stdio
+```
+
+## Data model
+
+One JSON file per part in `data/parts/<vendor>/<part>.json`, validated by
+`src/optoparts/schema.py`. Conventions: mm, nm, ISO currency; lens surfaces in light order
+for the reference orientation; radius > 0 when the centre of curvature is after the
+surface; `null` radius = flat.
+
+## Ray tracer scope
+
+Rotationally symmetric, sequential, spherical surfaces, real (non-paraxial) 3D rays,
+refraction with full dispersion and reflection. Fold mirrors are unfolded (no tilt
+aberrations). It's meant for fast screening by agents; export to Optiland/rayoptics/Zemax
+for detailed analysis.
+
+## Licences
+
+* Code: Apache-2.0 (`LICENSE`)
+* Part records in `data/parts`: CC-BY-4.0 (`DATA_LICENSE`). They contain factual
+  specifications and prices, each linked to its vendor source.
+* `data/materials`: refractiveindex.info database, CC0.
