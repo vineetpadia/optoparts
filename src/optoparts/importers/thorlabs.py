@@ -14,6 +14,7 @@ import itertools
 import json
 import re
 import subprocess
+import sys
 import tempfile
 from datetime import datetime, timezone
 
@@ -552,3 +553,34 @@ def import_item(item: dict) -> Part:
                 family=crumbs[0] if crumbs else None, offer=offer, coating=coating, checks=checks,
                 sources=[Source(kind="storefront-api", url=offer.url, retrieved_at=t),
                          Source(kind="drawing-pdf", url=durl.split("?")[0], retrieved_at=t)], **kw)
+
+
+# ------------------------------------------------------------------ CLI
+
+def _thunk(item: dict):
+    def go():
+        if classify(item) is None:
+            return None
+        return import_item(item)
+    return go
+
+
+def cli(argv: list[str]) -> None:
+    import argparse
+
+    from .base import run
+    p = argparse.ArgumentParser(prog="optoparts import thorlabs")
+    p.add_argument("queries", nargs="+", help="storefront search queries, e.g. LA1 AC254 CM254")
+    p.add_argument("--first", type=int, default=100)
+    p.add_argument("--max-items", type=int, default=400)
+    p.add_argument("-v", "--verbose", action="store_true")
+    p.add_argument("--dry-run", action="store_true")
+    a = p.parse_args(argv)
+
+    def items():
+        for q in a.queries:
+            res = search(q, a.first, max_items=a.max_items)
+            print(f"[{q}] {len(res)} listings", file=sys.stderr, flush=True)
+            for it in res:
+                yield it["code"], _thunk(it)
+    run("thorlabs", items(), verbose=a.verbose, dry_run=a.dry_run)
