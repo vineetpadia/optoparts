@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:MAP1075150-A",
+  "vendor": "thorlabs",
+  "part_number": "MAP1075150-A",
+  "title": "Thorlabs MAP1075150-A, matched achromatic pair (Zemax model), EFL 51.28 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "matched-achromatic-pair",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 51.28,
+    "attributes": {
+      "model_surface_types": "STANDARD",
+      "model_materials": "SF5, N-BK7, N-BK7, SF5",
+      "model_surface_count": 9,
+      "model_primary_wavelength_nm": 587.5618,
+      "model_entrance_pupil_mm": 22.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "zemax",
+      "note": "Thorlabs Zemax Catalog 2026/THORLABS_MAY_2026.ZMF, model MAP1075150-A, byte offset 6302105",
+      "url": "urn:sha256:64417a32ff0d20a7f43134cac1275a9c951c0d6476af8a9651a712ca6e68137b",
+      "retrieved_at": "2026-12-13T03:56:57Z"
+    }
+  ],
+  "checks": {
+    "model_only": true,
+    "zmf_payload_parsed": true,
+    "ray_trace_verified": false
+  }
+}

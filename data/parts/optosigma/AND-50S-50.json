@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:AND-50S-50",
+  "vendor": "optosigma",
+  "part_number": "AND-50S-50",
+  "title": "Absorptive neutral density filter, 50% average transmission",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_transmission_%": 50,
+      "tolerance_±%": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 9",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=9",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

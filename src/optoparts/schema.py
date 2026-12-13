@@ -121,11 +121,11 @@ class WaveplateSpec(BaseModel):
 # Catalogue-only component categories (searchable / BOM-able, not ray traced).
 COMPONENT_CATEGORIES = (
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector", "catalog-lens", "catalog-mirror",
 )
 ComponentCategory = Literal[
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector", "catalog-lens", "catalog-mirror",
 ]
 
 
@@ -174,8 +174,8 @@ class Part(BaseModel):
     @model_validator(mode="after")
     def _spec_matches_category(self):
         if self.offer is None and (self.category not in COMPONENT_CATEGORIES or not any(
-                s.kind == 'catalog-pdf' and s.url for s in self.sources)):
-            raise ValueError('spec-only parts require a component category and PDF source')
+                s.kind in ('catalog-pdf', 'zemax') and s.url for s in self.sources)):
+            raise ValueError('spec-only parts require a component category and PDF or Zemax source')
         if self.category == "lens" and self.lens is None:
             raise ValueError("lens part without lens spec")
         if self.category == "mirror" and self.mirror is None:

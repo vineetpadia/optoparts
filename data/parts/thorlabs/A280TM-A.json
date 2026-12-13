@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:A280TM-A",
+  "vendor": "thorlabs",
+  "part_number": "A280TM-A",
+  "title": "Thorlabs A280TM-A, aspheric (Zemax model), EFL 18.4 mm",
+  "category": "asphere",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aspheric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 18.4,
+    "attributes": {
+      "model_surface_types": "EVENASPH",
+      "model_materials": "H-LAK54_MOLD, N-BK7",
+      "model_surface_count": 7,
+      "model_primary_wavelength_nm": 780.0,
+      "model_entrance_pupil_mm": 5.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "zemax",
+      "note": "Thorlabs Zemax Catalog 2026/THORLABS_MAY_2026.ZMF, model A280TM-A, byte offset 301870",
+      "url": "urn:sha256:64417a32ff0d20a7f43134cac1275a9c951c0d6476af8a9651a712ca6e68137b",
+      "retrieved_at": "2026-12-13T03:56:57Z"
+    }
+  ],
+  "checks": {
+    "model_only": true,
+    "zmf_payload_parsed": true,
+    "ray_trace_verified": false
+  }
+}

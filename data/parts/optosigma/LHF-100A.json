@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:LHF-100A",
+  "vendor": "optosigma",
+  "part_number": "LHF-100A",
+  "title": "Fixed lens holder for 100 mm optics",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-lens-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 93.0,
+    "material": "Aluminum",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 100,
+      "optic_thickness_min_mm": 4,
+      "optic_thickness_max_mm": 22,
+      "optical_axis_height_mm": 60,
+      "finish": "Black anodized"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lens-Holders.pdf, PDF page 4",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Lens-Holders.pdf#page=4",
+      "retrieved_at": "2026-12-13T04:11:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

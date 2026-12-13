@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "knight:MLG2200",
+  "vendor": "knight",
+  "part_number": "MLG2200",
+  "title": "elliptical mirror (MLG2200)",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "elliptical",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      650.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Enh/Ali (94% visible)",
+      "minor_axis_mm": 22.2,
+      "major_axis_mm": 31.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 53",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=53",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 53,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 25.2
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:DR-52-5",
+  "vendor": "optosigma",
+  "part_number": "DR-52-5",
+  "title": "Resin rings, 52 mm OD (5)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "resin-ring",
+    "diameter_mm": 52.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "POM",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "quantity": 5,
+      "inner_diameter_mm": 48
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lens-Holders.pdf, PDF page 6",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Lens-Holders.pdf#page=6",
+      "retrieved_at": "2026-12-13T04:11:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

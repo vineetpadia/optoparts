@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:RR-40-5",
+  "vendor": "optosigma",
+  "part_number": "RR-40-5",
+  "title": "Retaining rings, 40.85 mm OD (5)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "retaining-ring",
+    "diameter_mm": 40.85,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Aluminum",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "quantity": 5,
+      "inner_diameter_mm": 37,
+      "screw_pitch_mm": 0.75
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lens-Holders.pdf, PDF page 6",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Lens-Holders.pdf#page=6",
+      "retrieved_at": "2026-12-13T04:11:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

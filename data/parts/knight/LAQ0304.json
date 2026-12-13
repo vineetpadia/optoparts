@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "knight:LAQ0304",
+  "vendor": "knight",
+  "part_number": "LAQ0304",
+  "title": "aspheric lens (LAQ0304)",
+  "category": "asphere",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aspheric",
+    "diameter_mm": 4.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.95,
+    "clear_aperture_mm": 3.52,
+    "material": "BK-7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 3.3,
+    "attributes": {
+      "bfl_mm": 2.03,
+      "NA": 0.47,
+      "coating": "AR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 16",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=16",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 16,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 55.37
+    }
+  }
+}

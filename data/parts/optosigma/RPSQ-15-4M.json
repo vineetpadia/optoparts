@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:RPSQ-15-4M",
+  "vendor": "optosigma",
+  "part_number": "RPSQ-15-4M",
+  "title": "Right-angle prism, 15 mm, λ/4",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "right-angle",
+    "diameter_mm": null,
+    "width_mm": 15.0,
+    "height_mm": 15.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Synthetic fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/4",
+      "scratch_dig": "10-5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Prisms.pdf, PDF page 7",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Prisms.pdf#page=7",
+      "retrieved_at": "2026-12-13T03:56:21Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

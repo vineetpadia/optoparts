@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:LFG3250",
+  "vendor": "knight",
+  "part_number": "LFG3250",
+  "title": "fresnel lens (LFG3250)",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fresnel",
+    "diameter_mm": null,
+    "width_mm": 58.0,
+    "height_mm": null,
+    "length_mm": 58.0,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": 50.0,
+    "material": "PMMA",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 32.0,
+    "attributes": {
+      "facet_width_mm": 0.2,
+      "grade": "standard"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 21",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=21",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 21,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 13.86
+    }
+  }
+}

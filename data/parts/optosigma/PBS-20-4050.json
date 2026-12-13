@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:PBS-20-4050",
+  "vendor": "optosigma",
+  "part_number": "PBS-20-4050",
+  "title": "PBS polarizing beamsplitter cube, 405 nm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-polarizing",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 20.0,
+    "length_mm": 20.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 405.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "S_reflectance_%": ">97"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beamsplitters.pdf, PDF page 35",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beamsplitters.pdf#page=35",
+      "retrieved_at": "2026-12-13T03:56:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

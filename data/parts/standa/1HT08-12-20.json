@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "standa:1HT08-12-20",
+  "vendor": "standa",
+  "part_number": "1HT08-12-20",
+  "title": "1HT08-12-20 optical table top",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optical-table-top",
+    "diameter_mm": null,
+    "width_mm": 800.0,
+    "height_mm": null,
+    "length_mm": 1200.0,
+    "thickness_mm": 200.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 10",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=10",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

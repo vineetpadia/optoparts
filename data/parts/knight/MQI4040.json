@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "knight:MQI4040",
+  "vendor": "knight",
+  "part_number": "MQI4040",
+  "title": "front-surface-λ/4 mirror (MQI4040)",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "front-surface-λ/4",
+    "diameter_mm": null,
+    "width_mm": 40.0,
+    "height_mm": null,
+    "length_mm": 40.0,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      700.0,
+      1064.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Dielectric (98% NIR)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 50",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=50",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 50,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 64.4
+    }
+  }
+}

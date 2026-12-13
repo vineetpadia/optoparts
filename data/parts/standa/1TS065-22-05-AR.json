@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "standa:1TS065-22-05-AR",
+  "vendor": "standa",
+  "part_number": "1TS065-22-05-AR",
+  "title": "1TS065-22-05-AR table support",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "table-support",
+    "diameter_mm": null,
+    "width_mm": 650.0,
+    "height_mm": 660.0,
+    "length_mm": 2200.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "height_tolerance_mm": 25
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 20",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=20",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

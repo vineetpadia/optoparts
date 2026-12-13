@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:MFNDU-25-5",
+  "vendor": "optosigma",
+  "part_number": "MFNDU-25-5",
+  "title": "Reflective neutral density filter, 5% at 300 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-reflective",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 17.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "transmission_%": 5,
+      "test_wavelength_nm": 300
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 14",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=14",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

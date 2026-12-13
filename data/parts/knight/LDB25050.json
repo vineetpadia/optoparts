@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:LDB25050",
+  "vendor": "knight",
+  "part_number": "LDB25050",
+  "title": "achromatic-doublet lens (LDB25050)",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-doublet",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 9.6,
+    "clear_aperture_mm": 48.2,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 250.0,
+    "attributes": {
+      "bfl_mm": 245.2,
+      "edge_thickness_mm": 6.7
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 15",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=15",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 111.3
+    }
+  }
+}

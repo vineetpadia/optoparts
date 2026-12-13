@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "knight:LSQ350150",
+  "vendor": "knight",
+  "part_number": "LSQ350150",
+  "title": "condenser lens (LSQ350150)",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "condenser",
+    "diameter_mm": 150.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 24.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 350.0,
+    "attributes": {
+      "form": "Planoconvex",
+      "grade": "Untoughened",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 25",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=25",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 203.0
+    }
+  }
+}

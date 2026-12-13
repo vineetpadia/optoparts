@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "standa:1TS08-12-05-AP-500",
+  "vendor": "standa",
+  "part_number": "1TS08-12-05-AP-500",
+  "title": "1TS08-12-05-AP-500 table support",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "table-support",
+    "diameter_mm": null,
+    "width_mm": 800.0,
+    "height_mm": 700.0,
+    "length_mm": 1200.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "height_tolerance_mm": 15
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 20",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=20",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

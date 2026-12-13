@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:LPP3270",
+  "vendor": "knight",
+  "part_number": "LPP3270",
+  "title": "plastic lens (LPP3270)",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plastic",
+    "diameter_mm": 32.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 31.9,
+    "material": "PMMA",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 70.5,
+    "attributes": {
+      "form": "Biconvex",
+      "bfl_mm": 68.58
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 24",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=24",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 24,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 6.23
+    }
+  }
+}

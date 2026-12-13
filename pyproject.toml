@@ -13,7 +13,7 @@ dependencies = ["numpy", "pydantic>=2", "pyyaml", "mcp>=2"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
-catalogs = ["pymupdf>=1.24"]
+catalogs = ["pymupdf>=1.24", "Pillow"]
 
 [project.scripts]
 optoparts = "optoparts.cli:main"

@@ -43,6 +43,22 @@ def get(part_id: str) -> dict | None:
     return None
 
 
+def _spectra() -> dict[str, Path]:
+    return _spectrum_index(PARTS_DIR.parent / 'spectra')
+
+
+@lru_cache(maxsize=1)
+def _spectrum_index(directory: Path) -> dict[str, Path]:
+    # Index only known files. Never interpolate a user-provided ID into a path.
+    return {json.loads(path.read_text())['part_id'].casefold(): path
+            for path in directory.glob('*/*.json')}
+
+
+def spectrum(part_id: str) -> dict | None:
+    path = _spectra().get(part_id.casefold())
+    return json.loads(path.read_text()) if path else None
+
+
 def covers_wavelength(d: dict, wl: float) -> bool:
     c = d.get("coating") or {}
     bands = c.get("bands") or []
@@ -81,7 +97,11 @@ def summary(d: dict) -> dict:
          "price": offer.get('unit_price'), "currency": offer.get('currency'),
          "spec_only": not offer, "catalog_price": bool(offer and pdf),
          "price_retrieved_at": offer.get('retrieved_at'), "in_stock": offer.get('in_stock'),
-         "url": offer.get('url') or pdf.get('url')}
+         "url": offer.get('url') or pdf.get('url') or next((s['url'] for s in d.get('sources', [])), None)}
+    if d['category'] == 'filter':
+        s['has_spectrum'] = d['id'].casefold() in _spectra()
+    if d.get('checks', {}).get('model_only'):
+        s['model_only'] = True
     if historical := d.get('checks', {}).get('historical_price'):
         s['historical_price'] = historical
     if d["category"] == "lens":
@@ -136,9 +156,12 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
            max_price: float | None = None, text: str | None = None,
            sort: str = "price", limit: int = 20, subtype: str | None = None,
            mount: str | None = None, magnification_x: float | None = None,
-           priced_only: bool = False, vendor: str | None = None) -> dict:
+           priced_only: bool = False, vendor: str | None = None,
+           with_spectrum: bool = False) -> dict:
     hits = []
     for d in load_all():
+        if with_spectrum and d['id'].casefold() not in _spectra():
+            continue
         if vendor and d['vendor'].casefold() != vendor.casefold():
             continue
         if (priced_only or max_price is not None) and not d.get('offer'):
@@ -202,4 +225,5 @@ def stats() -> dict:
     vendors = sorted({d["vendor"] for d in parts})
     prices = [d['offer']['retrieved_at'] for d in parts if d.get('offer')]
     oldest = min(prices, default=None)
-    return {"parts": len(parts), "priced": len(prices), "spec_only": len(parts) - len(prices), "vendors": vendors, "by_type": by, "oldest_price_snapshot": oldest}
+    return {"parts": len(parts), "with_spectrum": sum(d['id'].casefold() in _spectra() for d in parts),
+            "priced": len(prices), "spec_only": len(parts) - len(prices), "vendors": vendors, "by_type": by, "oldest_price_snapshot": oldest}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "standa:1B-ALE-15-15-015",
+  "vendor": "standa",
+  "part_number": "1B-ALE-15-15-015",
+  "title": "1B-ALE-15-15-015 optical breadboard",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optical-breadboard",
+    "diameter_mm": null,
+    "width_mm": 150.0,
+    "height_mm": null,
+    "length_mm": 150.0,
+    "thickness_mm": 15.0,
+    "clear_aperture_mm": null,
+    "material": "aluminium",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 14",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=14",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

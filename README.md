@@ -11,7 +11,7 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 ## Principles
 
 1. **No invented prices.** Offers have a positive unit price. Specification-only components
-   have `offer: null` and PDF provenance. Search returns these after priced matches by default;
+   have `offer: null` and PDF or Zemax provenance. Search returns these after priced matches by default;
    use `--priced-only` or a maximum price to exclude them. A separate `historical_price` is
    a dated reference, not an active offer. Check source and availability before ordering.
 2. **Prescriptions are verified, not trusted.** Geometry parsed from vendor drawings is
@@ -35,6 +35,11 @@ optoparts search --category grating --wavelength 800
 optoparts search --category imaging-lens --mount C-Mount --magnification 0.5
 optoparts search --category imaging-lens --mount S-Mount --efl 12.5
 ```
+
+Use `optoparts search --category filter --with-spectrum` to find digitized catalog plots.
+`optoparts spectrum 'chroma:ET548/10x'` or MCP `get_spectrum` returns wavelength (nm),
+transmission (%), calibration, source and warnings. Samples are estimates from plot artwork,
+not vendor measurements. Do not use them to infer blocking OD or interpolate missing data.
 
 For offline imports, place the Edmund 2026 PDFs under `.cache/catalogs/edmund/`.
 For the main catalog, generate the matching layout text:
@@ -75,11 +80,24 @@ optoparts import filter_catalogs     # chroma, semrock, midopt
 optoparts import hamamatsu_catalog  # detector guides
 optoparts import motion_catalogs    # pi, standa
 optoparts import knight_catalog     # Knight Optical 2022/2023
+optoparts import knight_optics      # catalog-lens, catalog-mirror and specialty lenses
+optoparts import standa_catalog     # 2016/2017 optomechanics, after motion_catalogs
+python scripts/ocr_optosigma.py     # Poppler + Tesseract with English data; OCR is for review
+optoparts import optosigma_catalog  # only visually checked, hash-pinned tables
+optoparts import thorlabs_zmf       # .cache/catalogs/thorlabs/zemaxcatalog.zip (May 2026)
 optoparts search --category detector --vendor hamamatsu --wavelength 850
 ```
 
 These parsers cover selected tables and model designations, not every variant or accessory.
 MidOpt listings use base numbers. Confirm configuration with the supplier.
+Zemax records are stock model identifiers, not proof of availability. The reader verifies
+record boundaries, model versions, units and surface structure. It does not certify the
+prescription for simulation. A model pupil is not a mechanical diameter. The source URN
+identifies the ZMF by SHA-256; no model payloads are redistributed.
+
+Regenerate digitized spectra from the pinned PDFs with `python scripts/extract_spectra.py`
+using the `catalogs` extra. To build an offline SQLite index from the JSON alone, use
+`python scripts/extract_spectra.py --sqlite .cache/spectra.sqlite3` with a new output path.
 
 ## Contributing
 
