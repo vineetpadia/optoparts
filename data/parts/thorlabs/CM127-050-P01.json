@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:12:03Z"
+    "retrieved_at": "2026-12-13T04:55:26Z"
   },
   "coating": {
     "kind": "protected-silver",
@@ -62,13 +62,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/cm127-050-p01",
-      "retrieved_at": "2026-12-12T23:12:03Z"
+      "retrieved_at": "2026-12-13T04:55:26Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cm/cm1/cm127-050-p01/17566-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:12:03Z"
+      "retrieved_at": "2026-12-13T04:55:26Z"
     }
   ],
   "checks": {

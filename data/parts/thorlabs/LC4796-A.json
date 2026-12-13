@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:11:19Z"
+    "retrieved_at": "2026-12-13T03:58:44Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -65,13 +65,19 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/lc4796-a",
-      "retrieved_at": "2026-12-12T23:11:19Z"
+      "retrieved_at": "2026-12-13T03:58:49Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4796-a/ctn023866-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:11:19Z"
+      "retrieved_at": "2026-12-13T03:58:49Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4796-a/ctn023866-s03.zmx",
+      "retrieved_at": "2026-12-13T03:58:49Z"
     }
   ],
   "checks": {
@@ -87,8 +93,12 @@
       "passed": true
     },
     "zemax_crosscheck": {
-      "status": "unavailable",
-      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4796-a/ctn023866-s03.zmx?v"
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4796-a/ctn023866-s03.zmx",
+      "max_radius_diff_mm": 2.3,
+      "max_thickness_diff_mm": 0.0,
+      "materials_match": true,
+      "status": "disagree-drawing-kept",
+      "zmx_reproduces_stated_efl_bfl": false
     }
   }
 }

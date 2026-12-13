@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4924-YAG",
+  "vendor": "thorlabs",
+  "part_number": "LA4924-YAG",
+  "title": "f = 175 mm, Ø1\" UVFS Plano-Convex Lens, 532/1064 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, V-Coated: 532/1064&nbsp;nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4924-YAG",
+    "url": "https://www.thorlabs.com/item/la4924-yag",
+    "currency": "USD",
+    "unit_price": 121.07,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 121.07
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T03:46:19Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 175.6,
+    "bfl_mm": 173.6,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 80.5,
+        "thickness_mm": 3.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la4924-yag",
+      "retrieved_at": "2026-12-13T03:46:24Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4924-yag/24955-e0w.pdf",
+      "retrieved_at": "2026-12-13T03:46:24Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 175.6,
+      "efl_traced_mm": 175.587,
+      "bfl_stated_mm": 173.6,
+      "bfl_traced_mm": 173.53,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

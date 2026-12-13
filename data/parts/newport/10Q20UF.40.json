@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:10Q20UF.40",
+  "vendor": "newport",
+  "part_number": "10Q20UF.40",
+  "title": "Ultrafast Chirped Mirror, 25.0 mm, 700-900 nm",
+  "category": "mirror",
+  "family": "Ultrafast Chirped Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10Q20UF.40",
+    "url": "https://www.newport.com/p/10Q20UF.40",
+    "currency": "USD",
+    "unit_price": 961.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:23:53Z"
+  },
+  "coating": {
+    "kind": "broadband-ultrafast-pulse-coating",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 900.0,
+        "spec": "Rp≥99.8%"
+      }
+    ],
+    "aoi_deg": [
+      5.0,
+      5.0
+    ],
+    "text": "UF.40; Broadband Ultrafast Pulse Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": 20.0
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10Q20UF.40",
+      "retrieved_at": "2026-12-13T03:23:53Z"
+    }
+  ],
+  "checks": {}
+}

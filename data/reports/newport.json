@@ -1,0 +1,127 @@
+{
+  "vendor": "newport",
+  "finished_at": "2026-12-13T04:10:34+00:00",
+  "imported": 1555,
+  "out_of_scope": 128,
+  "skipped": {
+    "not purchasable online with a BUY price (quote-only)": 89,
+    "unrecognised lens material: Suprasil 300 or equivalent": 64,
+    "listing has no specification attributes": 43,
+    "multi-piece pack, kit or mounted assembly": 35,
+    "listing states no BFL (cannot verify prescription)": 18,
+    "listing lacks doublet element thicknesses": 11,
+    "listing marked obsolete (sold while stocks last, availability 'Contact Us')": 7,
+    "unsupported mirror shape: D-shaped": 6,
+    "listing states no design wavelength": 5,
+    "ambiguous prescription: listing and ZMX differ and both reproduce EFL/BFL": 5,
+    "no prescription reproduces the stated EFL/BFL": 5,
+    "unsupported mirror shape: unknown": 4,
+    "unrecognised doublet glasses: N-F2": 2,
+    "unrecognised lens material: AMTIR-1": 2,
+    "unsupported lens type: Achromatic Triplet": 1,
+    "no reflectance bands in listing": 1,
+    "unparseable length '-150 nm'": 1
+  },
+  "skip_examples": {
+    "listing states no design wavelength": [
+      "KPX334",
+      "KPX340",
+      "KPX340-C",
+      "KPX343-C",
+      "KPX382-C"
+    ],
+    "listing has no specification attributes": [
+      "KPX337-C",
+      "KPX346-C",
+      "KPX352",
+      "KPX352-C",
+      "KPX355-C"
+    ],
+    "not purchasable online with a BUY price (quote-only)": [
+      "KPX343",
+      "KPX346",
+      "KPX355",
+      "KPX361",
+      "KPX367"
+    ],
+    "listing marked obsolete (sold while stocks last, availability 'Contact Us')": [
+      "KPX615",
+      "KPX618",
+      "KPX627",
+      "SPC507RAR.L",
+      "20Z40DM.8"
+    ],
+    "unsupported lens type: Achromatic Triplet": [
+      "PAC076"
+    ],
+    "ambiguous prescription: listing and ZMX differ and both reproduce EFL/BFL": [
+      "PAC091",
+      "SPC016AR.10",
+      "SPC016AR.14",
+      "SPC016AR.16",
+      "SPC016AR.33"
+    ],
+    "unrecognised doublet glasses: N-F2": [
+      "PAC095",
+      "PAC095AR.14"
+    ],
+    "unrecognised lens material: Suprasil 300 or equivalent": [
+      "SPX014AR.1",
+      "SPX014AR.12",
+      "SPX014AR.2",
+      "SPX014AR.3",
+      "SPX014AR.4"
+    ],
+    "listing states no BFL (cannot verify prescription)": [
+      "SPX503RAR.L",
+      "SPX503RAR.S",
+      "SPX529RAR.L",
+      "SPX529RAR.S",
+      "SPC501RAR.L"
+    ],
+    "no prescription reproduces the stated EFL/BFL": [
+      "SBX018",
+      "SBX018AR.10",
+      "SBX018AR.14",
+      "SBX018AR.16",
+      "SBX018AR.33"
+    ],
+    "listing lacks doublet element thicknesses": [
+      "NAC010",
+      "NAC012",
+      "NAC013",
+      "NAC016",
+      "NAC025"
+    ],
+    "unrecognised lens material: AMTIR-1": [
+      "AMPX010",
+      "AMPX013"
+    ],
+    "multi-piece pack, kit or mounted assembly": [
+      "10D20AL.2-PK",
+      "10D20BD.1-PK",
+      "10D20BD.2-PK",
+      "10D20ER.1-PK",
+      "10D20ER.2-PK"
+    ],
+    "no reflectance bands in listing": [
+      "10Q20UF.42PAIR"
+    ],
+    "unsupported mirror shape: unknown": [
+      "10Q20UF.HR20",
+      "10Q20UF.HR25",
+      "10Q20UF.HR40",
+      "10Q20UF.HR45"
+    ],
+    "unparseable length '-150 nm'": [
+      "10BV15EAG.1"
+    ],
+    "unsupported mirror shape: D-shaped": [
+      "10DD20AL.2",
+      "10DD20BD.1",
+      "10DD20BD.2",
+      "10DD20ER.1",
+      "10DD20ER.2"
+    ]
+  }
+}

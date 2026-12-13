@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:20Q20UF.35S",
+  "vendor": "newport",
+  "part_number": "20Q20UF.35S",
+  "title": "Turning Mirror, Super-Broadband, Ultrafast, 50.8 mm, S Pol, 680-1060 nm",
+  "category": "mirror",
+  "family": "Broadband Ultrafast Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "20Q20UF.35S",
+    "url": "https://www.newport.com/p/20Q20UF.35S",
+    "currency": "USD",
+    "unit_price": 1036.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:31:43Z"
+  },
+  "coating": {
+    "kind": "broadband-special-coating-for-ultrafast-pulses",
+    "bands": [
+      {
+        "min_nm": 680.0,
+        "max_nm": 1060.0,
+        "spec": "Rs>99.8%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "UF.35S; Broadband special coating for ultrafast pulses"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.4,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": 39.624
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/20Q20UF.35S",
+      "retrieved_at": "2026-12-13T03:31:43Z"
+    }
+  ],
+  "checks": {}
+}

@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:11:44Z"
+    "retrieved_at": "2026-12-13T04:53:40Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -59,13 +59,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/lf1269-a",
-      "retrieved_at": "2026-12-12T23:11:44Z"
+      "retrieved_at": "2026-12-13T04:53:40Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf1/lf1269-a/4882-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:11:44Z"
+      "retrieved_at": "2026-12-13T04:53:40Z"
     }
   ],
   "checks": {

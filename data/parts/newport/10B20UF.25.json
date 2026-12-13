@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "newport:10B20UF.25",
+  "vendor": "newport",
+  "part_number": "10B20UF.25",
+  "title": "Low GDD Ultrafast Mirror, 45° AOI, 25.4 mm, 700-930 nm",
+  "category": "mirror",
+  "family": "Standard Ultrafast Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10B20UF.25",
+    "url": "https://www.newport.com/p/10B20UF.25",
+    "currency": "USD",
+    "unit_price": 272.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:59:24Z"
+  },
+  "coating": {
+    "kind": "broadband-ultrafast-pulse-coating",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 930.0,
+        "spec": "Rs>99%"
+      },
+      {
+        "min_nm": 730.0,
+        "max_nm": 870.0,
+        "spec": "Rp>99%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "UF.25; Broadband Ultrafast Pulse Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.1,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10B20UF.25",
+      "retrieved_at": "2026-12-13T03:59:24Z"
+    }
+  ],
+  "checks": {}
+}

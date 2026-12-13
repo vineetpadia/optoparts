@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:11:13Z"
+    "retrieved_at": "2026-12-13T03:47:19Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -65,13 +65,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/lc1035-b",
-      "retrieved_at": "2026-12-12T23:11:13Z"
+      "retrieved_at": "2026-12-13T03:47:19Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc1/lc1035-b/4786-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:11:13Z"
+      "retrieved_at": "2026-12-13T03:47:19Z"
     }
   ],
   "checks": {

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:10QM20UF.DF55",
+  "vendor": "newport",
+  "part_number": "10QM20UF.DF55",
+  "title": "Low GDD Mirror, Ytterbium Laser, 45° AOI, 25.4 mm, 505-530 nm and 1020-1050 nm",
+  "category": "mirror",
+  "family": "Ytterbium Doped Ultrafast Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10QM20UF.DF55",
+    "url": "https://www.newport.com/p/10QM20UF.DF55",
+    "currency": "USD",
+    "unit_price": 333.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:50:54Z"
+  },
+  "coating": {
+    "kind": "laser-line-ultrafast-dielectric",
+    "bands": [
+      {
+        "min_nm": 505.0,
+        "max_nm": 530.0,
+        "spec": "R>99.5%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "UF.DF55; Laser Line Ultrafast Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10QM20UF.DF55",
+      "retrieved_at": "2026-12-13T03:50:54Z"
+    }
+  ],
+  "checks": {}
+}

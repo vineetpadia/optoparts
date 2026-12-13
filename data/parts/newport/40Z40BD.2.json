@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:40Z40BD.2",
+  "vendor": "newport",
+  "part_number": "40Z40BD.2",
+  "title": "Dielectric Mirror, Broadband, Zerodur, 101.6 mm, λ/20, 700-950 nm",
+  "category": "mirror",
+  "family": "High-Performance Zerodur Dielectric Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "40Z40BD.2",
+    "url": "https://www.newport.com/p/40Z40BD.2",
+    "currency": "USD",
+    "unit_price": 3061.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:43:53Z"
+  },
+  "coating": {
+    "kind": "broadband-dielectric",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 950.0,
+        "spec": "Rs(avg)>99%,Rp(ave)>97%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "BD.2; Broadband Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 101.6,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 17.7,
+    "substrate": "Zerodur or equivalent",
+    "surface_accuracy": "λ/20",
+    "clear_aperture_mm": 81.28
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/40Z40BD.2",
+      "retrieved_at": "2026-12-13T03:43:53Z"
+    }
+  ],
+  "checks": {}
+}

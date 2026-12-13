@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:12:03Z"
+    "retrieved_at": "2026-12-13T04:55:27Z"
   },
   "coating": {
     "kind": "broadband-hr-dielectric",
@@ -57,13 +57,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/cm127-050-e02",
-      "retrieved_at": "2026-12-12T23:12:03Z"
+      "retrieved_at": "2026-12-13T04:55:27Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cm/cm1/cm127-050-e02/22625-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:12:03Z"
+      "retrieved_at": "2026-12-13T04:55:27Z"
     }
   ],
   "checks": {

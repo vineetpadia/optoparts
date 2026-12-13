@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-13T00:29:44Z"
+    "retrieved_at": "2026-12-13T04:55:25Z"
   },
   "coating": {
     "kind": "protected-gold",
@@ -57,13 +57,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/pf0511-m01",
-      "retrieved_at": "2026-12-13T00:29:44Z"
+      "retrieved_at": "2026-12-13T04:55:25Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf0/pf0511-m01/ttn045138-e0w.pdf",
-      "retrieved_at": "2026-12-13T00:29:44Z"
+      "retrieved_at": "2026-12-13T04:55:25Z"
     }
   ],
   "checks": {}

@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:11:19Z"
+    "retrieved_at": "2026-12-13T03:59:24Z"
   },
   "coating": {
     "kind": "V-coat",
@@ -65,13 +65,19 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/lc4291-yag",
-      "retrieved_at": "2026-12-12T23:11:19Z"
+      "retrieved_at": "2026-12-13T03:59:29Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4291-yag/ctn023522-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:11:19Z"
+      "retrieved_at": "2026-12-13T03:59:29Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4291-yag/ctn023522-s03.zmx",
+      "retrieved_at": "2026-12-13T03:59:29Z"
     }
   ],
   "checks": {
@@ -87,8 +93,11 @@
       "passed": true
     },
     "zemax_crosscheck": {
-      "status": "unavailable",
-      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4291-yag/ctn023522-s03.zmx"
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4291-yag/ctn023522-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.0,
+      "max_thickness_diff_mm": 0.0
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "newport:10CV00SR.50F",
+  "vendor": "newport",
+  "part_number": "10CV00SR.50F",
+  "title": "Concave Super Mirror, High Finesse, Ultra-Low Loss, 25.4 mm, 996-1134 nm",
+  "category": "mirror",
+  "family": "High Performance Concave SuperMirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10CV00SR.50F",
+    "url": "https://www.newport.com/p/10CV00SR.50F",
+    "currency": "USD",
+    "unit_price": 1490.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T04:04:33Z"
+  },
+  "coating": {
+    "kind": "broadband-high-finesse",
+    "bands": [
+      {
+        "min_nm": 996.0,
+        "max_nm": 1134.0,
+        "spec": "R>99.97%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Front: SR.50F ; Back: AR.18; Broadband high finesse"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 1000.0,
+    "efl_mm": 500.0,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10CV00SR.50F",
+      "retrieved_at": "2026-12-13T04:04:33Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 1000.0,
+      "f_stated_mm": 500.0,
+      "passed": true
+    }
+  }
+}

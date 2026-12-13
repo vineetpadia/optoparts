@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:20QM20EM.15",
+  "vendor": "newport",
+  "part_number": "20QM20EM.15",
+  "title": "High Energy Excimer Laser Mirror, 50.8 mm, 45°, 248 nm",
+  "category": "mirror",
+  "family": "High Energy Excimer Laser Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "20QM20EM.15",
+    "url": "https://www.newport.com/p/20QM20EM.15",
+    "currency": "USD",
+    "unit_price": 556.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:51:34Z"
+  },
+  "coating": {
+    "kind": "low-loss-dielectric",
+    "bands": [
+      {
+        "min_nm": 248.0,
+        "max_nm": 248.0,
+        "spec": "Rs,Rp>99%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "EM.15; Low Loss Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.65,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 40.64
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/20QM20EM.15",
+      "retrieved_at": "2026-12-13T03:51:34Z"
+    }
+  ],
+  "checks": {}
+}

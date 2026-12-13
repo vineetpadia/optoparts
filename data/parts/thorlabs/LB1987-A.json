@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:11:20Z"
+    "retrieved_at": "2026-12-13T04:03:44Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -59,13 +59,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/lb1987-a",
-      "retrieved_at": "2026-12-12T23:11:20Z"
+      "retrieved_at": "2026-12-13T04:03:44Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1987-a/4623-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:11:20Z"
+      "retrieved_at": "2026-12-13T04:03:44Z"
     }
   ],
   "checks": {

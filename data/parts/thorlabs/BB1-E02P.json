@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:12:02Z"
+    "retrieved_at": "2026-12-13T04:55:26Z"
   },
   "coating": {
     "kind": "e02-broadband-dielectric",
@@ -62,13 +62,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/bb1-e02p",
-      "retrieved_at": "2026-12-12T23:12:02Z"
+      "retrieved_at": "2026-12-13T04:55:26Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bb/bb1/bb1-e02p/19402-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:12:02Z"
+      "retrieved_at": "2026-12-13T04:55:26Z"
     }
   ],
   "checks": {}

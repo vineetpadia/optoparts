@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "newport:10CM00SR.30F",
+  "vendor": "newport",
+  "part_number": "10CM00SR.30F",
+  "title": "Optical Mirror, High Finesse, Ultra-Low Loss, 25.4 mm, R>99.97%, 583-663 nm",
+  "category": "mirror",
+  "family": "Superior Fused Silica Dielectric SuperMirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10CM00SR.30F",
+    "url": "https://www.newport.com/p/10CM00SR.30F",
+    "currency": "USD",
+    "unit_price": 1376.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T04:03:24Z"
+  },
+  "coating": {
+    "kind": "broadband-high-finesse",
+    "bands": [
+      {
+        "min_nm": 583.0,
+        "max_nm": 663.0,
+        "spec": "R>99.97%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Front: SR.30F; Back: AR.14; Broadband high finesse"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10CM00SR.30F",
+      "retrieved_at": "2026-12-13T04:03:24Z"
+    }
+  ],
+  "checks": {}
+}

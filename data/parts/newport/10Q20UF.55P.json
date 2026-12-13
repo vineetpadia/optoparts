@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:10Q20UF.55P",
+  "vendor": "newport",
+  "part_number": "10Q20UF.55P",
+  "title": "Broadband Turning Mirror, Ultrafast, 25.4 mm, P Pol, 670-1340 nm",
+  "category": "mirror",
+  "family": "Super Broadband Ultrafast Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10Q20UF.55P",
+    "url": "https://www.newport.com/p/10Q20UF.55P",
+    "currency": "USD",
+    "unit_price": 1088.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:24:14Z"
+  },
+  "coating": {
+    "kind": "broadband-ultrafast-pulse-coating",
+    "bands": [
+      {
+        "min_nm": 670.0,
+        "max_nm": 1340.0,
+        "spec": "Rp>99.6%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "UF.55P; Broadband Ultrafast Pulse Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10Q20UF.55P",
+      "retrieved_at": "2026-12-13T03:24:14Z"
+    }
+  ],
+  "checks": {}
+}

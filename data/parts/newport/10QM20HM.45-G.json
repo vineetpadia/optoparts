@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:10QM20HM.45-G",
+  "vendor": "newport",
+  "part_number": "10QM20HM.45-G",
+  "title": "Nd:YAG Laser Mirror, High-Energy, 25.4 mm, 45°, 354.7 nm, S2 Ground",
+  "category": "mirror",
+  "family": "UV Fused Silica High Energy Nd:YAG Laser Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10QM20HM.45-G",
+    "url": "https://www.newport.com/p/10QM20HM.45-G",
+    "currency": "USD",
+    "unit_price": 250.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:50:23Z"
+  },
+  "coating": {
+    "kind": "ultra-hard-dielectric",
+    "bands": [
+      {
+        "min_nm": 354.7,
+        "max_nm": 354.7,
+        "spec": "Rs>99.7%,Rp>99%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "HM.45; Ultra-hard Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10QM20HM.45-G",
+      "retrieved_at": "2026-12-13T03:50:23Z"
+    }
+  ],
+  "checks": {}
+}

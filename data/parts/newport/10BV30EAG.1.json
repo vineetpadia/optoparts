@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "newport:10BV30EAG.1",
+  "vendor": "newport",
+  "part_number": "10BV30EAG.1",
+  "title": "Concave Mirror, Femtosecond Optimized, 150 mm FL, 25.4 mm, 600-1000 nm",
+  "category": "mirror",
+  "family": "Concave Femtosecond Optimized Silver Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10BV30EAG.1",
+    "url": "https://www.newport.com/p/10BV30EAG.1",
+    "currency": "USD",
+    "unit_price": 327.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:55:03Z"
+  },
+  "coating": {
+    "kind": "broadband-special-coating-for-ultrafast-pulses",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1000.0,
+        "spec": "R>99%"
+      },
+      {
+        "min_nm": 540.0,
+        "max_nm": 1000.0,
+        "spec": "Rs>99%"
+      },
+      {
+        "min_nm": 580.0,
+        "max_nm": 1000.0,
+        "spec": "Rp>98.5%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "EAG.1; Broadband special coating for ultrafast pulses"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 300.0,
+    "efl_mm": 150.0,
+    "thickness_mm": 6.35,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10BV30EAG.1",
+      "retrieved_at": "2026-12-13T03:55:03Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 300.0,
+      "f_stated_mm": 150.0,
+      "passed": true
+    }
+  }
+}

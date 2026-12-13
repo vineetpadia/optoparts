@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:3MD20ER.1",
+  "vendor": "newport",
+  "part_number": "3MD20ER.1",
+  "title": "Aluminum Mirror, Borofloat, 30.0 mm, λ/10, 450-700 nm",
+  "category": "mirror",
+  "family": "Standard Borofloat 33 Metallic Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "3MD20ER.1",
+    "url": "https://www.newport.com/p/3MD20ER.1",
+    "currency": "USD",
+    "unit_price": 131.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T04:09:44Z"
+  },
+  "coating": {
+    "kind": "enhanced-aluminum",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 700.0,
+        "spec": "Ravg>93%,Rmin>90%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "ER.1; Enhanced Aluminum"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 30.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "Borofloat 33",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 24.0
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/3MD20ER.1",
+      "retrieved_at": "2026-12-13T04:09:44Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4014-YAG",
+  "vendor": "thorlabs",
+  "part_number": "LA4014-YAG",
+  "title": "f = 750 mm, Ø1/2\" UVFS Plano-Convex Lens, 532/1064 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, V-Coated: 532/1064&nbsp;nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4014-YAG",
+    "url": "https://www.thorlabs.com/item/la4014-yag",
+    "currency": "USD",
+    "unit_price": 107.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 107.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T03:40:59Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 750.0,
+    "bfl_mm": 748.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 343.8,
+        "thickness_mm": 1.9,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la4014-yag",
+      "retrieved_at": "2026-12-13T03:41:09Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4014-yag/la4014-yag-e0w.pdf",
+      "retrieved_at": "2026-12-13T03:41:09Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4014-yag/la4014-yag-s03.zmx",
+      "retrieved_at": "2026-12-13T03:41:09Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 750.0,
+      "efl_traced_mm": 749.898,
+      "bfl_stated_mm": 748.7,
+      "bfl_traced_mm": 748.595,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4014-yag/la4014-yag-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.0456,
+      "max_thickness_diff_mm": 0.04
+    }
+  }
+}

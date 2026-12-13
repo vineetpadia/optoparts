@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T23:12:09Z"
+    "retrieved_at": "2026-12-13T04:55:32Z"
   },
   "coating": {
     "kind": "protected-silver",
@@ -62,13 +62,13 @@
       "kind": "storefront-api",
       "note": null,
       "url": "https://www.thorlabs.com/item/cm508-038-p01",
-      "retrieved_at": "2026-12-12T23:12:09Z"
+      "retrieved_at": "2026-12-13T04:55:32Z"
     },
     {
       "kind": "drawing-pdf",
       "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cm/cm5/cm508-038-p01/24636-e0w.pdf",
-      "retrieved_at": "2026-12-12T23:12:09Z"
+      "retrieved_at": "2026-12-13T04:55:32Z"
     }
   ],
   "checks": {

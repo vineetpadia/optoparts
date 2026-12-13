@@ -56,11 +56,13 @@ def test_sqlite_export(tmp_path):
 def test_viewer_priority_and_identification(tmp_path):
     target = tmp_path / 'viewer.db'
     entries = []
-    for pk, sku in [('1', 'ET548/10x'), ('2', 'ET525/70m-2p'), ('3', '27005')]:
+    for pk, sku in [('1', 'ET548/10x'), ('2', 'ET525/70m-2p'), ('3', '27005'), ('cms-4', 'bad')]:
         entries.append(dict(Number=sku, id=pk, type='filters', url='https://example.org'))
         labels = [sku] if pk == '1' else ['condition A', 'condition B']
         spectra = [dict(label=label, data=[dict(x=548, y=100.01), dict(x=550, y=90)])
                    for label in labels]
+        if sku == 'bad':
+            spectra[0]['data'][0]['y'] = 9951
         item = dict(id=pk, label=sku, spectra=spectra)
         plot = dict(id=pk, plotType='filters', label=sku, items=[item],
                     plotYLabels={'plotYlabel1': 'T'})
@@ -80,6 +82,12 @@ def test_viewer_priority_and_identification(tmp_path):
         assert 'not clipped' in record('ET548/10x')['warnings'][-1]
         assert record('ET525/70m-2p')['vendor_measurement'] is False
         assert record('27005') is None  # no fabricated parts
+        assert db.execute('SELECT count(DISTINCT curve_id),count(*) FROM chroma_samples WHERE part_number=?',
+                          ('27005',)).fetchone() == (2, 4)
+        status, raw = db.execute('SELECT status,plot_json FROM chroma_filters WHERE viewer_id=?',
+                                 ('cms-4',)).fetchone()
+        assert status.startswith('Invalid') and '9951' in raw
+        assert not db.execute("SELECT 1 FROM chroma_samples WHERE part_number='bad'").fetchall()
         assert db.execute('SELECT transmission_percent FROM spectral_samples WHERE part_id=? ORDER BY wavelength_nm',
                           ('chroma:ET548/10x',)).fetchall() == [(100.01,), (90,)]
     finally:

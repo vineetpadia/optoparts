@@ -1,8 +1,10 @@
 """Offline digitization of reviewed catalog plots (PyMuPDF, Pillow, numpy).
 
 With --sqlite OUT, build a new primary-spectra database instead (stdlib only).
-Pass --chroma-cache DIR to prefer exact-match measured viewer data over PDF
-artwork. Only --download contacts Chroma. Use an empty cache for a new snapshot.
+Pass --chroma-cache DIR to import all Chroma viewer products and curves into
+chroma_filters and chroma_samples. Local-part queries (spectra, spectral_samples)
+prefer exact-match unambiguous viewer data over PDF artwork. Only --download
+contacts Chroma. Use an empty cache for a new snapshot.
 Example: python3 scripts/extract_spectra.py --sqlite optics.db --chroma-cache .cache/chroma-sv --download
 
 Run from repository root. Only writes spectra, never changes parts. Coordinates
@@ -15,6 +17,7 @@ import datetime
 import hashlib
 import io
 import json
+import re
 import sqlite3
 import time
 import urllib.request
@@ -326,13 +329,21 @@ def viewer_curves(entry, raw):
     for curve in item['spectra']:
         samples = [[point['x'], point['y']] for point in curve['data']]
         # Some measured curves exceed 100% slightly. Don't clip vendor values.
-        if (not samples or not all(0 < x < 1e6 and 0 <= t <= 101 for x, t in samples)
+        if (not samples or not all(0 < x < 1e6 and 0 <= t <= 102 for x, t in samples)
                 or any(a[0] >= b[0] for a, b in zip(samples, samples[1:]))):
             raise ValueError(f'Invalid points for {sku}')
         yield curve['label'], samples
 
 
-def viewer_records(cache, download, export_csv):
+def insert_curve(db, samples, viewer_id=None, series_index=None, label=None):
+    key = db.execute('INSERT INTO curves(viewer_id,series_index,label) VALUES (?,?,?)',
+                     (viewer_id, series_index, label)).lastrowid
+    db.executemany('INSERT INTO curve_samples VALUES (?, ?, ?)', ((key, x, t) for x, t in samples))
+    return key
+
+
+def viewer_records(db, cache, download, export_csv):
+    """Archive all viewer curves; yield primary local records only when unambiguous."""
     if download:
         cache.mkdir(parents=True, exist_ok=True)
     raw = viewer_request(cache / 'filters.json', 'data-providers/filters', b'', download)
@@ -346,20 +357,35 @@ def viewer_records(cache, download, export_csv):
         parts[part['part_number']] = part['id']
     for entry in entries:
         sku, pk = entry['Number'], entry['id']
-        if sku not in parts and not (export_csv and sku == '27005'):
-            continue
-        if counts[sku] != 1 or not pk.isdecimal():
-            continue
+        if not re.fullmatch(r'(?:cms-)?[0-9]+', pk):
+            raise ValueError(f'Unexpected viewer ID {pk}')
+        local_id = parts.get(sku) if counts[sku] == 1 else None
+        db.execute('''INSERT INTO chroma_filters(viewer_id,part_number,local_part_id,product_json,status)
+                      VALUES (?,?,?,?,?)''', (pk, sku, local_id, json.dumps(entry), 'missing'))
         path = cache / (pk + '.json')
         body = json.dumps({'id': pk, 'type': 'filters'}, separators=(',', ':')).encode()
         raw = viewer_request(path, 'plot/spectrum', body, download)
         if not raw:
             continue
+        timestamp = datetime.datetime.fromtimestamp(path.stat().st_mtime, datetime.timezone.utc)
+        source = dict(url=VIEWER, endpoint=API+'plot/spectrum', product_url=entry['url'],
+                      viewer_id=pk, sha256=hashlib.sha256(raw).hexdigest(),
+                      cache_timestamp_utc=timestamp.isoformat())
         try:
             curves = list(viewer_curves(entry, raw))
         except ValueError as exc:
-            print(exc)
+            # Quarantine rather than guessing a scale or discarding vendor data.
+            db.execute('''UPDATE chroma_filters SET status=?,plot_json=?,source_json=? WHERE viewer_id=?''',
+                       (str(exc), raw.decode(), json.dumps(source), pk))
             continue
+        if any(t > 100 for _, pairs in curves for _, t in pairs):
+            source['warning'] = 'Includes transmission above 100%; retained as published.'
+        plot = json.loads(raw)
+        for series in plot['items'][0]['spectra']:
+            del series['data']  # stored once, in curve_samples
+        db.execute('''UPDATE chroma_filters SET plot_json=?,source_json=?,status=? WHERE viewer_id=?''',
+                   (json.dumps(plot), json.dumps(source), 'ok' if curves else 'empty', pk))
+        ids = [insert_curve(db, points, pk, i, label) for i, (label, points) in enumerate(curves)]
         if sku == '27005' and export_csv:
             # The example is not a local part. Keep all beam conditions distinct.
             with export_csv.open('w', newline='') as file:
@@ -367,39 +393,50 @@ def viewer_records(cache, download, export_csv):
                 writer.writerow(['curve', 'wavelength_nm', 'transmission_percent', 'source'])
                 for label, pairs in curves:
                     writer.writerows((label, x, t, VIEWER) for x, t in pairs)
-        if sku not in parts or len(curves) != 1 or curves[0][0] != sku:
+        if not local_id or len(curves) != 1 or curves[0][0] != sku:
             continue  # never silently mix or select among multiple beam conditions
-        timestamp = datetime.datetime.fromtimestamp(path.stat().st_mtime, datetime.timezone.utc)
         warnings = ['Representative production lot; not guaranteed performance.',
                     'Blocking above OD 6 may be measurement noise.']
         if any(t > 100 for _, t in curves[0][1]):
             warnings.append('Raw measurements include values slightly above 100%; not clipped.')
-        yield dict(schema_version=1, part_id=parts[sku], vendor='chroma', part_number=sku,
-            kind='vendor_spectra_viewer', vendor_measurement=True,
-            source=dict(url=VIEWER, endpoint=API+'plot/spectrum', product_url=entry['url'],
-                        viewer_id=pk, sha256=hashlib.sha256(raw).hexdigest(),
-                        cache_timestamp_utc=timestamp.isoformat()),
+        yield dict(schema_version=1, part_id=local_id, vendor='chroma', part_number=sku,
+            kind='vendor_spectra_viewer', vendor_measurement=True, source=source,
             extraction=dict(method='Viewer T series x,y; no resampling or transformation',
                             match='Exact catalog number, plot, item and single trace label'),
             warnings=warnings,
-            columns=['wavelength_nm', 'transmission_percent'], samples=curves[0][1])
+            columns=['wavelength_nm', 'transmission_percent'], curve_id=ids[0])
 
 
-def export_sqlite(destination, spectra=Path('data/spectra'), measured=()):
+def export_sqlite(destination, spectra=Path('data/spectra'), cache=None, download=False, export_csv=None):
     """Build a standalone query index, refusing to overwrite existing tables."""
     db = sqlite3.connect(destination)
     try:
         with db:
             db.execute('PRAGMA foreign_keys=ON')
             db.execute('BEGIN')
+            db.execute('''CREATE TABLE chroma_filters (
+                viewer_id TEXT PRIMARY KEY, part_number TEXT NOT NULL, local_part_id TEXT,
+                product_json TEXT NOT NULL, plot_json TEXT, source_json TEXT, status TEXT NOT NULL)''')
+            db.execute('CREATE INDEX chroma_sku ON chroma_filters(part_number)')
+            db.execute('''CREATE TABLE curves (
+                curve_id INTEGER PRIMARY KEY, viewer_id TEXT REFERENCES chroma_filters(viewer_id),
+                series_index INTEGER, label TEXT, UNIQUE(viewer_id,series_index))''')
+            db.execute('''CREATE TABLE curve_samples (
+                curve_id INTEGER NOT NULL REFERENCES curves(curve_id),
+                wavelength_nm REAL NOT NULL CHECK(wavelength_nm > 0),
+                transmission_percent REAL NOT NULL CHECK(transmission_percent BETWEEN 0 AND 102),
+                PRIMARY KEY(curve_id, wavelength_nm)) WITHOUT ROWID''')
             db.execute('''CREATE TABLE spectra (
                 part_id TEXT PRIMARY KEY, vendor TEXT NOT NULL, part_number TEXT NOT NULL,
-                metadata_json TEXT NOT NULL, UNIQUE(vendor, part_number))''')
-            db.execute('''CREATE TABLE spectral_samples (
-                part_id TEXT NOT NULL REFERENCES spectra(part_id),
-                wavelength_nm REAL NOT NULL CHECK(wavelength_nm > 0),
-                transmission_percent REAL NOT NULL CHECK(transmission_percent BETWEEN 0 AND 101),
-                PRIMARY KEY(part_id, wavelength_nm)) WITHOUT ROWID''')
+                metadata_json TEXT NOT NULL, curve_id INTEGER NOT NULL REFERENCES curves(curve_id),
+                UNIQUE(vendor, part_number))''')
+            db.execute('''CREATE VIEW spectral_samples AS SELECT part_id,wavelength_nm,transmission_percent
+                          FROM spectra JOIN curve_samples USING(curve_id)''')
+            db.execute('''CREATE VIEW chroma_samples AS
+                          SELECT part_number,viewer_id,curve_id,series_index,label,wavelength_nm,transmission_percent
+                          FROM chroma_filters JOIN curves USING(viewer_id) JOIN curve_samples USING(curve_id)''')
+            measured = viewer_records(db, cache, download, export_csv) if cache else ()
+
             def primary():
                 seen = set()
                 for record in measured:
@@ -413,15 +450,16 @@ def export_sqlite(destination, spectra=Path('data/spectra'), measured=()):
 
             totals = Counter()
             for record in primary():
-                samples = record.pop('samples')
-                key = record['part_id']
-                db.execute('INSERT INTO spectra VALUES (?, ?, ?, ?)',
-                           (key, record['vendor'], record['part_number'], json.dumps(record)))
-                db.executemany('INSERT INTO spectral_samples VALUES (?, ?, ?)',
-                               ((key, x, t) for x, t in samples))
+                curve_id = record.pop('curve_id', None)
+                if curve_id is None:
+                    curve_id = insert_curve(db, record.pop('samples'))
+                db.execute('INSERT INTO spectra VALUES (?, ?, ?, ?, ?)',
+                           (record['part_id'], record['vendor'], record['part_number'], json.dumps(record), curve_id))
                 totals[record['kind']] += 1
             print(dict(totals))
-            db.execute('CREATE INDEX spectra_nm ON spectral_samples(wavelength_nm)')
+            db.execute('CREATE INDEX spectra_nm ON curve_samples(wavelength_nm)')
+            if cache:
+                print('Chroma filters:', db.execute('SELECT status,count(*) FROM chroma_filters GROUP BY status').fetchall())
     finally:
         db.close()
 
@@ -438,8 +476,7 @@ def main():
     if args.chroma_cache and not args.sqlite:
         parser.error('--chroma-cache requires --sqlite')
     if args.sqlite:
-        records = viewer_records(args.chroma_cache, args.download, args.csv_27005) if args.chroma_cache else ()
-        export_sqlite(args.sqlite, measured=records)
+        export_sqlite(args.sqlite, cache=args.chroma_cache, download=args.download, export_csv=args.csv_27005)
         return
     if MISSING:
         parser.error(f'PDF extraction requires numpy, PyMuPDF and Pillow: {MISSING}')

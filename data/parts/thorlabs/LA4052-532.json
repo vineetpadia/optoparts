@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4052-532",
+  "vendor": "thorlabs",
+  "part_number": "LA4052-532",
+  "title": "f = 35 mm, Ø1\" UVFS Plano-Convex Lens, 532 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, V-Coated: 532 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4052-532",
+    "url": "https://www.thorlabs.com/item/la4052-532",
+    "currency": "USD",
+    "unit_price": 148.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 148.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T03:35:39Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VAR R<0.25% PER SURFACE FOR 532 nm, AOI: 0°              DRAWN        YB       28/APR/20         PLANO CONVEX LENS, -532 nm COAT"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 35.1,
+    "bfl_mm": 29.5,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 16.1,
+        "thickness_mm": 8.2,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la4052-532",
+      "retrieved_at": "2026-12-13T03:35:49Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4052-532/ctn015737-e0w.pdf",
+      "retrieved_at": "2026-12-13T03:35:49Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4052-532/ctn015737-s03.zmx",
+      "retrieved_at": "2026-12-13T03:35:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 35.1,
+      "efl_traced_mm": 35.117,
+      "bfl_stated_mm": 29.5,
+      "bfl_traced_mm": 29.495,
+      "edge_thickness_dims_matched": 0,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4052-532/ctn015737-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.0,
+      "max_thickness_diff_mm": 0.0
+    }
+  }
+}
