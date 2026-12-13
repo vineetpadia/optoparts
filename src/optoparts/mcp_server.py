@@ -4,14 +4,19 @@ from __future__ import annotations
 from typing import Any, Literal
 
 from mcp.server.mcpserver import MCPServer
+from pydantic import StrictBool, StrictFloat, StrictInt
+from typing_extensions import NotRequired, TypedDict
 
-from . import export, materials, optics, store
+from . import bom, compatibility, engineering, equivalents, export, gaussian, materials, optics, store, throughput
 
 INSTRUCTIONS = """\
 optoparts: a searchable database of optics and optomechanics. Only supported lens and
 mirror prescriptions can be ray traced.
 
 Typical workflow: search_parts -> get_part -> simulate_system -> iterate.
+Use spec_fields and search_specs for numeric constraints, find_equivalents for
+alternatives, and find_mounts / check_mount for dimensional screening. For a
+beam expander start with design_expander. Use build_bom to account for inventory.
 * Prices are snapshots. Check catalog_price and price_stale; availability is not guaranteed.
 * Lens prescriptions were parsed from vendor drawings and verified by ray tracing against
   the stated focal length / back focal length.
@@ -63,6 +68,102 @@ def search_parts(
 
 
 @mcp.tool()
+def spec_fields() -> dict[str, str]:
+    """List supported search_specs constraint names, meanings and units."""
+    return engineering.fields()
+
+
+@mcp.tool()
+def search_specs(constraints: dict[str, dict[str, StrictFloat]], category: str | None = None,
+                 vendor: str | None = None, limit: StrictInt = 20) -> dict[str, Any]:
+    """Require all inclusive min/max bounds, e.g. {"travel_mm":{"min":10,"max":50}}.
+
+    Use spec_fields for names and units. Parts missing a constrained value never match.
+    """
+    return engineering.search_specs(constraints, category=category, vendor=vendor, limit=limit)
+
+
+@mcp.tool()
+def find_equivalents(part_id: str, efl_tolerance_pct: StrictFloat = 5.0, diameter_tolerance_mm: StrictFloat = 0.0,
+                     wavelength_nm: StrictFloat | None = None, limit: StrictInt = 10) -> dict[str, Any]:
+    """Screen other vendors' lenses by signed EFL, diameter and optional listed wavelength coverage.
+
+    Results are approximate, not verified replacements; check reported differences and missing specs.
+    """
+    return equivalents.find_equivalents(part_id, efl_tolerance_pct=efl_tolerance_pct,
+                                        diameter_tolerance_mm=diameter_tolerance_mm,
+                                        wavelength_nm=wavelength_nm, limit=limit)
+
+
+@mcp.tool()
+def find_mounts(part_id: str, limit: StrictInt = 10) -> dict[str, Any]:
+    """Find holders for a round lens ID. Diameter matches with unknown thickness fit rank last."""
+    return compatibility.find_mounts(part_id, limit=limit)
+
+
+@mcp.tool()
+def check_mount(optic_id: str, mount_id: str) -> dict[str, Any]:
+    """Check a round lens and holder by ID for diameter and edge thickness fit, not guaranteed retention."""
+    return compatibility.check(get_part(optic_id), get_part(mount_id))
+
+
+@mcp.tool()
+def build_bom(part_ids: list[str], inventory: dict[str, StrictInt] | None = None,
+              budget: StrictFloat | None = None, currency: str = "USD") -> dict[str, Any]:
+    """Price a bill of materials. Repeat IDs for quantity; inventory maps IDs to on-hand counts.
+
+    Only shortfalls count toward budget. No currency conversion; total is null if incomplete.
+    """
+    return bom.build_bom(part_ids, inventory=inventory, budget=budget, currency=currency)
+
+
+class GaussianLens(TypedDict):
+    z_mm: StrictFloat
+    efl_mm: StrictFloat
+    clear_aperture_mm: NotRequired[StrictFloat | None]
+
+
+@mcp.tool()
+def propagate_gaussian(wavelength_nm: StrictFloat, waist_radius_mm: StrictFloat, elements: list[GaussianLens],
+                       m2: StrictFloat = 1.0, waist_z_mm: StrictFloat = 0.0,
+                       output_z_mm: StrictFloat | None = None) -> dict[str, Any]:
+    """Propagate a circular Gaussian beam (1/e² intensity radius) through thin lenses in air.
+
+    Use absolute z_mm in ascending order, signed efl_mm, optional clear aperture diameter.
+    Pass [] for free space. Output defaults to the last lens plane or the incident waist.
+    """
+    return gaussian.propagate(wavelength_nm, waist_radius_mm, elements, m2=m2,
+                              waist_z_mm=waist_z_mm, output_z_mm=output_z_mm)
+
+
+@mcp.tool()
+def spectral_stack(part_ids: list[str], wavelengths_nm: list[StrictFloat],
+                   max_gap_nm: StrictFloat = 1.0) -> dict[str, Any]:
+    """Estimate single-pass filter stack power transmission fractions from vendor curves.
+
+    Repeat IDs for multiple filters. Set max_gap_nm=0 for exact samples only. Unknowns stay null.
+    """
+    return throughput.spectral_stack(part_ids, wavelengths_nm, max_gap_nm=max_gap_nm)
+
+
+@mcp.tool()
+def design_expander(wavelength_nm: StrictFloat, input_diameter_mm: StrictFloat, magnification: StrictFloat,
+                    m2: StrictFloat = 1.0, tolerance_pct: StrictFloat = 2.0, max_length_mm: StrictFloat = 300.0,
+                    inventory: dict[str, StrictInt] | None = None, budget: StrictFloat | None = None,
+                    currency: str = "USD", inventory_only: StrictBool = False, limit: StrictInt = 3) -> dict[str, Any]:
+    """Design a beam expander from catalog parts for an input beam diameter and target magnification.
+
+    Set magnification tolerance in percent and maximum length in mm. Inventory maps part IDs to
+    counts on hand; inventory_only restricts designs to stock. Budget is in the requested currency.
+    """
+    from .prototype import design_expander as design
+    return design(wavelength_nm=wavelength_nm, input_diameter_mm=input_diameter_mm,
+                  magnification=magnification, m2=m2, tolerance_pct=tolerance_pct,
+                  max_length_mm=max_length_mm, inventory=inventory, budget=budget,
+                  currency=currency, inventory_only=inventory_only, limit=limit)
+
+
+@mcp.tool()
 def get_spectrum(part_id: str, min_nm: float = 0, max_nm: float | None = None) -> dict:
     """Vendor reference or digitized plot: wavelength nm and transmission %. Check kind and warnings.
     Use inclusive min_nm and max_nm to limit large spectra. Only stored points are returned.
@@ -80,6 +181,21 @@ def get_part(part_id: str) -> dict:
     if d is None:
         raise ValueError(f"unknown part {part_id!r}; use search_parts")
     return d
+
+
+def _system_elements(elements: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    if not elements:
+        raise ValueError("expected at least one lens or mirror")
+    resolved = []
+    for i, element in enumerate(elements):
+        part = get_part(element["part_id"])
+        category = part["category"]
+        if category not in ("lens", "mirror") or not part.get(category):
+            raise ValueError(f"{part['id']} ({category}) is catalog-only; "
+                             "ray tracing and export require lens or mirror prescriptions")
+        resolved.append({"part": part, "gap_before_mm": 0.0 if i == 0 else float(element.get("gap_before_mm", 0.0)),
+                         "flipped": bool(element.get("flipped", False))})
+    return resolved
 
 
 @mcp.tool()
@@ -103,19 +219,21 @@ def simulate_system(
     image_distance_mm: fixed image plane distance after the last surface; otherwise focus is
       'best' (min RMS spot) or 'paraxial'.
     Returns EFL (collimated input), image distance, RMS/max spot radius (um), Airy radius, NA,
-    vignetting, or for afocal systems the output beam diameter/divergence.
+    vignetting, or for afocal systems the output beam diameter/divergence. See bom for grouped
+    prices and currency. total_price is null for missing prices or mixed currencies.
     """
-    els = []
-    for i, e in enumerate(elements):
-        d = store.get(e["part_id"])
-        if d is None:
-            raise ValueError(f"unknown part {e['part_id']!r}")
-        els.append({"part": d, "gap_before_mm": 0.0 if i == 0 else float(e.get("gap_before_mm", 0.0)),
-                    "flipped": bool(e.get("flipped", False))})
+    els = _system_elements(elements)
     res = optics.simulate(els, wavelength_nm, source, image_distance_mm=image_distance_mm, focus=focus)
-    res["bill_of_materials"] = [{"id": x["part"]["id"], "price": x["part"]["offer"]["unit_price"],
-                                 "currency": x["part"]["offer"]["currency"]} for x in els]
-    res["total_price"] = round(sum(x["price"] for x in res["bill_of_materials"]), 2)
+    ids = [e["part"]["id"] for e in els]
+    currencies = {code.upper() for e in els if (code := (e["part"].get("offer") or {}).get("currency"))}
+    currency = currencies.pop() if len(currencies) == 1 else "USD"
+    costs = bom.build_bom(ids, currency=currency)
+    res["bom"] = costs
+    # Retain the original per-element order and shape, with quantity-tier pricing.
+    lines = {line["id"]: line for line in costs["lines"]}
+    res["bill_of_materials"] = [{"id": pid, "price": lines[pid]["unit_price"],
+                                 "currency": lines[pid]["currency"]} for pid in ids]
+    res["total_price"] = None if costs["total"] is None else round(costs["total"], 2)
     return res
 
 
@@ -139,13 +257,7 @@ def export_system(
     thicknesses after reflection (Zemax convention); clear apertures become circular apertures.
     Returns {"format", "filename", "content"}.
     """
-    els = []
-    for i, e in enumerate(elements):
-        d = store.get(e["part_id"])
-        if d is None:
-            raise ValueError(f"unknown part {e['part_id']!r}")
-        els.append({"part": d, "gap_before_mm": 0.0 if i == 0 else float(e.get("gap_before_mm", 0.0)),
-                    "flipped": bool(e.get("flipped", False))})
+    els = _system_elements(elements)
     if format == "zmx":
         content = export.to_zmx(els, wavelength_nm, source, image_distance_mm=image_distance_mm)
     elif format == "optiland":

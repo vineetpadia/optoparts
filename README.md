@@ -145,6 +145,51 @@ python -m venv .venv && .venv/bin/pip install -e '.[dev]'
 
 Requires `pdftotext` (poppler-utils) for importing drawings.
 
+## Design a prototype
+
+Screen a 4× Galilean expander for a circular 2 mm **1/e² waist diameter** at the first
+vertex, 532 nm, M² = 1, with at most 150 mm between the outer vertices:
+
+```bash
+optoparts expander --wavelength 532 --diameter 2 --magnification 4 \
+  --max-length 150 --budget 300 --output-dir ./my-expander
+```
+
+The directory must not already exist. `design.json` contains the shortlist; `system.zmx`,
+`optiland_model.py`, `layout.svg` (schematic), `lens_bom.csv` and `spacing.csv` describe
+its first result. The spacing sweep changes only the vertex gap and predicts the beam
+1 m beyond the moving output lens. It is not a general tolerance analysis.
+
+The search uses wavelength-dependent surface matrices, **not** nominal thin-lens spacing.
+It solves for zero paraxial output angle for collimated input, screens the Gaussian
+beam envelope and checks a bounded shortlist with the geometric ray tracer. Both
+output diameters must satisfy `--tolerance-pct` (default 2). The Gaussian model does
+not propagate truncation or aberrations; geometric RMS divergence and Gaussian
+far-field half-angle describe different effects. Inspect both. No result does not prove
+infeasibility. Verify coating performance, physical clearance and retention separately.
+
+`--inventory '{"eksma:112-0105E":1,"eksma:111-0218E":1}' --inventory-only` restricts
+selection to owned lenses. Without `--inventory-only`, purchases can fill shortfalls.
+The expander budget covers **lenses only**, not suggested holders, taxes or shipping.
+Prices and stock are snapshots. To estimate a complete purchase, explicitly add each
+chosen mount, post and other hardware to `bom`. Repeat IDs for quantity.
+
+```bash
+optoparts fields
+optoparts search-specs --vendor zaber --constraints '{"travel_mm":{"min":25},"repeatability_upper_um":{"max":1}}'
+optoparts mounts eksma:112-0105E
+optoparts check-mount eksma:112-0105E optosigma:LHCM-12.7
+optoparts bom eksma:112-0105E eksma:111-0218E optosigma:LHCM-12.7 --inventory '{"eksma:112-0105E":1}'
+optoparts equivalents thorlabs:LA1509-A --wavelength 532
+optoparts gaussian --wavelength 532 --waist-radius 1 --elements '[{"z_mm":0,"efl_mm":50}]' --output-z 50
+optoparts throughput midopt:BP470 midopt:BP500 --wavelengths 469 470 471
+```
+
+`dimensions_match` checks diameter and edge thickness only. Missing data stays unknown;
+substitutes are approximate, never certified drop-ins. Throughput multiplies single-pass
+transmission fractions from numerical vendor curves, not digitized plots. Gaps larger
+than `--max-gap-nm` (default 1 nm) yield unknown; use 0 for exact samples only.
+
 ## Use from an agent (MCP)
 
 ```json
@@ -161,6 +206,13 @@ Tools:
 |------|---------|
 | `search_parts` | filter by category, lens type, focal length ± %, diameter, wavelength coverage, material, max price, text |
 | `get_part` | full record: prescription, coating bands, offer, sources, verification checks |
+| `spec_fields`, `search_specs` | numeric engineering bounds; missing constrained values are excluded |
+| `find_equivalents` | compare other suppliers' rotational lenses |
+| `find_mounts`, `check_mount` | screen lens holders and explain missing fit evidence |
+| `build_bom` | inventory-aware quantity tiers, price completeness and budget |
+| `propagate_gaussian` | circular Gaussian envelope through thin lenses |
+| `get_spectrum`, `spectral_stack` | retrieve samples or estimate serial filter transmission |
+| `design_expander` | screen two-lens Galilean systems; pass a result's `elements`, `wavelength_nm` and `source` to simulation or export |
 | `simulate_system` | sequential real ray trace of parts + gaps: EFL, image distance, RMS/max spot, Airy radius, vignetting, afocal beam output, BOM and total price |
 | `export_system` | export a system to Zemax `.zmx` or a runnable Optiland script (verified against Optiland to <1e-6) |
 | `refractive_index` | n(λ) for ~1250 glasses and crystals |
