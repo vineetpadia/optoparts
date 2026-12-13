@@ -1,0 +1,68 @@
+{
+  "status": "downloaded and text indexed; not imported",
+  "pdfs": [
+    {
+      "path": "andover/Andover_Optical-Filters-Catalog_Rev4.pdf",
+      "sha256": "0e55cdb0f1245d6a55ab398be46cd05058796da8c723717604243fe6ec55eafa",
+      "bytes": 2464313,
+      "source": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf",
+      "pages": 71,
+      "alphanumeric_chars": 93277,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "optogama/Optogama_catalog_2026_.pdf",
+      "sha256": "0db7e1314f481e5ba9b47ece1276ad7440d9651c062ab7107faa1cfec9f6e433",
+      "bytes": 17665048,
+      "source": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf",
+      "pages": 182,
+      "alphanumeric_chars": 212964,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "optosigma/Clearance-Lenses.pdf",
+      "sha256": "7359b1e93f1c8f69662697b0ffb6bc9248928678ca21c856a2de7546d7317c29",
+      "bytes": 1129617,
+      "source": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf",
+      "pages": 59,
+      "alphanumeric_chars": 113982,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "optosigma/Clearance-Mirrors.pdf",
+      "sha256": "bced36811f463b5d55d9a867e112c9eb619b14dda50dca674ebe488437d6d3a7",
+      "bytes": 1061358,
+      "source": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Mirrors.pdf",
+      "pages": 22,
+      "alphanumeric_chars": 28915,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ozoptics/SFC0001.pdf",
+      "sha256": "74d60bdff2e3181f5bba64b68a1a21300102cc7652dba27127749819426f8fad",
+      "bytes": 15446008,
+      "source": "https://www.ozoptics.com/ALLNEW_PDF/SFC0001.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 13694,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ross/RossDatasheet_microoptics_UPDATED2017_final.pdf",
+      "sha256": "c698cb2921f41b908afbc821033807422a56e77eda6b817698a51a3e88df7034",
+      "bytes": 748177,
+      "source": "https://www.rossoptical.com/hubfs/RossDatasheet_microoptics_UPDATED2017_final.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 4129,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "z-optics/Filter-Catalogue-250525.pdf",
+      "sha256": "d064fcb22f0596b02e6ca90bad841e7bd69e42be7218268498ecbdf4879cab3b",
+      "bytes": 678436,
+      "source": "https://z-optics.com/wp-content/uploads/Filter-Catalogue-250525.pdf",
+      "pages": 20,
+      "alphanumeric_chars": 17008,
+      "likely_needs_ocr": false
+    }
+  ]
+}
