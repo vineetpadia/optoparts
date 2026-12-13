@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4015-1064",
+  "vendor": "thorlabs",
+  "part_number": "LA4015-1064",
+  "title": "f = 850 mm, Ø1/2\" UVFS Plano-Convex Lens, 1064 nm V-Coat",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, V-Coated: 1064 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4015-1064",
+    "url": "https://www.thorlabs.com/item/la4015-1064",
+    "currency": "USD",
+    "unit_price": 107.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 107.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T03:00:33Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 850.0,
+    "bfl_mm": 848.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 389.6921,
+        "thickness_mm": 1.85,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la4015-1064",
+      "retrieved_at": "2026-12-13T03:00:43Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4015-1064/la4015-1064-e0w.pdf",
+      "retrieved_at": "2026-12-13T03:00:43Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4015-1064/la4015-1064-s03.zmx",
+      "retrieved_at": "2026-12-13T03:00:43Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 850.0,
+      "efl_traced_mm": 849.998,
+      "bfl_stated_mm": 848.7,
+      "bfl_traced_mm": 848.73,
+      "wavelength_nm": 587.6,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4015-1064/la4015-1064-s03.zmx",
+      "max_radius_diff_mm": 2.9921,
+      "max_thickness_diff_mm": 0.05,
+      "materials_match": true,
+      "status": "disagree-zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true
+    }
+  }
+}

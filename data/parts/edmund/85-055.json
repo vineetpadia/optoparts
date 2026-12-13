@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "edmund:85-055",
+  "vendor": "edmund",
+  "part_number": "85-055",
+  "title": "Zero Order Quartz Waveplate λ/2, 800nm, 50.8mm Dia.",
+  "category": "waveplate",
+  "family": "Quartz Waveplates (Retarders): Zero Order",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "85-055",
+    "url": "https://www.edmundoptics.com/1911",
+    "currency": "USD",
+    "unit_price": 1790.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "zero-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/2",
+    "design_wavelength_nm": 800.0,
+    "material": "crystalline quartz",
+    "diameter_mm": 50.8,
+    "clear_aperture_mm": 34.0,
+    "mounted": true,
+    "wavefront_distortion": "λ/10",
+    "retardation_tolerance": "±λ/200 (typical)"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.193; Quartz Waveplates (Retarders): Zero Order",
+      "url": "https://www.edmundoptics.com/1911",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 87
+  }
+}

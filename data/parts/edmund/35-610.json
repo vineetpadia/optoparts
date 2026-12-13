@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "edmund:35-610",
+  "vendor": "edmund",
+  "part_number": "35-610",
+  "title": "50.8mm Dia., 272.2mm Reflected EFL, Protected Aluminum, Aluminum 6061-T6 30° Off-Axis Parabolic Mirror",
+  "category": "oap-mirror",
+  "family": "TECHSPEC® 100Å Off-Axis Parabolic Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "35-610",
+    "url": "https://www.edmundoptics.com/3899",
+    "currency": "USD",
+    "unit_price": 499.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 499.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 449.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Protected Aluminum"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "30deg",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Aluminum 6061-T6",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 272.2,
+    "attributes": {
+      "surface_roughness": "<100Å RMS",
+      "focal_length_tolerance_%": "±1",
+      "parent_focal_length_mm": 254.0,
+      "off_axis_distance_mm": 136.1,
+      "A_mm": 20.06,
+      "B_mm": 248.16,
+      "C_mm": 6.35,
+      "coating": "Protected Aluminum",
+      "reflected_efl_mm": 272.2,
+      "off_axis_angle_deg": 30,
+      "off_axis_distance_note": "Y offset"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.111; TECHSPEC® 100Å Off-Axis Parabolic Mirrors",
+      "url": "https://www.edmundoptics.com/3899",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "reflected_efl_from_pfl_mm": 272.236,
+      "y_offset_from_pfl_mm": 136.118
+    }
+  }
+}

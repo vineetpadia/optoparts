@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-549",
+  "vendor": "edmund",
+  "part_number": "26-549",
+  "title": "50mm L, Fused Silica Light Pipe Homogenizing Rods, UV-VIS (250-700nm)",
+  "category": "prism",
+  "family": "TECHSPEC® Fused Silica Light Pipe Homogenizing Rods",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-549",
+    "url": "https://www.edmundoptics.com/3067",
+    "currency": "USD",
+    "unit_price": 312.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 312.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV-VIS (250-700nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "light-pipe",
+    "diameter_mm": null,
+    "width_mm": 2.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": [
+      250.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cross_section": "hexagonal",
+      "aperture_mm": 2.0,
+      "coating": "UV-VIS (250-700nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.62; TECHSPEC® Fused Silica Light Pipe Homogenizing Rods",
+      "url": "https://www.edmundoptics.com/3067",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

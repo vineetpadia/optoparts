@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "eksma:225-0250",
+  "vendor": "eksma",
+  "part_number": "225-0250",
+  "title": "BK7 rectangular window, 25.4 × 50.8 × 10 mm",
+  "category": "window",
+  "family": "Rectangular window",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "225-0250",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 59.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rectangular-window",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": null,
+    "length_mm": 50.8,
+    "thickness_mm": 10.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "flatness": "λ/10 @ 633 nm",
+      "parallelism": "<30 arcsec"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf p. 14; catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

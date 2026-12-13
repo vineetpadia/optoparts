@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "edmund:64-434",
+  "vendor": "edmund",
+  "part_number": "64-434",
+  "title": "High Performance Cold Mirrors: 0° AOI",
+  "category": "filter",
+  "family": "TECHSPEC® High Performance Cold Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "64-434",
+    "url": "https://www.edmundoptics.com/3149",
+    "currency": "USD",
+    "unit_price": 51.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 51.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 45.75
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cold-mirror",
+    "diameter_mm": null,
+    "width_mm": 12.5,
+    "height_mm": 12.5,
+    "length_mm": null,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": "BOROFLOAT®",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "aoi_deg": 0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.167; TECHSPEC® High Performance Cold Mirrors",
+      "url": "https://www.edmundoptics.com/3149",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

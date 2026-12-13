@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:17-199",
+  "vendor": "edmund",
+  "part_number": "17-199",
+  "title": "25mm Dia. x 3mm, Silicon (Si) Windows, BBAR 1.65-3µm",
+  "category": "window",
+  "family": "TECHSPEC® Silicon (Si) Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "17-199",
+    "url": "https://www.edmundoptics.com/2750",
+    "currency": "USD",
+    "unit_price": 215.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 215.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 190.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1650.0,
+        "max_nm": 3000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 1.65-3µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Si",
+    "wavelength_range_nm": [
+      1650.0,
+      3000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "BBAR 1.65-3µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.134; TECHSPEC® Silicon (Si) Windows",
+      "url": "https://www.edmundoptics.com/2750",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

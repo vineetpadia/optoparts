@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:60D20BD.1",
+  "vendor": "newport",
+  "part_number": "60D20BD.1",
+  "title": "Dielectric Mirror, Broadband, 152.4 mm, 488-694 nm",
+  "category": "mirror",
+  "family": "Standard Borofloat 33 Dielectric Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "60D20BD.1",
+    "url": "https://www.newport.com/p/60D20BD.1",
+    "currency": "USD",
+    "unit_price": 2551.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:09:03Z"
+  },
+  "coating": {
+    "kind": "broadband-dielectric",
+    "bands": [
+      {
+        "min_nm": 488.0,
+        "max_nm": 694.0,
+        "spec": "Rs(avg)>99%,Rp(ave)>98%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "BD.1; Broadband Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 152.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 23.5,
+    "substrate": "Borofloat 33",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 121.92
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/60D20BD.1",
+      "retrieved_at": "2026-12-13T03:09:03Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,109 @@
+{
+  "vendor": "edmund-polarization",
+  "finished_at": "2026-12-13T02:23:18+00:00",
+  "imported": 883,
+  "out_of_scope": 0,
+  "skipped": {
+    "no printed price (other R/T ratios: 'prices may vary')": 126,
+    "row cells do not match table layout (4 vs 5)": 12,
+    "rectangular waveplate (WaveplateSpec has no width/height)": 10,
+    "liquid crystal variable retarder (no fixed \u03bb/2 or \u03bb/4 retardance)": 9,
+    "retardance 1\u03bb is not \u03bb/2 or \u03bb/4": 7,
+    "dual-wavelength waveplate (different retardance at each wavelength)": 6,
+    "no printed price": 6,
+    "row cells do not match table layout (8 vs 9)": 2,
+    "kit (set of several parts)": 2,
+    "stock number repeated within one table row": 2
+  },
+  "skip_examples": {
+    "rectangular waveplate (WaveplateSpec has no width/height)": [
+      "25-369",
+      "14-723",
+      "14-724",
+      "14-725",
+      "14-726"
+    ],
+    "retardance 1\u03bb is not \u03bb/2 or \u03bb/4": [
+      "25-375",
+      "25-373",
+      "88-257",
+      "25-374",
+      "88-258"
+    ],
+    "row cells do not match table layout (8 vs 9)": [
+      "39-178",
+      "39-179"
+    ],
+    "dual-wavelength waveplate (different retardance at each wavelength)": [
+      "23-834",
+      "23-750",
+      "23-749",
+      "23-835",
+      "23-751"
+    ],
+    "liquid crystal variable retarder (no fixed \u03bb/2 or \u03bb/4 retardance)": [
+      "72-835",
+      "72-836",
+      "72-837",
+      "72-838",
+      "72-839"
+    ],
+    "row cells do not match table layout (4 vs 5)": [
+      "88-232",
+      "71-024",
+      "88-233",
+      "71-027",
+      "88-234"
+    ],
+    "no printed price (other R/T ratios: 'prices may vary')": [
+      "68-363",
+      "48-388",
+      "68-381",
+      "68-399",
+      "48-394"
+    ],
+    "kit (set of several parts)": [
+      "83-388",
+      "83-956"
+    ],
+    "no printed price": [
+      "11-545",
+      "22-658",
+      "22-659",
+      "22-663",
+      "37-716"
+    ],
+    "stock number repeated within one table row": [
+      "22-674",
+      "22-675"
+    ]
+  },
+  "summary": {
+    "beamsplitter/cube": 32,
+    "beamsplitter/cube-nonpolarizing": 47,
+    "beamsplitter/cube-polarizing": 49,
+    "beamsplitter/dichroic-plate": 43,
+    "beamsplitter/lateral-displacement-nonpolarizing": 4,
+    "beamsplitter/lateral-displacement-polarizing": 2,
+    "beamsplitter/plate": 164,
+    "beamsplitter/plate-elliptical": 6,
+    "beamsplitter/plate-mounted": 7,
+    "beamsplitter/plate-polarizing": 4,
+    "polarizer/circular": 23,
+    "polarizer/glan-laser": 4,
+    "polarizer/glan-taylor": 4,
+    "polarizer/glan-thompson": 2,
+    "polarizer/linear-film": 72,
+    "polarizer/linear-glass": 61,
+    "polarizer/nanoparticle": 28,
+    "polarizer/rochon": 3,
+    "polarizer/thin-film": 12,
+    "polarizer/wire-grid": 30,
+    "polarizer/wollaston": 2,
+    "waveplate/achromatic": 63,
+    "waveplate/air-spaced": 10,
+    "waveplate/low-order": 2,
+    "waveplate/multiple-order": 57,
+    "waveplate/zero-order": 152
+  }
+}

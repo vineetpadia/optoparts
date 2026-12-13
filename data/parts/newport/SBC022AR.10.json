@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "newport:SBC022AR.10",
+  "vendor": "newport",
+  "part_number": "SBC022AR.10",
+  "title": "Bi-Concave Lens, Fused Silica, 25.4 mm, -200 mm EFL, 245-440 nm",
+  "category": "lens",
+  "family": "UV Coated UVFS Bi-Concave Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "SBC022AR.10",
+    "url": "https://www.newport.com/p/SBC022AR.10",
+    "currency": "USD",
+    "unit_price": 201.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T02:37:53Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 440.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.10; UV Multilayer; 245-440 nm"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -200.0,
+    "bfl_mm": -200.85,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": -183.993,
+        "thickness_mm": 2.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 183.993,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 3.21,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/SBC022AR.10",
+      "retrieved_at": "2026-12-13T02:37:53Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/resources/h81/h76/9899997921310/SBC022AR.10/SBC022AR.10.zmx",
+      "retrieved_at": "2026-12-13T02:37:53Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/resources/h81/h76/9899997921310/SBC022AR.10/SBC022AR.10.zmx",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "SILICA"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": -200.0,
+      "bfl_stated_mm": -200.85,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": -200.257,
+      "bfl_traced_mm": -201.112,
+      "efl_err_pct": 0.1285,
+      "bfl_err_mm": 0.2623,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.21,
+      "computed_mm": 3.378,
+      "diff_mm": 0.168
+    }
+  }
+}

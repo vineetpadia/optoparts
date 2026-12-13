@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:15-903",
+  "vendor": "edmund",
+  "part_number": "15-903",
+  "title": "38.1mm Dia., Replicated Hollow Metal Retroreflectors, bare gold",
+  "category": "prism",
+  "family": "Replicated Hollow Metal Retroreflectors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "15-903",
+    "url": "https://www.edmundoptics.com/4104",
+    "currency": "USD",
+    "unit_price": 695.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 695.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "other",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "bare gold"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "hollow-retroreflector",
+    "diameter_mm": 38.1,
+    "width_mm": null,
+    "height_mm": 39.64,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 35.6,
+    "material": "aluminum",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "hollow": true,
+      "beam_deviation_arcsec": 5.0,
+      "mounting_thread": "10-24",
+      "coating": "bare gold"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.215; Replicated Hollow Metal Retroreflectors",
+      "url": "https://www.edmundoptics.com/4104",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

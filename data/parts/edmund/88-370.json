@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:88-370",
+  "vendor": "edmund",
+  "part_number": "88-370",
+  "title": "UV-NIR Neutral Density (ND) Filter Kit: Kit - includes 6 optical densities, 50mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® UV-NIR Neutral Density (ND) Filter Kit",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "88-370",
+    "url": "https://www.edmundoptics.com/3657",
+    "currency": "USD",
+    "unit_price": 1485.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-reflective",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "UV grade fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "kit": "Kit - includes 6 optical densities"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.171; TECHSPEC® UV-NIR Neutral Density (ND) Filter Kit",
+      "url": "https://www.edmundoptics.com/3657",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

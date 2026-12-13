@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-976",
+  "vendor": "edmund",
+  "part_number": "26-976",
+  "title": "Everix Ultra-Thin 10nm OD2 Bandpass Filters: 460nm CWL, 10nm FWHM, 12.5mm Dia.",
+  "category": "filter",
+  "family": "Everix Ultra-Thin 10nm OD2 Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-976",
+    "url": "https://www.edmundoptics.com",
+    "currency": "USD",
+    "unit_price": 76.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 460.0,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blocking_range_nm": "404.6 - 441.4, 479.0 - 515.8",
+      "family_id": "4433"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.168; Everix Ultra-Thin 10nm OD2 Bandpass Filters",
+      "url": "https://www.edmundoptics.com",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

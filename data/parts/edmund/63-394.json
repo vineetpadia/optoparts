@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "edmund:63-394",
+  "vendor": "edmund",
+  "part_number": "63-394",
+  "title": "Non-Reflective Neutral Density (ND) Filters: OD 2.5, 25mm Dia. VIS",
+  "category": "filter",
+  "family": "Non-Reflective Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "63-394",
+    "url": "https://www.edmundoptics.com/3082",
+    "currency": "USD",
+    "unit_price": 165.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 165.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 148.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": null,
+    "material": "B270",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 2.5,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": "0.3 ±0.15",
+      "avg_reflection_%": "≤1.5",
+      "design": "VIS 400-700nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.172; Non-Reflective Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/3082",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

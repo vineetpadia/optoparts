@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:36-272",
+  "vendor": "edmund",
+  "part_number": "36-272",
+  "title": "HOYA Absorptive Neutral Density (ND) Filters: OD 4, 12.5mm Dia.",
+  "category": "filter",
+  "family": "HOYA Absorptive Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "36-272",
+    "url": "https://www.edmundoptics.com/1945",
+    "currency": "USD",
+    "unit_price": 35.75,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.85,
+    "clear_aperture_mm": null,
+    "material": "ND-006",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 4.0,
+    "efl_mm": null,
+    "attributes": {
+      "optical_density": "4.0 ±0.2",
+      "transmission_%": "0.01",
+      "Tg_C": "542",
+      "index_nd": "1.531"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.174; HOYA Absorptive Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/1945",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

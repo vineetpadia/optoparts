@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "edmund:69-221",
+  "vendor": "edmund",
+  "part_number": "69-221",
+  "title": "Dichroic Shortpass Filters: 850nm edge, 25.2 x 35.6mm",
+  "category": "filter",
+  "family": "TECHSPEC® Dichroic Shortpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "69-221",
+    "url": "https://www.edmundoptics.com/3344",
+    "currency": "USD",
+    "unit_price": 200.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 200.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 160.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": 25.2,
+    "height_mm": 35.6,
+    "length_mm": null,
+    "thickness_mm": 1.05,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": [
+      400.0,
+      820.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 850.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_band_nm": "400 - 820",
+      "reflection_band_nm": "910 - 1110",
+      "aoi_deg": 45,
+      "edge": "shortpass"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.163; TECHSPEC® Dichroic Shortpass Filters",
+      "url": "https://www.edmundoptics.com/3344",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

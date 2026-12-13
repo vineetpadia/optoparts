@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:27-003",
+  "vendor": "edmund",
+  "part_number": "27-003",
+  "title": "NIR Wire Grid Polarizer, 50mm Dia., High Transmission",
+  "category": "polarizer",
+  "family": "NIR Wire Grid Polarizers",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "27-003",
+    "url": "https://www.edmundoptics.com/4431",
+    "currency": "USD",
+    "unit_price": 1945.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "wire-grid",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.8,
+    "clear_aperture_mm": 42.0,
+    "material": "Wire grid on display grade glass",
+    "wavelength_range_nm": [
+      700.0,
+      2500.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "AOI_deg": "0 ±20",
+      "version": "high transmission"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.186; NIR Wire Grid Polarizers",
+      "url": "https://www.edmundoptics.com/4431",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 80
+  }
+}

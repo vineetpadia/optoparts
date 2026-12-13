@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "edmund:72-791",
+  "vendor": "edmund",
+  "part_number": "72-791",
+  "title": "Stainless Steel Mounting Post, 25.4mm, 1/4-20 stud",
+  "category": "optomechanics",
+  "family": "Stainless Steel Mounting Posts",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "72-791",
+    "url": "https://www.edmundoptics.com/4669",
+    "currency": "USD",
+    "unit_price": 5.75,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "post",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 25.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Stainless Steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "stud": "1/4-20"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 249",
+      "url": "https://www.edmundoptics.com/4669",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

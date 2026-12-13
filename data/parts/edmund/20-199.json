@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "edmund:20-199",
+  "vendor": "edmund",
+  "part_number": "20-199",
+  "title": "5.0 x 5.0 x 0.1mm, SCHOTT AS 87 ECO Ultra-Thin Windows Rectangular, Uncoated",
+  "category": "window",
+  "family": "SCHOTT AS 87 ECO Ultra-Thin Windows Rectangular",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "20-199",
+    "url": "https://www.edmundoptics.com/3934",
+    "currency": "USD",
+    "unit_price": 30.75,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 30.75
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 24.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": null,
+    "width_mm": 5.0,
+    "height_mm": 5.0,
+    "length_mm": null,
+    "thickness_mm": 0.1,
+    "clear_aperture_mm": null,
+    "material": "SCHOTT AS 87 eco",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "rectangular",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.124; SCHOTT AS 87 ECO Ultra-Thin Windows Rectangular",
+      "url": "https://www.edmundoptics.com/3934",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

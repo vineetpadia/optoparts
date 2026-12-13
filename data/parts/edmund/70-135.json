@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-135",
+  "vendor": "edmund",
+  "part_number": "70-135",
+  "title": "8.9mm Dia., 75° Fan Angle, BBAR (400-500nm), N-SF6 Powell Lens",
+  "category": "cylindrical-lens",
+  "family": "Precision Powell Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-135",
+    "url": "https://www.edmundoptics.com/4514",
+    "currency": "USD",
+    "unit_price": 325.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 325.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 292.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 500.0,
+        "spec": "Rabs <1.0%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR (400-500nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "powell",
+    "diameter_mm": 8.9,
+    "width_mm": null,
+    "height_mm": 8.9,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-SF6",
+    "wavelength_range_nm": [
+      400.0,
+      500.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "index_of_refraction_nd": 1.458,
+      "fan_angle_deg": 75.0,
+      "coating": "BBAR (400-500nm) (Rabs <1.0%)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics L262 p.133; Precision Powell Lenses",
+      "url": "https://www.edmundoptics.com/4514",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.61; Precision Powell Lenses",
+      "url": "https://www.edmundoptics.com/4514",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 61,
+        "prices_usd": [
+          325.0,
+          292.0
+        ]
+      }
+    ]
+  }
+}

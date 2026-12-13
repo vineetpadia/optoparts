@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "eksma:351-0107-M2Ps",
+  "vendor": "eksma",
+  "part_number": "351-0107-M2Ps",
+  "title": "Mounted cube-nonpolarizing beamsplitter, 450–700 nm, 10 mm",
+  "category": "beamsplitter",
+  "family": "cube-nonpolarizing",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "351-0107-M2Ps",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 185.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-nonpolarizing",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": 10.0,
+    "length_mm": 10.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      450.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf p. 57; catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

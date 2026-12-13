@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "edmund:37-284",
+  "vendor": "edmund",
+  "part_number": "37-284",
+  "title": "6.35mm Dia., 25.4mm Reflected EFL, Protected Aluminum, Aluminum 6061-T6 90° Off-Axis Parabolic Mirror",
+  "category": "oap-mirror",
+  "family": "TECHSPEC® 50Å Off-Axis Parabolic Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "37-284",
+    "url": "https://www.edmundoptics.com/3899",
+    "currency": "USD",
+    "unit_price": 190.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 190.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 171.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Protected Aluminum"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "90deg",
+    "diameter_mm": 6.35,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Aluminum 6061-T6",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.4,
+    "attributes": {
+      "surface_figure": "λ/8 RMS",
+      "surface_roughness": "<50Å RMS",
+      "focal_length_tolerance_%": "±1",
+      "parent_focal_length_mm": 12.7,
+      "coating": "Protected Aluminum",
+      "reflected_efl_mm": 25.4,
+      "off_axis_angle_deg": 90
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.110; TECHSPEC® 50Å Off-Axis Parabolic Mirrors",
+      "url": "https://www.edmundoptics.com/3899",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "reflected_efl_from_pfl_mm": 25.4
+    }
+  }
+}

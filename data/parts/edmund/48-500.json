@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "edmund:48-500",
+  "vendor": "edmund",
+  "part_number": "48-500",
+  "title": "Achromatic Waveplate λ/2, 700-1000nm, 30mm Dia.",
+  "category": "waveplate",
+  "family": "Achromatic Waveplates (Retarders)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "48-500",
+    "url": "https://www.edmundoptics.com/2421",
+    "currency": "USD",
+    "unit_price": 1190.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "achromatic",
+    "wavelength_range_nm": [
+      700.0,
+      1000.0
+    ],
+    "retardation": "lambda/2",
+    "design_wavelength_nm": 850.0,
+    "material": "crystal quartz and MgF2",
+    "diameter_mm": 30.0,
+    "clear_aperture_mm": 23.0,
+    "mounted": true,
+    "wavefront_distortion": "λ/4 @ 632.8nm",
+    "retardation_tolerance": "λ/100"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.192; Achromatic Waveplates (Retarders)",
+      "url": "https://www.edmundoptics.com/2421",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 59,
+    "design_wavelength_nm": "midpoint of the stated wavelength range (no single DWL printed)"
+  }
+}

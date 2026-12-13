@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "edmund:43-432",
+  "vendor": "edmund",
+  "part_number": "43-432",
+  "title": "152.4mm Dia. x 25.4mm, Precision Dual Surface Optical Flats, Uncoated",
+  "category": "window",
+  "family": "TECHSPEC® Precision Dual Surface Optical Flats",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "43-432",
+    "url": "https://www.edmundoptics.com/1907",
+    "currency": "USD",
+    "unit_price": 2980.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 2980.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optical-flat",
+    "diameter_mm": 152.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 25.4,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/10",
+      "diameter_in": 6.0,
+      "thickness_in": 1.0,
+      "surface_quality": "60-40",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.120; TECHSPEC® Precision Dual Surface Optical Flats",
+      "url": "https://www.edmundoptics.com/1907",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

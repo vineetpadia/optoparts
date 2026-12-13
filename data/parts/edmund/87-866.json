@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:87-866",
+  "vendor": "edmund",
+  "part_number": "87-866",
+  "title": "Hard Coated OD 4.0 50nm Bandpass Filters: 1325nm CWL, 50nm FWHM, 25mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® Hard Coated OD 4.0 50nm Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "87-866",
+    "url": "https://www.edmundoptics.com/3403",
+    "currency": "USD",
+    "unit_price": 360.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 360.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 288.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      200.0,
+      1800.0
+    ],
+    "center_wavelength_nm": 1325.0,
+    "bandwidth_nm": 50.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_transmission_%": "≥90",
+      "blocking_range_nm": "200 - 1800"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.149; TECHSPEC® Hard Coated OD 4.0 50nm Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3403",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

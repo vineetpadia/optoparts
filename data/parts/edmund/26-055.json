@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-055",
+  "vendor": "edmund",
+  "part_number": "26-055",
+  "title": "25mm Dia., 75mm EFL, Uncoated, Sapphire Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Sapphire Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-055",
+    "url": "https://www.edmundoptics.com/4491",
+    "currency": "USD",
+    "unit_price": 2290.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "laser-asphere",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.4,
+    "clear_aperture_mm": 22.5,
+    "material": "Sapphire",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 75.0,
+    "attributes": {
+      "surface_quality": "40-20",
+      "NA": 0.17,
+      "coating": "Uncoated",
+      "bfl_mm": 73.06,
+      "filled_from_older_catalog": "bfl (Main Catalog p.53); ct (Main Catalog p.53)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics L262 p.95; TECHSPEC® Sapphire Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4491",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.53; TECHSPEC® Sapphire Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4491",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 53,
+        "prices_usd": [
+          2290.0,
+          1950.0
+        ]
+      }
+    ]
+  }
+}

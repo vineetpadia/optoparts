@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "newport:10DC100ER.1",
+  "vendor": "newport",
+  "part_number": "10DC100ER.1",
+  "title": "Concave Metallic Mirror, 25.4 mm, 50 mm Focal Length, 450-700 nm",
+  "category": "mirror",
+  "family": "Concave Broadband Metallic Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10DC100ER.1",
+    "url": "https://www.newport.com/p/10DC100ER.1",
+    "currency": "USD",
+    "unit_price": 158.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:11:23Z"
+  },
+  "coating": {
+    "kind": "enhanced-aluminum",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 700.0,
+        "spec": "Ravg>93%,Rmin>90%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      15.0
+    ],
+    "text": "ER.1; Enhanced Aluminum"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 100.0,
+    "efl_mm": 50.0,
+    "thickness_mm": 6.35,
+    "substrate": "Borofloat 33",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10DC100ER.1",
+      "retrieved_at": "2026-12-13T03:11:23Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 100.0,
+      "f_stated_mm": 50.0,
+      "passed": true
+    }
+  }
+}

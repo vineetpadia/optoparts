@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-051",
+  "vendor": "edmund",
+  "part_number": "16-051",
+  "title": "Precision Anti-Reflection (AR) Coated Absorptive Neutral Density (ND) Filters: OD 0.3, 25mm Dia.",
+  "category": "filter",
+  "family": "Precision Anti-Reflection (AR) Coated Absorptive Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-051",
+    "url": "https://www.edmundoptics.com/4108",
+    "currency": "USD",
+    "unit_price": 117.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.84,
+    "clear_aperture_mm": null,
+    "material": "SCHOTT NG11",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.3,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": "50.12",
+      "index_nd": "1.50",
+      "Tg_C": "481",
+      "ar_coating": "Rabs ≤1.0% @ 450-700nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.175; Precision Anti-Reflection (AR) Coated Absorptive Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/4108",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

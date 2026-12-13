@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-921",
+  "vendor": "edmund",
+  "part_number": "67-921",
+  "title": "Traditional Coated Bandpass Interference Filters: 860nm CWL, 10nm FWHM, 50mm Dia.",
+  "category": "filter",
+  "family": "Traditional Coated Bandpass Interference Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-921",
+    "url": "https://www.edmundoptics.com/bandpass-filters",
+    "currency": "USD",
+    "unit_price": 550.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 550.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 495.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.9,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 860.0,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_transmission_%": ">50",
+      "optical_density": "≥4.0",
+      "typical_applications": "General Filtering"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.156; Traditional Coated Bandpass Interference Filters",
+      "url": "https://www.edmundoptics.com/bandpass-filters",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

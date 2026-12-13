@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:22-947",
+  "vendor": "edmund",
+  "part_number": "22-947",
+  "title": "Ball Bearing Linear Translation Stage, 65 x 65mm, English",
+  "category": "optomechanics",
+  "family": "Stainless Steel Extended Contact Ball Bearing Linear Translation Stages",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "22-947",
+    "url": "https://www.edmundoptics.com/4315",
+    "currency": "USD",
+    "unit_price": 665.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "translation-stage",
+    "diameter_mm": null,
+    "width_mm": 65.0,
+    "height_mm": null,
+    "length_mm": 65.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Stainless Steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": 13.0,
+      "hole_pattern": "English",
+      "straight_line_accuracy_um": 1.0,
+      "mounting_threads": "(9) 1⁄4-20, (4) 6-32, (8) 2-56",
+      "load_capacity_kg": 20
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 238",
+      "url": "https://www.edmundoptics.com/4315",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

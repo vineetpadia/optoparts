@@ -1,0 +1,61 @@
+{
+  "vendor": "edmund-windows-prisms",
+  "finished_at": "2026-12-13T03:01:39+00:00",
+  "imported": 3219,
+  "out_of_scope": 0,
+  "skipped": {
+    "row does not match the declared column layout": 41,
+    "spread-page row join not confirmed by another catalog listing": 18,
+    "stock number position is ambiguous (merged cells spanning rows)": 13,
+    "table printed without a text layer": 8,
+    "table printed without a text layer (see laser catalog)": 4,
+    "table printed without a text layer (see laser catalog Suprasil\u00ae Windows)": 1,
+    "table printed without a text layer (see laser catalog \u03bb/10 Laser Line Coated Laser Windows)": 1,
+    "no listed price (catalog says visit website for pricing)": 1
+  },
+  "skip_examples": {
+    "table printed without a text layer (see laser catalog Suprasil\u00ae Windows)": [
+      "table:main:Infrared Fused Silica Windows"
+    ],
+    "table printed without a text layer": [
+      "table:main:Indium Tin Oxide (ITO) Coated Conductive Windows",
+      "table:main:Hydrophobic Windows",
+      "table:main:TECHSPEC\u00ae \u03bb/4 N-BK7 Laser Line Windows",
+      "table:main:TECHSPEC\u00ae Single-Side AR-Coated Sapphire Windows",
+      "table:main:Coherent\u00ae Optical Grade Polycrystalline CVD Diamond Windows"
+    ],
+    "table printed without a text layer (see laser catalog \u03bb/10 Laser Line Coated Laser Windows)": [
+      "table:main:TECHSPEC\u00ae Uncoated Laser Window Substrates"
+    ],
+    "table printed without a text layer (see laser catalog)": [
+      "table:main:TECHSPEC\u00ae \u03bb/10 Laser Line Coated Windows",
+      "table:main:TECHSPEC\u00ae \u03bb/20 High Power Laser Line Windows",
+      "table:main:TECHSPEC\u00ae Ultrafast Thin Windows",
+      "table:main:Ultrafast Dispersion-Compensating Prisms"
+    ],
+    "no listed price (catalog says visit website for pricing)": [
+      "table:main:TECHSPEC\u00ae Germanium (Ge) Windows"
+    ],
+    "spread-page row join not confirmed by another catalog listing": [
+      "edmund:24-298",
+      "edmund:24-299",
+      "edmund:24-300",
+      "edmund:24-301",
+      "edmund:24-302"
+    ],
+    "row does not match the declared column layout": [
+      "edmund:29-300",
+      "edmund:11-854",
+      "edmund:22-856",
+      "edmund:17-162",
+      "edmund:20-164"
+    ],
+    "stock number position is ambiguous (merged cells spanning rows)": [
+      "edmund:12-184",
+      "edmund:12-185",
+      "edmund:12-186",
+      "edmund:12-187",
+      "edmund:12-188"
+    ]
+  }
+}

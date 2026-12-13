@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "edmund:37-607",
+  "vendor": "edmund",
+  "part_number": "37-607",
+  "title": "25.4 x 25.4mm, 75mm EFL, 1064nm V-Coat, Fused Silica PCX Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Laser Grade Laser Line Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "37-607",
+    "url": "https://www.edmundoptics.com/3816",
+    "currency": "USD",
+    "unit_price": 309.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "1064nm V-Coat"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 75.0,
+    "attributes": {
+      "power_pv": "1.5λ @ 632.8nm",
+      "irregularity_pv": "λ/4 @ 632.8nm",
+      "surface_quality": "20-10",
+      "wedge_tolerance_arcmin": "<3",
+      "bfl_mm": 72.26,
+      "edge_thickness_mm": 1.57,
+      "radius_mm": 34.385,
+      "coating": "1064nm V-Coat (Rabs <0.25% @ DWL)",
+      "coating_design_wavelength_nm": 1064
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics L262 p.98; TECHSPEC® Laser Grade Laser Line Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/3816",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.66; TECHSPEC® Laser Grade Laser Line Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/3868",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.4585
+    },
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 66,
+        "prices_usd": [
+          309.0
+        ]
+      }
+    ]
+  }
+}

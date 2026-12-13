@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:39-131",
+  "vendor": "edmund",
+  "part_number": "39-131",
+  "title": "25mm Dia., 1° deviation, Fused Silica Wedge Prisms, 1064nm laser V-coat",
+  "category": "prism",
+  "family": "TECHSPEC® Fused Silica Wedge Prisms",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "39-131",
+    "url": "https://www.edmundoptics.com/3407",
+    "currency": "USD",
+    "unit_price": 178.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 178.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "Rabs<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "1064nm laser V-coat"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "wedge",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1064.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/10",
+      "deviation_deg": 1.0,
+      "wedge": "2 ̊ 5'56\"",
+      "coating": "1064nm laser V-coat"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Laser Optics L262 (edmund-2026-laser-optics-L262.pdf) p.132; TECHSPEC® Fused Silica Wedge Prisms",
+      "url": "https://www.edmundoptics.com/3407",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

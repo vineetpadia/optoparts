@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "edmund:29-612",
+  "vendor": "edmund",
+  "part_number": "29-612",
+  "title": "125.0 x 6mm, λ/10 UV Fused Silica Windows, VIS-EXT BBAR (350-700nm)",
+  "category": "window",
+  "family": "TECHSPEC® λ/10 UV Fused Silica Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "29-612",
+    "url": "https://www.edmundoptics.com/2331",
+    "currency": "USD",
+    "unit_price": 1185.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 1185.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 940.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 350.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=0.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-EXT BBAR (350-700nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": 125.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": [
+      350.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/10 TWD @ 632.8nm",
+      "outline": "round",
+      "coating": "VIS-EXT BBAR (350-700nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.119; TECHSPEC® λ/10 UV Fused Silica Windows",
+      "url": "https://www.edmundoptics.com/2331",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "edmund:46-700",
+  "vendor": "edmund",
+  "part_number": "46-700",
+  "title": "Plate Beamsplitter, 20 x 37mm, 70R/30T",
+  "category": "beamsplitter",
+  "family": "Plate Beamsplitters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "46-700",
+    "url": "https://www.edmundoptics.com/2035",
+    "currency": "USD",
+    "unit_price": 56.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 56.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 39.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 37.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "Float Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "AOI_deg": 45,
+      "split_ratio_tolerance": "±5% @ 550nm",
+      "split_ratio_R:T": "70:30",
+      "back_surface_AR": false
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.203; Plate Beamsplitters",
+      "url": "https://www.edmundoptics.com/2035",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 54
+  }
+}

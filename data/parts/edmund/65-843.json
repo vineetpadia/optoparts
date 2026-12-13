@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "edmund:65-843",
+  "vendor": "edmund",
+  "part_number": "65-843",
+  "title": "50mm L, Tapered Light Pipe Homogenizing Rods, Uncoated",
+  "category": "prism",
+  "family": "TECHSPEC® Tapered Light Pipe Homogenizing Rods",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "65-843",
+    "url": "https://www.edmundoptics.com/3071",
+    "currency": "USD",
+    "unit_price": 191.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 191.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "light-pipe",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "tapered": true,
+      "entrance_aperture_mm": "4.0 x 4.0",
+      "exit_aperture_mm": "12.0 x 12.0",
+      "magnification": "3X",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.63; TECHSPEC® Tapered Light Pipe Homogenizing Rods",
+      "url": "https://www.edmundoptics.com/3071",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

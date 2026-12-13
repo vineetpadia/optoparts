@@ -35,6 +35,7 @@ def main(argv=None) -> None:
     sub.add_parser("stats")
     s = sub.add_parser("search")
     s.add_argument("--category")
+    s.add_argument("--subtype")
     s.add_argument("--lens-type")
     s.add_argument("--efl", type=float)
     s.add_argument("--diameter", type=float)
@@ -48,7 +49,7 @@ def main(argv=None) -> None:
     if a.cmd == "stats":
         print(json.dumps(store.stats(), indent=2))
     elif a.cmd == "search":
-        print(json.dumps(store.search(category=a.category, lens_type=a.lens_type, efl_mm=a.efl,
+        print(json.dumps(store.search(category=a.category, subtype=a.subtype, lens_type=a.lens_type, efl_mm=a.efl,
                                       diameter_mm=a.diameter, wavelength_nm=a.wavelength,
                                       max_price=a.max_price, text=a.text, limit=a.limit), indent=2))
     elif a.cmd == "serve":

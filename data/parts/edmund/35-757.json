@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "edmund:35-757",
+  "vendor": "edmund",
+  "part_number": "35-757",
+  "title": "SM1 Lens Tube, 20mm",
+  "category": "optomechanics",
+  "family": "SM Lens Tubes",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "35-757",
+    "url": "https://www.edmundoptics.com/3813",
+    "currency": "USD",
+    "unit_price": 10.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "lens-tube",
+    "diameter_mm": 30.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 20.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": 22.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "SM1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 270",
+      "url": "https://www.edmundoptics.com/3813",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

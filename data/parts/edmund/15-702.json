@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "edmund:15-702",
+  "vendor": "edmund",
+  "part_number": "15-702",
+  "title": "Isuzu ISK Colored Glass Heat Absorbing Filters: 783nm edge, 12.5mm Dia.",
+  "category": "filter",
+  "family": "Isuzu ISK Colored Glass Heat Absorbing Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "15-702",
+    "url": "https://www.edmundoptics.com/4093",
+    "currency": "USD",
+    "unit_price": 45.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-glass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Isuzu ISK370",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 783.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cut_wavelength_nm": "783 ±13",
+      "min_transmission_400-550nm_%": "≥87",
+      "filter_type": "heat absorbing"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.178; Isuzu ISK Colored Glass Heat Absorbing Filters",
+      "url": "https://www.edmundoptics.com/4093",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

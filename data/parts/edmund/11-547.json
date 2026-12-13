@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-547",
+  "vendor": "edmund",
+  "part_number": "11-547",
+  "title": "Nd:YAG Harmonic Separator, 12.7mm Dia., R 532 and 1064nm / T 266nm, 45° AOI",
+  "category": "beamsplitter",
+  "family": "TECHSPEC® Nd:YAG Harmonic Separators",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-547",
+    "url": "https://www.edmundoptics.com/3873",
+    "currency": "USD",
+    "unit_price": 294.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic-plate",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.35,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflected_DWL_nm": "532 and 1064",
+      "transmitted_DWL_nm": "266",
+      "AOI_deg": 45.0,
+      "R_abs": ">99%",
+      "T_abs": ">70%"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.206; TECHSPEC® Nd:YAG Harmonic Separators",
+      "url": "https://www.edmundoptics.com/3873",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 42
+  }
+}

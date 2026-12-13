@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:49-676",
+  "vendor": "edmund",
+  "part_number": "49-676",
+  "title": "Hollow Retroreflectors, gold",
+  "category": "prism",
+  "family": "Hollow Retroreflectors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "49-676",
+    "url": "https://www.edmundoptics.com/1943",
+    "currency": "USD",
+    "unit_price": 1240.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 1240.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "other",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "gold"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "hollow-retroreflector",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 50.8,
+    "material": "BOROFLOAT (mirror substrates)",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "hollow": true,
+      "beam_deviation_arcsec": 5.0,
+      "exiting_wavefront": "1.25λ",
+      "coating": "gold"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.215; Hollow Retroreflectors",
+      "url": "https://www.edmundoptics.com/1943",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

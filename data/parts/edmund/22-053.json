@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "edmund:22-053",
+  "vendor": "edmund",
+  "part_number": "22-053",
+  "title": "100.0 Dia. x 8mm, 1λ UV Fused Silica Windows, VIS 0° BBAR (425-675nm)",
+  "category": "window",
+  "family": "TECHSPEC® 1λ UV Fused Silica Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "22-053",
+    "url": "https://www.edmundoptics.com/2076",
+    "currency": "USD",
+    "unit_price": 625.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 625.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 495.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 675.0,
+        "spec": "Ravg<=0.4%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS 0° BBAR (425-675nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": 100.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": [
+      425.0,
+      675.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "1λ @ 632.8nm",
+      "outline": "round",
+      "coating": "VIS 0° BBAR (425-675nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.121; TECHSPEC® 1λ UV Fused Silica Windows",
+      "url": "https://www.edmundoptics.com/2076",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "edmund:87-237",
+  "vendor": "edmund",
+  "part_number": "87-237",
+  "title": "Multi-Band Fluorescence Bandpass Filters: 12.5mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® Multi-Band Fluorescence Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "87-237",
+    "url": "https://www.edmundoptics.com/3578",
+    "currency": "USD",
+    "unit_price": 371.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 371.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 312.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "multiband-bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "band1_cwl_x_bw_nm": "457 x 22",
+      "band2_cwl_x_bw_nm": "530 x 20",
+      "band3_cwl_x_bw_nm": "628 x 28",
+      "typical_applications": "DAPI/FITC/Texas Red® Emission"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.145; TECHSPEC® Multi-Band Fluorescence Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3578",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

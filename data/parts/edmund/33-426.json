@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:33-426",
+  "vendor": "edmund",
+  "part_number": "33-426",
+  "title": "11mm Dia., 10mm EFL, NIR, D-ZK3 Aspheric Lens",
+  "category": "asphere",
+  "family": "LightPath® Geltech™ Molded Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "33-426",
+    "url": "https://www.edmundoptics.com/3610",
+    "currency": "USD",
+    "unit_price": 119.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 119.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 107.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1050.0,
+        "spec": "Rabs <1.0%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "molded-glass-asphere",
+    "diameter_mm": 11.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.64,
+    "clear_aperture_mm": 10.0,
+    "material": "D-ZK3",
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 10.0,
+    "attributes": {
+      "efl_tolerance_%": "±1",
+      "NA": 0.5,
+      "design_wavelength_nm": 633.0,
+      "working_distance_mm": 7.8,
+      "transmitted_wavefront_error_rms_waves": "< 0.09",
+      "lightpath_lens_code": "354125",
+      "window_thickness_mm": "0.250 (BK7)",
+      "coating": "NIR (Rabs <1.0%)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.54; LightPath® Geltech™ Molded Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/3610",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

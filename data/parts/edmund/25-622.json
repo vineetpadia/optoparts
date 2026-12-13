@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "edmund:25-622",
+  "vendor": "edmund",
+  "part_number": "25-622",
+  "title": "25mm Dia., 30' ±10' wedge, Fused Silica Wedged Windows, NIR II BBAR (750-1550nm)",
+  "category": "window",
+  "family": "TECHSPEC® Fused Silica Wedged Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "25-622",
+    "url": "https://www.edmundoptics.com/3770",
+    "currency": "USD",
+    "unit_price": 191.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 191.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 152.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 750.0,
+        "max_nm": 1550.0,
+        "spec": "Ravg<=0.7%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR II BBAR (750-1550nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "wedged-window",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": [
+      750.0,
+      1550.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "wedge": "30' ±10'",
+      "wedge_arcmin": 30.0,
+      "coating": "NIR II BBAR (750-1550nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.122; TECHSPEC® Fused Silica Wedged Windows",
+      "url": "https://www.edmundoptics.com/3770",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

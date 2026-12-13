@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:86-119",
+  "vendor": "edmund",
+  "part_number": "86-119",
+  "title": "OD 6.0 Notch Filters: 405nm CWL, 9nm FWHM, 12.5mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® OD 6.0 Notch Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "86-119",
+    "url": "https://www.edmundoptics.com/3433",
+    "currency": "USD",
+    "unit_price": 540.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 540.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 459.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "notch",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      350.0,
+      1200.0
+    ],
+    "center_wavelength_nm": 405.0,
+    "bandwidth_nm": 9.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_range_nm": "350 - 1200",
+      "rejection_band_OD": ">6.0"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.165; TECHSPEC® OD 6.0 Notch Filters",
+      "url": "https://www.edmundoptics.com/3433",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "edmund:89-604",
+  "vendor": "edmund",
+  "part_number": "89-604",
+  "title": "Wire Grid Polarizing Cube Beamsplitter, 25.4 x 25.4 x 25.4mm, 400-700nm",
+  "category": "beamsplitter",
+  "family": "Wire Grid Polarizing Cube Beamsplitters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "89-604",
+    "url": "https://www.edmundoptics.com/3687",
+    "currency": "USD",
+    "unit_price": 530.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 530.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 429.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-polarizing",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "extinction_ratio": "up to 6,000:1 (600-700nm, ±5° cone)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.200; Wire Grid Polarizing Cube Beamsplitters",
+      "url": "https://www.edmundoptics.com/3687",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 72
+  }
+}

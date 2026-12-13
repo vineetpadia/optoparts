@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "edmund:15-854",
+  "vendor": "edmund",
+  "part_number": "15-854",
+  "title": "Pedestal Extender, 101.6mm, M4 x 0.7",
+  "category": "optomechanics",
+  "family": "Pedestal Posts",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "15-854",
+    "url": "https://www.edmundoptics.com/4125",
+    "currency": "USD",
+    "unit_price": 31.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "pedestal-extender",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 101.6,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "top_thread": "M4 x 0.7",
+      "bottom_thread": "M4 x 0.7"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 248",
+      "url": "https://www.edmundoptics.com/4125",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

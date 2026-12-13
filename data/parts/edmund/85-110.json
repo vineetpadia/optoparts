@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "edmund:85-110",
+  "vendor": "edmund",
+  "part_number": "85-110",
+  "title": "MWIR Waveplate λ/4, 3000nm, 25.4mm Dia.",
+  "category": "waveplate",
+  "family": "Mid-Wave Infrared (MWIR) Waveplates",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "85-110",
+    "url": "https://www.edmundoptics.com/3401",
+    "currency": "USD",
+    "unit_price": 1045.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "zero-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 3000.0,
+    "material": "MgF2",
+    "diameter_mm": 25.4,
+    "clear_aperture_mm": 10.0,
+    "mounted": true,
+    "wavefront_distortion": null,
+    "retardation_tolerance": "λ/100"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.195; Mid-Wave Infrared (MWIR) Waveplates",
+      "url": "https://www.edmundoptics.com/3401",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 34,
+    "catalog_attributes": {
+      "transmitted_wavefront": "<λ/8",
+      "mount_thickness_mm": "6.0"
+    }
+  }
+}

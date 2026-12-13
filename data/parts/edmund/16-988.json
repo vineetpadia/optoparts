@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-988",
+  "vendor": "edmund",
+  "part_number": "16-988",
+  "title": "40mm Dia., 25mm EFL, NIR+ (600-1050nm), N-SF6 Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Precision Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-988",
+    "url": "https://www.edmundoptics.com/4085",
+    "currency": "USD",
+    "unit_price": 699.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "NIR+ (600-1050nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "precision-asphere",
+    "diameter_mm": 40.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 13.1,
+    "clear_aperture_mm": null,
+    "material": "N-SF6",
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "design_wavelength_nm": 587.6,
+      "clear_aperture_%": 90,
+      "asphere_figure_error_rms": "0.4λ @ 632.8nm",
+      "surface_quality": "40-20",
+      "bfl_mm": 17.74,
+      "NA": 0.8,
+      "edge_thickness_mm": 2.4,
+      "coating": "NIR+ (600-1050nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics L262 p.92; TECHSPEC® Precision Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4085",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.50; TECHSPEC® Precision Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4085",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 50,
+        "prices_usd": [
+          699.0,
+          629.0
+        ]
+      }
+    ]
+  }
+}

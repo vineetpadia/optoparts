@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:47-191",
+  "vendor": "edmund",
+  "part_number": "47-191",
+  "title": "Lateral Displacement Beamsplitter, 20mm Dia., Polarizing 632.8nm",
+  "category": "beamsplitter",
+  "family": "TECHSPEC® Lateral Displacement Beamsplitters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "47-191",
+    "url": "https://www.edmundoptics.com/2339",
+    "currency": "USD",
+    "unit_price": 800.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "lateral-displacement-polarizing",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      632.8,
+      632.8
+    ],
+    "center_wavelength_nm": 632.8,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "extinction_ratio": ">1000:1",
+      "beam_separation": "20mm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.204; TECHSPEC® Lateral Displacement Beamsplitters",
+      "url": "https://www.edmundoptics.com/2339",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 87
+  }
+}

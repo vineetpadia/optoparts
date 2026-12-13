@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-009",
+  "vendor": "edmund",
+  "part_number": "16-009",
+  "title": "25.4 Dia. x 2.3mm, Sapphire Windows, BBAR 3-5µm",
+  "category": "window",
+  "family": "TECHSPEC® Sapphire Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-009",
+    "url": "https://www.edmundoptics.com/1904",
+    "currency": "USD",
+    "unit_price": 164.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 164.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 3000.0,
+        "max_nm": 5000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 3-5µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.3,
+    "clear_aperture_mm": null,
+    "material": "sapphire",
+    "wavelength_range_nm": [
+      3000.0,
+      5000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "round",
+      "diameter_tolerance": "±0.05",
+      "coating": "BBAR 3-5µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.130; TECHSPEC® Sapphire Windows",
+      "url": "https://www.edmundoptics.com/1904",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

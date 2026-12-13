@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:33-331",
+  "vendor": "edmund",
+  "part_number": "33-331",
+  "title": "Fluorescence Bandpass Filters: 550nm CWL, 100nm FWHM, 50mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® Fluorescence Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "33-331",
+    "url": "https://www.edmundoptics.com/3227",
+    "currency": "USD",
+    "unit_price": 967.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 550.0,
+    "bandwidth_nm": 100.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_transmission_bandwidth_nm": "93",
+      "typical_fluorophores": "Broadband Green Fluorescence"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.143; TECHSPEC® Fluorescence Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3227",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

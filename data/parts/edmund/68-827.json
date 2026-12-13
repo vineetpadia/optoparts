@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:68-827",
+  "vendor": "edmund",
+  "part_number": "68-827",
+  "title": "Rochon Polarizer, 25.4mm Dia., 200-3500nm",
+  "category": "polarizer",
+  "family": "Rochon Polarizers",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "68-827",
+    "url": "https://www.edmundoptics.com/3332",
+    "currency": "USD",
+    "unit_price": 1275.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rochon",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 18.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": 10.0,
+    "material": "a-BBO",
+    "wavelength_range_nm": [
+      200.0,
+      3500.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "separation_angle_deg": "8.0 - 14 (8 @ 800nm)",
+      "extinction_ratio": ">200,000:1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.189; Rochon Polarizers",
+      "url": "https://www.edmundoptics.com/3332",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 98
+  }
+}

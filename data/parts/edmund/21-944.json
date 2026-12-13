@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "edmund:21-944",
+  "vendor": "edmund",
+  "part_number": "21-944",
+  "title": "50mm Dia., 100mm EFL, UV, UV Fused Silica Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Fused Silica Aspheric Lenses (UV Range)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "21-944",
+    "url": "https://www.edmundoptics.com/2886",
+    "currency": "USD",
+    "unit_price": 949.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 949.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 855.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 425.0,
+        "spec": "Ravg <=1.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "UV-asphere",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 14.0,
+    "clear_aperture_mm": null,
+    "material": "UV Fused Silica",
+    "wavelength_range_nm": [
+      250.0,
+      425.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 100.0,
+    "attributes": {
+      "bfl_mm": 91.5,
+      "NA": 0.23,
+      "edge_thickness_mm": 5.73,
+      "design_wavelength_nm": 355.0,
+      "asphere_figure_error_um_rms": 0.25,
+      "coating": "UV (Ravg <=1.5%)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.52; TECHSPEC® Fused Silica Aspheric Lenses (UV Range)",
+      "url": "https://www.edmundoptics.com/2886",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

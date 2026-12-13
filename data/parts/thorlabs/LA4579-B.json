@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA4579-B",
+  "vendor": "thorlabs",
+  "part_number": "LA4579-B",
+  "title": "f = 300 mm, Ø1\" UVFS Plano-Convex Lens, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Convex Lenses, AR Coated: 650 - 1050&nbsp;nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA4579-B",
+    "url": "https://www.thorlabs.com/item/la4579-b",
+    "currency": "USD",
+    "unit_price": 124.25,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 124.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T03:04:43Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,                      DRAWN        GG       28/SEP/12          PLANO CONVEX LENS, -B COAT"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 301.1,
+    "bfl_mm": 299.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 138.0,
+        "thickness_mm": 2.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la4579-b",
+      "retrieved_at": "2026-12-13T03:04:54Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4579-b/24994-e0w.pdf",
+      "retrieved_at": "2026-12-13T03:04:54Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4579-b/24994-s03.zmx",
+      "retrieved_at": "2026-12-13T03:04:54Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 301.1,
+      "efl_traced_mm": 301.006,
+      "bfl_stated_mm": 299.3,
+      "bfl_traced_mm": 299.223,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4579-b/24994-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.02,
+      "max_thickness_diff_mm": 0.02
+    }
+  }
+}

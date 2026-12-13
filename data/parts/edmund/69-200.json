@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "edmund:69-200",
+  "vendor": "edmund",
+  "part_number": "69-200",
+  "title": "Dichroic Shortpass Filters: 400nm edge, 25mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® Dichroic Shortpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "69-200",
+    "url": "https://www.edmundoptics.com/3344",
+    "currency": "USD",
+    "unit_price": 195.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 195.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 156.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.05,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": [
+      325.0,
+      385.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 400.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_band_nm": "325 - 385",
+      "reflection_band_nm": "420 - 485",
+      "aoi_deg": 45,
+      "edge": "shortpass"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.163; TECHSPEC® Dichroic Shortpass Filters",
+      "url": "https://www.edmundoptics.com/3344",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "edmund:12-428",
+  "vendor": "edmund",
+  "part_number": "12-428",
+  "title": "15mm Dia., 15mm EFL, Uncoated, N-SF6 Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® High Precision Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "12-428",
+    "url": "https://www.edmundoptics.com/3991",
+    "currency": "USD",
+    "unit_price": 649.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 649.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 584.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "precision-asphere",
+    "diameter_mm": 15.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 8.62,
+    "clear_aperture_mm": null,
+    "material": "N-SF6",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 15.0,
+    "attributes": {
+      "asphere_figure_error": "λ/40 RMS and 0.13λ PV @ 632.8nm",
+      "bfl_mm": 10.22,
+      "NA": 0.5,
+      "edge_thickness_mm": 6.21,
+      "design_wavelength_nm": 587.6,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.49; TECHSPEC® High Precision Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/3991",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

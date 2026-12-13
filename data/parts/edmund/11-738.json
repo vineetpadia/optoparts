@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-738",
+  "vendor": "edmund",
+  "part_number": "11-738",
+  "title": "25.4mm Dia. x 1mm, Ultrafast Thin Windows, Ultrafast BBAR 1900-2200nm",
+  "category": "window",
+  "family": "TECHSPEC® Ultrafast Thin Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-738",
+    "url": "https://www.edmundoptics.com/3987",
+    "currency": "USD",
+    "unit_price": 216.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 216.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1900.0,
+        "max_nm": 2200.0,
+        "spec": "Rabs<0.15%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ultrafast BBAR 1900-2200nm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "laser-window",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "IR Grade Fused Silica",
+    "wavelength_range_nm": [
+      1900.0,
+      2200.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/6 TWD @ 632.8nm",
+      "coating": "Ultrafast BBAR 1900-2200nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Laser Optics L262 (edmund-2026-laser-optics-L262.pdf) p.103; TECHSPEC® Ultrafast Thin Windows",
+      "url": "https://www.edmundoptics.com/3987",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

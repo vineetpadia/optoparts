@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "edmund:39-413",
+  "vendor": "edmund",
+  "part_number": "39-413",
+  "title": "50.8 Dia. x 1mm, Zinc Selenide (ZnSe) Windows, BBAR 3-12µm",
+  "category": "window",
+  "family": "TECHSPEC® Zinc Selenide (ZnSe) Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "39-413",
+    "url": "https://www.edmundoptics.com/2721",
+    "currency": "USD",
+    "unit_price": 895.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 895.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 3000.0,
+        "max_nm": 12000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 3-12µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "ZnSe",
+    "wavelength_range_nm": [
+      3000.0,
+      12000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "round",
+      "coating": "BBAR 3-12µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Laser Optics L262 (edmund-2026-laser-optics-L262.pdf) p.110; TECHSPEC® Zinc Selenide (ZnSe) Windows",
+      "url": "https://www.edmundoptics.com/2721",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.133; TECHSPEC® Zinc Selenide (ZnSe) Windows",
+      "url": "https://www.edmundoptics.com/2721",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 133,
+        "unit_price": 895.0
+      }
+    ]
+  }
+}

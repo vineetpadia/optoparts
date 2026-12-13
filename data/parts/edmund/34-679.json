@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:34-679",
+  "vendor": "edmund",
+  "part_number": "34-679",
+  "title": "12.7mm Dia., -25mm EFL, NIR I BBAR (600-1050nm), N-BK7 PCV Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Imaging Grade Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "34-679",
+    "url": "https://www.edmundoptics.com/3794",
+    "currency": "USD",
+    "unit_price": 117.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1050.0,
+        "spec": "Ravg<=0.5% @ 600-1050nm"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR I BBAR (600-1050nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -25.0,
+    "attributes": {
+      "power_pv": "1.5λ @ 632.8nm",
+      "irregularity_pv": "λ/4 @ 632.8nm",
+      "surface_quality": "40-20",
+      "bfl_mm": -26.32,
+      "edge_thickness_mm": 2.56,
+      "radius_mm": -12.92,
+      "lens_shape": "PCV",
+      "coating": "NIR I BBAR (600-1050nm) (Ravg<=0.5% @ 600-1050nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.66; TECHSPEC® Imaging Grade Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/3794",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.5168
+    }
+  }
+}

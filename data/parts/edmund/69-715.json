@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "edmund:69-715",
+  "vendor": "edmund",
+  "part_number": "69-715",
+  "title": "6mm Dia., 18mm EFL, VIS 0° BBAR (425-675nm), N-BK7 PCX Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Illumination Grade PCX Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "69-715",
+    "url": "https://www.edmundoptics.com/2110",
+    "currency": "USD",
+    "unit_price": 97.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 675.0,
+        "spec": "Ravg<=0.4% @ 425-675nm"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS 0° BBAR (425-675nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 6.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.8,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      425.0,
+      675.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 18.0,
+    "attributes": {
+      "efl_tolerance": "±3%",
+      "surface_quality": "60-40",
+      "bfl_mm": 16.81,
+      "edge_thickness_mm": 1.3,
+      "radius_mm": 9.3,
+      "coating": "VIS 0° BBAR (425-675nm) (Ravg<=0.4% @ 425-675nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.64; TECHSPEC® Illumination Grade PCX Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/2110",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.5167
+    }
+  }
+}

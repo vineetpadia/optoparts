@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "eksma:220-0166E",
+  "vendor": "eksma",
+  "part_number": "220-0166E",
+  "title": "BK7 precision window, Ø12.7 × 6 mm",
+  "category": "window",
+  "family": "Precision window",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "220-0166E",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 17.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "precision-window",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "flatness": "λ/4 @ 633 nm",
+      "parallelism": "<1 arcmin",
+      "clear_aperture": ">90% of diameter"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf p. 14; catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:65-590",
+  "vendor": "edmund",
+  "part_number": "65-590",
+  "title": "Half-Penta Prisms, protected aluminum reflecting surface",
+  "category": "prism",
+  "family": "TECHSPEC® Half-Penta Prisms",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "65-590",
+    "url": "https://www.edmundoptics.com/3249",
+    "currency": "USD",
+    "unit_price": 204.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 204.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 164.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "other",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "protected aluminum reflecting surface"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "half-penta",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "deviation_deg": 45,
+      "A_mm": 25.0,
+      "B_mm": 27.06,
+      "C_mm": 5.18,
+      "D_mm": 35.35,
+      "coating": "protected aluminum reflecting surface"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.212; TECHSPEC® Half-Penta Prisms",
+      "url": "https://www.edmundoptics.com/3249",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

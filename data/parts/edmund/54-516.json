@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "edmund:54-516",
+  "vendor": "edmund",
+  "part_number": "54-516",
+  "title": "IR Cut-Off Filters: 710nm cut-off, IR cut-off",
+  "category": "filter",
+  "family": "IR Cut-Off Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "54-516",
+    "url": "https://www.edmundoptics.com/1328",
+    "currency": "USD",
+    "unit_price": 95.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 95.5
+      },
+      {
+        "min_quantity": 25,
+        "unit_price": 86.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "shortpass",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 3.3,
+    "clear_aperture_mm": null,
+    "material": "BOROFLOAT®",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 710.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "type": "IR cut-off"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.166; IR Cut-Off Filters",
+      "url": "https://www.edmundoptics.com/1328",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

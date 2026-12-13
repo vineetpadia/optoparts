@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-266",
+  "vendor": "edmund",
+  "part_number": "67-266",
+  "title": "50mm Dia., 40mm EFL, Uncoated, UV Fused Silica Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Fused Silica Aspheric Lenses (VIS Range)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-266",
+    "url": "https://www.edmundoptics.com/2886",
+    "currency": "USD",
+    "unit_price": 899.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 899.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 810.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fused-silica-asphere",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 27.5,
+    "clear_aperture_mm": null,
+    "material": "UV Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 40.0,
+    "attributes": {
+      "NA": 0.63,
+      "edge_thickness_mm": 4.07,
+      "design_wavelength_nm": 587.6,
+      "asphere_figure_error_um_rms": 0.75,
+      "bfl_mm": 21.15,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.52; TECHSPEC® Fused Silica Aspheric Lenses (VIS Range)",
+      "url": "https://www.edmundoptics.com/2886",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

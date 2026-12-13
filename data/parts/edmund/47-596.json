@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "edmund:47-596",
+  "vendor": "edmund",
+  "part_number": "47-596",
+  "title": "25 x 25mm, High Tolerance N-BK7 Right Angle Prisms, aluminized hypotenuse, VIS 0° coated faces",
+  "category": "prism",
+  "family": "TECHSPEC® High Tolerance N-BK7 Right Angle Prisms",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "47-596",
+    "url": "https://www.edmundoptics.com/2036",
+    "currency": "USD",
+    "unit_price": 158.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 158.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 126.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "other",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "aluminized hypotenuse, VIS 0° coated faces"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "right-angle",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "leg_mm": 25.0,
+      "hypotenuse_mm": 35.4,
+      "coating": "aluminized hypotenuse, VIS 0° coated faces"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.208; TECHSPEC® High Tolerance N-BK7 Right Angle Prisms",
+      "url": "https://www.edmundoptics.com/2036",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

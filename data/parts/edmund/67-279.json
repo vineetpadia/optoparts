@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-279",
+  "vendor": "edmund",
+  "part_number": "67-279",
+  "title": "15mm Dia., 12.5mm EFL, NIR, UV Fused Silica Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Fused Silica Aspheric Lenses (VIS Range)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-279",
+    "url": "https://www.edmundoptics.com/2886",
+    "currency": "USD",
+    "unit_price": 549.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 549.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 494.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1050.0,
+        "spec": "Ravg <=1.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fused-silica-asphere",
+    "diameter_mm": 15.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 9.0,
+    "clear_aperture_mm": null,
+    "material": "UV Fused Silica",
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 12.5,
+    "attributes": {
+      "NA": 0.6,
+      "edge_thickness_mm": 2.47,
+      "design_wavelength_nm": 587.6,
+      "asphere_figure_error_um_rms": 0.75,
+      "bfl_mm": 6.33,
+      "coating": "NIR (Ravg <=1.5%)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.52; TECHSPEC® Fused Silica Aspheric Lenses (VIS Range)",
+      "url": "https://www.edmundoptics.com/2886",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

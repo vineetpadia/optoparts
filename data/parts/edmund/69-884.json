@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "edmund:69-884",
+  "vendor": "edmund",
+  "part_number": "69-884",
+  "title": "Dichroic Longpass Filters: 850nm edge, 12.5 x 17.6mm",
+  "category": "filter",
+  "family": "TECHSPEC® Dichroic Longpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "69-884",
+    "url": "https://www.edmundoptics.com/3386",
+    "currency": "USD",
+    "unit_price": 146.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 146.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 124.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": 12.5,
+    "height_mm": 17.6,
+    "length_mm": null,
+    "thickness_mm": 1.05,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": [
+      880.0,
+      1600.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 850.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflection_band_nm": "635 - 805",
+      "transmission_band_nm": "880 - 1600",
+      "aoi_deg": 45,
+      "edge": "longpass"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.162; TECHSPEC® Dichroic Longpass Filters",
+      "url": "https://www.edmundoptics.com/3386",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

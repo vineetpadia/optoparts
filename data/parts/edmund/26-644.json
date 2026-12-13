@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-644",
+  "vendor": "edmund",
+  "part_number": "26-644",
+  "title": "Ultra-Thin Nanoparticle Polarizer, 10 x 10mm, Double-Side AR",
+  "category": "polarizer",
+  "family": "Ultra-Thin Nanoparticle Polarizers",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-644",
+    "url": "https://www.edmundoptics.com/4416",
+    "currency": "USD",
+    "unit_price": 483.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "AR",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Double-side AR"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "nanoparticle",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": 10.0,
+    "length_mm": null,
+    "thickness_mm": 0.09,
+    "clear_aperture_mm": null,
+    "material": "Sodium silicate glass doped with silver nanoparticles",
+    "wavelength_range_nm": [
+      1260.0,
+      1360.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "extinction_ratio": ">10,000:1",
+      "transmission_%": ">87"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.185; Ultra-Thin Nanoparticle Polarizers",
+      "url": "https://www.edmundoptics.com/4416",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 79
+  }
+}

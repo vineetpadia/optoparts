@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "newport:SAPX010",
+  "vendor": "newport",
+  "part_number": "SAPX010",
+  "title": "Plano-Convex Lens, Sapphire, 25.4 mm, 25.4 mm FL, 150–5000 nm",
+  "category": "lens",
+  "family": "Sapphire Plano-Convex IR Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "SAPX010",
+    "url": "https://www.newport.com/p/SAPX010",
+    "currency": "USD",
+    "unit_price": 687.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T02:51:53Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 25.4,
+    "bfl_mm": 21.9,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 19.51,
+        "thickness_mm": 6.2,
+        "material": "SAPPHIRE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 1.5,
+    "materials": [
+      "SAPPHIRE"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/SAPX010",
+      "retrieved_at": "2026-12-13T02:51:53Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 25.4,
+      "bfl_stated_mm": 21.9,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 25.401,
+      "bfl_traced_mm": 21.894,
+      "efl_err_pct": 0.0023,
+      "bfl_err_mm": 0.006,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes"
+    },
+    "edge_thickness": {
+      "stated_mm": 1.5,
+      "computed_mm": 1.5,
+      "diff_mm": 0.0
+    }
+  }
+}

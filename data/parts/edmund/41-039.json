@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "edmund:41-039",
+  "vendor": "edmund",
+  "part_number": "41-039",
+  "title": "Ruled Grating - Bare Aluminum Coating, 1200 grooves/mm, 12.5 x 25 mm",
+  "category": "grating",
+  "family": "Ruled Grating - Bare Aluminum Coating",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "41-039",
+    "url": "https://www.edmundoptics.com/1896",
+    "currency": "USD",
+    "unit_price": 120.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "reflective-ruled",
+    "diameter_mm": null,
+    "width_mm": 12.5,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": "Float Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 250.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blaze_angle_deg": 8.616666666666667,
+      "grooves_per_mm": 1200,
+      "coating": "Bare Aluminum"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 218",
+      "url": "https://www.edmundoptics.com/1896",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

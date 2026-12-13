@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:14-066",
+  "vendor": "edmund",
+  "part_number": "14-066",
+  "title": "SCHOTT NG Absorptive Neutral Density (ND) Filters: OD 4, 50 x 50mm",
+  "category": "filter",
+  "family": "SCHOTT NG Absorptive Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "14-066",
+    "url": "https://www.edmundoptics.com/4057",
+    "currency": "USD",
+    "unit_price": 97.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 2.9,
+    "clear_aperture_mm": null,
+    "material": "SCHOTT NG9",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 4.0,
+    "efl_mm": null,
+    "attributes": {
+      "optical_density": "4.0 ± 0.07",
+      "transmission_%": "0.010 +/-0.0017"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.174; SCHOTT NG Absorptive Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/4057",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

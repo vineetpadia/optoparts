@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:47-941",
+  "vendor": "edmund",
+  "part_number": "47-941",
+  "title": "12.5mm Dia. x 2mm, Silicon (Si) Windows, BBAR 3-5µm",
+  "category": "window",
+  "family": "TECHSPEC® Silicon (Si) Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "47-941",
+    "url": "https://www.edmundoptics.com/2750",
+    "currency": "USD",
+    "unit_price": 175.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 175.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 155.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 3000.0,
+        "max_nm": 5000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 3-5µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "Si",
+    "wavelength_range_nm": [
+      3000.0,
+      5000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "BBAR 3-5µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.134; TECHSPEC® Silicon (Si) Windows",
+      "url": "https://www.edmundoptics.com/2750",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

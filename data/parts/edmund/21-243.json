@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:21-243",
+  "vendor": "edmund",
+  "part_number": "21-243",
+  "title": "12.5mm Dia. x 2mm, Suprasil Windows, BBAR 1.65-3µm",
+  "category": "window",
+  "family": "Suprasil® Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "21-243",
+    "url": "https://www.edmundoptics.com/4092",
+    "currency": "USD",
+    "unit_price": 167.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 167.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1650.0,
+        "max_nm": 3000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 1.65-3µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "Suprasil 300 (IR fused silica)",
+    "wavelength_range_nm": [
+      1650.0,
+      3000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "BBAR 1.65-3µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Laser Optics L262 (edmund-2026-laser-optics-L262.pdf) p.109; Suprasil® Windows",
+      "url": "https://www.edmundoptics.com/4092",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

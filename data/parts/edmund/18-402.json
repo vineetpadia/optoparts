@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:18-402",
+  "vendor": "edmund",
+  "part_number": "18-402",
+  "title": "Mitutoyo BD Plan Apo Infinity Corrected Objectives, 2X NA 0.055, WD 34 mm",
+  "category": "objective",
+  "family": "Mitutoyo BD Plan Apo Infinity Corrected Objectives",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "18-402",
+    "url": "https://www.edmundoptics.com/4187",
+    "currency": "USD",
+    "unit_price": 1290.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 100.0,
+    "attributes": {
+      "model": "378-831",
+      "magnification": 2.0,
+      "numerical_aperture": 0.055,
+      "working_distance_mm": 34.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 313",
+      "url": "https://www.edmundoptics.com/4187",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

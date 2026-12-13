@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "newport:30D20AL.2",
+  "vendor": "newport",
+  "part_number": "30D20AL.2",
+  "title": "UV Aluminum Mirror, Borofloat, 76.2 mm, λ/10, 250-600 nm",
+  "category": "mirror",
+  "family": "Standard Borofloat 33 Metallic Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "30D20AL.2",
+    "url": "https://www.newport.com/p/30D20AL.2",
+    "currency": "USD",
+    "unit_price": 559.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T03:06:43Z"
+  },
+  "coating": {
+    "kind": "uv-enhanced-aluminum",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 600.0,
+        "spec": "Ravg>90%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "AL.2; UV Enhanced Aluminum"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 14.7,
+    "substrate": "Borofloat 33",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 60.96
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/30D20AL.2",
+      "retrieved_at": "2026-12-13T03:06:43Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "edmund:65-914",
+  "vendor": "edmund",
+  "part_number": "65-914",
+  "title": "Multiple Order Quartz Waveplate λ/2, 266nm, 30mm Dia.",
+  "category": "waveplate",
+  "family": "Quartz Waveplates (Retarders): Multiple Order",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "65-914",
+    "url": "https://www.edmundoptics.com/1911",
+    "currency": "USD",
+    "unit_price": 428.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "multiple-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/2",
+    "design_wavelength_nm": 266.0,
+    "material": "crystalline quartz",
+    "diameter_mm": 30.0,
+    "clear_aperture_mm": 23.0,
+    "mounted": true,
+    "wavefront_distortion": "λ/10",
+    "retardation_tolerance": "±λ/200 (typical)"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.193; Quartz Waveplates (Retarders): Multiple Order",
+      "url": "https://www.edmundoptics.com/1911",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 48
+  }
+}

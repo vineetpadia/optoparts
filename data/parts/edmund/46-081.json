@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:46-081",
+  "vendor": "edmund",
+  "part_number": "46-081",
+  "title": "Hoya Colored Glass Bandpass Filters: 360nm CWL, 45nm FWHM, 12mm Dia.",
+  "category": "filter",
+  "family": "Hoya Colored Glass Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "46-081",
+    "url": "https://www.edmundoptics.com/1924",
+    "currency": "USD",
+    "unit_price": 48.25,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-glass",
+    "diameter_mm": 12.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.5,
+    "clear_aperture_mm": null,
+    "material": "U-360",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 360.0,
+    "bandwidth_nm": 45.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "range_label": "UV",
+      "density_g_cm3": "2.74",
+      "Tg_C": "520",
+      "surface_quality": "80-50",
+      "filter_type": "bandpass"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.179; Hoya Colored Glass Bandpass Filters",
+      "url": "https://www.edmundoptics.com/1924",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

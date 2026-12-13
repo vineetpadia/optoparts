@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "newport:10D620BD.2",
+  "vendor": "newport",
+  "part_number": "10D620BD.2",
+  "title": "Dielectric Mirror, ValuMax, Borofloat, 25.4 mm, 700-950 nm",
+  "category": "mirror",
+  "family": "Economy Borofloat 33 Dielectric Mirrors",
+  "offer": {
+    "vendor": "newport",
+    "sku": "10D620BD.2",
+    "url": "https://www.newport.com/p/10D620BD.2",
+    "currency": "USD",
+    "unit_price": 77.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T02:57:03Z"
+  },
+  "coating": {
+    "kind": "broadband-dielectric",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 950.0,
+        "spec": "RS,avg>99%,RP,avg>97%"
+      },
+      {
+        "min_nm": 632.8,
+        "max_nm": 632.8,
+        "spec": "Ravg>80%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "BD.2; Broadband Dielectric"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "Borofloat 33",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/10D620BD.2",
+      "retrieved_at": "2026-12-13T02:57:03Z"
+    }
+  ],
+  "checks": {}
+}

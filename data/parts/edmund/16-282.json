@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-282",
+  "vendor": "edmund",
+  "part_number": "16-282",
+  "title": "18mm Dia., 15mm EFL, NIR+ (600-1050nm) Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Near-Infrared (NIR) Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-282",
+    "url": "https://www.edmundoptics.com/3997",
+    "currency": "USD",
+    "unit_price": 269.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 269.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 242.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "NIR+ (600-1050nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "NIR-asphere",
+    "diameter_mm": 18.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.2,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 15.0,
+    "attributes": {
+      "clear_aperture_%": 90,
+      "asphere_figure_error_rms": "1.2λ @ 632.8nm (1550nm V-coated: 0.4λ)",
+      "surface_quality": "40-20",
+      "substrate": "S-LAH64 or N-BK7 (not stated per row)",
+      "bfl_mm": 11.51,
+      "NA": 0.6,
+      "edge_thickness_mm": 2.55,
+      "design_wavelength_nm": 780.0,
+      "coating": "NIR+ (600-1050nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.53; TECHSPEC® Near-Infrared (NIR) Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/3997",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

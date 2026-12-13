@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:18-463",
+  "vendor": "edmund",
+  "part_number": "18-463",
+  "title": "10mm Dia. x 0.5mm, High Durability Anti-Reflection (AR) Coated Sapphire Windows, High durability AR 400-1100nm",
+  "category": "window",
+  "family": "High Durability Anti-Reflection (AR) Coated Sapphire Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "18-463",
+    "url": "https://www.edmundoptics.com/4198",
+    "currency": "USD",
+    "unit_price": 153.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 153.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 118.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 1100.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "High durability AR 400-1100nm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 10.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 0.5,
+    "clear_aperture_mm": null,
+    "material": "sapphire",
+    "wavelength_range_nm": [
+      400.0,
+      1100.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "High durability AR 400-1100nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.131; High Durability Anti-Reflection (AR) Coated Sapphire Windows",
+      "url": "https://www.edmundoptics.com/4198",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

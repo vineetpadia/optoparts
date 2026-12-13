@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "edmund:54-632",
+  "vendor": "edmund",
+  "part_number": "54-632",
+  "title": "C-Mount 50mm Extension Tube",
+  "category": "optomechanics",
+  "family": "S-, C-, and T-Mount Tube System Extension Tubes",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "54-632",
+    "url": "https://www.edmundoptics.com/3968",
+    "currency": "USD",
+    "unit_price": 59.5,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 52.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "lens-tube",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "C-Mount"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 267",
+      "url": "https://www.edmundoptics.com/3968",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

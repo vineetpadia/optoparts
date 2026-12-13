@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "edmund:25-452",
+  "vendor": "edmund",
+  "part_number": "25-452",
+  "title": "High Energy Quartz Waveplate λ/4, 1030nm, 12.7mm Dia.",
+  "category": "waveplate",
+  "family": "High Energy Quartz Waveplates",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "25-452",
+    "url": "https://www.edmundoptics.com/3875",
+    "currency": "USD",
+    "unit_price": 499.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "multiple-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 1030.0,
+    "material": "crystalline quartz (optically bonded on UV fused silica)",
+    "diameter_mm": 12.7,
+    "clear_aperture_mm": 8.0,
+    "mounted": true,
+    "wavefront_distortion": "<λ/10 @ 632.8nm",
+    "retardation_tolerance": "+/- λ/300"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.194; High Energy Quartz Waveplates",
+      "url": "https://www.edmundoptics.com/3875",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 36,
+    "catalog_attributes": {
+      "mount_thickness_mm": "6.0",
+      "AR_coating_per_surface": "R<0.3%"
+    }
+  }
+}

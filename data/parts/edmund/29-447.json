@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:29-447",
+  "vendor": "edmund",
+  "part_number": "29-447",
+  "title": "Circular Polarizing Film, 500 x 600mm, 400-700nm",
+  "category": "polarizer",
+  "family": "Circular Polarizing Film",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "29-447",
+    "url": "https://www.edmundoptics.com/3624",
+    "currency": "USD",
+    "unit_price": 455.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 455.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 391.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "circular",
+    "diameter_mm": null,
+    "width_mm": 500.0,
+    "height_mm": 600.0,
+    "length_mm": null,
+    "thickness_mm": 0.27,
+    "clear_aperture_mm": null,
+    "material": "Polymer film CP42HE / CP42HER",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "dimensional_tolerance_mm": "+/-5.0",
+      "handedness": "Left-Handed"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.190; Circular Polarizing Film",
+      "url": "https://www.edmundoptics.com/3624",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 78
+  }
+}

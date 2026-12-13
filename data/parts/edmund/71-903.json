@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:71-903",
+  "vendor": "edmund",
+  "part_number": "71-903",
+  "title": "Ultra-High Contrast Polarizing Film (XP42HE), 250 x 250mm, 420-700nm",
+  "category": "polarizer",
+  "family": "TECHSPEC® Ultra-High Contrast Polarizing Film (XP42HE)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "71-903",
+    "url": "https://www.edmundoptics.com/4432",
+    "currency": "USD",
+    "unit_price": 239.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 239.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 191.2
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-film",
+    "diameter_mm": null,
+    "width_mm": 250.0,
+    "height_mm": 250.0,
+    "length_mm": null,
+    "thickness_mm": 0.4,
+    "clear_aperture_mm": null,
+    "material": "Polymer Film XP42HE-40",
+    "wavelength_range_nm": [
+      420.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "extinction_ratio": "30,000:1 (nominal at 555nm)",
+      "dimensional_tolerance_mm": "+/-1.0"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.182; TECHSPEC® Ultra-High Contrast Polarizing Film (XP42HE)",
+      "url": "https://www.edmundoptics.com/4432",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 122
+  }
+}

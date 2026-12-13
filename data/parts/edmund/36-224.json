@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "edmund:36-224",
+  "vendor": "edmund",
+  "part_number": "36-224",
+  "title": "25.4 x 25.4mm, 150mm EFL, VIS-NIR BBAR (400-1000nm), N-BK7 PCX Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Illumination Grade PCX Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "36-224",
+    "url": "https://www.edmundoptics.com/2110",
+    "currency": "USD",
+    "unit_price": 108.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 1000.0,
+        "spec": "Ravg<=1.25% @ 400-870nm; Rabs<=0.25% @ 880-880nm; Ravg<=1.25% @ 890-1000nm"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-NIR BBAR (400-1000nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      400.0,
+      1000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 150.0,
+    "attributes": {
+      "efl_tolerance": "±3%",
+      "surface_quality": "60-40",
+      "bfl_mm": 148.02,
+      "edge_thickness_mm": 1.95,
+      "radius_mm": 77.52,
+      "coating": "VIS-NIR BBAR (400-1000nm) (Ravg<=1.25% @ 400-870nm; Rabs<=0.25% @ 880-880nm; Ravg<=1.25% @ 890-1000nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.64; TECHSPEC® Illumination Grade PCX Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/2110",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.5168
+    }
+  }
+}

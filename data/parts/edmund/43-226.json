@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:43-226",
+  "vendor": "edmund",
+  "part_number": "43-226",
+  "title": "Holographic Grating - Bare Aluminum Coating, 2400 grooves/mm, 50 x 50 mm",
+  "category": "grating",
+  "family": "Holographic Grating - Bare Aluminum Coating",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "43-226",
+    "url": "https://www.edmundoptics.com/1621",
+    "currency": "USD",
+    "unit_price": 415.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "reflective-holographic",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": "Float Glass",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grooves_per_mm": 2400,
+      "coating": "Bare Aluminum"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 218",
+      "url": "https://www.edmundoptics.com/1621",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

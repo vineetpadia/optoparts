@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:88-268",
+  "vendor": "edmund",
+  "part_number": "88-268",
+  "title": "UV-NIR Neutral Density (ND) Filters: OD 1.5, 12.5mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® UV-NIR Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "88-268",
+    "url": "https://www.edmundoptics.com/3657",
+    "currency": "USD",
+    "unit_price": 144.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 144.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 115.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-reflective",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": null,
+    "material": "UV grade fused silica",
+    "wavelength_range_nm": [
+      190.0,
+      1700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 1.5,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": "3.2",
+      "coating": "metallic"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.171; TECHSPEC® UV-NIR Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/3657",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

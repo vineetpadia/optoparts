@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-193",
+  "vendor": "edmund",
+  "part_number": "70-193",
+  "title": "Precision Waveplate for Laser Processing λ/2, 1064nm, 50.8mm Dia.",
+  "category": "waveplate",
+  "family": "Precision Waveplates for Laser Processing",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-193",
+    "url": "https://www.edmundoptics.com/4533",
+    "currency": "USD",
+    "unit_price": 2730.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "air-spaced",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/2",
+    "design_wavelength_nm": 1064.0,
+    "material": "crystal quartz",
+    "diameter_mm": 50.8,
+    "clear_aperture_mm": 45.0,
+    "mounted": true,
+    "wavefront_distortion": null,
+    "retardation_tolerance": "<λ/500 @ 20C"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.194; Precision Waveplates for Laser Processing",
+      "url": "https://www.edmundoptics.com/4533",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 88,
+    "catalog_attributes": {
+      "clear_aperture": ">45",
+      "damage_threshold": ">35J/cm² @ 1064nm;10ns;10 Hz",
+      "transmitted_wavefront": "<λ/10 @ 632.8mm over 38.1mm"
+    }
+  }
+}

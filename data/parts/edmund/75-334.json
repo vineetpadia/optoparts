@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:75-334",
+  "vendor": "edmund",
+  "part_number": "75-334",
+  "title": "Half Waveplate for Quantum Computing λ/2, 1545nm, 25.4mm Dia.",
+  "category": "waveplate",
+  "family": "Half Waveplates for Quantum Computing",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "75-334",
+    "url": "https://www.edmundoptics.com/4554",
+    "currency": "USD",
+    "unit_price": 555.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "AR",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "R<0.3% @ 1545nm on each surface"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "zero-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/2",
+    "design_wavelength_nm": 1545.0,
+    "material": "crystalline quartz",
+    "diameter_mm": 25.4,
+    "clear_aperture_mm": 20.0,
+    "mounted": true,
+    "wavefront_distortion": "λ/10 @ 632.8nm",
+    "retardation_tolerance": "λ/300 @ 20C"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.193; Half Waveplates for Quantum Computing",
+      "url": "https://www.edmundoptics.com/4554",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 128,
+    "catalog_attributes": {
+      "clear_aperture": ">20.00",
+      "mount_thickness_mm": "6.00",
+      "retardance_order": "Zero"
+    }
+  }
+}

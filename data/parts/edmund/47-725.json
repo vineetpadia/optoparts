@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "edmund:47-725",
+  "vendor": "edmund",
+  "part_number": "47-725",
+  "title": "15mm Dia., 11.25mm EFL, Uncoated, L-BAL35 Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "47-725",
+    "url": "https://www.edmundoptics.com/2686",
+    "currency": "USD",
+    "unit_price": 279.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 279.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 251.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "polished-asphere",
+    "diameter_mm": 15.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 7.0,
+    "clear_aperture_mm": null,
+    "material": "L-BAL35",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 11.25,
+    "attributes": {
+      "design_wavelength_nm": 587.6,
+      "clear_aperture_%": "90 (150 & 200mm dia.: 85)",
+      "asphere_figure_error_rms": "1.2λ @ 632.8nm",
+      "surface_quality": "60-40",
+      "bfl_mm": 6.85,
+      "NA": 0.66,
+      "edge_thickness_mm": 1.94,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.51; TECHSPEC® Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/2686",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:71-571",
+  "vendor": "edmund",
+  "part_number": "71-571",
+  "title": "20 Dia. x 3mm, High Efficiency Anti-Reflection (HEAR) Coated Windows, High efficiency multi-layer AR, both sides",
+  "category": "window",
+  "family": "High Efficiency Anti-Reflection (HEAR) Coated Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "71-571",
+    "url": "https://www.edmundoptics.com/1919",
+    "currency": "USD",
+    "unit_price": 25.75,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 25.75
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 21.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<0.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "High efficiency multi-layer AR, both sides"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "float glass",
+    "wavelength_range_nm": [
+      425.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "round",
+      "coating": "High efficiency multi-layer AR, both sides"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.127; High Efficiency Anti-Reflection (HEAR) Coated Windows",
+      "url": "https://www.edmundoptics.com/1919",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:23-526",
+  "vendor": "edmund",
+  "part_number": "23-526",
+  "title": "5mm Dia. x 1mm, Barium Fluoride (BaF2) Windows, BBAR 2-5µm",
+  "category": "window",
+  "family": "TECHSPEC® Barium Fluoride (BaF2) Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "23-526",
+    "url": "https://www.edmundoptics.com/3622",
+    "currency": "USD",
+    "unit_price": 179.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 179.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 162.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 2000.0,
+        "max_nm": 5000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 2-5µm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 5.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "BaF2",
+    "wavelength_range_nm": [
+      2000.0,
+      5000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "BBAR 2-5µm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.136; TECHSPEC® Barium Fluoride (BaF2) Windows",
+      "url": "https://www.edmundoptics.com/3622",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

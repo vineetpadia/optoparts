@@ -1,0 +1,75 @@
+{
+  "vendor": "edmund-aspheres",
+  "finished_at": "2026-12-13T02:22:25+00:00",
+  "imported": 1354,
+  "out_of_scope": 0,
+  "skipped": {
+    "no listed price (visit website for pricing)": 43,
+    "table printed as an image (no text layer)": 11,
+    "printed radius and EFL inconsistent (|R/EFL| outside glass n-1 range)": 3,
+    "out of scope: slow axis collimators are cylindrical lens arrays": 3,
+    "printed reflected EFL inconsistent with parent focal length and off-axis angle": 3,
+    "stock number listed more than once with conflicting category/coating": 1,
+    "stock number listed more than once with conflicting efl": 1
+  },
+  "skip_examples": {
+    "table printed as an image (no text layer)": [
+      "table:main:p54:LightPath\u00ae Laser Tool Molded Aspheric Lenses",
+      "table:main:p56:TECHSPEC\u00ae Plastic Aspheric Lenses",
+      "table:main:p56:Small Diameter Plastic Aspheric Lenses",
+      "table:main:p57:TECHSPEC\u00ae Plastic Hybrid Aspheric Lenses",
+      "table:main:p58:TECHSPEC\u00ae Molded Aspheric Condenser Lenses"
+    ],
+    "printed radius and EFL inconsistent (|R/EFL| outside glass n-1 range)": [
+      "34-752",
+      "34-986",
+      "35-010"
+    ],
+    "stock number listed more than once with conflicting category/coating": [
+      "34-988"
+    ],
+    "stock number listed more than once with conflicting efl": [
+      "87-350"
+    ],
+    "out of scope: slow axis collimators are cylindrical lens arrays": [
+      "88-403",
+      "88-404",
+      "88-405"
+    ],
+    "no listed price (visit website for pricing)": [
+      "22-767",
+      "22-768",
+      "22-776",
+      "22-780",
+      "22-769"
+    ],
+    "printed reflected EFL inconsistent with parent focal length and off-axis angle": [
+      "35-540",
+      "35-663",
+      "35-541"
+    ]
+  },
+  "summary": {
+    "asphere/IR-asphere": 12,
+    "asphere/NIR-asphere": 75,
+    "asphere/UV-asphere": 24,
+    "asphere/double-sided-asphere": 4,
+    "asphere/fused-silica-asphere": 85,
+    "asphere/laser-asphere": 36,
+    "asphere/molded-glass-asphere": 73,
+    "asphere/plastic-asphere": 36,
+    "asphere/polished-asphere": 109,
+    "asphere/precision-asphere": 163,
+    "asphere/truncated-precision-asphere": 6,
+    "cylindrical-lens/acylinder": 4,
+    "cylindrical-lens/plano-concave": 175,
+    "cylindrical-lens/plano-convex": 297,
+    "cylindrical-lens/powell": 17,
+    "cylindrical-lens/rod": 9,
+    "oap-mirror/15deg": 21,
+    "oap-mirror/30deg": 30,
+    "oap-mirror/45deg": 18,
+    "oap-mirror/60deg": 9,
+    "oap-mirror/90deg": 151
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "eksma:550-7200",
+  "vendor": "eksma",
+  "part_number": "550-7200",
+  "title": "Sapphire window, Ø20 × 0.5 mm",
+  "category": "window",
+  "family": "Window",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "550-7200",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 39.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "window",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 0.5,
+    "clear_aperture_mm": 16.0,
+    "material": "Sapphire",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "orientation": "C-cut"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf p. 81; catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

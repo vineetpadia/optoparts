@@ -77,12 +77,18 @@ def price_age(retrieved_at: str) -> tuple[int, bool]:
 def summary(d: dict) -> dict:
     s = {"id": d["id"], "title": d["title"], "category": d["category"],
          "price": d["offer"]["unit_price"], "currency": d["offer"]["currency"],
+         "catalog_price": any(src.get("kind") == "catalog-pdf" for src in d.get("sources", [])),
          "price_retrieved_at": d["offer"]["retrieved_at"], "in_stock": d["offer"].get("in_stock"),
          "url": d["offer"]["url"]}
     if d["category"] == "lens":
         L = d["lens"]
         s.update(lens_type=L["lens_type"], efl_mm=L["efl_mm"], diameter_mm=L["diameter_mm"],
                  materials=L.get("materials"))
+    elif d.get("component"):
+        C = d["component"]
+        s.update({k: C.get(k) for k in ("subtype", "diameter_mm", "width_mm", "height_mm", "length_mm", "thickness_mm", "material",
+                                         "wavelength_range_nm", "center_wavelength_nm", "bandwidth_nm",
+                                         "cut_wavelength_nm", "optical_density", "efl_mm") if C.get(k) is not None})
     elif d["category"] == "waveplate":
         W = d["waveplate"]
         s.update(retardation=W["retardation"], design_wavelength_nm=W["design_wavelength_nm"],
@@ -100,6 +106,14 @@ def summary(d: dict) -> dict:
 
 def _wp_covers(d: dict, wl: float, tol_nm: float = 10.0) -> bool:
     """Waveplates are specified at one design wavelength (+/- tol)."""
+    c = d.get("component")
+    if c:
+        r = c.get("wavelength_range_nm")
+        if r:
+            return r[0] <= wl <= r[1]
+        cw = c.get("center_wavelength_nm")
+        bw = c.get("bandwidth_nm") or 2 * tol_nm
+        return cw is not None and abs(cw - wl) <= bw / 2
     w = d.get("waveplate")
     if not w:
         return False
@@ -114,12 +128,14 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
            diameter_mm: float | None = None, diameter_tolerance_mm: float = 0.6,
            wavelength_nm: float | None = None, material: str | None = None,
            max_price: float | None = None, text: str | None = None,
-           sort: str = "price", limit: int = 20) -> dict:
+           sort: str = "price", limit: int = 20, subtype: str | None = None) -> dict:
     hits = []
     for d in load_all():
         if category and d["category"] != category:
             continue
-        spec = d.get("lens") or d.get("mirror") or {}
+        spec = d.get("lens") or d.get("mirror") or d.get("component") or d.get("waveplate") or {}
+        if subtype and spec.get("subtype") != subtype:
+            continue
         if lens_type and (d["category"] != "lens" or d["lens"]["lens_type"] != lens_type):
             continue
         if mirror_shape and (d["category"] != "mirror" or d["mirror"]["shape"] != mirror_shape):
@@ -128,12 +144,13 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
         if efl_mm is not None:
             if f is None or abs(f - efl_mm) > abs(efl_mm) * efl_tolerance_pct / 100:
                 continue
-        if diameter_mm is not None and abs((spec.get("diameter_mm") or d.get("waveplate", {}).get("diameter_mm") or 0) - diameter_mm) > diameter_tolerance_mm:
+        if diameter_mm is not None and (spec.get("diameter_mm") is None or abs(spec["diameter_mm"] - diameter_mm) > diameter_tolerance_mm):
             continue
         if wavelength_nm is not None and not _wp_covers(d, wavelength_nm) and not covers_wavelength(d, wavelength_nm):
             continue
         if material:
-            mats = (d.get("lens") or {}).get("materials") or [(d.get("mirror") or {}).get("substrate") or ""]
+            mats = ((d.get("lens") or {}).get("materials") or [(d.get("mirror") or {}).get("substrate")
+                     or (d.get("component") or {}).get("material") or ""])
             if not any(material.lower().replace("-", "") in (m or "").lower().replace("-", "") for m in mats):
                 continue
         if max_price is not None and d["offer"]["unit_price"] > max_price:
@@ -144,7 +161,7 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
                 continue
         hits.append(d)
     if sort == "efl" and efl_mm is not None:
-        hits.sort(key=lambda d: abs(((d.get("lens") or d.get("mirror")).get("efl_mm") or 1e9) - efl_mm))
+        hits.sort(key=lambda d: abs((d.get("lens") or d.get("mirror") or d["component"])["efl_mm"] - efl_mm))
     else:
         hits.sort(key=lambda d: d["offer"]["unit_price"])
     return {"total": len(hits), "results": [summary(d) for d in hits[:limit]]}
@@ -158,8 +175,10 @@ def stats() -> dict:
             k = "lens:" + d["lens"]["lens_type"]
         elif d["category"] == "mirror":
             k = "mirror:" + d["mirror"]["shape"]
-        else:
+        elif d["category"] == "waveplate":
             k = d["category"] + ":" + d["waveplate"]["retardation"]
+        else:
+            k = d["category"] + ":" + (d.get("component") or {}).get("subtype", "?")
         by[k] = by.get(k, 0) + 1
     vendors = sorted({d["vendor"] for d in parts})
     oldest = min((d["offer"]["retrieved_at"] for d in parts), default=None)

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:24-069",
+  "vendor": "edmund",
+  "part_number": "24-069",
+  "title": "25mm Dia., 75mm EFL, Uncoated, Fused Silica Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Precision Laser Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "24-069",
+    "url": "https://www.edmundoptics.com/4396",
+    "currency": "USD",
+    "unit_price": 633.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 633.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 540.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "laser-asphere",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.5,
+    "clear_aperture_mm": 22.5,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 75.0,
+    "attributes": {
+      "asphere_figure_error": "λ/2 RMS and 2.5λ PV",
+      "surface_quality": "20-10",
+      "slope_error": "0.35µm/mm per 1mm window",
+      "bfl_mm": 70.9,
+      "NA": 0.16,
+      "edge_thickness_mm": 3.78,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.53; TECHSPEC® Precision Laser Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4396",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

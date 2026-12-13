@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-573",
+  "vendor": "edmund",
+  "part_number": "70-573",
+  "title": "Ultra-Thin NIR Achromatic Polymer Retarder λ/4, 700-1100nm, 12.7mm Dia.",
+  "category": "waveplate",
+  "family": "Ultra-Thin NIR Achromatic Polymer Retarders",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-573",
+    "url": "https://www.edmundoptics.com/4537",
+    "currency": "USD",
+    "unit_price": 595.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 595.0
+      },
+      {
+        "min_quantity": 11,
+        "unit_price": 450.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "achromatic",
+    "wavelength_range_nm": [
+      700.0,
+      1100.0
+    ],
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 900.0,
+    "material": "polymer stack",
+    "diameter_mm": 12.7,
+    "clear_aperture_mm": null,
+    "mounted": false,
+    "wavefront_distortion": null,
+    "retardation_tolerance": "±λ/100"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.191; Ultra-Thin NIR Achromatic Polymer Retarders",
+      "url": "https://www.edmundoptics.com/4537",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 99,
+    "design_wavelength_nm": "midpoint of the stated wavelength range (no single DWL printed)",
+    "catalog_attributes": {
+      "coating": "AR",
+      "thickness_mm": 0.55
+    }
+  }
+}

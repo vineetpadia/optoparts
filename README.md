@@ -10,9 +10,9 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 
 ## Principles
 
-1. **Only parts you can actually buy.** Every record has a real, positive unit price from
-   the vendor's live store and must be purchasable online. Quote-only items are rejected
-   by the schema (`Offer` validation), not just filtered.
+1. **Listed prices only.** Every record has a positive unit price from a storefront or
+   vendor catalog. Catalog prices are historical snapshots, not confirmation of availability.
+   Check `catalog_price`, `price_stale` and the source before ordering.
 2. **Prescriptions are verified, not trusted.** Geometry parsed from vendor drawings is
    accepted only if a ray trace reproduces the focal length *and* back focal length printed
    on the same drawing. Ambiguous parses are refused.
@@ -23,9 +23,28 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 
 ## Current coverage
 
-| Vendor   | Lenses | Mirrors |
-|----------|--------|---------|
-| Thorlabs | spherical singlets (plano-convex/concave, bi-convex/concave, menisci), cemented achromatic doublets | flat and spherical concave (metallic and dielectric) |
+In addition to lenses and mirrors, search covers waveplates, filters, beamsplitters,
+polarizers, windows, prisms, aspheres, cylindrical lenses, off-axis parabolic mirrors,
+gratings, objectives, fiber collimators and optomechanics. These additional categories
+are catalog listings, not ray-trace models. Coverage is partial.
+
+```sh
+optoparts search --category optomechanics --subtype translation-stage
+optoparts search --category grating --wavelength 800
+```
+
+For offline imports, place the Edmund 2026 PDFs under `.cache/catalogs/edmund/`.
+For the main catalog, generate the matching layout text:
+
+```sh
+mkdir -p .cache/catalogs/edmund/txt
+pdftotext -layout .cache/catalogs/edmund/edmund-2026-main-catalog.pdf .cache/catalogs/edmund/txt/main-catalog.txt
+optoparts import edmund_mechanics --dry-run
+optoparts import edmund_specialty --dry-run
+```
+
+Remove `--dry-run` to write records. Other catalog importers: `edmund_filters`,
+`edmund_aspheres`, `edmund_polarization`, `edmund_windows_prisms` (see `--help`).
 
 Run `optoparts stats` for live counts.
 
@@ -36,8 +55,7 @@ Run `optoparts stats` for live counts.
 3. **OptoSigma US**: family tables with price + f, f_b, r, t_c, t_e
 4. **Edmund Optics**: pending permission or a data feed (bot protection on .com)
 5. **Eksma, Lambda Research, Knight Optical**
-6. Part types: aspheres, air-spaced doublets, mounted lenses, cylindrical lenses, OAPs,
-   filters, beamsplitters, windows, prisms, waveplates
+6. Broaden catalog coverage and add simulation models for additional optical categories.
 
 Excluded by policy: vendors whose catalog is quote-only (no online price).
 

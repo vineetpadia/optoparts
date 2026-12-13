@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "edmund:43-949",
+  "vendor": "edmund",
+  "part_number": "43-949",
+  "title": "Optical Cast Plastic Color Filters - Round: IR",
+  "category": "filter",
+  "family": "Optical Cast Plastic Color Filters - Round",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "43-949",
+    "url": "https://www.edmundoptics.com/1918",
+    "currency": "USD",
+    "unit_price": 23.25,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 23.25
+      },
+      {
+        "min_quantity": 50,
+        "unit_price": 21.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-plastic",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": null,
+    "material": "thermoset ADC (CR-39®)",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "color": "IR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.169; Optical Cast Plastic Color Filters - Round",
+      "url": "https://www.edmundoptics.com/1918",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

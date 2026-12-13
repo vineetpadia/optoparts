@@ -118,19 +118,56 @@ class WaveplateSpec(BaseModel):
     retardation_tolerance: str | None = None
 
 
+# Catalogue-only component categories (searchable / BOM-able, not ray traced).
+COMPONENT_CATEGORIES = (
+    "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics",
+)
+ComponentCategory = Literal[
+    "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics",
+]
+
+
+class ComponentSpec(BaseModel):
+    """Generic spec for catalogue components that the ray tracer does not model.
+
+    Put the fields that people filter on into the typed slots; everything else that the
+    catalogue table states goes into ``attributes`` (string keys, catalogue units in the key,
+    e.g. ``"OD": 4``, ``"transmission_%": ">90"``, ``"thread": "SM1"``).
+    """
+    subtype: str = Field(description="e.g. bandpass, longpass, ND-absorptive, cube-nonpolarizing, "
+                                     "right-angle, plano-convex-asphere, kinematic-mount, lens-tube")
+    diameter_mm: float | None = Field(None, gt=0)
+    width_mm: float | None = Field(None, gt=0)
+    height_mm: float | None = Field(None, gt=0)
+    length_mm: float | None = Field(None, gt=0)
+    thickness_mm: float | None = Field(None, gt=0)
+    clear_aperture_mm: float | None = Field(None, gt=0)
+    material: str | None = None
+    wavelength_range_nm: tuple[float, float] | None = None
+    center_wavelength_nm: float | None = Field(None, gt=0)
+    bandwidth_nm: float | None = Field(None, gt=0, description="FWHM for bandpass filters")
+    cut_wavelength_nm: float | None = Field(None, gt=0, description="Edge filters / dichroics")
+    optical_density: float | None = None
+    efl_mm: float | None = None
+    attributes: dict[str, str | float | int | bool | None] = Field(default_factory=dict)
+
+
 class Part(BaseModel):
     schema_version: int = SCHEMA_VERSION
     id: str = Field(description="'<vendor>:<part number>'")
     vendor: str
     part_number: str
     title: str
-    category: Literal["lens", "mirror", "waveplate"]
+    category: Literal["lens", "mirror", "waveplate"] | ComponentCategory
     family: str | None = None
     offer: Offer
     coating: Coating | None = None
     lens: LensSpec | None = None
     mirror: MirrorSpec | None = None
     waveplate: WaveplateSpec | None = None
+    component: ComponentSpec | None = None
     sources: list[Source]
     checks: dict = Field(default_factory=dict, description="Automated consistency checks performed at import")
 
@@ -142,4 +179,6 @@ class Part(BaseModel):
             raise ValueError("mirror part without mirror spec")
         if self.category == "waveplate" and self.waveplate is None:
             raise ValueError("waveplate part without waveplate spec")
+        if self.category in COMPONENT_CATEGORIES and self.component is None:
+            raise ValueError(f"{self.category} part without component spec")
         return self

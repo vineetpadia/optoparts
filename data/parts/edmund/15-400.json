@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "edmund:15-400",
+  "vendor": "edmund",
+  "part_number": "15-400",
+  "title": "Ultra Narrow Hard Coated Bandpass Filters: 354.8nm CWL, 0.5nm FWHM",
+  "category": "filter",
+  "family": "Ultra Narrow Hard Coated Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "15-400",
+    "url": "https://www.edmundoptics.com/3827",
+    "currency": "USD",
+    "unit_price": 2075.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 354.8,
+    "bandwidth_nm": 0.5,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_transmission_%": ">70",
+      "blocking_avg": "OD 6.0",
+      "blocking_range_nm": "200 - 335, 375 - 1200"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.152; Ultra Narrow Hard Coated Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3827",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

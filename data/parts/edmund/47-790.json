@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "edmund:47-790",
+  "vendor": "edmund",
+  "part_number": "47-790",
+  "title": "20 x 20mm, High Tolerance UV Fused Silica Right Angle Prisms, Uncoated",
+  "category": "prism",
+  "family": "TECHSPEC® High Tolerance UV Fused Silica Right Angle Prisms",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "47-790",
+    "url": "https://www.edmundoptics.com/2055",
+    "currency": "USD",
+    "unit_price": 122.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 122.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 97.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "right-angle",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 20.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/10",
+      "leg_mm": 20.0,
+      "hypotenuse_mm": 28.3,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.209; TECHSPEC® High Tolerance UV Fused Silica Right Angle Prisms",
+      "url": "https://www.edmundoptics.com/2055",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

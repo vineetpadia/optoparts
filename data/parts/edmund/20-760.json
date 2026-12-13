@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "edmund:20-760",
+  "vendor": "edmund",
+  "part_number": "20-760",
+  "title": "6.4 Dia. x 1mm, Sapphire Windows, VIS-NIR BBAR (400-1000nm)",
+  "category": "window",
+  "family": "TECHSPEC® Sapphire Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "20-760",
+    "url": "https://www.edmundoptics.com/1904",
+    "currency": "USD",
+    "unit_price": 62.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 62.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 870.0,
+        "spec": "Ravg<=1.25%"
+      },
+      {
+        "min_nm": 880.0,
+        "max_nm": 880.0,
+        "spec": "Rabs<=0.25%"
+      },
+      {
+        "min_nm": 890.0,
+        "max_nm": 1000.0,
+        "spec": "Ravg<=1.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-NIR BBAR (400-1000nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "IR-window",
+    "diameter_mm": 6.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "sapphire",
+    "wavelength_range_nm": [
+      400.0,
+      1000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "round",
+      "diameter_tolerance": "±0.05",
+      "coating": "VIS-NIR BBAR (400-1000nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.130; TECHSPEC® Sapphire Windows",
+      "url": "https://www.edmundoptics.com/1904",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:14-105",
+  "vendor": "edmund",
+  "part_number": "14-105",
+  "title": "SCHOTT NG Gray Glass Neutral Density (ND) Filters: OD 0.14, 25mm Dia.",
+  "category": "filter",
+  "family": "SCHOTT NG Gray Glass Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "14-105",
+    "url": "https://www.edmundoptics.com/4041",
+    "currency": "USD",
+    "unit_price": 44.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "NG11",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.14,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": "72",
+      "index_nd": "1.52",
+      "density_g_cm3": "2.41",
+      "Tg_C": "481"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.175; SCHOTT NG Gray Glass Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/4041",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

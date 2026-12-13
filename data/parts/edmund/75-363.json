@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:75-363",
+  "vendor": "edmund",
+  "part_number": "75-363",
+  "title": "Nikon CFI Plan Apochromat Lambda D Objectives, 10X NA 0.45, WD 4 mm",
+  "category": "objective",
+  "family": "Nikon CFI Plan Apochromat Lambda D Objectives",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "75-363",
+    "url": "https://www.edmundoptics.com/4694",
+    "currency": "USD",
+    "unit_price": 3190.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 20.0,
+    "attributes": {
+      "immersion": "N/A",
+      "cover_glass_mm": "0.17",
+      "magnification": 10.0,
+      "numerical_aperture": 0.45,
+      "working_distance_mm": 4.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 309",
+      "url": "https://www.edmundoptics.com/4694",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

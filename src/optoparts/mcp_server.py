@@ -8,11 +8,11 @@ from mcp.server.mcpserver import MCPServer
 from . import export, materials, optics, store
 
 INSTRUCTIONS = """\
-optoparts: an open database of purchasable optical parts (lenses, mirrors) with verified
-prescriptions and real prices, plus a ray tracer.
+optoparts: a searchable database of optics and optomechanics. Only supported lens and
+mirror prescriptions can be ray traced.
 
 Typical workflow: search_parts -> get_part -> simulate_system -> iterate.
-* Every part is purchasable online at the listed price (price snapshot date included).
+* Prices are snapshots. Check catalog_price and price_stale; availability is not guaranteed.
 * Lens prescriptions were parsed from vendor drawings and verified by ray tracing against
   the stated focal length / back focal length.
 * Units: mm, nm, prices in the listed currency.
@@ -23,7 +23,7 @@ mcp = MCPServer(name="optoparts", instructions=INSTRUCTIONS)
 
 @mcp.tool()
 def search_parts(
-    category: Literal["lens", "mirror", "waveplate"] | None = None,
+    category: str | None = None,  # lens, mirror, waveplate, filter, beamsplitter, polarizer, window, prism, asphere, cylindrical-lens, oap-mirror, grating, objective, fiber-collimator, optomechanics
     lens_type: Literal["plano-convex", "plano-concave", "bi-convex", "bi-concave", "positive-meniscus",
                        "negative-meniscus", "achromatic-doublet"] | None = None,
     mirror_shape: Literal["flat", "concave", "convex"] | None = None,
@@ -34,10 +34,11 @@ def search_parts(
     material: str | None = None,
     max_price: float | None = None,
     text: str | None = None,
+    subtype: str | None = None,
     sort: Literal["price", "efl"] = "price",
     limit: int = 20,
 ) -> dict:
-    """Search purchasable lenses and mirrors.
+    """Search optical and mechanical parts. Use subtype for component types like lens-tube.
 
     efl_mm: focal length (negative for diverging lenses; ROC/2 for mirrors).
     diameter_mm: e.g. 12.7 (1/2"), 25.4 (1"), 50.8 (2").
@@ -47,7 +48,7 @@ def search_parts(
     return store.search(category=category, lens_type=lens_type, mirror_shape=mirror_shape, efl_mm=efl_mm,
                         efl_tolerance_pct=efl_tolerance_pct, diameter_mm=diameter_mm,
                         wavelength_nm=wavelength_nm, material=material, max_price=max_price,
-                        text=text, sort=sort, limit=limit)
+                        text=text, subtype=subtype, sort=sort, limit=limit)
 
 
 @mcp.tool()

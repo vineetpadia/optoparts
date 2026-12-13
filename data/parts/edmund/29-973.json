@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "edmund:29-973",
+  "vendor": "edmund",
+  "part_number": "29-973",
+  "title": "100.0 x 100.0 x 2mm, Gorilla Glass Windows - Rectangular, Uncoated",
+  "category": "window",
+  "family": "TECHSPEC® Gorilla® Glass Windows - Rectangular",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "29-973",
+    "url": "https://www.edmundoptics.com/3379",
+    "currency": "USD",
+    "unit_price": 60.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 60.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 48.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": null,
+    "width_mm": 100.0,
+    "height_mm": 100.0,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "Gorilla Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "outline": "rectangular",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.126; TECHSPEC® Gorilla® Glass Windows - Rectangular",
+      "url": "https://www.edmundoptics.com/3379",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

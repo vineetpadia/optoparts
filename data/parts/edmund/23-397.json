@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "edmund:23-397",
+  "vendor": "edmund",
+  "part_number": "23-397",
+  "title": "50.0 Sq.‡ x 2mm, λ/4 N-BK7 Precision Windows, VIS 0° BBAR (425-675nm)",
+  "category": "window",
+  "family": "TECHSPEC® λ/4 N-BK7 Precision Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "23-397",
+    "url": "https://www.edmundoptics.com/1923",
+    "currency": "USD",
+    "unit_price": 150.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 150.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 120.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 675.0,
+        "spec": "Ravg<=0.4%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS 0° BBAR (425-675nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      425.0,
+      675.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/4",
+      "outline": "square",
+      "coating": "VIS 0° BBAR (425-675nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.123; TECHSPEC® λ/4 N-BK7 Precision Windows",
+      "url": "https://www.edmundoptics.com/1923",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count"
+  }
+}

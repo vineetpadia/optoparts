@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "edmund:36-948",
+  "vendor": "edmund",
+  "part_number": "36-948",
+  "title": "50mm Dia. x 3mm, λ/10 UV Fused Silica Windows, UV-AR (250-425nm)",
+  "category": "window",
+  "family": "TECHSPEC® λ/10 UV Fused Silica Windows",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "36-948",
+    "url": "https://www.edmundoptics.com/2331",
+    "currency": "USD",
+    "unit_price": 319.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 319.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 255.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 425.0,
+        "spec": "Ravg<=0.75%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV-AR (250-425nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat-window",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": [
+      250.0,
+      425.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/10 TWD @ 632.8nm",
+      "coating": "UV-AR (250-425nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Laser Optics L262 (edmund-2026-laser-optics-L262.pdf) p.101; TECHSPEC® λ/10 UV Fused Silica Windows",
+      "url": "https://www.edmundoptics.com/2331",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Main Catalog (edmund-2026-main-catalog.pdf) p.118; TECHSPEC® λ/10 UV Fused Silica Windows",
+      "url": "https://www.edmundoptics.com/2331",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared columns matched by cell count",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 118,
+        "unit_price": 319.0
+      }
+    ]
+  }
+}

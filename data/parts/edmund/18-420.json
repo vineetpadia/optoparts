@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:18-420",
+  "vendor": "edmund",
+  "part_number": "18-420",
+  "title": "25mm Dia., 25mm EFL, Uncoated, N-BK7 Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Double-Sided Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "18-420",
+    "url": "https://www.edmundoptics.com/4224",
+    "currency": "USD",
+    "unit_price": 516.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 516.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 413.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "double-sided-asphere",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 11.1,
+    "clear_aperture_mm": 22.5,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      330.0,
+      2400.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "asphere_figure_error": "0.4λ RMS and 2λ PV @ 632.8nm",
+      "surface_quality": "40-20",
+      "shape": "double-convex (R1 = -R2)",
+      "design": "1X magnification (finite conjugate)",
+      "bfl_mm": 21.03,
+      "edge_thickness_mm": 5.0,
+      "radius_mm": 23.79,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.51; TECHSPEC® Double-Sided Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4224",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

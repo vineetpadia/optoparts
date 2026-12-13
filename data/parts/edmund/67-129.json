@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-129",
+  "vendor": "edmund",
+  "part_number": "67-129",
+  "title": "OD 4.0 Notch Filters: 632.8nm CWL, 31.6nm FWHM, 50mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® OD 4.0 Notch Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-129",
+    "url": "https://www.edmundoptics.com/3214",
+    "currency": "USD",
+    "unit_price": 1010.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 1010.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 859.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "notch",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      475.0,
+      845.0
+    ],
+    "center_wavelength_nm": 632.8,
+    "bandwidth_nm": 31.6,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "bandwidth_nm": "31.6 ± 6.4",
+      "transmission_range_nm": "475 - 845",
+      "rejection_band_OD": "≥4.0"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.165; TECHSPEC® OD 4.0 Notch Filters",
+      "url": "https://www.edmundoptics.com/3214",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:86-349",
+  "vendor": "edmund",
+  "part_number": "86-349",
+  "title": "Fluorescence Bandpass Filters: 435nm CWL, 48nm FWHM, 25mm Dia.",
+  "category": "filter",
+  "family": "TECHSPEC® Fluorescence Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "86-349",
+    "url": "https://www.edmundoptics.com/3227",
+    "currency": "USD",
+    "unit_price": 357.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 435.0,
+    "bandwidth_nm": 48.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_transmission_bandwidth_nm": "40",
+      "typical_fluorophores": "Alexa Fluor® 430 Excitation / Qdot® Excitation"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.142; TECHSPEC® Fluorescence Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3227",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

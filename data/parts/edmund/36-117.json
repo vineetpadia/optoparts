@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:36-117",
+  "vendor": "edmund",
+  "part_number": "36-117",
+  "title": "25.4 x 25.4mm, 50mm EFL, NIR I BBAR (600-1050nm), Fused Silica PCX Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Laser Grade Broadband Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "36-117",
+    "url": "https://www.edmundoptics.com/3868",
+    "currency": "USD",
+    "unit_price": 220.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1050.0,
+        "spec": "Ravg<=0.5% @ 600-1050nm"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR I BBAR (600-1050nm)"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": [
+      600.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 50.0,
+    "attributes": {
+      "power_pv": "1.5λ @ 632.8nm",
+      "irregularity_pv": "λ/4 @ 632.8nm",
+      "surface_quality": "20-10",
+      "wedge_tolerance_arcmin": "<3",
+      "bfl_mm": 46.58,
+      "edge_thickness_mm": 1.16,
+      "radius_mm": 22.92,
+      "lens_shape": "PCX",
+      "coating": "NIR I BBAR (600-1050nm) (Ravg<=0.5% @ 600-1050nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.66; TECHSPEC® Laser Grade Broadband Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/3868",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.4584
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:18-765",
+  "vendor": "edmund",
+  "part_number": "18-765",
+  "title": "Hoya Colored Glass Bandpass Filters: 330nm CWL, 140nm FWHM, 50.8 x 50.8mm",
+  "category": "filter",
+  "family": "Hoya Colored Glass Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "18-765",
+    "url": "https://www.edmundoptics.com/1924",
+    "currency": "USD",
+    "unit_price": 198.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-glass",
+    "diameter_mm": null,
+    "width_mm": 50.8,
+    "height_mm": 50.8,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "U-330",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 330.0,
+    "bandwidth_nm": 140.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "range_label": "UV",
+      "density_g_cm3": "2.78",
+      "Tg_C": "470",
+      "surface_quality": "60-40",
+      "filter_type": "bandpass"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.179; Hoya Colored Glass Bandpass Filters",
+      "url": "https://www.edmundoptics.com/1924",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

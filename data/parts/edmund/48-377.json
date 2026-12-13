@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "edmund:48-377",
+  "vendor": "edmund",
+  "part_number": "48-377",
+  "title": "12.5mm Dia., -50mm EFL, λ/4 MgF2 @ 550nm, N-BK7 PCV Cylinder Lens",
+  "category": "cylindrical-lens",
+  "family": "TECHSPEC® Illumination Grade PCV Cylinder Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "48-377",
+    "url": "https://www.edmundoptics.com/2107",
+    "currency": "USD",
+    "unit_price": 87.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.75% @ 400-700nm"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "λ/4 MgF2 @ 550nm"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -50.0,
+    "attributes": {
+      "efl_tolerance": "±3%",
+      "surface_quality": "60-40",
+      "bfl_mm": -51.32,
+      "edge_thickness_mm": 2.77,
+      "radius_mm": -25.84,
+      "coating": "λ/4 MgF2 @ 550nm (Ravg<=1.75% @ 400-700nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.65; TECHSPEC® Illumination Grade PCV Cylinder Lenses",
+      "url": "https://www.edmundoptics.com/2107",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "consistency": {
+      "radius_over_efl": 0.5168
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:46-217",
+  "vendor": "edmund",
+  "part_number": "46-217",
+  "title": "HOYA Absorptive Neutral Density (ND) Filters: OD 0.15, 50 x 50mm",
+  "category": "filter",
+  "family": "HOYA Absorptive Neutral Density (ND) Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "46-217",
+    "url": "https://www.edmundoptics.com/1945",
+    "currency": "USD",
+    "unit_price": 109.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 2.5,
+    "clear_aperture_mm": null,
+    "material": "ND-70",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.15,
+    "efl_mm": null,
+    "attributes": {
+      "optical_density": "0.15 ±0.03",
+      "transmission_%": "70",
+      "Tg_C": "470",
+      "index_nd": "1.500"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.174; HOYA Absorptive Neutral Density (ND) Filters",
+      "url": "https://www.edmundoptics.com/1945",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

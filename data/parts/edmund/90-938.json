@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "edmund:90-938",
+  "vendor": "edmund",
+  "part_number": "90-938",
+  "title": "Polymer Waveplate λ/4, 488nm, 25mm Dia.",
+  "category": "waveplate",
+  "family": "Polymer Waveplates (Retarders)",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "90-938",
+    "url": "https://www.edmundoptics.com/3581",
+    "currency": "USD",
+    "unit_price": 332.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "zero-order",
+    "wavelength_range_nm": null,
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 488.0,
+    "material": "birefringent polymer between B270 windows",
+    "diameter_mm": 25.0,
+    "clear_aperture_mm": null,
+    "mounted": false,
+    "wavefront_distortion": null,
+    "retardation_tolerance": "±10nm @ DWL"
+  },
+  "component": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog p.191; Polymer Waveplates (Retarders)",
+      "url": "https://www.edmundoptics.com/3581",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "text_layer_line": 62
+  }
+}

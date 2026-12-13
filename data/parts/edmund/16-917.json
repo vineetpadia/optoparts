@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-917",
+  "vendor": "edmund",
+  "part_number": "16-917",
+  "title": "SCHOTT Matte Colored Glass Filter Plates: Pale Blue-Green, 165 x 165mm",
+  "category": "filter",
+  "family": "SCHOTT Matte Colored Glass Filter Plates",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-917",
+    "url": "https://www.edmundoptics.com/4162",
+    "currency": "USD",
+    "unit_price": 276.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-glass",
+    "diameter_mm": null,
+    "width_mm": 165.0,
+    "height_mm": 165.0,
+    "length_mm": null,
+    "thickness_mm": 4.5,
+    "clear_aperture_mm": null,
+    "material": "SCHOTT KG2",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "color": "Pale Blue-Green",
+      "filter_type": "Heat Absorbing",
+      "matte_unpolished": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.178; SCHOTT Matte Colored Glass Filter Plates",
+      "url": "https://www.edmundoptics.com/4162",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "edmund:90-081",
+  "vendor": "edmund",
+  "part_number": "90-081",
+  "title": "Everix Ultra-Thin OD4 Bandpass Filters: 660nm CWL, 12.5mm Dia.",
+  "category": "filter",
+  "family": "Everix Ultra-Thin OD4 Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "90-081",
+    "url": "https://www.edmundoptics.com/4662",
+    "currency": "USD",
+    "unit_price": 150.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      657.5,
+      662.5
+    ],
+    "center_wavelength_nm": 660.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_range_nm": "657.5 - 662.5",
+      "blocking_range_nm": "582.55 - 635.35; 684.95 - 737.75",
+      "thickness_max_mm": "<0.4",
+      "fwhm_nm": "10"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.169; Everix Ultra-Thin OD4 Bandpass Filters",
+      "url": "https://www.edmundoptics.com/4662",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

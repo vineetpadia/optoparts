@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-570",
+  "vendor": "edmund",
+  "part_number": "26-570",
+  "title": "Infrared (IR) Bandpass Filters: 4000nm CWL, 2000nm FWHM",
+  "category": "filter",
+  "family": "Infrared (IR) Bandpass Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-570",
+    "url": "https://www.edmundoptics.com/3387",
+    "currency": "USD",
+    "unit_price": 1245.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 4000.0,
+    "bandwidth_nm": 2000.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cwl_tolerance_um": "±0.20",
+      "fwhm_tolerance_um": "±0.20",
+      "min_transmission_%": "≥80",
+      "surface_quality": "60-40",
+      "typical_applications": "SWIR Broadband"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog p.157; Infrared (IR) Bandpass Filters",
+      "url": "https://www.edmundoptics.com/3387",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "layout": "declared table layout; row fits exactly"
+  }
+}

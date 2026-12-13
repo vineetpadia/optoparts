@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:73-802",
+  "vendor": "edmund",
+  "part_number": "73-802",
+  "title": "Omega Optical DUV Transmission Gratings, 600 grooves/mm, 25.00 x 25.00 mm",
+  "category": "grating",
+  "family": "Omega Optical DUV Transmission Gratings",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "73-802",
+    "url": "https://www.edmundoptics.com/4622",
+    "currency": "USD",
+    "unit_price": 1125.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "transmission",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      190.0,
+      400.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blaze_angle_deg": 17.5,
+      "grooves_per_mm": 600.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 217",
+      "url": "https://www.edmundoptics.com/4622",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

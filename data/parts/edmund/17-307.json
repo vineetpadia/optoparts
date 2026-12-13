@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "edmund:17-307",
+  "vendor": "edmund",
+  "part_number": "17-307",
+  "title": "10 x 15mm, 15mm EFL, Uncoated, N-SF6 Aspheric Lens",
+  "category": "asphere",
+  "family": "TECHSPEC® Truncated Precision Aspheric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "17-307",
+    "url": "https://www.edmundoptics.com/4178",
+    "currency": "USD",
+    "unit_price": 295.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "truncated-precision-asphere",
+    "diameter_mm": null,
+    "width_mm": 15.0,
+    "height_mm": null,
+    "length_mm": 10.0,
+    "thickness_mm": 8.62,
+    "clear_aperture_mm": null,
+    "material": "N-SF6",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 15.0,
+    "attributes": {
+      "design_wavelength_nm": 587.6,
+      "clear_aperture_%": "≥80",
+      "asphere_figure_error_rms": "0.4λ @ 632.8nm",
+      "surface_quality": "40-20",
+      "bfl_mm": 10.22,
+      "NA": 0.5,
+      "edge_thickness_mm": 6.21,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics L262 p.96; TECHSPEC® Truncated Precision Aspheric Lenses",
+      "url": "https://www.edmundoptics.com/4178",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue"
+  }
+}

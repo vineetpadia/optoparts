@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "newport:SBC034",
+  "vendor": "newport",
+  "part_number": "SBC034",
+  "title": "Bi-Concave Lens, Fused Silica, 25.4 mm, -50 mm EFL, Uncoated",
+  "category": "lens",
+  "family": "Uncoated UVFS Bi-Concave Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "SBC034",
+    "url": "https://www.newport.com/p/SBC034",
+    "currency": "USD",
+    "unit_price": 141.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T02:41:03Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -50.0,
+    "bfl_mm": -50.85,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": -46.29,
+        "thickness_mm": 2.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 46.29,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 5.37,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/SBC034",
+      "retrieved_at": "2026-12-13T02:41:03Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/images/images/h06/hdd/8797253795870/SBC034-ZEMAX.zip",
+      "retrieved_at": "2026-12-13T02:41:03Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/images/images/h06/hdd/8797253795870/SBC034-ZEMAX.zip",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "SILICA"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": -50.0,
+      "bfl_stated_mm": -50.85,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": -50.064,
+      "bfl_traced_mm": -50.914,
+      "efl_err_pct": 0.1289,
+      "bfl_err_mm": 0.0643,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 5.37,
+      "computed_mm": 6.052,
+      "diff_mm": 0.682
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "eksma:240-2601",
+  "vendor": "eksma",
+  "part_number": "240-2601",
+  "title": "Absorptive ND 0.1, 25.4 mm square",
+  "category": "filter",
+  "family": "ND-absorptive",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "240-2601",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 26.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": 25.4,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      650.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.1,
+    "efl_mm": null,
+    "attributes": {
+      "internal_transmittance_pct_546nm": 80.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf p. 17; catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}
