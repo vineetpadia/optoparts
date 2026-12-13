@@ -16,13 +16,36 @@ EDGE = re.compile(r'([\d.]+) [nm]m [\d.]+ nm [\d.]+ nm ' + RANGE + r' (B[LS]P\d+
 KIT = re.compile(r'.+ (FFB01-\S+) (FF\S+) (FFB01-\S+) (\S+-Basic-000)')
 
 
+def blocking(page, line):
+    # First interval is the passband. The separate ODavg columns must not
+    # be merged: the guarantee applies to each printed interval individually.
+    intervals = list(re.finditer(RANGE, line))[1:]
+    if not intervals or len(intervals) > (3 if page == 4 else 2):
+        raise ValueError(f'Unexpected blocking columns: {line}')
+    attrs = {'blocking_od_avg_gt': 5}
+    for i, interval in enumerate(intervals, 1):
+        lo, hi = map(float, interval.groups())
+        if not 0 < lo < hi:
+            raise ValueError(f'Invalid blocking interval: {line}')
+        attrs[f'blocking_{i}_min_nm'] = lo
+        attrs[f'blocking_{i}_max_nm'] = hi
+    if page in (4, 8):
+        tail = line[intervals[-1].end():].lstrip(' —')
+        wavelengths = re.match(r'([\d.]+(?:, [\d.]+)*)(?: nm)? (?=[\d.]+ nm )', tail)
+        if not wavelengths:
+            raise ValueError(f'Missing absolute blocking lines: {line}')
+        attrs['blocking_od_abs_gt'] = 3.5 if page == 4 else 5
+        attrs['blocking_od_abs_lines_nm'] = wavelengths[1]
+    return attrs
+
+
 def rows(page, line):
     line = ' '.join(line.split())
     if page == 4 and (m := KIT.fullmatch(line)):
         return m[4], dict(excitation=m[1], dichroic=m[2], emission=m[3]), None, None
     if page in (4, 6, 7, 8) and (m := BP.fullmatch(line)):
         lo, hi, gmbw, fwhm, sku = m.groups()
-        attrs = {'gmbw_nm': float(gmbw)}
+        attrs = {'gmbw_nm': float(gmbw), **blocking(page, line)}
     elif page == 9 and (m := EDGE.fullmatch(line)):
         laser, lo, hi, sku = m.groups()
         fwhm = None

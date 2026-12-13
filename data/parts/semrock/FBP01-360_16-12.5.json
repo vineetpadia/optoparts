@@ -32,7 +32,12 @@
     "attributes": {
       "nominal_bandwidth_nm": 16,
       "gmbw_nm": 16.0,
-      "passband_average_transmission": ">93%"
+      "passband_average_transmission": ">93%",
+      "blocking_od_avg_gt": 5,
+      "blocking_1_min_nm": 330.0,
+      "blocking_1_max_nm": 346.0,
+      "blocking_2_min_nm": 374.0,
+      "blocking_2_max_nm": 900.0
     }
   },
   "sources": [
