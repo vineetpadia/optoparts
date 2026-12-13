@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "edmund:22-235",
+  "vendor": "edmund",
+  "part_number": "22-235",
+  "title": "Zaber™ T-Slot Extrusion Belt Driven Stages, 1000mm travel",
+  "category": "optomechanics",
+  "family": "Zaber™ T-Slot Extrusion Belt Driven Stages",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "22-235",
+    "url": "https://www.edmundoptics.com/4275",
+    "currency": "USD",
+    "unit_price": 2635.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "motorized-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": 1,
+      "travel_mm": 1000.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 244",
+      "url": "https://www.edmundoptics.com/4275",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:72-706",
+  "vendor": "edmund",
+  "part_number": "72-706",
+  "title": "Stainless Steel Motorized Linear Stages, Metric, 80 x 80mm platform, 100mm travel",
+  "category": "optomechanics",
+  "family": "Stainless Steel Motorized Linear Stages",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "72-706",
+    "url": "https://www.edmundoptics.com/4582",
+    "currency": "USD",
+    "unit_price": 2520.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "motorized-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": 1,
+      "hole_pattern": "Metric",
+      "platform_size_mm": "80 x 80",
+      "travel_mm": 100.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 247",
+      "url": "https://www.edmundoptics.com/4582",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {}
+}
