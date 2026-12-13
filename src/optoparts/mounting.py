@@ -1,0 +1,138 @@
+"""Evidence-only screening of an ordered optic-to-breadboard chain."""
+from __future__ import annotations
+
+from . import compatibility, store
+
+# Only interpret designations used in the reviewed post/mount records.
+_THREADS = {"M4", "M6", "M4 x 0.7", "M6 x 1", "8-32", "1/4-20"}
+_OPTICS = compatibility._LENSES | {"mirror", "catalog-mirror"}
+_ROLES = ("optic", "holder", "post", "post_holder", "base", "breadboard")
+_MECHANICS = {
+    "holder": {"mirror-mount", "kinematic-mirror-mount"},
+    "post": {"post", "mounting-post", "pillar-post", "pedestal-post"},
+    "post_holder": {"post-holder"},
+    "base": {"base", "base-plate", "mount-base", "base-mount", "magnetic-base", "kinematic-base"},
+    "breadboard": {"optical-breadboard"},
+}
+
+
+def _role(part: dict) -> str:
+    if part["category"] != "optomechanics":
+        return "optic" if part["category"] in _OPTICS else "unsupported"
+    if compatibility._holder(part):
+        return "holder"
+    subtype = part["component"]["subtype"]
+    return next((role for role, types in _MECHANICS.items() if subtype in types), "unsupported")
+
+
+def _attrs(part: dict) -> dict:
+    return part["component"].get("attributes") or {}
+
+
+def _threads(left: dict, right: dict, left_key: str, right_key: str) -> dict:
+    """Compare only the named interfaces. '&' separates listed alternatives, not '/'."""
+    evidence = {left_key: _attrs(left).get(left_key), right_key: _attrs(right).get(right_key)}
+    missing = []
+    options = []
+    for key, raw in evidence.items():
+        labels = {s.strip() for s in raw.split("&")} if isinstance(raw, str) else set()
+        if not labels or not labels <= _THREADS:
+            missing.append(f"Unambiguous {key.replace('_', ' ')} designation (component.attributes.{key})")
+        options.append(labels)
+    a, b = options
+    status = "unknown"
+    reasons = []
+    if not missing:
+        if a & b:
+            status = "thread_designation_match"
+            reasons.append(f"Shared designation: {', '.join(sorted(a & b))}.")
+        elif {s.split()[0] for s in a} & {s.split()[0] for s in b}:
+            # M4 alone does not state the pitch shown in 'M4 x 0.7'.
+            missing.append("Explicit pitch on both metric threads")
+        else:
+            status = "incompatible"
+            reasons.append(f"No shared thread: {left_key} = {evidence[left_key]}, {right_key} = {evidence[right_key]}.")
+    return {"status": status, "evidence": evidence, "missing": missing, "reasons": reasons,
+            "limits": "Designation only; verify pitch, mating gender, hardware and engagement separately."}
+
+
+def _post_diameter(post: dict, holder: dict) -> dict:
+    # A holder's component.diameter_mm is not the diameter it accepts.
+    diameter = compatibility._mm(post["component"].get("diameter_mm"))
+    accepted = compatibility._mm(_attrs(holder).get("post_diameter_mm"))
+    status = "unknown"
+    missing, reasons = [], []
+    if diameter is None:
+        missing.append("post component.diameter_mm")
+    if accepted is None:
+        missing.append("post holder component.attributes.post_diameter_mm (accepted post diameter)")
+    if not missing:
+        status = "diameter_match" if diameter == accepted else "incompatible"
+        reasons.append(f"Post diameter {diameter} mm; holder accepts {accepted} mm.")
+    return {"status": status, "evidence": {"diameter_mm": diameter, "post_diameter_mm": accepted},
+            "missing": missing, "reasons": reasons, "limits": "Diameter only; verify clamping and insertion depth."}
+
+
+def _check(left: dict, right: dict, interface: str) -> dict:
+    if interface == "optic_to_holder":
+        return compatibility.check(left, right)
+    if interface == "holder_to_post":
+        key = "top_thread" if "top_thread" in _attrs(right) else "stud"
+        return _threads(left, right, "post_thread", key)
+    if interface == "post_to_post_holder":
+        return _post_diameter(left, right)
+    # Require an explicit mating fastener, not just another threaded hole or a generic thread.
+    if interface == "post_holder_to_base":
+        return _threads(left, right, "base_thread", "post_holder_stud")
+    if interface == "base_to_breadboard":
+        return _threads(left, right, "breadboard_stud", "hole_thread")
+    return {"status": "unknown", "missing": [],
+            "reasons": ["Unsupported adjacency; supply parts in optic, holder, post, post holder, base, breadboard order."]}
+
+
+def _height(parts: list[dict], roles: list[str], target: float | None) -> dict:
+    if target is None:
+        return {"status": "not_requested", "target_mm": None}
+    evidence = {}
+    for part, role in zip(parts, roles):
+        if role == "holder":
+            for key in ("optical_axis_height_mm", "centerline_height_mm"):
+                if (value := compatibility._mm(_attrs(part).get(key))) is not None:
+                    evidence.setdefault(part["id"], {})[key] = value
+    missing = ["Installed post height range above the breadboard, including insertion depth and base offset",
+               "Common mounting datum for the holder and post"]
+    if not evidence:
+        missing.append("Holder optical axis height")
+    return {"status": "unknown", "target_mm": target, "evidence": evidence, "missing": missing,
+            "reasons": ["Nominal part lengths do not establish installed beam height."]}
+
+
+def check_mounting_chain(part_ids: list[str], beam_height_mm: float | None = None) -> dict:
+    """Screen 2–6 adjacent parts in optic → holder → post → post holder → base → breadboard order.
+
+    Subchains are allowed. Unknown IDs or invalid inputs raise ValueError. Each check
+    describes only the stated dimensions or thread designations. A known conflict
+    overrides missing data; even all nominal matches cannot certify the assembly.
+    """
+    if (not isinstance(part_ids, list) or not 2 <= len(part_ids) <= len(_ROLES)
+            or any(not isinstance(pid, str) or not pid.strip() for pid in part_ids)):
+        raise ValueError("part_ids must be a list of 2 to 6 non-empty part IDs")
+    if beam_height_mm is not None and compatibility._mm(beam_height_mm) is None:
+        raise ValueError("beam_height_mm must be a positive finite number")
+    parts = []
+    for pid in part_ids:
+        part = store.get(pid)
+        if part is None:
+            raise ValueError(f"unknown part {pid!r}")
+        parts.append(part)
+    roles = [_role(part) for part in parts]
+    checks = []
+    for i, (left, right) in enumerate(zip(parts, parts[1:])):
+        interface = f"{roles[i]}_to_{roles[i + 1]}"
+        checks.append({"interface": interface, "from_id": left["id"], "to_id": right["id"],
+                       **_check(left, right, interface)})
+    conflict = any(row["status"] == "incompatible" for row in checks)
+    return {"status": "incompatible" if conflict else "unknown", "part_ids": [p["id"] for p in parts],
+            "roles": roles, "missing_roles": [role for role in _ROLES if role not in roles],
+            "checks": checks, "beam_height": _height(parts, roles, beam_height_mm),
+            "limits": "Direct interfaces only. Nominal matches do not establish retention, clearance or assembly fit."}

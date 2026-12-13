@@ -7,7 +7,8 @@ from mcp.server.mcpserver import MCPServer
 from pydantic import StrictBool, StrictFloat, StrictInt
 from typing_extensions import NotRequired, TypedDict
 
-from . import bom, compatibility, engineering, equivalents, export, gaussian, materials, optics, store, throughput
+from . import (bom, compatibility, engineering, equivalents, export, focusing, gaussian,
+               imaging, materials, mounting, optics, relay, store, throughput)
 
 INSTRUCTIONS = """\
 optoparts: a searchable database of optics and optomechanics. Only supported lens and
@@ -147,11 +148,49 @@ def spectral_stack(part_ids: list[str], wavelengths_nm: list[StrictFloat],
 
 
 @mcp.tool()
+def check_mounting_chain(part_ids: list[str], beam_height_mm: StrictFloat | None = None) -> dict[str, Any]:
+    """Screen adjacent IDs in optic, holder, post, post holder, base, breadboard order. Missing evidence stays unknown."""
+    return mounting.check_mounting_chain(part_ids, beam_height_mm)
+
+
+@mcp.tool()
+def select_imaging_lens(sensor_width_mm: StrictFloat, sensor_height_mm: StrictFloat,
+                        pixels_x: StrictInt, pixels_y: StrictInt, field_width_mm: StrictFloat,
+                        feature_um: StrictFloat | None = None, min_pixels: StrictFloat = 2.0,
+                        mount: str | None = None, limit: StrictInt = 5) -> dict[str, Any]:
+    """Screen fixed-magnification lenses for field width and geometric sampling, not resolved contrast."""
+    return imaging.select_imaging_lens(sensor_width_mm, sensor_height_mm, pixels_x, pixels_y,
+                                       field_width_mm, feature_um, min_pixels, mount, limit)
+
+
+@mcp.tool()
+def select_focusing_lens(wavelength_nm: StrictFloat, input_diameter_mm: StrictFloat,
+                         working_distance_mm: StrictFloat, tolerance_pct: StrictFloat = 5.0,
+                         budget: StrictFloat | None = None, currency: str = 'USD', limit: StrictInt = 5) -> dict[str, Any]:
+    """Find lenses focusing a hard-edged collimated beam at a working distance from the rear lens vertex."""
+    return focusing.select_focusing_lens(wavelength_nm, input_diameter_mm, working_distance_mm,
+                                          tolerance_pct, budget, currency, limit)
+
+
+@mcp.tool()
+def design_relay(wavelength_nm: StrictFloat, magnification: StrictFloat, input_na: StrictFloat,
+                 tolerance_pct: StrictFloat = 2.0, max_length_mm: StrictFloat = 500.0,
+                 budget: StrictFloat | None = None, currency: str = 'USD', limit: StrictInt = 3) -> dict[str, Any]:
+    """Design an inverted 4f relay. Use positive target magnitude, object NA, total object-to-image length.
+
+    Pass the result's image_distance_mm to simulation and export to preserve the fixed image plane.
+    """
+    return relay.design_relay(wavelength_nm, magnification, input_na, tolerance_pct, max_length_mm,
+                              budget, currency, limit)
+
+
+@mcp.tool()
 def design_expander(wavelength_nm: StrictFloat, input_diameter_mm: StrictFloat, magnification: StrictFloat,
                     m2: StrictFloat = 1.0, tolerance_pct: StrictFloat = 2.0, max_length_mm: StrictFloat = 300.0,
                     inventory: dict[str, StrictInt] | None = None, budget: StrictFloat | None = None,
-                    currency: str = "USD", inventory_only: StrictBool = False, limit: StrictInt = 3) -> dict[str, Any]:
-    """Design a beam expander from catalog parts for an input beam diameter and target magnification.
+                    currency: str = "USD", inventory_only: StrictBool = False, limit: StrictInt = 3,
+                    architecture: Literal['galilean', 'keplerian'] = 'galilean') -> dict[str, Any]:
+    """Design an expander from the input 1/e² waist diameter. Keplerian designs have a real internal focus.
 
     Set magnification tolerance in percent and maximum length in mm. Inventory maps part IDs to
     counts on hand; inventory_only restricts designs to stock. Budget is in the requested currency.
@@ -160,7 +199,7 @@ def design_expander(wavelength_nm: StrictFloat, input_diameter_mm: StrictFloat, 
     return design(wavelength_nm=wavelength_nm, input_diameter_mm=input_diameter_mm,
                   magnification=magnification, m2=m2, tolerance_pct=tolerance_pct,
                   max_length_mm=max_length_mm, inventory=inventory, budget=budget,
-                  currency=currency, inventory_only=inventory_only, limit=limit)
+                  currency=currency, inventory_only=inventory_only, limit=limit, architecture=architecture)
 
 
 @mcp.tool()

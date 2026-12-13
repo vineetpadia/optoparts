@@ -1,4 +1,4 @@
-"""First-order Galilean design with prescription-based ray checks and purchasing estimates."""
+"""First-order Galilean and Keplerian design with prescription-based ray checks and purchasing estimates."""
 from __future__ import annotations
 
 import math
@@ -30,13 +30,14 @@ class _Lens:
         return radii[-1], self.c * height + self.d * slope, max(map(abs, radii))
 
 
-def _prescription(part, wavelength, on_hand, currency):
+def _prescription(part, wavelength, on_hand, currency, *, flip=None):
     lens = part['lens']
     aperture = lens.get('clear_aperture_mm')
     if not aperture or aperture <= 0 or not store.covers_wavelength(part, wavelength):
         return None
     # Both lenses present their catalog collimated side to the outside of the telescope.
-    flip = lens['efl_mm'] > 0
+    if flip is None:
+        flip = lens['efl_mm'] > 0
     surfaces, length = optics.element_surfaces(part, flipped=flip)
     a, b, c, d, n = 1., 0., 0., 1., 1.
     heights = []
@@ -55,19 +56,22 @@ def _prescription(part, wavelength, on_hand, currency):
     return _Lens(part, heights, c, d, length, aperture, cost, on_hand)
 
 
-def _pairs(negative, positive, target, radius, slope, tolerance, max_length, budget):
+def _pairs(inputs, positive, target, radius, slope, tolerance, max_length, budget):
     positive.sort(key=lambda lens: lens.f)
     focals = [lens.f for lens in positive]
-    for first in negative:
+    for first in inputs:
         y, u, peak = first.transmit(radius, slope)
         if 2 * peak > first.aperture:
             continue
-        ideal = -first.f * target
+        ideal = abs(first.f) * target
         lo = bisect_left(focals, ideal * (1 - tolerance))
         hi = bisect_right(focals, ideal * (1 + tolerance))
         for second in positive[lo:hi]:
             # Set C of M2 * translation(gap) * M1 to zero, not gap = nominal f1+f2.
-            gap = -first.heights[-1][0] / first.c - second.d / second.c
+            focus = -first.heights[-1][0] / first.c
+            gap = focus - second.d / second.c
+            if first.f > 0 and (second.f <= first.f or not 0 < focus < gap):
+                continue  # An expanding Keplerian must have a real intermediate focus in air.
             length = gap + first.length + second.length
             if gap <= 0 or length > max_length:
                 continue
@@ -104,8 +108,12 @@ def _spacing_sweep(first, second, gap, radius, slope):
 def design_expander(wavelength_nm: float, input_diameter_mm: float, magnification: float,
                     m2: float = 1.0, tolerance_pct: float = 2.0, max_length_mm: float = 300.0,
                     inventory: dict[str, int] | None = None, budget: float | None = None,
-                    currency: str = 'USD', inventory_only: bool = False, limit: int = 3) -> dict:
-    """Screen Galilean expanders for a circular input waist at the first vertex."""
+                    currency: str = 'USD', inventory_only: bool = False, limit: int = 3,
+                    architecture: str = 'galilean') -> dict:
+    """Screen afocal expanders for a circular input waist at the first vertex."""
+    if architecture not in ('galilean', 'keplerian'):
+        raise ValueError('architecture must be galilean or keplerian')
+    keplerian = architecture == 'keplerian'
     for name, value in [('wavelength_nm', wavelength_nm), ('input_diameter_mm', input_diameter_mm),
                         ('magnification', magnification), ('m2', m2), ('max_length_mm', max_length_mm),
                         ('tolerance_pct', tolerance_pct)]:
@@ -117,7 +125,7 @@ def design_expander(wavelength_nm: float, input_diameter_mm: float, magnificatio
         raise ValueError('limit must be between 1 and 20')
     currency = bom.build_bom([], inventory, budget, currency)['currency']
     owned = {k.strip().casefold() for k, v in (inventory or {}).items() if v}
-    positive, negative = [], []
+    positive, inputs = [], []
     for part in store.load_all():
         if part['category'] != 'lens':
             continue
@@ -125,15 +133,23 @@ def design_expander(wavelength_nm: float, input_diameter_mm: float, magnificatio
         if inventory_only and not on_hand:
             continue
         try:
+            if keplerian and part['lens']['efl_mm'] <= 0:
+                continue
             lens = _prescription(part, wavelength_nm, on_hand, currency)
+            if lens and lens.f > 0:
+                positive.append(lens)
+                if keplerian:
+                    entrance = _prescription(part, wavelength_nm, on_hand, currency, flip=False)
+                    if entrance:
+                        inputs.append(entrance)
+            elif lens and not keplerian:
+                inputs.append(lens)
         except (KeyError, ValueError, ZeroDivisionError):
             continue  # Missing dispersion data or invalid prescription.
-        if lens:
-            (negative if lens.f < 0 else positive).append(lens)
     radius = input_diameter_mm / 2
     slope = complex(0, -m2 * wavelength_nm * 1e-6 / (math.pi * radius))
     tol = tolerance_pct / 100
-    candidates = _pairs(negative, positive, magnification, radius, slope, tol, max_length_mm, budget)
+    candidates = _pairs(inputs, positive, magnification, radius, slope, tol, max_length_mm, budget)
     shortlist = nsmallest(50 * limit, candidates, key=lambda pair: pair[0])
     results = []
     examined = 0
@@ -147,7 +163,8 @@ def design_expander(wavelength_nm: float, input_diameter_mm: float, magnificatio
         if not trace['afocal'] or trace.get('error') or trace['rays_vignetted']:
             continue
         actual = trace['output_beam_diameter_mm'] / input_diameter_mm
-        if not math.isfinite(actual) or abs(actual / magnification - 1) > tol:
+        if ((trace['beam_magnification'] < 0) != keplerian or not math.isfinite(actual)
+                or actual <= 1 or abs(actual / magnification - 1) > tol):
             continue
         ids = [first.part['id'], second.part['id']]
         cost = bom.build_bom(ids, inventory, budget, currency)
@@ -159,6 +176,8 @@ def design_expander(wavelength_nm: float, input_diameter_mm: float, magnificatio
         design = [{'part_id': e['part']['id'], 'gap_before_mm': e['gap_before_mm'],
                    'flipped': e['flipped']} for e in elements]
         results.append({'elements': design, 'source': source, 'wavelength_nm': wavelength_nm,
+                        'architecture': architecture, 'efl_mm': [first.f, second.f],
+                        'intermediate_focus_after_first_mm': -first.heights[-1][0] / first.c if keplerian else None,
                         'vertex_length_mm': length, 'air_gap_mm': gap, 'ray_trace': trace,
                         'gaussian': {'magnification': mag, 'output_diameter_mm': input_diameter_mm * mag,
                                      'divergence_mrad': divergence,
@@ -171,12 +190,13 @@ def design_expander(wavelength_nm: float, input_diameter_mm: float, magnificatio
         if len(results) == limit:
             break
     return {'results': results, 'ray_checked': examined,
-            'requirements': dict(wavelength_nm=wavelength_nm, input_diameter_mm=input_diameter_mm,
+            'requirements': dict(architecture=architecture, wavelength_nm=wavelength_nm, input_diameter_mm=input_diameter_mm,
                                  magnification=magnification, m2=m2, tolerance_pct=tolerance_pct,
                                  max_length_mm=max_length_mm, inventory_only=inventory_only, budget=budget, currency=currency),
-            'eligible_lenses': {'negative': len(negative), 'positive': len(positive)},
+            'eligible_lenses': {'negative': 0 if keplerian else len(inputs), 'positive': len(positive)},
             'limits': [
-                'Galilean pairs with recorded clear apertures only. Shortlist favors priced pairs, inventory, clipping below 1% per aperture, then cost; not exhaustive.',
+                *(['Real intermediate paraxial focus measured from first lens rear vertex. Inverted beam. No irradiance or damage assessment.'] if keplerian else []),
+                'Pairs with recorded clear apertures only. Shortlist favors priced pairs, inventory, clipping below 1% per aperture, then cost; not exhaustive.',
                 'Gaussian: centered 1/e² waist at first vertex, paraxial M² envelope without truncation. Divergence is a half-angle.',
                 'Ray trace: collimated geometric pupil out to input radius. Check residual divergence, clipping and alignment separately.',
                 'Length is vertex to vertex. Budget and inventory cover lenses only; holders are suggestions. Verify mechanical clearance and stock.',

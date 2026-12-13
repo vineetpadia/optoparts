@@ -190,6 +190,22 @@ substitutes are approximate, never certified drop-ins. Throughput multiplies sin
 transmission fractions from numerical vendor curves, not digitized plots. Gaps larger
 than `--max-gap-nm` (default 1 nm) yield unknown; use 0 for exact samples only.
 
+### Other prototype workflows
+
+```bash
+optoparts expander --architecture keplerian --wavelength 532 --diameter 2 --magnification 4 --max-length 150
+optoparts focus --wavelength 532 --diameter 5 --working-distance 100 --budget 100
+optoparts relay --wavelength 532 --magnification 1 --input-na 0.02 --max-length 500
+optoparts imaging --sensor-width 8 --sensor-height 6 --pixels-x 1600 --pixels-y 1200 --field-width 16 --feature-um 20 --mount C
+optoparts mount-chain eksma:112-0105E optosigma:LHCM-12.7 --beam-height 75
+```
+
+- Keplerian expanders use two positive lenses, invert the pupil, and have a real intermediate focus. The reported focus is paraxial, measured from the first lens's rear vertex. Irradiance and damage limits are not assessed.
+- `focus` uses a hard-edged collimated pupil. Working distance is from the rear vertex to the minimum geometric RMS spot, not the effective focal length.
+- `relay` accepts a positive magnification magnitude and reports signed, inverted magnification. Maximum length runs from object to image. For both `focus` and `relay`, pass `image_distance_mm` along with `elements`, `source` and `wavelength_nm` to simulation/export to preserve the evaluated plane.
+- `imaging` screens fixed-magnification lenses for your sensor geometry. Pixel sampling alone cannot establish optical resolution. Unknown image-circle coverage is flagged.
+- `mount-chain` checks two to six adjacent components in this order: optic, holder, post, post holder, base, breadboard. An explicit mismatch rules a chain out. Missing hardware or installed-height data remains unknown, even if nominal dimensions agree.
+
 ## Use from an agent (MCP)
 
 ```json
@@ -212,7 +228,10 @@ Tools:
 | `build_bom` | inventory-aware quantity tiers, price completeness and budget |
 | `propagate_gaussian` | circular Gaussian envelope through thin lenses |
 | `get_spectrum`, `spectral_stack` | retrieve samples or estimate serial filter transmission |
-| `design_expander` | screen two-lens Galilean systems; pass a result's `elements`, `wavelength_nm` and `source` to simulation or export |
+| `design_expander` | screen Galilean or Keplerian systems; pass `elements`, `wavelength_nm` and `source` to simulation or export |
+| `select_focusing_lens`, `design_relay` | select a focusing lens or an inverted 4f relay and report the evaluated image plane |
+| `select_imaging_lens` | screen machine-vision lenses by sensor, field, feature size and mount |
+| `check_mounting_chain` | inspect adjacent mechanical interfaces and missing assembly evidence |
 | `simulate_system` | sequential real ray trace of parts + gaps: EFL, image distance, RMS/max spot, Airy radius, vignetting, afocal beam output, BOM and total price |
 | `export_system` | export a system to Zemax `.zmx` or a runnable Optiland script (verified against Optiland to <1e-6) |
 | `refractive_index` | n(λ) for ~1250 glasses and crystals |

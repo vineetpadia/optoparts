@@ -82,13 +82,48 @@ def test_beam_and_throughput(capsys, catalog):
     assert stack["results"][1]["transmission_fraction"] is None
 
 
+def test_keplerian_design_and_export(capsys, tmp_path, monkeypatch):
+    pair = [store.get('newport:KPX513'), store.get('newport:KPX582')]
+    monkeypatch.setattr(store, 'load_all', lambda: pair)
+    output = tmp_path / 'keplerian'
+    report = _both(capsys, ['expander', '--architecture', 'keplerian', '--wavelength', '532',
+                            '--diameter', '2', '--magnification', '4', '--output-dir', str(output)],
+                   'design_expander', architecture='keplerian', wavelength_nm=532,
+                   input_diameter_mm=2, magnification=4)
+    design, = report['results']
+    assert all(f > 0 for f in design['efl_mm'])
+    assert 0 < design['intermediate_focus_after_first_mm'] < design['air_gap_mm']
+    assert design['ray_trace']['beam_magnification'] == pytest.approx(-4, rel=0.02)
+    assert 'Keplerian' in (output / 'layout.svg').read_text()
+    assert not mcp_server.design_expander(532, 2, 4)['results']
+    assert not mcp_server.design_expander(532, 2, 4, architecture='keplerian', max_length_mm=50)['results']
+
+
+def test_design_commands(capsys):
+    focus = _both(capsys, ['focus', '--wavelength', '532', '--diameter', '5', '--working-distance', '100', '--limit', '1'],
+                  'select_focusing_lens', wavelength_nm=532, input_diameter_mm=5, working_distance_mm=100, limit=1)
+    assert 95 <= focus['results'][0]['image_distance_mm'] <= 105
+    relay = _both(capsys, ['relay', '--wavelength', '532', '--magnification', '1', '--input-na', '0.02', '--limit', '1'],
+                  'design_relay', wavelength_nm=532, magnification=1, input_na=.02, limit=1)
+    assert relay['results'][0]['ray_magnification'] == pytest.approx(-1, rel=.02)
+    choices = _both(capsys, ['imaging', '--sensor-width', '8', '--sensor-height', '6', '--pixels-x', '1600',
+                             '--pixels-y', '1200', '--field-width', '16', '--feature-um', '20'],
+                    'select_imaging_lens', sensor_width_mm=8, sensor_height_mm=6, pixels_x=1600, pixels_y=1200,
+                    field_width_mm=16, feature_um=20)
+    assert choices['results'][0]['pixels_per_feature'] >= 2
+    ids = ['eksma:112-0105E', 'optosigma:LHCM-12.7']
+    chain = _both(capsys, ['mount-chain', *ids, '--beam-height', '75'],
+                  'check_mounting_chain', part_ids=ids, beam_height_mm=75)
+    assert chain['status'] == 'unknown'
+
+
 def test_expander_lazy_dispatch(capsys, monkeypatch):
     prototype = ModuleType("optoparts.prototype")
     prototype.design_expander = lambda **kwargs: kwargs
     monkeypatch.setitem(sys.modules, prototype.__name__, prototype)
     monkeypatch.setattr(optoparts, "prototype", prototype, raising=False)
     args = ["expander", "--wavelength", "633", "--diameter", "1", "--magnification", "3"]
-    required = dict(wavelength_nm=633, input_diameter_mm=1, magnification=3)
+    required = dict(wavelength_nm=633, input_diameter_mm=1, magnification=3, architecture='galilean')
     defaults = _both(capsys, args, "design_expander", **required)
     assert defaults == dict(**required, m2=1, tolerance_pct=2, max_length_mm=300, inventory=None,
                             budget=None, currency="USD", inventory_only=False, limit=3)

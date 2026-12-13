@@ -12,9 +12,11 @@ from . import export, store
 def _layout(design):
     ids = [escape(e['part_id']) for e in design['elements']]
     half = 70 / design['gaussian']['magnification']
+    focus = design.get('intermediate_focus_after_first_mm')
+    waist = f'L{180 + 480 * focus / design["air_gap_mm"]:.2f} 150' if focus is not None else ''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310">
     <rect width="840" height="310" fill="#101e32"/>
-    <path d="M20 {150-half} H180 L660 80 H820 V220 H660 L180 {150+half} H20Z" fill="#47d9b4" opacity=".45"/>
+    <path d="M20 {150-half} H180 {waist} L660 80 H820 V220 H660 {waist} L180 {150+half} H20Z" fill="#47d9b4" opacity=".45"/>
     <path d="M20 150 H820" stroke="#fff" stroke-dasharray="6 6"/>
     <path d="M180 55 V245 M660 55 V245" stroke="#b1e4ff" stroke-width="8"/>
     <g font-family="sans-serif" text-anchor="middle" font-size="16" fill="white">
@@ -22,7 +24,7 @@ def _layout(design):
     <text x="420" y="71">Vertex gap {design['air_gap_mm']:.3f} mm</text>
     <text x="90" y="106">Ø {design['source']['beam_diameter_mm']:g} mm</text>
     <text x="744" y="70">Ø {design['gaussian']['output_diameter_mm']:.3f} mm</text>
-    <text x="420" y="282">{design['wavelength_nm']:g} nm · Gaussian envelope schematic · not to scale</text>
+    <text x="420" y="282">{design['wavelength_nm']:g} nm · {design['architecture'].title()} expander · schematic, not to scale</text>
     </g></svg>'''
 
 

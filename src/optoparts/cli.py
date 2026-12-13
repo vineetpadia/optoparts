@@ -33,7 +33,7 @@ def _beam_options(parser: argparse.ArgumentParser) -> None:
 
 
 def _design_commands(sub) -> None:
-    from . import bom, compatibility, engineering, equivalents, gaussian, store, throughput
+    from . import bom, compatibility, engineering, equivalents, focusing, gaussian, imaging, mounting, relay, store, throughput
 
     def command(name, handler, help_text):
         parser = sub.add_parser(name, help=help_text, description=help_text)
@@ -97,7 +97,38 @@ def _design_commands(sub) -> None:
     stack.add_argument("--wavelengths", dest="wavelengths_nm", type=float, nargs="+", required=True, help="nm")
     stack.add_argument("--max-gap-nm", type=float, default=1.0, help="maximum interpolation interval (default: 1 nm)")
 
+    chain = command('mount-chain', mounting.check_mounting_chain, 'Check an ordered mounting chain or adjacent subset')
+    chain.add_argument('part_ids', nargs='+', help='optic, holder, post, post holder, base, breadboard')
+    chain.add_argument('--beam-height', dest='beam_height_mm', type=float, help='required beam height in mm')
+
+    camera = command('imaging', imaging.select_imaging_lens, 'Screen fixed-magnification lenses against active sensor geometry')
+    for dimension in ('sensor-width', 'sensor-height', 'field-width'):
+        camera.add_argument('--' + dimension, dest=dimension.replace('-', '_') + '_mm', type=float,
+                            required=True, help='mm')
+    camera.add_argument('--pixels-x', type=int, required=True)
+    camera.add_argument('--pixels-y', type=int, required=True)
+    camera.add_argument('--feature-um', type=float, help='minimum feature size in micrometres')
+    camera.add_argument('--min-pixels', type=float, default=2., help='sampling requirement, not optical resolution')
+    camera.add_argument('--mount')
+    camera.add_argument('--limit', type=int, default=5)
+
+    focus = command('focus', focusing.select_focusing_lens, 'Select a focusing lens for a collimated pupil')
+    focus.add_argument('--diameter', dest='input_diameter_mm', required=True, type=float, help='hard-edged pupil diameter in mm')
+    focus.add_argument('--working-distance', dest='working_distance_mm', required=True, type=float, help='mm from rear vertex')
+    relay_cmd = command('relay', relay.design_relay, 'Design an inverted 4f relay')
+    relay_cmd.add_argument('--magnification', required=True, type=float, help='positive magnitude of lateral magnification')
+    relay_cmd.add_argument('--input-na', required=True, type=float, help='object-side numerical aperture')
+    relay_cmd.add_argument('--max-length', dest='max_length_mm', type=float, default=500., help='object to image in mm')
+    for cmd, tolerance, count in ((focus, 5., 5), (relay_cmd, 2., 3)):
+        cmd.add_argument('--wavelength', dest='wavelength_nm', required=True, type=float, help='nm')
+        cmd.add_argument('--budget', type=float, help='maximum lens cost')
+        cmd.add_argument('--currency', default='USD')
+        cmd.add_argument('--tolerance-pct', type=float, default=tolerance)
+        cmd.add_argument('--limit', type=int, default=count)
+
     expander = command("expander", design_expander, "Design a catalog beam expander")
+    expander.add_argument('--architecture', choices=('galilean','keplerian'), default='galilean',
+                          help='Keplerian uses two positive lenses with a real intermediate focus')
     _beam_options(expander)
     expander.add_argument("--diameter", dest="input_diameter_mm", type=float, required=True,
                           help="1/e² waist diameter at the first lens vertex in mm")
