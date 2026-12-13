@@ -13,7 +13,7 @@
   "waveplate": null,
   "component": {
     "subtype": "support-rod",
-    "diameter_mm": null,
+    "diameter_mm": 32.0,
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
@@ -26,12 +26,17 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "top_thread": "M6",
+      "top_thread_gender": "female",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 40",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 40; 2SR32: 32 mm rod with M6 tapped holes at both ends.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=40",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

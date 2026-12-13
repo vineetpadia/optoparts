@@ -118,13 +118,55 @@ def rows(page: int, text: str):
                     subtype='lens-tube', length_mm=None if high else float(low), attributes=attrs)
 
 
+def interface_evidence(page: int, code: str, spec: ComponentSpec) -> tuple[dict, str]:
+    """Combine the row with its reviewed Main Catalog drawing and table headers.
+
+    Some labels are outlines, not text. Pitches below are local to the indicated
+    family, not defaults for metric threads. Keep rows() as the raw transcription.
+    """
+    attrs = spec.attributes
+    note = f'Edmund Optics 2026 Main Catalog, page {page}'
+    if page == 248 and code == '4125':
+        table = 'Pedestal Extenders' if spec.subtype == 'pedestal-extender' else 'Pedestal Posts'
+        return dict(top_thread_gender='female', bottom_thread_gender='female'), (
+            f'{note}: {table} table specifies tapped holes at both top and bottom.')
+    if page == 249 and code == '4669':
+        # The female ends are not identified as top vs bottom. Only the stud
+        # column identifies which removable screw the SKU is supplied with.
+        stud = {'M4': 'M4 x 0.7', 'M6': 'M6 x 1', '8-32': '8-32', '1/4-20': '1/4-20'}[attrs['stud']]
+        return dict(stud=stud, stud_gender='male'), (
+            f'{note}: Stud column identifies the preinstalled set screw. Both post ends are female; '
+            'the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English).')
+    if page == 249 and code == '2786':
+        # Use the contact circle in the end view, not the holder outside
+        # diameter (25.4 mm) or the thumbscrew knob diameter (13.97 mm).
+        return dict(post_diameter_mm=12.7, base_thread_gender='female',
+                    post_hole_depth_mm=round(spec.length_mm - 6.35, 2)), (
+            f'{note}: Post Holders center the 12.7 mm posts described alongside. Drawing shows '
+            '12.7 mm contact diameter and internal 1/4-20 or M6 x 1.0 base thread. '
+            'Post hole depth is holder length minus 6.35 mm, not installed insertion depth.')
+    if page == 260 and code == '4021':
+        thread = {'M4': 'M4 x 0.7', '8-32': '8-32', 'M4 & 8-32': 'M4 x 0.7 & 8-32'}[attrs['post_thread']]
+        return dict(post_thread=thread, post_thread_gender='female'), (
+            f'{note}: Compact Mirror & Lens Mounts post mounting columns select the thread(s); '
+            'section drawing labels the tapped hole M4 x 0.7 or #8-32.')
+    if page == 260 and code == '3171':
+        return dict(post_thread='1/4-20 & M6 x 1', post_thread_gender='female',
+                    centerline_height_mm=attrs['B_mm']), (
+            f'{note}: Optic Component Mounts have two tapped post holes, shown as 1/4-20 and '
+            'M6 x 1.0. Drawing dimension B runs from either mounting flat to the optical centerline.')
+    return {}, note
+
+
 def build_part(page, date, row):
     stock, price, bulk, code, title, spec = row
     url = family_url(code)
     tiers = [PriceTier(min_quantity=bulk[0], unit_price=float(bulk[1]))] if bulk else []
     offer = Offer(vendor=VENDOR, sku=stock, url=url, currency='USD', unit_price=float(price),
                   tiers=tiers, buyable=True, in_stock=None, retrieved_at=date)
-    source = Source(kind='catalog-pdf', url=url, retrieved_at=date, note=f'Edmund Optics 2026 Main Catalog, page {page}')
+    updates, note = interface_evidence(page, code, spec)
+    spec = spec.model_copy(update={'attributes': {**spec.attributes, **updates}})
+    source = Source(kind='catalog-pdf', url=url, retrieved_at=date, note=note)
     part = Part(id=f'{VENDOR}:{stock}', vendor=VENDOR, part_number=stock, title=title,
                 category='optomechanics', family=FAMILIES[code], component=spec, offer=offer, sources=[source])
     path = store._path(part)

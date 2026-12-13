@@ -13,7 +13,7 @@
   "waveplate": null,
   "component": {
     "subtype": "pillar-post",
-    "diameter_mm": null,
+    "diameter_mm": 25.0,
     "width_mm": null,
     "height_mm": 250.0,
     "length_mm": null,
@@ -26,12 +26,17 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "top_thread": "M6",
+      "top_thread_gender": "female",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 51",
+      "note": "Research_Tools.pdf, PDF page 51; Post drawing and description: 25 mm diameter, M6 taps at both ends.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=51",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

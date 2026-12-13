@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M6",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 67",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 67; M6 hole 5 mm deep; application shows 3MP with separate 3AH6-6.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=67",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

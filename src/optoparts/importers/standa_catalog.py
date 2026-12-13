@@ -3,8 +3,10 @@
 Only accept complete printed codes on reviewed product pages. The running
 text also names compatible accessories, other series and old model numbers.
 """
+import hashlib
 import json
 import re
+from dataclasses import dataclass
 from functools import cache
 from pathlib import Path
 
@@ -317,15 +319,183 @@ def specs(page, sku, before, after):
     return dict(data, attributes=attrs)
 
 
-def parts(root=ROOT):
+# Many drawing labels are outlines, absent from pdftotext. Bind the reviewed
+# callouts and page/series associations to this PDF and its layout extraction.
+PDF_SHA256 = 'd7f676d881215610ff862e96558a0e07cb5261539a30507cb1352a936fb3a155'
+TEXT_SHA256 = '3edda41abd62b6d2a11f81087a96460205c09ea4aa92549d50644a8bbe50fe88'
+
+
+@dataclass(frozen=True)
+class Interface:
+    note: str
+    attributes: dict
+    diameter_mm: float | None = None  # Outside diameter, never the accepted bore.
+    source_page: int | None = None  # When the ordering and detail pages differ.
+
+
+# Only post mounting holes, not adjustment screws, clearance holes or the
+# retaining-ring thread. Patterns are full matches against already reviewed IDs.
+POST_HOLES = {
+    40: [(r'2MJ63', 'M6', 'Central M6 mounting hole; post attachment shown.')],
+    60: [(r'4LM149-(05|10)', 'M4 & M6', 'M4 bottom and M6 side mounting holes; separate clearance hole.'),
+         (r'4OCM-20', 'M6', 'M6 bottom mounting hole shown on post, not the two 4.5 mm holes.')],
+    61: [(r'4LM13-40', 'M6', 'Post mounting illustrated; M6 hole 6 mm deep below optical axis.'),
+         (r'4SCML-[24]', 'M6', 'Post mounting described; centered radial M6 hole 8 mm deep.')],
+    64: [(r'4LM42-(2|40)', 'M6', 'M6 tapped hole explicitly for mounting posts.')],
+    65: [(r'4H(29|89)', 'M6', 'Central M6 base hole and 3MP post application.'),
+         (r'4PC69', 'M6', 'M6 hole 6 mm deep for post stud.')],
+    66: [(r'4FH57', 'M6', 'M6 tapped mounting holes; 3MP application.'),
+         (r'4CFH-\d\.\d', 'M4', '3MP mounting posts; underside M4 hole 5 mm deep.'),
+         (r'4PH132', 'M6', 'M6 post hole in base, 6 mm deep.')],
+    67: [(r'4OFH-10', 'M6', 'M6 hole 5 mm deep; application shows 3MP with separate 3AH6-6.')],
+    71: [(r'5F21M?-1(-SH)?', 'M6', 'Direct mounting on M6 tip; M4 screws pass through.')],
+    72: [(r'5F21M?-2', 'M6', 'Direct mounting on M6 tip; M4 screws pass through.')],
+    73: [(r'5MBM21-1.*', 'M6', 'Direct mounting on M6 post tips; M4 screws pass through.')],
+    74: [(r'5MBM24.*', 'M6', 'Combined mounting/clearance holes take M6 tips directly.')],
+    75: [(r'5MBM22S.*', 'M6', 'Combined mounting/clearance holes take M6 tips directly.')],
+    80: [(r'5OM6[01].*', 'M6', '5OM60/61: M6 mounting holes for M6 post tips.')],
+    87: [(r'5OM111(-.*)?', 'M4', 'M4 base hole and 3SMP4-47 post application, not M6 adjustment threads.')],
+    96: [(r'5BM59T-1', 'M4', 'M4 tapped mounting holes on three sides for posts or bases.')],
+    97: [(r'5APH59T-1', 'M4', 'M4 tapped mounting holes on three sides for posts or bases.')],
+    100: [(r'5PH50-[123](-H)?', 'M4 & M6', 'M4 and M6 threaded holes for posts or bases.')],
+    101: [(r'5PH51-[12]', 'M4 & M6', 'M4 and M6 holes for posts or bases.'),
+          (r'5PHH50-1', 'M4', 'M4 side hole shown with post mounting, not the insert platform.')],
+    102: [(r'5PPH50-1(-9SH147)?', 'M6', 'M6 threaded holes specified for post mounting.')],
+    104: [(r'5ZYPS', 'M6', 'Three M6 holes; mounting on posts 3MP6.')],
+    108: [(r'5KVDOM-05', 'M4', 'Direct mounting on M4 tip; M3 screws pass through.')],
+    231: [(r'8MUP21-2', 'M6', 'Direct mounting on M6 tip; M4 screws pass through.')],
+    237: [(r'8MFM-1', 'M6', 'Bottom M6 threaded hole 7 mm deep for post mounting.')],
+    285: [(r'10IB-.*', 'M4', 'Mount drawing: M4 bottom hole 2.5 mm deep, separate from fixing screw.'),
+          (r'10IB[SVC]-M-.*', 'M4', 'Mounted diaphragm drawings: M4 bottom hole; post mounting illustrated.')],
+}
+
+
+def interface_evidence(page, sku, kind, text):
+    """Transcribe interfaces for a printed SKU in the reviewed edition only."""
+    if kind == 'optical-breadboard':
+        note = {
+            11: '1HB top-view M6 grid; PDF page 10 specifies tapped M6 mounting surface.',
+            12: '1HB-AL metric M6 tapped holes; imperial version separately designated 1HB-AL-INCH.',
+            13: '1BS and 1BAL: M6 tapped pattern, not the corner clearance holes.',
+            14: '1B-ALE: M6 tapped pattern on 25 mm centers.',
+            24: 'Ordering information and matching 1TS-140B/1TS-140B-ALE top views: M6 hole grid.',
+        }.get(page)
+        if note and 'INCH' not in sku:
+            return Interface(note, dict(hole_thread='M6', hole_thread_gender='female'))
+
+    if page == 46 and sku in ('3MP4-20', '3SMP4-47'):
+        return Interface('Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole.',
+                         dict(stud='M4', stud_gender='male', bottom_thread='M6', bottom_thread_gender='female'), 12)
+    if page == 46 and sku == '3SMP-Inch-05-1.5':
+        return Interface('Drawing: 0.5 inch base diameter, 8-32 top hole and 1/4-20 bottom hole.',
+                         dict(top_thread='8-32', top_thread_gender='female',
+                              bottom_thread='1/4-20', bottom_thread_gender='female'), 12.7)
+    if page == 46 and sku == '3MP-05-3':
+        return Interface('Riser drawing: 8 mm outside diameter; 4.2 mm clearance hole, not a stud.', {}, 8)
+    if page in (46, 48):
+        # L D M m weight (post) or L D d M weight (holder). Never use the
+        # adjacent model's columns, or the dash rows for the special posts.
+        inch = 'Inch' in sku
+        row = re.search(r'(?<!\S)' + re.escape(sku) +
+                        r'[ \t]+\d+(?:\.\d+)?[ \t]+\d+(?:\.\d+)?[ \t]+(\S+)[ \t]+(\S+)[ \t]+0\.\d+\b', text)
+        if row and page == 46 and row.groups() == (('1/4-20', '8-32') if inch else ('M6', 'M4')):
+            return Interface('3MP table and drawing: m is the top hole, M the bottom hole; 3AH adapters separate.',
+                             dict(top_thread=row[2], top_thread_gender='female',
+                                  bottom_thread=row[1], bottom_thread_gender='female'))
+        if row and page == 48 and row.groups() == (('0.5', '1/4-20') if inch else ('12', 'M6')):
+            bore = float(row[1]) * (25.4 if inch else 1)
+            return Interface('3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole.',
+                             dict(post_diameter_mm=bore, base_thread=row[2], base_thread_gender='female'))
+    if page == 47 and sku == '3TPH-13':
+        return Interface('12 mm round post bore and M6 threaded hole in base.',
+                         dict(post_diameter_mm=12, base_thread='M6', base_thread_gender='female'), source_page=49)
+    if kind in ('post-collar', 'post-clamp'):
+        bore = {'3PC8': 12, '3PC8-01': 12, '3PC-05': 12.7, '3PC-05-1': 12.7,
+                '3RPC-12': 12, '3RPC-05': 12.7, '3APC-12-12': 12, '3PC32': 32, '3PC25-01': 25}.get(sku)
+        if bore:
+            return Interface('Post diameter accepted by the bore (drawing and model specifications).',
+                             dict(post_diameter_mm=bore))
+    if page == 40 and kind == 'support-rod':
+        return Interface('2SR32: 32 mm rod with M6 tapped holes at both ends.',
+                         dict(top_thread='M6', top_thread_gender='female',
+                              bottom_thread='M6', bottom_thread_gender='female'), 32)
+    if page == 49 and kind == 'pedestal':
+        return Interface('3MP25 section: 25 mm rod, M4 top and M6 bottom holes. Adapters sold separately.',
+                         dict(top_thread='M4', top_thread_gender='female',
+                              bottom_thread='M6', bottom_thread_gender='female'), 25)
+    if page == 50 and sku == '3EXC45':
+        return Interface('Section shows projecting M6 knob thread for post holder; table side is a slot.',
+                         dict(post_holder_stud='M6', post_holder_stud_gender='male'))
+    if (page, sku) in ((52, '3BP120'), (57, '3MB6')):
+        return Interface('M6 mounting holes on upper surface at 25 mm centers, not projecting studs.',
+                         dict(top_thread='M6', top_thread_gender='female'))
+    if page == 57 and (m := re.search(re.escape(sku) + r'\s+\d+\s+(M[46])\s+upto', text)):
+        return Interface('3CMB table and section: M is the blind top hole for mounts.',
+                         dict(top_thread=m[1], top_thread_gender='female'))
+
+    if page == 58 and kind == 'thread-adapter':
+        # A dash in B denotes the constant-diameter drawing. C/D are hex keys, not threads.
+        row = re.search(r'(?<!\S)' + re.escape(sku) + r'\s+(M[468]|8-32|1/4-20)\s+(M[34]|8-32|1/4-20|-)\s+', text)
+        if row:
+            return Interface('3AH table A/B and two external-thread drawings; 12 mm overall. '
+                             'A single designation applies to the straight stud. No engagement depth specified.',
+                             dict(thread_a=row[1], thread_b=row[1] if row[2] == '-' else row[2],
+                                  thread_a_gender='male', thread_b_gender='male', overall_length_mm=12))
+    if page == 58 and kind == 'mounting-screw':
+        row = re.search(r'(?<!\S)' + re.escape(sku) + r'\s+(\d+)\s+(\d+)\s+(\d+)\s+([\d.]+)\s+(M[346])\s+', text)
+        if row:
+            return Interface('3STS table and drawing: d external thread, h under-head length, H overall, D head diameter.',
+                             dict(screw_thread=row[5], screw_thread_gender='male', under_head_length_mm=int(row[1]),
+                                  overall_length_mm=int(row[2]), head_diameter_mm=float(row[4])))
+        row = re.search(r'(?<!\S)' + re.escape(sku) + r'\s+(\d+)\s+(\d+)\b', text)
+        if row and sku.startswith('3SPS-'):
+            return Interface('3SPS table and section: M6 external thread, h under-head length, H overall.',
+                             dict(screw_thread='M6', screw_thread_gender='male', under_head_length_mm=int(row[1]),
+                                  overall_length_mm=int(row[2])))
+
+    detail = page
+    if page == 81 and kind == 'optical-mount':
+        detail = 80  # Actuator options for 5OM60/61
+    if page == 100 and sku.startswith(('5PH51-', '5PHH50-')):
+        detail = 101  # Page 100 lists stock, not these models' drawings.
+    for pattern, thread, note in POST_HOLES.get(detail, ()):
+        if re.fullmatch(pattern, sku):
+            return Interface(note, dict(post_thread=thread, post_thread_gender='female'), source_page=detail)
+
+
+def catalog_records(root=ROOT, *, require_reviewed=False):
     pdf = root / 'standa' / PDF
+    layout = pdf.with_suffix('.pdf.txt').read_bytes()
+    reviewed = (hashlib.sha256(layout).hexdigest() == TEXT_SHA256
+                and hashlib.sha256(pdf.read_bytes()).hexdigest() == PDF_SHA256)
+    if require_reviewed and not reviewed:
+        raise ValueError('Unreviewed Standa PDF or layout extraction')
     seen = set()
-    for page, text in enumerate(pdf.with_suffix('.pdf.txt').read_text().split('\f'), 1):
+    for page, text in enumerate(layout.decode('utf8').split('\f'), 1):
         for sku, kind, spec in rows(page, text):
-            if sku.casefold() not in seen:
-                seen.add(sku.casefold())
-                yield make(pdf, page, sku, 'optomechanics', kind,
-                           f'{sku} {kind.replace("-", " ")}', **spec)
+            if sku.casefold() in seen:
+                continue
+            seen.add(sku.casefold())
+            evidence = interface_evidence(page, sku, kind, text) if reviewed else None
+            if evidence:
+                spec['attributes'].update(evidence.attributes)
+                if evidence.diameter_mm is not None:
+                    spec['diameter_mm'] = evidence.diameter_mm
+            part = make(pdf, page, sku, 'optomechanics', kind, f'{sku} {kind.replace("-", " ")}', **spec)
+            if evidence:
+                source = part.sources[0]
+                if evidence.source_page and evidence.source_page != page:
+                    source = source.model_copy()
+                    source.url = source.url.split('#')[0] + f'#page={evidence.source_page}'
+                    source.note = f'{PDF}, PDF page {evidence.source_page}'
+                    part.sources.append(source)
+                source.note += '; ' + evidence.note
+            yield part, evidence
+
+
+def parts(root=ROOT):
+    for part, _ in catalog_records(root):
+        yield part
 
 
 def new_parts(records):

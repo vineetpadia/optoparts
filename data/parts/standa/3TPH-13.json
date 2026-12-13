@@ -26,13 +26,23 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_diameter_mm": 12,
+      "base_thread": "M6",
+      "base_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
       "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 47",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=47",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49; 12 mm round post bore and M6 threaded hole in base.",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=49",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }
   ],

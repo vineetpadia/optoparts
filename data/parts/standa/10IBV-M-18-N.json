@@ -29,13 +29,15 @@
     "attributes": {
       "iris": "10IBV31-18-1.5-N",
       "max_aperture_mm": 18.0,
-      "min_aperture_mm": 1.5
+      "min_aperture_mm": 1.5,
+      "post_thread": "M4",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 285",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 285; Mounted diaphragm drawings: M4 bottom hole; post mounting illustrated.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=285",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

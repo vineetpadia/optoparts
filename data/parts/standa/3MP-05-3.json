@@ -13,7 +13,7 @@
   "waveplate": null,
   "component": {
     "subtype": "mounting-post",
-    "diameter_mm": null,
+    "diameter_mm": 8.0,
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
@@ -31,7 +31,7 @@
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46; Riser drawing: 8 mm outside diameter; 4.2 mm clearance hole, not a stud.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=46",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

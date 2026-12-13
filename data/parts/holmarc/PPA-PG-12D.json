@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:PPA-PG-12D",
+  "vendor": "holmarc",
+  "part_number": "PPA-PG-12D",
+  "title": "Holmarc PH post holder pedestal adapter PPA-PG-12D",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "mount-base",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "Stainless steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "post_holder_stud": "M6",
+      "post_holder_stud_gender": "male"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 38; Pedestal adapter for PH series: M6 mounting stud, 5 mm disc; used with a pedestal fork.",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=38",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 38
+  }
+}

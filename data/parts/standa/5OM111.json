@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M4",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 87",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 87; M4 base hole and 3SMP4-47 post application, not M6 adjustment threads.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=87",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

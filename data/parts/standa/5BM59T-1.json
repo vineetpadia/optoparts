@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M4",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 96",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 96; M4 tapped mounting holes on three sides for posts or bases.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=96",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

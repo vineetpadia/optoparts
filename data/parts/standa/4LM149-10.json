@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M4 & M6",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 60",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 60; M4 bottom and M6 side mounting holes; separate clearance hole.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=60",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

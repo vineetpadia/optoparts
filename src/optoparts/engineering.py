@@ -26,6 +26,11 @@ _OPTICS = {
     "focal_length_max_mm": "Upper endpoint of a focal length range (mm).",
 }
 _MECHANICS = {
+    "post_diameter_mm": "Accepted post diameter of a holder, clamp or collar (mm), not its body size.",
+    "post_hole_depth_mm": "Post holder bore depth (mm), not a rated insertion range.",
+    "centerline_height_mm": "Catalog mount centerline height (mm), not installed height above a breadboard.",
+    "optical_axis_height_mm": "Optical axis height relative to the catalog datum (mm).",
+    "under_head_length_mm": "Fastener length below the head (mm), not usable engagement.",
     "travel_mm": "Scalar linear travel (mm); no axis, ±, or open/closed-loop inference.",
     "travel_x_mm": "X axis travel (mm).",
     "travel_y_mm": "Y axis travel (mm).",

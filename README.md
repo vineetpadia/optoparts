@@ -204,7 +204,20 @@ optoparts mount-chain eksma:112-0105E optosigma:LHCM-12.7 --beam-height 75
 - `focus` uses a hard-edged collimated pupil. Working distance is from the rear vertex to the minimum geometric RMS spot, not the effective focal length.
 - `relay` accepts a positive magnification magnitude and reports signed, inverted magnification. Maximum length runs from object to image. For both `focus` and `relay`, pass `image_distance_mm` along with `elements`, `source` and `wavelength_nm` to simulation/export to preserve the evaluated plane.
 - `imaging` screens fixed-magnification lenses for your sensor geometry. Pixel sampling alone cannot establish optical resolution. Unknown image-circle coverage is flagged.
-- `mount-chain` checks two to six adjacent components in this order: optic, holder, post, post holder, base, breadboard. An explicit mismatch rules a chain out. Missing hardware or installed-height data remains unknown, even if nominal dimensions agree.
+- `mount-chain` checks two to six adjacent components in this order: optic, holder, post, post holder, base, breadboard. An explicit mismatch rules out direct attachment. The report includes source pages, thread designations and genders. Two tapped holes cannot directly engage: `stud_candidates` may list separate double-ended adapters, not verified fits. Metric thread names without pitch, missing hardware and installed height remain unresolved.
+
+```bash
+# Check a 12.7 mm post against a holder accepting 12 mm, regardless of its body diameter.
+optoparts mount-chain edmund:72-761 standa:3PH-100
+# Check two tapped holes and review possible adapter studs.
+optoparts mount-chain edmund:13-787 holmarc:P16D-50
+# Find post bores by accepted post diameter (not holder diameter).
+optoparts search-specs --constraints '{"post_diameter_mm":{"min":12.7,"max":12.7}}'
+```
+
+To replay reviewed catalog interface updates offline with the cached PDFs, run
+`scripts/enrich_edmund_mounts.py`, `scripts/enrich_standa_mounts.py` and
+`scripts/import_holmarc_motion.py --enrich` with the project Python environment.
 
 ## Use from an agent (MCP)
 

@@ -26,12 +26,14 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_diameter_mm": 12
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 47",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 47; Post diameter accepted by the bore (drawing and model specifications).",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=47",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

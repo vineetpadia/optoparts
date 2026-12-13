@@ -40,13 +40,14 @@
       "centerline_height_mm": 25.4,
       "optic_diameter_mm": 25.4,
       "retention": "set screw",
-      "post_thread": "M4"
+      "post_thread": "M4 x 0.7",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 260",
+      "note": "Edmund Optics 2026 Main Catalog, page 260: Compact Mirror & Lens Mounts post mounting columns select the thread(s); section drawing labels the tapped hole M4 x 0.7 or #8-32.",
       "url": "https://www.edmundoptics.com/4021",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

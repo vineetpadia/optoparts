@@ -37,13 +37,14 @@
     "optical_density": null,
     "efl_mm": null,
     "attributes": {
-      "stud": "1/4-20"
+      "stud": "1/4-20",
+      "stud_gender": "male"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 249",
+      "note": "Edmund Optics 2026 Main Catalog, page 249: Stud column identifies the preinstalled set screw. Both post ends are female; the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English).",
       "url": "https://www.edmundoptics.com/4669",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

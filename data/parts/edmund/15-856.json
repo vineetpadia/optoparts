@@ -38,13 +38,15 @@
     "efl_mm": null,
     "attributes": {
       "top_thread": "8-32",
-      "bottom_thread": "8-32"
+      "bottom_thread": "8-32",
+      "top_thread_gender": "female",
+      "bottom_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 248",
+      "note": "Edmund Optics 2026 Main Catalog, page 248: Pedestal Extenders table specifies tapped holes at both top and bottom.",
       "url": "https://www.edmundoptics.com/4125",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

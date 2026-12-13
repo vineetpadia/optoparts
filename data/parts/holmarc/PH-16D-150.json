@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:PH-16D-150",
+  "vendor": "holmarc",
+  "part_number": "PH-16D-150",
+  "title": "Holmarc post holder PH-16D-150",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "post-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 150.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "post_diameter_mm": 16,
+      "base_thread": "M6",
+      "base_thread_gender": "female"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 42; PH-16D height table and drawing: 16 mm post bore, M6 mounting tap on bottom.",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=42",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 42
+  }
+}

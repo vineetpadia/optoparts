@@ -11,7 +11,7 @@ _MECHANICS = {
     "holder": {"mirror-mount", "kinematic-mirror-mount"},
     "post": {"post", "mounting-post", "pillar-post", "pedestal-post"},
     "post_holder": {"post-holder"},
-    "base": {"base", "base-plate", "mount-base", "base-mount", "magnetic-base", "kinematic-base"},
+    "base": {"base", "base-plate", "mount-base", "base-mount", "magnetic-base", "kinematic-base", "table-clamp"},
     "breadboard": {"optical-breadboard"},
 }
 
@@ -19,7 +19,7 @@ _MECHANICS = {
 def _role(part: dict) -> str:
     if part["category"] != "optomechanics":
         return "optic" if part["category"] in _OPTICS else "unsupported"
-    if compatibility._holder(part):
+    if compatibility._holder(part) or 'post_thread' in _attrs(part):
         return "holder"
     subtype = part["component"]["subtype"]
     return next((role for role, types in _MECHANICS.items() if subtype in types), "unsupported")
@@ -27,6 +27,31 @@ def _role(part: dict) -> str:
 
 def _attrs(part: dict) -> dict:
     return part["component"].get("attributes") or {}
+
+
+def _stud_candidates(left: set[str], right: set[str]) -> list[dict]:
+    """Screen separate double-ended studs for two tapped holes. Never infer metric pitch."""
+    def accepts(end, options):
+        return end in options or (end in ('M4', 'M6') and any(s.split()[0] == end for s in options))
+
+    candidates = []
+    for part in store.load_all():
+        if part['category'] != 'optomechanics' or part['component']['subtype'] != 'thread-adapter':
+            continue
+        attrs = _attrs(part)
+        if not (attrs.get('thread_a_gender') == attrs.get('thread_b_gender') == 'male'):
+            continue
+        for a, b in (('thread_a', 'thread_b'), ('thread_b', 'thread_a')):
+            if not (accepts(attrs.get(a), left) and accepts(attrs.get(b), right)):
+                continue
+            missing = ['Thread engagement depth at both ends', 'Shoulder and seating clearance']
+            if any(attrs[k] in ('M4', 'M6') for k in (a, b)):
+                missing.append('Confirm metric pitch on both mating parts and stud')
+            candidates.append({'part_id': part['id'], 'from_thread': attrs[a], 'to_thread': attrs[b],
+                               'overall_length_mm': attrs.get('overall_length_mm'), 'missing': missing,
+                               'sources': part.get('sources', []), 'status': 'unverified'})
+            break
+    return candidates
 
 
 def _threads(left: dict, right: dict, left_key: str, right_key: str) -> dict:
@@ -40,20 +65,40 @@ def _threads(left: dict, right: dict, left_key: str, right_key: str) -> dict:
             missing.append(f"Unambiguous {key.replace('_', ' ')} designation (component.attributes.{key})")
         options.append(labels)
     a, b = options
-    status = "unknown"
+    shared = sorted(a & b)
+    status = 'unknown'
     reasons = []
     if not missing:
-        if a & b:
-            status = "thread_designation_match"
-            reasons.append(f"Shared designation: {', '.join(sorted(a & b))}.")
+        if shared:
+            reasons.append(f"Shared designation: {', '.join(shared)}.")
+            if all(label in ('M4', 'M6') for label in shared):
+                missing.append('Explicit metric pitch on both sides')
+            else:
+                status = 'thread_designation_match'
         elif {s.split()[0] for s in a} & {s.split()[0] for s in b}:
-            # M4 alone does not state the pitch shown in 'M4 x 0.7'.
-            missing.append("Explicit pitch on both metric threads")
+            missing.append('Explicit pitch on both metric threads')
         else:
-            status = "incompatible"
+            status = 'incompatible'
             reasons.append(f"No shared thread: {left_key} = {evidence[left_key]}, {right_key} = {evidence[right_key]}.")
-    return {"status": status, "evidence": evidence, "missing": missing, "reasons": reasons,
-            "limits": "Designation only; verify pitch, mating gender, hardware and engagement separately."}
+
+    genders = {}
+    for part, key in ((left, left_key), (right, right_key)):
+        gender = _attrs(part).get(key + '_gender')
+        genders[key] = gender
+        if gender not in ('male', 'female'):
+            missing.append(f'Mating gender of {key}')
+    first, second = genders.values()
+    if first == second and first in ('male', 'female'):
+        status = 'incompatible'
+        hardware = 'a separate stud' if first == 'female' else 'a coupler'
+        reasons.append(f'Both ends are {first}; no direct engagement. Check whether {hardware} is available.')
+    elif missing and status != 'incompatible':
+        status = 'unknown'
+    studs = _stud_candidates(a, b) if first == second == 'female' and a and b and (a | b) <= _THREADS else []
+    return {'status': status, 'evidence': evidence, 'genders': genders, 'shared_designations': shared,
+            'stud_candidates': studs,
+            'missing': missing, 'reasons': reasons,
+            'limits': 'Direct thread only; check engagement depth, shoulder clearance and included hardware.'}
 
 
 def _post_diameter(post: dict, holder: dict) -> dict:
@@ -77,7 +122,8 @@ def _check(left: dict, right: dict, interface: str) -> dict:
     if interface == "optic_to_holder":
         return compatibility.check(left, right)
     if interface == "holder_to_post":
-        key = "top_thread" if "top_thread" in _attrs(right) else "stud"
+        # Prefer a projecting stud over the tapped end into which it is installed.
+        key = "top_thread" if "top_thread" in _attrs(right) and "stud" not in _attrs(right) else "stud"
         return _threads(left, right, "post_thread", key)
     if interface == "post_to_post_holder":
         return _post_diameter(left, right)
@@ -135,4 +181,5 @@ def check_mounting_chain(part_ids: list[str], beam_height_mm: float | None = Non
     return {"status": "incompatible" if conflict else "unknown", "part_ids": [p["id"] for p in parts],
             "roles": roles, "missing_roles": [role for role in _ROLES if role not in roles],
             "checks": checks, "beam_height": _height(parts, roles, beam_height_mm),
+            "sources": {p['id']: p.get('sources', []) for p in parts},
             "limits": "Direct interfaces only. Nominal matches do not establish retention, clearance or assembly fit."}

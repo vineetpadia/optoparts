@@ -29,13 +29,15 @@
     "attributes": {
       "optic_size_mm": 38.0,
       "drive": "Micrometer",
-      "mounting_hole": "M6"
+      "mounting_hole": "M6",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 63",
+      "note": "Research_Tools.pdf, PDF page 63; Vertical mounting drawing: M6 tap on bottom face.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=63",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

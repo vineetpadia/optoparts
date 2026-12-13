@@ -28,13 +28,15 @@
     "efl_mm": null,
     "attributes": {
       "surface": "plain",
-      "translation": false
+      "translation": false,
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 73",
+      "note": "Research_Tools.pdf, PDF page 73; Post mounting uses M6 taps on back plate, distinct from the platform grid.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=73",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

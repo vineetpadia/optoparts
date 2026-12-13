@@ -26,12 +26,16 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_diameter_mm": 12.7,
+      "base_thread": "1/4-20",
+      "base_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 48",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 48; 3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=48",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

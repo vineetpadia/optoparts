@@ -14,7 +14,8 @@ def test_mount_tables(tmp_path, monkeypatch):
     parts = {row[0]: mounts.build_part(DATE, row) for row in rows}
     assert len(parts) == len(rows) == 40
     assert parts['13-591'].offer.unit_price == 21
-    assert parts['13-590'].component.attributes['post_thread'] == 'M4'
+    assert parts['13-590'].component.attributes['post_thread'] == 'M4 x 0.7'
+    assert parts['13-590'].component.attributes['post_thread_gender'] == 'female'
     assert parts['17-716'].component.attributes['barrel_thread'] == 'SM2'
     assert parts['17-715'].component.attributes['required_circular_mount'] == 'T-Mount'
     assert parts['64-551'].component.clear_aperture_mm == 4

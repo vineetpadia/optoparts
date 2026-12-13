@@ -42,13 +42,16 @@
     "optical_density": null,
     "efl_mm": null,
     "attributes": {
-      "base_thread": "1/4-20"
+      "base_thread": "1/4-20",
+      "post_diameter_mm": 12.7,
+      "base_thread_gender": "female",
+      "post_hole_depth_mm": 31.75
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 249",
+      "note": "Edmund Optics 2026 Main Catalog, page 249: Post Holders center the 12.7 mm posts described alongside. Drawing shows 12.7 mm contact diameter and internal 1/4-20 or M6 x 1.0 base thread. Post hole depth is holder length minus 6.35 mm, not installed insertion depth.",
       "url": "https://www.edmundoptics.com/2786",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

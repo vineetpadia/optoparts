@@ -26,13 +26,22 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M6",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
       "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 81",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=81",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 80; 5OM60/61: M6 mounting holes for M6 post tips.",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=80",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }
   ],

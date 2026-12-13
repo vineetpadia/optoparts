@@ -85,7 +85,10 @@ def build_part(date, row):
     url = family_url(code)
     offer = Offer(vendor=VENDOR, sku=stock, url=url, currency='USD', unit_price=price,
                   buyable=True, in_stock=None, retrieved_at=date)
-    source = Source(kind='catalog-pdf', url=url, retrieved_at=date, note='Edmund Optics 2026 Main Catalog, page 260')
+    from .edmund_mechanics import interface_evidence
+    updates, note = interface_evidence(260, code, spec)
+    spec = spec.model_copy(update={'attributes': {**spec.attributes, **updates}})
+    source = Source(kind='catalog-pdf', url=url, retrieved_at=date, note=note)
     part = Part(id=f'{VENDOR}:{stock}', vendor=VENDOR, part_number=stock, title=title, category='optomechanics',
                 family=family, component=spec, offer=offer, sources=[source])
     path = store._path(part)

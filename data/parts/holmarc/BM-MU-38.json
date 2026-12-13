@@ -29,13 +29,15 @@
     "attributes": {
       "optic_size_mm": 38.0,
       "drive": "Micrometer",
-      "mounting_hole": "M6"
+      "mounting_hole": "M6",
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 59",
+      "note": "Research_Tools.pdf, PDF page 59; Vertical/post mounting: M6 tapped holes; concentric M4 counterbores are not taps.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=59",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

@@ -13,7 +13,7 @@
   "waveplate": null,
   "component": {
     "subtype": "mounting-post",
-    "diameter_mm": null,
+    "diameter_mm": 12.0,
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
@@ -26,12 +26,17 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "stud": "M4",
+      "stud_gender": "male",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46; Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=46",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

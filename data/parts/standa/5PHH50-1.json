@@ -26,13 +26,22 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_thread": "M4",
+      "post_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
       "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 100",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=100",
+      "retrieved_at": "2026-12-13T03:57:34Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 101; M4 side hole shown with post mounting, not the insert platform.",
+      "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=101",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }
   ],

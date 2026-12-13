@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_holder_stud": "M6",
+      "post_holder_stud_gender": "male"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 50",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 50; Section shows projecting M6 knob thread for post holder; table side is a slot.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=50",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

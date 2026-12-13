@@ -13,7 +13,7 @@
   "waveplate": null,
   "component": {
     "subtype": "pedestal",
-    "diameter_mm": null,
+    "diameter_mm": 25.0,
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
@@ -26,12 +26,17 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "top_thread": "M4",
+      "top_thread_gender": "female",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49; 3MP25 section: 25 mm rod, M4 top and M6 bottom holes. Adapters sold separately.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=49",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

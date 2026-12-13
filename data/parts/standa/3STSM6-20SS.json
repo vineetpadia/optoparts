@@ -26,12 +26,18 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "screw_thread": "M6",
+      "screw_thread_gender": "male",
+      "under_head_length_mm": 20,
+      "overall_length_mm": 26,
+      "head_diameter_mm": 10.0
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 58",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 58; 3STS table and drawing: d external thread, h under-head length, H overall, D head diameter.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=58",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

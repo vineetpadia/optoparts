@@ -28,13 +28,15 @@
     "efl_mm": null,
     "attributes": {
       "max_optic_size_mm": 50,
-      "mounting_hole": "M6 / M4"
+      "mounting_hole": "M6 / M4",
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 74",
+      "note": "Research_Tools.pdf, PDF page 74; Post mounting options and drawings: M6 taps, M4 counterbores.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=74",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

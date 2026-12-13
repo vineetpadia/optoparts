@@ -26,12 +26,17 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "top_thread": "8-32",
+      "top_thread_gender": "female",
+      "bottom_thread": "1/4-20",
+      "bottom_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46; 3MP table and drawing: m is the top hole, M the bottom hole; 3AH adapters separate.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=46",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

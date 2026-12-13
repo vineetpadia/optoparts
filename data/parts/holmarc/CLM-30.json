@@ -28,13 +28,15 @@
     "efl_mm": null,
     "attributes": {
       "A_mm": 30,
-      "H_mm": 54
+      "H_mm": 54,
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 93",
+      "note": "Research_Tools.pdf, PDF page 93; Post mounting drawing: M6 tap at bottom of mount.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=93",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

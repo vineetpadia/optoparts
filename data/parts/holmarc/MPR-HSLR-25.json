@@ -27,13 +27,15 @@
     "optical_density": null,
     "efl_mm": null,
     "attributes": {
-      "optic_diameter_mm": 25
+      "optic_diameter_mm": 25,
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 99",
+      "note": "Research_Tools.pdf, PDF page 99; Post mounting drawing: M6 tap at bottom of mount.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=99",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

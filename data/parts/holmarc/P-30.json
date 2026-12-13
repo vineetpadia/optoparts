@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:P-30",
+  "vendor": "holmarc",
+  "part_number": "P-30",
+  "title": "Holmarc post P-30",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "post",
+    "diameter_mm": 12.0,
+    "width_mm": null,
+    "height_mm": 30.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Stainless steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "top_thread": "M4",
+      "top_thread_gender": "female",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 37; P-series table and drawing: 12 mm post, upper M4 tap, lower M6 tap; set screw separate.",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=37",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 37
+  }
+}

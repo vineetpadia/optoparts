@@ -28,13 +28,15 @@
     "efl_mm": null,
     "attributes": {
       "axes": "X",
-      "travel_mm": 6
+      "travel_mm": 6,
+      "post_thread": "M6",
+      "post_thread_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Research_Tools.pdf, PDF page 156",
+      "note": "Research_Tools.pdf, PDF page 156; Post mounting option; M6 tapped holes on top and bottom.",
       "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=156",
       "retrieved_at": "2026-12-13T17:38:45Z"
     }

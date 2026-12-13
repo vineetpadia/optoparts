@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "hole_thread": "M6",
+      "hole_thread_gender": "female"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 11",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 11; 1HB top-view M6 grid; PDF page 10 specifies tapped M6 mounting surface.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=11",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }
