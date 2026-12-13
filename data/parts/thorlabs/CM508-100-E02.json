@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:CM508-100-E02",
+  "vendor": "thorlabs",
+  "part_number": "CM508-100-E02",
+  "title": "Ø2\" Dielectric-Coated Concave Mirror, 400 - 750 nm, f = 100 mm",
+  "category": "mirror",
+  "family": "Concave Mirrors: Visible Dielectric Coating (400 - 750 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "CM508-100-E02",
+    "url": "https://www.thorlabs.com/item/cm508-100-e02",
+    "currency": "USD",
+    "unit_price": 183.36,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 183.36
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:12:09Z"
+  },
+  "coating": {
+    "kind": "broadband-hr-dielectric",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 750.0,
+        "spec": "RS&RP>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "BROADBAND HR, DIELECTRIC"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 200.0,
+    "efl_mm": 100.0,
+    "thickness_mm": 9.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/cm508-100-e02",
+      "retrieved_at": "2026-12-12T23:12:09Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cm/cm5/cm508-100-e02/22631-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:12:09Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_title_f": {
+      "roc_mm": 200.0,
+      "f_title_mm": 100.0,
+      "passed": true
+    }
+  }
+}

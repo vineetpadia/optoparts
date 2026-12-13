@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4743-1550",
+  "vendor": "thorlabs",
+  "part_number": "LB4743-1550",
+  "title": "f = 10 mm, Ø5 mm UV Fused Silica Bi-Convex Lens, 1550 nm V-Coating",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, V-Coated: 1550 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4743-1550",
+    "url": "https://www.thorlabs.com/item/lb4743-1550",
+    "currency": "USD",
+    "unit_price": 119.99,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 119.99
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:36Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1550.0,
+        "max_nm": 1550.0,
+        "spec": "R<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 5.0,
+    "efl_mm": 10.0,
+    "bfl_mm": 9.2,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 8.8,
+        "thickness_mm": 2.2,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -8.8,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 4.5,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4743-1550",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4743-1550/ctn023678-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 10.0,
+      "efl_traced_mm": 9.99,
+      "bfl_stated_mm": 9.2,
+      "bfl_traced_mm": 9.205,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4743-1550/ctn023678-s03.zm"
+    }
+  }
+}

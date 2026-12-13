@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC075",
+  "vendor": "newport",
+  "part_number": "PAC075",
+  "title": "Achromatic Doublet Lens, Visible, 38.1 mm, 150 mm EFL, 400-700 nm",
+  "category": "lens",
+  "family": "Visible MgF2 Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC075",
+    "url": "https://www.newport.com/p/PAC075",
+    "currency": "USD",
+    "unit_price": 149.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:13:03Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Visible Single-Layer MgF2; 400-700 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 38.1,
+    "efl_mm": 150.0,
+    "bfl_mm": 145.4,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 90.023,
+        "thickness_mm": 7.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -68.69,
+        "thickness_mm": 2.0,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": -208.07,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 6.1,
+    "materials": [
+      "N-BK7",
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC075",
+      "retrieved_at": "2026-12-13T00:13:03Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/images/images/hc5/h7d/8797232857118/PAC075-ZEMAX.zip",
+      "retrieved_at": "2026-12-13T00:13:03Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/images/images/hc5/h7d/8797232857118/PAC075-ZEMAX.zip",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "BK7",
+        "SF5"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": 150.0,
+      "bfl_stated_mm": 145.4,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 150.041,
+      "bfl_traced_mm": 145.432,
+      "efl_err_pct": 0.0271,
+      "bfl_err_mm": 0.0322,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 6.1,
+      "computed_mm": 6.087,
+      "diff_mm": 0.013
+    }
+  }
+}

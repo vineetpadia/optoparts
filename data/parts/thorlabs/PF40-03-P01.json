@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PF40-03-P01",
+  "vendor": "thorlabs",
+  "part_number": "PF40-03-P01",
+  "title": "Ø4\" Protected Silver Mirror",
+  "category": "mirror",
+  "family": "Protected Silver Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PF40-03-P01",
+    "url": "https://www.thorlabs.com/item/pf40-03-p01",
+    "currency": "USD",
+    "unit_price": 633.85,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 633.85
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:29:14Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 2000.0,
+        "spec": "RAVG>97%"
+      },
+      {
+        "min_nm": 2000.0,
+        "max_nm": 20000.0,
+        "spec": "RAVG>95%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "PROTECTED SILVER"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 101.6,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 19.1,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 91.4
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pf40-03-p01",
+      "retrieved_at": "2026-12-13T00:29:14Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf4/pf40-03-p01/20252-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:29:14Z"
+    }
+  ],
+  "checks": {}
+}

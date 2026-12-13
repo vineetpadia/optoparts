@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PFSQ20-03-F01",
+  "vendor": "thorlabs",
+  "part_number": "PFSQ20-03-F01",
+  "title": "2\" x 2\" UV-Enhanced Aluminum Mirror",
+  "category": "mirror",
+  "family": "UV-Enhanced Aluminum Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PFSQ20-03-F01",
+    "url": "https://www.thorlabs.com/item/pfsq20-03-f01",
+    "currency": "USD",
+    "unit_price": 144.9,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 144.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:33:19Z"
+  },
+  "coating": {
+    "kind": "uv-enhanced-aluminum",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 450.0,
+        "spec": "RAVG>90%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "UV ENHANCED ALUMINUM"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 71.84,
+    "outline": "rectangular",
+    "width_mm": 50.8,
+    "height_mm": 50.8,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/8",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pfsq20-03-f01",
+      "retrieved_at": "2026-12-13T00:33:24Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pfs/pfsq20-03-f01/19102-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:33:24Z"
+    }
+  ],
+  "checks": {}
+}

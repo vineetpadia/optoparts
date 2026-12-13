@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-270",
+  "vendor": "edmund",
+  "part_number": "70-270",
+  "title": "25mm Dia. x 75mm FL, SWIR BBAR (1650-3000nm), N-BK7 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® SWIR Coated N-BK7 Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-270",
+    "url": "https://www.edmundoptics.com/4535",
+    "currency": "USD",
+    "unit_price": 64.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 64.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 57.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1650.0,
+        "max_nm": 3000.0,
+        "spec": "Ravg<1%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "SWIR BBAR (1650-3000nm)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 75.0,
+    "bfl_mm": 72.07,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 38.76,
+        "thickness_mm": 4.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.43,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 71",
+      "url": "https://www.edmundoptics.com/4535",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 75.0,
+      "efl_traced_mm": 75.0,
+      "bfl_stated_mm": 72.07,
+      "bfl_traced_mm": 72.033,
+      "efl_error_pct": 0.0,
+      "bfl_error_mm": 0.037,
+      "edge_thickness_computed_mm": 2.429,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.43,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate N-BK7)"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "vendor": "optosigma",
+  "finished_at": "2026-12-12T22:27:03+00:00",
+  "imported": 3501,
+  "out_of_scope": 0,
+  "skipped": {
+    "uncoated substrate, not a mirror": 352,
+    "non-circular mirror (schema stores a diameter only)": 209,
+    "doublet radii not published in table (cannot verify prescription)": 165,
+    "no online price / request-a-quote only": 47,
+    "mounted lens / lens assembly (has a frame)": 42,
+    "no diameter stated": 37,
+    "not an optic (mount/accessory)": 17,
+    "no radius of curvature stated": 17,
+    "out of scope: cylindrical lens": 13,
+    "out of scope: asphere": 8,
+    "out of scope: fresnel/fly-eye/micro/rod/ball lens": 8,
+    "out of scope: objective/assembly": 6,
+    "out of scope: lens assembly": 5,
+    "meniscus radii not published in table (cannot verify prescription)": 5,
+    "out of scope: aspheric mirror": 3,
+    "out of scope: beamsplitter/filter": 1
+  },
+  "skip_examples": {
+    "out of scope: asphere": [
+      "family:https://www.optosigma.com/us_en/optics/lenses/aspherical-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/aspherical-lenses/aspheric-condenser-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/aspherical-lenses/high-precision-aspheres.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/aspherical-lenses/aspheric-laser-collimating-focusing-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/aspherical-lenses/aspheric-laser-collimating-focusing-lenses/collimating-lens.html"
+    ],
+    "out of scope: cylindrical lens": [
+      "family:https://www.optosigma.com/us_en/optics/lenses/cylindrical-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/cylindrical-lenses/cylindrical-convex-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/cylindrical-lenses/cylindrical-concave-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/cylindrical-lenses/cylindrical-concave-lenses/cylindrical-plano-concave-lenses-bk7-uncoated.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/cylindrical-lenses/cylindrical-concave-lenses/cylindrical-plano-concave-lenses-bk7-coated-ir1-633-1064nm.html"
+    ],
+    "out of scope: fresnel/fly-eye/micro/rod/ball lens": [
+      "family:https://www.optosigma.com/us_en/optics/lenses/fly-eye-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/fresnel-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/micro-lenses.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/rod-lenses.html",
+      "family:https://www.optosigma.com/us_en/fly-eye-lenses-fel"
+    ],
+    "out of scope: lens assembly": [
+      "family:https://www.optosigma.com/us_en/optics/lenses/f-theta-lens.html",
+      "family:https://www.optosigma.com/us_en/optics/lenses/laser-focusing-lenses/laser-beam-expanders-with-diopter-correction-function.html",
+      "family:https://www.optosigma.com/us_en/fi-lenses-f-theta",
+      "family:https://www.optosigma.com/us_en/fi-lenses-for-co2-lasers-f-theta-10600",
+      "family:https://www.optosigma.com/us_en/optics/lenses/f-theta-lens/f-theta-for-yag-laser.html"
+    ],
+    "not an optic (mount/accessory)": [
+      "family:https://www.optosigma.com/us_en/lens-holder-inserts.html",
+      "family:https://www.optosigma.com/us_en/baseplates-for-lens-holder.html",
+      "family:https://www.optosigma.com/us_en/one-touch-mirror-adapter.html",
+      "family:https://www.optosigma.com/us_en/base-plate-for-gimballed-mirror-holder-lmha-mpo-base.html",
+      "family:https://www.optosigma.com/us_en/plates-for-topmike-vertical-control-mirror-holders.html"
+    ],
+    "out of scope: aspheric mirror": [
+      "family:https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/ellipsoidal-mirrors.html",
+      "family:https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/paraboloid-mirrors.html",
+      "family:https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/90-deg-off-axis-parabolic-mirrors-oaps.html"
+    ],
+    "out of scope: objective/assembly": [
+      "family:https://www.optosigma.com/us_en/optics/lenses/laser-focusing-lenses/focusing-lenses-for-fiber-laser.html",
+      "family:https://www.optosigma.com/us_en/rear-converter-lens.html",
+      "family:https://www.optosigma.com/us_en/focusing-lenses-for-fiber-illumination-systems-mgf",
+      "family:https://www.optosigma.com/us_en/zoom-lens-barrel.html",
+      "family:https://www.optosigma.com/us_en/long-working-distance-objective-lenses-for-szl-szlm.html"
+    ],
+    "out of scope: beamsplitter/filter": [
+      "family:https://www.optosigma.com/us_en/chromium-plate-half-mirrors-psch"
+    ],
+    "no radius of curvature stated": [
+      "SLSI-25-100P",
+      "SLSI-25-25P",
+      "SLSI-25-50P",
+      "SLCFU-12.7-20N",
+      "SLCFU-25.4-40P"
+    ],
+    "mounted lens / lens assembly (has a frame)": [
+      "ATL-30-40PY2",
+      "NADL-30-80PY2",
+      "NADL-30-200PY2",
+      "ATL-30-50PY2",
+      "NADL-30-100PY2"
+    ],
+    "non-circular mirror (schema stores a diameter only)": [
+      "TFAEFL-250S06-P",
+      "TFAEFL-300S06-P",
+      "TFAEFL-200S06-P",
+      "TFA-5060R10-20",
+      "TFA-2535R05-20"
+    ],
+    "doublet radii not published in table (cannot verify prescription)": [
+      "DLB-10-40PM",
+      "DLB-20-200PM",
+      "DLB-30-70PM",
+      "DLB-50-150PM",
+      "DLB-10-70PM"
+    ],
+    "no online price / request-a-quote only": [
+      "DLB-80-500PM",
+      "DLB-100-300PM",
+      "DLB-100-1000PM",
+      "DLB-60-170PM",
+      "DLB-60-500PM"
+    ],
+    "meniscus radii not published in table (cannot verify prescription)": [
+      "SLZS2-20-63.5PCO2A",
+      "SLZS2-20-38.1PCO2",
+      "SLZS2-25.4-38.1PCO2A",
+      "SLZS2-20-50.8PCO2A",
+      "SLZS2-25.4-63.5PCO2A"
+    ],
+    "no diameter stated": [
+      "HTFM-30C08-248",
+      "HTFM-12.7C08-266",
+      "HTFM-50C11-266",
+      "HTFM-25.4C08-308",
+      "HTFM-50.8C11-308"
+    ],
+    "uncoated substrate, not a mirror": [
+      "LCBS-25C05-800",
+      "LCBS-30C05-2000",
+      "LCBS-10C05-300",
+      "LCBS-15C05-400",
+      "LCBS-20C05-600"
+    ]
+  }
+}

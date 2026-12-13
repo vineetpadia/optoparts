@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA5835-E1",
+  "vendor": "thorlabs",
+  "part_number": "LA5835-E1",
+  "title": "Ø1\" CaF₂ Plano-Convex Lens, f = 1000 mm, AR-Coated: 2 - 5 μm",
+  "category": "lens",
+  "family": "Calcium Fluoride Plano-Convex Lenses, AR Coated: 2 - 5 µm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA5835-E1",
+    "url": "https://www.thorlabs.com/item/la5835-e1",
+    "currency": "USD",
+    "unit_price": 169.06,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 169.06
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:07Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 1000.0,
+    "bfl_mm": 998.6,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 433.9,
+        "thickness_mm": 2.2,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la5835-e1",
+      "retrieved_at": "2026-12-12T23:23:17Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5835-e1/ttn343407-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:23:17Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5835-e1/ttn343407-s03.zmx",
+      "retrieved_at": "2026-12-12T23:23:17Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1000.0,
+      "efl_traced_mm": 1000.141,
+      "bfl_stated_mm": 998.6,
+      "bfl_traced_mm": 998.606,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5835-e1/ttn343407-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.02,
+      "max_thickness_diff_mm": 0.02
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "edmund:12-335",
+  "vendor": "edmund",
+  "part_number": "12-335",
+  "title": "UltraFast Innovations (UFI) Highly-Dispersive Ultrafast Mirrors, Ø25.4 mm, highly dispersive",
+  "category": "mirror",
+  "family": "UltraFast Innovations (UFI) Highly-Dispersive Ultrafast Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "12-335",
+    "url": "https://www.edmundoptics.com/3936",
+    "currency": "USD",
+    "unit_price": 865.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast-dispersive",
+    "bands": [
+      {
+        "min_nm": 1010.0,
+        "max_nm": 1070.0,
+        "spec": "Ravg>99.8% (s-polarization)"
+      },
+      {
+        "min_nm": 1030.0,
+        "max_nm": 1030.0,
+        "spec": "Rabs>99.9% (s-polarization)"
+      }
+    ],
+    "aoi_deg": [
+      7.0,
+      7.0
+    ],
+    "text": "highly dispersive | Ravg >99.8%, GDD = -1000fs2 @ 1010 - 1070nm (s-polarization) Rabs >99.9% @ 1030nm (typical, s-polarization) | GDD: -1000fs2 @ 1010 - 1070nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10 (irregularity)",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 72 (family codes printed for this table: 3935, 3936, 3909)",
+      "url": "https://www.edmundoptics.com/3935",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 108",
+      "url": "https://www.edmundoptics.com/3936",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 108,
+        "family": "3936",
+        "unit_price": 865.0
+      }
+    ],
+    "family_code": "Laser Optics Catalog (L262) prints several codes (3935, 3936, 3909); using 3936 from Main Catalog p.108"
+  }
+}

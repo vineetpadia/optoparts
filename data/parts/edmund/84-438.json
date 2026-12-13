@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:84-438",
+  "vendor": "edmund",
+  "part_number": "84-438",
+  "title": "λ/10 First Surface Mirrors, 100 x 100 mm, Protected Gold",
+  "category": "mirror",
+  "family": "λ/10 First Surface Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "84-438",
+    "url": "https://www.edmundoptics.com/3112",
+    "currency": "USD",
+    "unit_price": 840.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 670.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-gold",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 2000.0,
+        "spec": "Ravg>96%"
+      },
+      {
+        "min_nm": 2000.0,
+        "max_nm": 10000.0,
+        "spec": "Ravg>96%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Gold | Average Reflectance >96% from 700 - 2,000nm (0.7 - 2.0µm); Average Reflectance >96% from 2000 - 10,000nm (2.0 - 10.0µm) | (spec: Main Catalog p.89)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 141.421,
+    "outline": "rectangular",
+    "width_mm": 100.0,
+    "height_mm": 100.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 10.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 91",
+      "url": "https://www.edmundoptics.com/3112",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true
+  }
+}

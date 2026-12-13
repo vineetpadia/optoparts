@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:MZM2533",
+  "vendor": "knight",
+  "part_number": "MZM2533",
+  "title": "Plane Mirrors, Ø25 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MZM2533",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-precision-1-4-wave-grade-ali-mgf2-85-uv-25mmdia-x-4mmthk-mzm2533",
+    "currency": "USD",
+    "unit_price": 70.2,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 180.0,
+        "max_nm": 650.0,
+        "spec": "R~85%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ali/MgF² (85% UV); 180-650 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 4.0,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=3",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-precision-1-4-wave-grade-ali-mgf2-85-uv-25mmdia-x-4mmthk-mzm2533",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

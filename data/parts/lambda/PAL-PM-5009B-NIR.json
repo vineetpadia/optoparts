@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "lambda:PAL-PM-5009B-NIR",
+  "vendor": "lambda",
+  "part_number": "PAL-PM-5009B-NIR",
+  "title": "Protected Aluminum Mirrors, Ø50.8 mm",
+  "category": "mirror",
+  "family": "Protected Aluminum Mirrors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "PAL-PM-5009B-NIR",
+    "url": "https://www.lambda.cc/product/protected-aluminum-mirrors-pal/?attribute_substrate-type=Plane+Mirror+Blanks&attribute_dimension=2.0%22+dia+x+0.375%22+t&attribute_material=BK7+Grade+A&attribute_wavelength=NIR",
+    "currency": "USD",
+    "unit_price": 72.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Protected Aluminum Mirrors; wavelength NIR"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.525,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": 43.18
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3284",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {}
+}

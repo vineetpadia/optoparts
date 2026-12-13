@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFHSM-30C06-1064",
+  "vendor": "optosigma",
+  "part_number": "TFHSM-30C06-1064",
+  "title": "Super Mirrors, Ø30 mm",
+  "category": "mirror",
+  "family": "Super Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFHSM-30C06-1064",
+    "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors/super-mirror-30mm-diameter-1064nm-wavelength-tfhsm-30c06-1064.html",
+    "currency": "USD",
+    "unit_price": 1446.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R>0.15%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Dielectric Multi-layer High-Reflection Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 30.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 24.0
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors/super-mirror-30mm-diameter-1064nm-wavelength-tfhsm-30c06-1064.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

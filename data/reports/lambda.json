@@ -1,0 +1,94 @@
+{
+  "vendor": "lambda",
+  "finished_at": "2026-12-12T23:23:49+00:00",
+  "imported": 1240,
+  "out_of_scope": 0,
+  "skipped": {
+    "no online price / not orderable online": 307,
+    "unverifiable prescription: item not in catalogue tables (no radius/thickness)": 67,
+    "traced EFL does not reproduce stated focal length (catalogue row)": 50,
+    "catalogue rows disagree on radius/thickness": 18,
+    "unverifiable prescription: replacement CO2 lenses (no radii/thickness published)": 9,
+    "uncoated substrate, not a mirror": 5,
+    "catalogue thickness columns ambiguous": 3,
+    "catalogue row: no radius column": 2,
+    "diameter in item code does not match store diameter": 2,
+    "catalogue row ambiguous (several radius/thickness readings fit)": 1,
+    "stated geometry is not physical (edge thickness <= 0.2 mm)": 1,
+    "catalogue row does not list the store focal length": 1,
+    "unverifiable prescription: best-form radii not reliably parseable from catalogue": 1,
+    "unverifiable prescription: doublet radii not published": 1
+  },
+  "skip_examples": {
+    "no online price / not orderable online": [
+      "variation:17080",
+      "HR-7612CI-2940-45P",
+      "HR-7612CI-2940-45U",
+      "HR-7612CI-2940-0",
+      "HR-7612CI-2100-45S"
+    ],
+    "uncoated substrate, not a mirror": [
+      "family:11840:Plano Concave Mirror Substrates (PCCM)",
+      "family:3447:Plano Concave Mirror Blanks (PCCM)",
+      "family:3442:Plano Convex Mirror Blanks (PCXM)",
+      "family:3303:Plano Convex Mirror Substrates (PCXM)",
+      "family:3297:Plane Mirror Substrates (PM)"
+    ],
+    "traced EFL does not reproduce stated focal length (catalogue row)": [
+      "PCX-25.4M-050",
+      "PCX-25.4M-075",
+      "PCX-25.4M-100",
+      "PCX-25.4M-150",
+      "PCX-25.4M-200"
+    ],
+    "unverifiable prescription: replacement CO2 lenses (no radii/thickness published)": [
+      "family:3749:Lenses For Trumpf Lasers",
+      "family:3747:Lenses For Salvagnini Lasers",
+      "family:3745:Lenses For Prima Lasers",
+      "family:3743:Lenses For Mitsubishi Lasers",
+      "family:3741:Lenses For Mazak Lasers"
+    ],
+    "unverifiable prescription: item not in catalogue tables (no radius/thickness)": [
+      "PCC-12.7CI-025",
+      "PCC-12.7CI-050",
+      "PCC-12.7CI-075",
+      "PCC-12.7CI-100",
+      "PCC-12.7CI-150"
+    ],
+    "catalogue row ambiguous (several radius/thickness readings fit)": [
+      "PCC-12.7CI-200"
+    ],
+    "catalogue row: no radius column": [
+      "PCC-25.4B-1000",
+      "PCC-38.1U-5000"
+    ],
+    "catalogue rows disagree on radius/thickness": [
+      "PCC-50.8U-400",
+      "PCC-50.8U-500",
+      "PCC-50.8U-750",
+      "PCC-50.8U-1000",
+      "PCC-50.8U-2000"
+    ],
+    "stated geometry is not physical (edge thickness <= 0.2 mm)": [
+      "PCX-38.1U-050"
+    ],
+    "catalogue row does not list the store focal length": [
+      "PCX-19.1U-1000"
+    ],
+    "catalogue thickness columns ambiguous": [
+      "PCX-12.7B-8000",
+      "PCX-12.7B-9000",
+      "PCX-12.7B-10000"
+    ],
+    "unverifiable prescription: best-form radii not reliably parseable from catalogue": [
+      "family:3418:Best Form Lens (BFCX)"
+    ],
+    "diameter in item code does not match store diameter": [
+      "BCX-25.4B-050",
+      "BCX-25.4B-075"
+    ],
+    "unverifiable prescription: doublet radii not published": [
+      "family:3306:Achromatic (Doublet) Lens (PDA)"
+    ]
+  }
+}

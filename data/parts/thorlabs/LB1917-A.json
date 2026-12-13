@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:47:24Z"
+    "retrieved_at": "2026-12-12T23:11:29Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/lb1917-a",
-      "retrieved_at": "2026-12-12T21:47:29Z"
+      "retrieved_at": "2026-12-12T23:11:29Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1917-a/4660-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:47:29Z"
+      "retrieved_at": "2026-12-12T23:11:29Z"
     }
   ],
   "checks": {
@@ -78,9 +81,14 @@
       "bfl_stated_mm": 297.3,
       "bfl_traced_mm": 297.339,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb1/lb1917-a/4660-s03.zmx?v=0116"
     }
   }
 }

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LD2060-A",
+  "vendor": "thorlabs",
+  "part_number": "LD2060-A",
+  "title": "N-SF11 Bi-Concave Lens, Ø12.7 mm, f = -15.0 mm, ARC: 350-700 nm",
+  "category": "lens",
+  "family": "N-BK7 and N-SF11 Bi-Concave Lenses, AR Coating 350 - 700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LD2060-A",
+    "url": "https://www.thorlabs.com/item/ld2060-a",
+    "currency": "USD",
+    "unit_price": 48.31,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 48.31
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:38Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 350.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 350nm-700nm,                     MFG APPR.    PM      12/23/2009"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -15.0,
+    "bfl_mm": -15.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -24.0,
+        "thickness_mm": 3.0,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": 24.0,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ld2060-a",
+      "retrieved_at": "2026-12-12T23:11:38Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/ld/ld2/ld2060-a/5451-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:38Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -15.0,
+      "efl_traced_mm": -14.883,
+      "bfl_stated_mm": -15.7,
+      "bfl_traced_mm": -15.701,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/ld/ld2/ld2060-a/5451-s03.zmx?v=0116"
+    }
+  }
+}

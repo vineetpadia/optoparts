@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-50B-250P",
+  "vendor": "optosigma",
+  "part_number": "SLB-50B-250P",
+  "title": "N-BK7, BiConvex Lenses (Uncoated), Ø50 mm, f=251 mm",
+  "category": "lens",
+  "family": "N-BK7, BiConvex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-50B-250P",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-50mm-diameter-251mm-focal-length-uncoated.html",
+    "currency": "USD",
+    "unit_price": 57.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:00Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 50.0,
+    "efl_mm": 251.0,
+    "bfl_mm": 249.1,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 259.5,
+        "thickness_mm": 5.4,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -259.5,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.0,
+    "edge_thickness_mm": 3.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/n-bk7-biconvex-lenses-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-50mm-diameter-251mm-focal-length-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 251.0,
+      "efl_traced_mm": 251.027,
+      "bfl_stated_mm": 249.1,
+      "bfl_traced_mm": 249.243,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 2.986,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 3.0
+    }
+  }
+}

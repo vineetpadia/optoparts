@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:097-3030",
+  "vendor": "eksma",
+  "part_number": "097-3030",
+  "title": "Protected Gold Plano Mirrors, Ø76.2 mm",
+  "category": "mirror",
+  "family": "Protected Gold Plano Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "097-3030",
+    "url": "https://www.eksmaoptics.com/v/097-3030/1944",
+    "currency": "USD",
+    "unit_price": 438.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 416.1
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 394.2
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-gold",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 12000.0,
+        "spec": "R>98%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Gold; AOI -"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-gold-plano-mirrors/550",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

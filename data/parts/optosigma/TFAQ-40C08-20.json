@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFAQ-40C08-20",
+  "vendor": "optosigma",
+  "part_number": "TFAQ-40C08-20",
+  "title": "Round Aluminum-Coated Mirrors, Ø40 mm",
+  "category": "mirror",
+  "family": "Round Aluminum-Coated Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFAQ-40C08-20",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-synthetic-fused-silica-40mm-i-20.html",
+    "currency": "USD",
+    "unit_price": 357.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "Al+SiO"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 40.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 8.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/20",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirrors-circle.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-synthetic-fused-silica-40mm-i-20.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

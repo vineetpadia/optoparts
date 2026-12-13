@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC025",
+  "vendor": "newport",
+  "part_number": "PAC025",
+  "title": "Achromatic Doublet Lens, Visible, 12.7 mm, 38.1 mm EFL, 400-700 nm",
+  "category": "lens",
+  "family": "Visible MgF2 Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC025",
+    "url": "https://www.newport.com/p/PAC025",
+    "currency": "USD",
+    "unit_price": 108.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:06:23Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Visible Single-Layer MgF2; 400-700 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 12.7,
+    "efl_mm": 38.1,
+    "bfl_mm": 36.0,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 24.417,
+        "thickness_mm": 3.0,
+        "material": "N-BAK4"
+      },
+      {
+        "radius_mm": -18.576,
+        "thickness_mm": 1.5,
+        "material": "N-SF10"
+      },
+      {
+        "radius_mm": -61.927,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 3.3,
+    "materials": [
+      "N-BAK4",
+      "N-SF10"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC025",
+      "retrieved_at": "2026-12-13T00:06:23Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/images/images/h1a/h6d/8797229613086/PAC025-ZEMAX.zip",
+      "agrees": null,
+      "error": "ZMX glass not in materials DB: BAK4"
+    },
+    "prescription": {
+      "efl_stated_mm": 38.1,
+      "bfl_stated_mm": 36.0,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 38.201,
+      "bfl_traced_mm": 35.999,
+      "efl_err_pct": 0.266,
+      "bfl_err_mm": 0.0009,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.3,
+      "computed_mm": 3.333,
+      "diff_mm": 0.033
+    }
+  }
+}

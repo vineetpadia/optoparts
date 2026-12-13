@@ -23,7 +23,7 @@ mcp = MCPServer(name="optoparts", instructions=INSTRUCTIONS)
 
 @mcp.tool()
 def search_parts(
-    category: Literal["lens", "mirror"] | None = None,
+    category: Literal["lens", "mirror", "waveplate"] | None = None,
     lens_type: Literal["plano-convex", "plano-concave", "bi-convex", "bi-concave", "positive-meniscus",
                        "negative-meniscus", "achromatic-doublet"] | None = None,
     mirror_shape: Literal["flat", "concave", "convex"] | None = None,

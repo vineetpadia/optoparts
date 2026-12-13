@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA5315-E1",
+  "vendor": "thorlabs",
+  "part_number": "LA5315-E1",
+  "title": "Ø1/2\" CaF₂ Plano-Convex Lens, f = 20 mm, AR-Coated: 2 - 5 μm",
+  "category": "lens",
+  "family": "Calcium Fluoride Plano-Convex Lenses, AR Coated: 2 - 5 µm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA5315-E1",
+    "url": "https://www.thorlabs.com/item/la5315-e1",
+    "currency": "USD",
+    "unit_price": 166.51,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 166.51
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:26:07Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 20.0,
+    "bfl_mm": 17.0,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 8.67,
+        "thickness_mm": 4.26,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la5315-e1",
+      "retrieved_at": "2026-12-12T23:26:17Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5315-e1/ttn343399-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:26:17Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5315-e1/ttn343399-s03.zmx",
+      "retrieved_at": "2026-12-12T23:26:17Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 20.0,
+      "efl_traced_mm": 19.984,
+      "bfl_stated_mm": 17.0,
+      "bfl_traced_mm": 17.013,
+      "wavelength_nm": 588.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la5/la5315-e1/ttn343399-s03.zmx",
+      "status": "zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true,
+      "drawing": "no prescription candidate reproduces the stated EFL/BFL"
+    }
+  }
+}

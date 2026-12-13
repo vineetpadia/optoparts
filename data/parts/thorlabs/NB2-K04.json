@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:NB2-K04",
+  "vendor": "thorlabs",
+  "part_number": "NB2-K04",
+  "title": "Ø2\" Nd:YAG Mirror, 262 - 266 nm, 0° to 45° AOI",
+  "category": "mirror",
+  "family": "Nd:YAG Laser Line Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "NB2-K04",
+    "url": "https://www.thorlabs.com/item/nb2-k04",
+    "currency": "USD",
+    "unit_price": 293.59,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 293.59
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:47:44Z"
+  },
+  "coating": {
+    "kind": "hr-coating",
+    "bands": [
+      {
+        "min_nm": 262.0,
+        "max_nm": 266.0,
+        "spec": "RSAVG>99.0%"
+      },
+      {
+        "min_nm": 262.0,
+        "max_nm": 266.0,
+        "spec": "RPAVG>99.0%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "HR COATING"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 12.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 40.6
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/nb2-k04",
+      "retrieved_at": "2026-12-13T00:47:49Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/n/nb/nb2/nb2-k04/ttn315031-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:47:49Z"
+    }
+  ],
+  "checks": {}
+}

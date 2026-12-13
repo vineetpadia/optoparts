@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "eksma:112-1215E+ARD1064HT",
+  "vendor": "eksma",
+  "part_number": "112-1215E+ARD1064HT",
+  "title": "Plano-Concave Lenses, Ø25.4 mm, f=-125 mm",
+  "category": "lens",
+  "family": "Plano-Concave Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "112-1215E+ARD1064HT",
+    "url": "https://www.eksmaoptics.com/v/112-1215e-ard1064ht/5386",
+    "currency": "USD",
+    "unit_price": 222.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 210.9
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 199.8
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR 532 nm"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -125.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 355.0,
+    "surfaces": [
+      {
+        "radius_mm": -59.51,
+        "thickness_mm": 3.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 4.4,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/plano-concave-lenses/123",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/112-1215e/4454",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -125.0,
+      "efl_traced_mm": -125.002,
+      "wavelength_nm": 355.0,
+      "edge_thickness_computed_mm": 4.371,
+      "passed": true,
+      "edge_thickness_stated_mm": 4.4,
+      "bfl_traced_mm": -127.035,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/112-1215e/4454"
+    }
+  }
+}

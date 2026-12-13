@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:48-652",
+  "vendor": "edmund",
+  "part_number": "48-652",
+  "title": "5mm Dia. x 7.5mm FL, Uncoated, N-SF11 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "48-652",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 39.75,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 39.75
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 35.75
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 5.0,
+    "efl_mm": 7.5,
+    "bfl_mm": 6.43,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 5.89,
+        "thickness_mm": 1.9,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.34,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 12",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 7.5,
+      "efl_traced_mm": 7.506,
+      "bfl_stated_mm": 6.43,
+      "bfl_traced_mm": 6.441,
+      "efl_error_pct": 0.079,
+      "bfl_error_mm": 0.011,
+      "edge_thickness_computed_mm": 1.343,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.34,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

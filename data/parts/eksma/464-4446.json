@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "eksma:464-4446",
+  "vendor": "eksma",
+  "part_number": "464-4446",
+  "title": "Zero-order air-spaced quartz λ/4 waveplate, 257 nm, Ø20 mm in Ø25.4 mm ring",
+  "category": "waveplate",
+  "family": "Zero-order air-spaced quartz waveplates",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "464-4446",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 345.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "air-spaced",
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 257.0,
+    "material": "crystalline quartz",
+    "diameter_mm": 20.0,
+    "clear_aperture_mm": 17.0,
+    "mounted": true,
+    "wavefront_distortion": "λ/10 @ 633 nm",
+    "retardation_tolerance": "<λ/300 over wavelength range"
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf; price is catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

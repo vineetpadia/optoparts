@@ -1,0 +1,58 @@
+{
+  "vendor": "knight",
+  "finished_at": "2026-12-13T00:02:02+00:00",
+  "imported": 339,
+  "out_of_scope": 0,
+  "skipped": {
+    "unverifiable prescription: only FL, \u00d8, material stated ('N-BK7 or equivalent')": 32,
+    "unverifiable prescription: only FL, \u00d8, material stated": 20,
+    "out of scope or unverifiable: no prescription published for this lens type": 8,
+    "design wavelength not stated (or ambiguous)": 3,
+    "traced EFL does not reproduce stated focal length": 3,
+    "stated geometry is not physical (edge thickness <= 0.2 mm)": 1,
+    "out of scope: aspheric/elliptical mirror": 1,
+    "out of scope: polariser/beamsplitter/filter": 1
+  },
+  "skip_examples": {
+    "out of scope or unverifiable: no prescription published for this lens type": [
+      "category:https://www.knightoptical.com/stock/optical-lenses/aspheric-lenses",
+      "category:https://www.knightoptical.com/stock/optical-lenses/ball-lenses",
+      "category:https://www.knightoptical.com/stock/optical-lenses/cylindrical-lenses",
+      "category:https://www.knightoptical.com/stock/optical-lenses/condenser-lenses",
+      "category:https://www.knightoptical.com/stock/optical-lenses/achromatic-doublet-lenses"
+    ],
+    "design wavelength not stated (or ambiguous)": [
+      "LSA5025",
+      "LSA2525",
+      "LSA10025"
+    ],
+    "traced EFL does not reproduce stated focal length": [
+      "LZN2531",
+      "LFL2750",
+      "LFL2525"
+    ],
+    "stated geometry is not physical (edge thickness <= 0.2 mm)": [
+      "LFL2514"
+    ],
+    "unverifiable prescription: only FL, \u00d8, material stated ('N-BK7 or equivalent')": [
+      "LNQ1006",
+      "LNQ1512",
+      "LNQ2010",
+      "LNQ5012",
+      "LNQ10025"
+    ],
+    "unverifiable prescription: only FL, \u00d8, material stated": [
+      "LXS7525",
+      "LXS5025-AU1",
+      "LXS5025",
+      "LXS50025",
+      "LXS4025-AU1"
+    ],
+    "out of scope: aspheric/elliptical mirror": [
+      "category:https://www.knightoptical.com/stock/optical-mirrors/elliptical-mirrors"
+    ],
+    "out of scope: polariser/beamsplitter/filter": [
+      "category:https://www.knightoptical.com/stock/laser-optics/thin-film-polarisers"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-735",
+  "vendor": "edmund",
+  "part_number": "11-735",
+  "title": "High Performance Low GDD Ultrafast Mirrors, Ø25.4 mm, low GDD",
+  "category": "mirror",
+  "family": "High Performance Low GDD Ultrafast Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-735",
+    "url": "https://www.edmundoptics.com/3924",
+    "currency": "USD",
+    "unit_price": 254.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 225.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast",
+    "bands": [
+      {
+        "min_nm": 235.0,
+        "max_nm": 280.0,
+        "spec": "Rs>98.5%"
+      },
+      {
+        "min_nm": 241.0,
+        "max_nm": 271.0,
+        "spec": "Rp>97.5%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "low GDD | Rs >98.5% @ 235 - 280nm Rp >97.5% @ 241 - 271nm | GDD: 0 ±10fs2 @ 241 - 271nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 74",
+      "url": "https://www.edmundoptics.com/3924",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 106",
+      "url": "https://www.edmundoptics.com/3924",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "tiers_source": "Main Catalog p.106 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 106,
+        "family": "3924",
+        "unit_price": 254.0
+      }
+    ]
+  }
+}

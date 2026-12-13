@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "knight:MEG7522",
+  "vendor": "knight",
+  "part_number": "MEG7522",
+  "title": "Plane Mirrors, Ø75 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MEG7522",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-gold-97-at750-far-ir-75mmdia-x-3mmthk-meg7522",
+    "currency": "USD",
+    "unit_price": 131.22,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "gold",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Gold (97%@750-FAR IR); 750-FAR IR nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 75.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=19",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-gold-97-at750-far-ir-75mmdia-x-3mmthk-meg7522",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

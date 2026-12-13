@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA1401-C",
+  "vendor": "thorlabs",
+  "part_number": "LA1401-C",
+  "title": "N-BK7 Plano-Convex Lens, Ø2\", f = 60 mm, AR Coating: 1050 - 1700 nm",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (AR Coating: 1050 - 1700 nm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA1401-C",
+    "url": "https://www.thorlabs.com/item/la1401-c",
+    "currency": "USD",
+    "unit_price": 60.7,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 60.7
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:00:17Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 1050-1700nm, AOI: 0°,    DRAWN        MG       22/AUG/13          PLANO CONVEX LENS, -C COAT"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 59.8,
+    "bfl_mm": 49.1,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 30.9,
+        "thickness_mm": 16.3,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la1401-c",
+      "retrieved_at": "2026-12-13T02:00:27Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1401-c/4600-e0w.pdf",
+      "retrieved_at": "2026-12-13T02:00:27Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1401-c/4600-s03.zmx",
+      "retrieved_at": "2026-12-13T02:00:27Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 59.8,
+      "efl_traced_mm": 59.791,
+      "bfl_stated_mm": 49.1,
+      "bfl_traced_mm": 49.045,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1401-c/4600-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.0,
+      "max_thickness_diff_mm": 0.01
+    }
+  }
+}

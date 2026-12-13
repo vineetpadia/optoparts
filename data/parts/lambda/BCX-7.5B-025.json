@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "lambda:BCX-7.5B-025",
+  "vendor": "lambda",
+  "part_number": "BCX-7.5B-025",
+  "title": "Bi-convex Lenses, Ø7.5 mm, f=25 mm",
+  "category": "lens",
+  "family": "Bi-convex Lenses",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "BCX-7.5B-025",
+    "url": "https://www.lambda.cc/product/biconvex-lenses-bcx/?attribute_dimension=7.5mm+dia&attribute_material=BK7+Grade+A&attribute_focal-length=025+mm+%40+Design+FL",
+    "currency": "USD",
+    "unit_price": 60.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 7.5,
+    "efl_mm": 25.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 25.4,
+        "thickness_mm": 3.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -25.4,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 6.375,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3309",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [10719, 17419]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 25.0,
+      "efl_traced_mm": 25.248,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 2.943,
+      "passed": true,
+      "bfl_traced_mm": 24.065,
+      "independent_checks": [],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length",
+      "focal_length_source": "store",
+      "radius_source": "catalogue",
+      "catalogue_lines": [
+        10719,
+        17419
+      ],
+      "tc_independently_verified": false,
+      "material_note": "vendor states 'BK7 grade A'; modelled as Schott N-BK7"
+    }
+  }
+}

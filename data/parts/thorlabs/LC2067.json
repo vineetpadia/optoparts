@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:17:47Z"
+    "retrieved_at": "2026-12-12T23:11:15Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -53,16 +53,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/lc2067",
-      "retrieved_at": "2026-12-12T21:17:52Z"
+      "retrieved_at": "2026-12-12T23:11:15Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2067/3426-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:17:52Z"
+      "retrieved_at": "2026-12-12T23:11:15Z"
     }
   ],
   "checks": {
@@ -72,9 +75,14 @@
       "bfl_stated_mm": -10.0,
       "bfl_traced_mm": -10.041,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2067/3426-s03.zmx?v=011612"
     }
   }
 }

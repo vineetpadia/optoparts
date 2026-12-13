@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "lambda:HR-5009B-1310-0",
+  "vendor": "lambda",
+  "part_number": "HR-5009B-1310-0",
+  "title": "Laser Line High Reflectors, Ø50.8 mm",
+  "category": "mirror",
+  "family": "Laser Line High Reflectors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "HR-5009B-1310-0",
+    "url": "https://www.lambda.cc/product/laser-line-high-reflectors/?attribute_product=High+Reflector+Mirrors+%28HR%29+-+Laser+Line+High+Reflectors&attribute_dimension=2.0%22+dia+x+0.375%22+t&attribute_material=BK7+Grade+A&attribute_wavelength=1310nm&attribute_aoi-polarization=0%C2%B0",
+    "currency": "USD",
+    "unit_price": 100.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:48Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 1310.0,
+        "max_nm": 1310.0,
+        "spec": "HR"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Laser Line High Reflectors; wavelength 1310nm; AOI/pol 0°"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.525,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=13097",
+      "retrieved_at": "2026-12-12T23:23:48Z"
+    }
+  ],
+  "checks": {}
+}

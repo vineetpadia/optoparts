@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:37-784",
+  "vendor": "edmund",
+  "part_number": "37-784",
+  "title": "12mm Dia. x 50mm FL, Uncoated, N-BK7 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "37-784",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 32.75,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 32.75
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 29.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.0,
+    "efl_mm": 50.0,
+    "bfl_mm": 48.75,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 25.84,
+        "thickness_mm": 1.9,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.19,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 14",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.0,
+      "efl_traced_mm": 50.0,
+      "bfl_stated_mm": 48.75,
+      "bfl_traced_mm": 48.748,
+      "efl_error_pct": 0.0,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 1.194,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.19,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:LLM3955",
+  "vendor": "knight",
+  "part_number": "LLM3955",
+  "title": "Low GDD Ultrafast Laser Mirrors, Ø25.4 mm",
+  "category": "mirror",
+  "family": "Low GDD Ultrafast Laser Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LLM3955",
+    "url": "https://www.knightoptical.com/stock/ultrafast-laser-mirror-25-4mmdiax6-35mmthk-rs-99-95-rp-99-9-at1010-1050nm-aoi-45-llm3955",
+    "currency": "USD",
+    "unit_price": 340.55,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "unknown",
+    "bands": [
+      {
+        "min_nm": 1010.0,
+        "max_nm": 1050.0,
+        "spec": "R>99.95%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Rs>99.95% & Rp>99.9%; 1010-1050 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/laser-optics/low-gdd-ultrafast-mirrors",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/ultrafast-laser-mirror-25-4mmdiax6-35mmthk-rs-99-95-rp-99-9-at1010-1050nm-aoi-45-llm3955",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

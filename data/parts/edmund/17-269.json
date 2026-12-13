@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:17-269",
+  "vendor": "edmund",
+  "part_number": "17-269",
+  "title": "Ultrafast-Enhanced Silver Concave Laser Mirrors, Ø25.4 mm, EFL 75 mm",
+  "category": "mirror",
+  "family": "Ultrafast-Enhanced Silver Concave Laser Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "17-269",
+    "url": "https://www.edmundoptics.com/4017",
+    "currency": "USD",
+    "unit_price": 186.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "ultrafast-enhanced-silver",
+    "bands": [
+      {
+        "min_nm": 850.0,
+        "max_nm": 1150.0,
+        "spec": "Ravg>99% (0°)"
+      },
+      {
+        "min_nm": 800.0,
+        "max_nm": 1150.0,
+        "spec": "Rs>99% (45°)"
+      },
+      {
+        "min_nm": 850.0,
+        "max_nm": 1100.0,
+        "spec": "Rp>98.5% (45°)"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ravg >99% @ 850 - 1150nm, 0°; Rs >99% @ 800 - 1150nm, 45°; Rp >98.5% @ ~850 - 1100nm, 45°"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 150.0,
+    "efl_mm": 75.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 76 (family codes printed for this table: 4002, 4017)",
+      "url": "https://www.edmundoptics.com/4017",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true,
+    "roc_vs_efl": {
+      "roc_mm": 150.0,
+      "efl_mm": 75.0,
+      "derived": "ROC = 2f (only EFL printed)"
+    },
+    "family_code": "ambiguous: codes printed 4002, 4017; using the first"
+  }
+}

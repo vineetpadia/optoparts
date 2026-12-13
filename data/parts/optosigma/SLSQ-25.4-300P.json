@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLSQ-25.4-300P",
+  "vendor": "optosigma",
+  "part_number": "SLSQ-25.4-300P",
+  "title": "Fused Silica, Plano Convex Lenses (Uncoated), Ø25.4 mm, f=300 mm",
+  "category": "lens",
+  "family": "Fused Silica, Plano Convex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLSQ-25.4-300P",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/plano-convex-lens-synthetic-fused-silica-25-4mm-diameter-300mm-focal-length.html",
+    "currency": "USD",
+    "unit_price": 92.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:00Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 300.0,
+    "bfl_mm": 298.3,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 138.0,
+        "thickness_mm": 2.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 1.9,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/fused-silica-plano-convex-lenses-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/plano-convex-lens-synthetic-fused-silica-25-4mm-diameter-300mm-focal-length.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 300.0,
+      "efl_traced_mm": 299.95,
+      "bfl_stated_mm": 298.3,
+      "bfl_traced_mm": 298.238,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 1.914,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 1.9
+    }
+  }
+}

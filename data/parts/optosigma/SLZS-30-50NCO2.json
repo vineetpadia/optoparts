@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLZS-30-50NCO2",
+  "vendor": "optosigma",
+  "part_number": "SLZS-30-50NCO2",
+  "title": "Single Lenses for CO² Lasers, Ø30 mm, f=-50 mm",
+  "category": "lens",
+  "family": "Single Lenses for CO² Lasers",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLZS-30-50NCO2",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/ir-lenses/znse-plano-concave-lens-30mm-diameter-50mm-focal-length.html",
+    "currency": "USD",
+    "unit_price": 1213.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:59Z"
+  },
+  "coating": {
+    "kind": "AR",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Both side ; Antireflection coating"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 30.0,
+    "efl_mm": -50.0,
+    "bfl_mm": -51.2,
+    "design_wavelength_nm": 10600.0,
+    "surfaces": [
+      {
+        "radius_mm": -70.2,
+        "thickness_mm": 2.9787,
+        "material": "ZNSE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 4.6,
+    "materials": [
+      "ZNSE"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/ir-lenses/single-lenses-for-coa2-lasers.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/ir-lenses/znse-plano-concave-lens-30mm-diameter-50mm-focal-length.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -50.0,
+      "efl_traced_mm": -50.043,
+      "bfl_stated_mm": -51.2,
+      "bfl_traced_mm": -51.283,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 10600.0,
+      "edge_thickness_computed_mm": 4.6,
+      "source": "vendor table (r, te, material); tc computed from te and r",
+      "passed": true,
+      "edge_thickness_stated_mm": 4.6
+    }
+  }
+}

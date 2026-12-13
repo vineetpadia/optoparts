@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "edmund:18-742",
+  "vendor": "edmund",
+  "part_number": "18-742",
+  "title": "Precision Ultraviolet Mirrors, Ø15 mm, Enh. DUV",
+  "category": "mirror",
+  "family": "Precision Ultraviolet Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "18-742",
+    "url": "https://www.edmundoptics.com/2806",
+    "currency": "USD",
+    "unit_price": 322.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 259.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "enhanced-DUV-metallic",
+    "bands": [
+      {
+        "min_nm": 190.0,
+        "max_nm": 250.0,
+        "spec": "Ravg>=92%"
+      },
+      {
+        "min_nm": 250.0,
+        "max_nm": 900.0,
+        "spec": "Ravg>=83%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Enh. DUV | Ravg ≥92% @ 190 - 250nm Ravg ≥83% @ 250 - 900nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 15.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 65",
+      "url": "https://www.edmundoptics.com/2806",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 96",
+      "url": "https://www.edmundoptics.com/2806",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "tiers_source": "Main Catalog p.96 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 96,
+        "family": "2806",
+        "unit_price": 322.0
+      }
+    ]
+  }
+}

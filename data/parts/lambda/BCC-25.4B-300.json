@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "lambda:BCC-25.4B-300",
+  "vendor": "lambda",
+  "part_number": "BCC-25.4B-300",
+  "title": "Bi-Concave Lens, Ø25.4 mm, f=-291.21 mm",
+  "category": "lens",
+  "family": "Bi-Concave Lens",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "BCC-25.4B-300",
+    "url": "https://www.lambda.cc/product/bi-concave-lens-bcc/?attribute_dimension=1.0%22+dia&attribute_material=BK7+Grade+A&attribute_radius=300+mm",
+    "currency": "USD",
+    "unit_price": 60.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -291.21,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": -300.0,
+        "thickness_mm": 3.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 300.0,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 21.59,
+    "edge_thickness_mm": 3.5,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3415",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [10920, 17579]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -291.21,
+      "efl_traced_mm": -290.721,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 3.538,
+      "passed": true,
+      "edge_thickness_stated_mm": 3.5,
+      "bfl_traced_mm": -291.71,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length; stated ET consistent",
+      "focal_length_source": "catalogue",
+      "radius_source": "store",
+      "catalogue_lines": [
+        10920,
+        17579
+      ],
+      "catalogue_focal_columns_verified": [
+        {
+          "wavelength_nm": 532.0,
+          "f_mm": -288.6
+        },
+        {
+          "wavelength_nm": 633.0,
+          "f_mm": -291.21
+        }
+      ],
+      "tc_independently_verified": true,
+      "material_note": "vendor states 'BK7 grade A'; modelled as Schott N-BK7"
+    }
+  }
+}

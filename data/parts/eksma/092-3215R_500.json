@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:092-3215R+500",
+  "vendor": "eksma",
+  "part_number": "092-3215R+500",
+  "title": "Protected Aluminium Spherical Mirrors, Ø25.4 mm, R=500 mm",
+  "category": "mirror",
+  "family": "Protected Aluminium Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "092-3215R+500",
+    "url": "https://www.eksmaoptics.com/v/092-3215r-500/5782",
+    "currency": "USD",
+    "unit_price": 90.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 85.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 81.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 300.0,
+        "max_nm": 12000.0,
+        "spec": "R>86%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Aluminum; AOI -"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "convex",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 500.0,
+    "efl_mm": 250.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-aluminium-spherical-mirrors/162",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

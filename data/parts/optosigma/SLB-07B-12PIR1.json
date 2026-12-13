@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-07B-12PIR1",
+  "vendor": "optosigma",
+  "part_number": "SLB-07B-12PIR1",
+  "title": "N-BK7, BiConvex Lenses (AR 633-1064nm), Ø7 mm, f=12.5 mm",
+  "category": "lens",
+  "family": "N-BK7, BiConvex Lenses (AR 633-1064nm)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-07B-12PIR1",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-7mm-diameter-12-5mm-focal-length-633-1064nm.html",
+    "currency": "USD",
+    "unit_price": 77.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:27:01Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 633.0,
+        "max_nm": 1064.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Broadband Multilayer antireflection coating (633 - 1064nm)"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 7.0,
+    "efl_mm": 12.5,
+    "bfl_mm": 11.5,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 12.46,
+        "thickness_mm": 2.8,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -12.46,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.8,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/n-bk7-biconvex-lenses-ar-633-1064nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-7mm-diameter-12-5mm-focal-length-633-1064nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 12.5,
+      "efl_traced_mm": 12.49,
+      "bfl_stated_mm": 11.5,
+      "bfl_traced_mm": 11.531,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 1.797,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 1.8
+    }
+  }
+}

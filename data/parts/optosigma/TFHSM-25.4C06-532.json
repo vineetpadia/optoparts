@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFHSM-25.4C06-532",
+  "vendor": "optosigma",
+  "part_number": "TFHSM-25.4C06-532",
+  "title": "Super Mirrors, Ø25.4 mm",
+  "category": "mirror",
+  "family": "Super Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFHSM-25.4C06-532",
+    "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors/super-mirror-25-4mm-diameter-532nm-wavelength.html",
+    "currency": "USD",
+    "unit_price": 1164.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "R>0.15%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Dielectric Multi-layer High-Reflection Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 20.32
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/super-mirrors/super-mirror-25-4mm-diameter-532nm-wavelength.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-40B-170P",
+  "vendor": "optosigma",
+  "part_number": "SLB-40B-170P",
+  "title": "N-BK7, BiConvex Lenses (Uncoated), Ø40 mm, f=170.7 mm",
+  "category": "lens",
+  "family": "N-BK7, BiConvex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-40B-170P",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-40mm-diameter-170-7mm-focal-length-uncoated.html",
+    "currency": "USD",
+    "unit_price": 57.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:27:01Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 40.0,
+    "efl_mm": 170.7,
+    "bfl_mm": 169.3,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 176.46,
+        "thickness_mm": 4.3,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -176.46,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 36.0,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/n-bk7-biconvex-lenses-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-40mm-diameter-170-7mm-focal-length-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 170.7,
+      "efl_traced_mm": 170.802,
+      "bfl_stated_mm": 169.3,
+      "bfl_traced_mm": 169.381,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 2.026,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0
+    }
+  }
+}

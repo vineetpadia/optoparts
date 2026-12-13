@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-157",
+  "vendor": "edmund",
+  "part_number": "67-157",
+  "title": "9mm Dia. x 90mm FL, λ/4 MgF2 @ 550nm, N-BK7 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-157",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 38.25,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 38.25
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 34.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.75%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "λ/4 MgF2 @ 550nm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 9.0,
+    "efl_mm": 90.0,
+    "bfl_mm": 88.68,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 46.51,
+        "thickness_mm": 2.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.78,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 12",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 90.0,
+      "efl_traced_mm": 89.996,
+      "bfl_stated_mm": 88.68,
+      "bfl_traced_mm": 88.678,
+      "efl_error_pct": 0.004,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 1.782,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.78,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "edmund:17-065",
+  "vendor": "edmund",
+  "part_number": "17-065",
+  "title": "UltraFast Innovations (UFI) Specialty Ultrafast Mirrors, Ø25.4 mm, 800 nm, specialty ultrafast",
+  "category": "mirror",
+  "family": "UltraFast Innovations (UFI) Specialty Ultrafast Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "17-065",
+    "url": "https://www.edmundoptics.com/UFI",
+    "currency": "USD",
+    "unit_price": 1165.0,
+    "tiers": [
+      {
+        "min_quantity": 10,
+        "unit_price": 1050.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast-dispersive",
+    "bands": [
+      {
+        "min_nm": 740.0,
+        "max_nm": 860.0,
+        "spec": "Ravg>99% (7°, p-polarization)"
+      }
+    ],
+    "aoi_deg": [
+      7.0,
+      7.0
+    ],
+    "text": "specialty ultrafast | Ravg >99% @ 740 - 860nm (7° AOI, p-polarization) | GDD: 0fs2 @ 740 - 860nm (7° AOI, p-polarization) | DWL 800 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10 (irregularity)",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 73 (family codes printed for this table: 4157, 4160, 4161)",
+      "url": "https://www.edmundoptics.com/4157",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 109",
+      "url": "https://www.edmundoptics.com/UFI",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "tiers_source": "Main Catalog p.109 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 109,
+        "family": "UFI",
+        "unit_price": 1165.0
+      }
+    ],
+    "family_code": "Laser Optics Catalog (L262) prints several codes (4157, 4160, 4161); using UFI from Main Catalog p.109"
+  }
+}

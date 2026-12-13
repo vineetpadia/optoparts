@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4869",
+  "vendor": "thorlabs",
+  "part_number": "LC4869",
+  "title": "f = -150.0 mm, Ø2\" UV Fused Silica Plano-Concave Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4869",
+    "url": "https://www.thorlabs.com/item/lc4869",
+    "currency": "USD",
+    "unit_price": 234.6,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 234.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:17Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "UNCOATED"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 50.8,
+    "efl_mm": -150.0,
+    "bfl_mm": -152.7,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": -69.0,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lc4869",
+      "retrieved_at": "2026-12-12T23:11:17Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4869/3507-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:17Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -150.0,
+      "efl_traced_mm": -150.981,
+      "bfl_stated_mm": -152.7,
+      "bfl_traced_mm": -153.726,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 633.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

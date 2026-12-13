@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-698",
+  "vendor": "edmund",
+  "part_number": "11-698",
+  "title": "12.7mm Dia. x 250.29mm FL, Uncoated, Corning 7979 (IR grade fused silica) Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Ultrafast Thin Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-698",
+    "url": "https://www.edmundoptics.com/3928",
+    "currency": "USD",
+    "unit_price": 107.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated; substrate Corning 7979 (IR grade fused silica)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 250.29,
+    "bfl_mm": 249.26,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 114.75,
+        "thickness_mm": 1.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.32,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Laser Optics L262, page 84",
+      "url": "https://www.edmundoptics.com/3928",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 250.29,
+      "efl_traced_mm": 250.293,
+      "bfl_stated_mm": 249.26,
+      "bfl_traced_mm": 249.265,
+      "efl_error_pct": 0.001,
+      "bfl_error_mm": 0.005,
+      "edge_thickness_computed_mm": 1.324,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.32,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

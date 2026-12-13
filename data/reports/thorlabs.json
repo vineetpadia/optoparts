@@ -1,0 +1,192 @@
+{
+  "vendor": "thorlabs",
+  "finished_at": "2026-12-13T00:48:09+00:00",
+  "imported": 450,
+  "out_of_scope": 93,
+  "skipped": {
+    "drawing lacks focal length or design wavelength": 277,
+    "no reflectance bands on drawing": 40,
+    "2 validation errors for Offer": 12,
+    "no prescription candidate reproduces the stated EFL/BFL": 7,
+    "ambiguous prescription: multiple geometries reproduce EFL/BFL": 3,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 1000.0 mm, Uncoated": 1,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 500.0 mm, Uncoated": 1,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 100.0 mm, Uncoated": 1,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 300.0 mm, Uncoated": 1,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 200.0 mm, Uncoated": 1,
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 150.0 mm, Uncoated": 1,
+    "unsupported lens type: f = -1000.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: f = -500.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: f = -200.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: f = -150.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: f = -100.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: f = -300.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": 1,
+    "unsupported lens type: \u00d81\" CaF<sub>2</sub> Neg.tive  Meniscus Lens, f = -100.0 mm, Uncoated": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 200 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 60 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=60 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 75 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f=30 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=30 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 50 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=50 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=75 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=200 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=150 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 100 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 150 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=100 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=100 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=150 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=300 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=75 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=200 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=200 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=150 mm": 1,
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=100 mm": 1,
+    "rectangular size 38.1 x 38.1 mm not confirmed by drawing": 1
+  },
+  "skip_examples": {
+    "drawing lacks focal length or design wavelength": [
+      "LA0835-E1",
+      "LA0820-E1",
+      "LA0978-E1",
+      "LA0618-E1",
+      "LA0606-E1"
+    ],
+    "2 validation errors for Offer": [
+      "LA0820-E",
+      "LA0978-E",
+      "LA0618-E",
+      "LA0583-E",
+      "LA0606-E"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 1000.0 mm, Uncoated": [
+      "LE4822"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 500.0 mm, Uncoated": [
+      "LE4150"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 100.0 mm, Uncoated": [
+      "LE4412"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 300.0 mm, Uncoated": [
+      "LE4984"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 200.0 mm, Uncoated": [
+      "LE4560"
+    ],
+    "unsupported lens type: \u00d82\" UV Fused Silica, + Meniscus Lens, f = 150.0 mm, Uncoated": [
+      "LE4125"
+    ],
+    "unsupported lens type: f = -1000.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4246"
+    ],
+    "unsupported lens type: f = -500.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4329"
+    ],
+    "unsupported lens type: f = -200.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4328"
+    ],
+    "unsupported lens type: f = -150.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4101"
+    ],
+    "unsupported lens type: f = -100.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4315"
+    ],
+    "unsupported lens type: f = -300.0 mm, \u00d82\" UV Fused Silica, - Meniscus Lens, Uncoated": [
+      "LF4929"
+    ],
+    "unsupported lens type: \u00d81\" CaF<sub>2</sub> Neg.tive  Meniscus Lens, f = -100.0 mm, Uncoated": [
+      "LF5515"
+    ],
+    "no prescription candidate reproduces the stated EFL/BFL": [
+      "AC050-010-A1",
+      "AC060-010-A1",
+      "AC064-013-A1",
+      "ACN127-030-A1",
+      "ACN127-050-A1"
+    ],
+    "ambiguous prescription: multiple geometries reproduce EFL/BFL": [
+      "AC050-015-A1",
+      "ACN254-040-A1",
+      "ACN254-050-A1"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 200 mm": [
+      "ACA254-200-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 60 mm": [
+      "ACA254-060-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=60 mm": [
+      "ACA254-060-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 75 mm": [
+      "ACA254-075-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f=30 mm": [
+      "ACA254-030-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=30 mm": [
+      "ACA254-030-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 50 mm": [
+      "ACA254-050-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=50 mm": [
+      "ACA254-050-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=75 mm": [
+      "ACA254-075-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=200 mm": [
+      "ACA254-200-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=150 mm": [
+      "ACA254-150-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 100 mm": [
+      "ACA254-100-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 650 - 1050 nm, f = 150 mm": [
+      "ACA254-150-B"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 350-700 nm, f=100 mm": [
+      "ACA254-100-A"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=100 mm": [
+      "ACA254-100-D"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=150 mm": [
+      "ACA254-150-D"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=300 mm": [
+      "ACA254-300-D"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=75 mm": [
+      "ACA254-075-D"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 1.65-3.0 \u00b5m, f=200 mm": [
+      "ACA254-200-D"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=200 mm": [
+      "ACA254-200-UV"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=150 mm": [
+      "ACA254-150-UV"
+    ],
+    "unsupported lens type: Air-Spaced Achromatic Doublet, AR Coating: 245 - 400 nm, f=100 mm": [
+      "ACA254-100-UV"
+    ],
+    "rectangular size 38.1 x 38.1 mm not confirmed by drawing": [
+      "ME1.5S-G01"
+    ],
+    "no reflectance bands on drawing": [
+      "ME1.5-G01",
+      "NB05-H14",
+      "NB05-H04",
+      "NB05-H12",
+      "NB05-H13"
+    ]
+  }
+}

@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:40:00Z"
+    "retrieved_at": "2026-12-13T01:11:46Z"
   },
   "coating": {
     "kind": "V-coat",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la1540-yag",
-      "retrieved_at": "2026-12-12T20:40:05Z"
+      "retrieved_at": "2026-12-13T01:11:46Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1540-yag/21773-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:40:05Z"
+      "retrieved_at": "2026-12-13T01:11:46Z"
     }
   ],
   "checks": {
@@ -78,6 +81,7 @@
       "bfl_stated_mm": 11.56,
       "bfl_traced_mm": 11.537,
       "edge_thickness_dims_matched": 0,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true

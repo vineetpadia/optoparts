@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "lambda:XRM-3805M-193",
+  "vendor": "lambda",
+  "part_number": "XRM-3805M-193",
+  "title": "Excimer Cavity Rear Mirrors, Ø38.1 mm",
+  "category": "mirror",
+  "family": "Excimer Cavity Rear Mirrors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "XRM-3805M-193",
+    "url": "https://www.lambda.cc/product/excimer-cavity-rear-mirrors-xrm/?attribute_dimension=1.5%E2%80%B3+dia+x+5.5mm+t&attribute_material=MgF2&attribute_wavelength=193+nm",
+    "currency": "USD",
+    "unit_price": 535.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 193.0,
+        "max_nm": 193.0,
+        "spec": "R>99.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Excimer Cavity Rear Mirrors; wavelength 193 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 38.1,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.5,
+    "substrate": "MgF2",
+    "surface_accuracy": null,
+    "clear_aperture_mm": 32.385
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3249",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {}
+}

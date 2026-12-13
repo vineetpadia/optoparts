@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "edmund:45-924",
+  "vendor": "edmund",
+  "part_number": "45-924",
+  "title": "25mm Dia. x -100mm FL, VIS-NIR BBAR (400-1000nm), N-BK7 Plano-Concave Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Concave (PCV) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "45-924",
+    "url": "https://www.edmundoptics.com/1921",
+    "currency": "USD",
+    "unit_price": 56.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 56.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 50.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 870.0,
+        "spec": "Ravg<=1.25%"
+      },
+      {
+        "min_nm": 880.0,
+        "max_nm": 880.0,
+        "spec": "Rabs<=0.25%"
+      },
+      {
+        "min_nm": 890.0,
+        "max_nm": 1000.0,
+        "spec": "Ravg<=1.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-NIR BBAR (400-1000nm)"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 25.0,
+    "efl_mm": -100.0,
+    "bfl_mm": -102.31,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -51.68,
+        "thickness_mm": 3.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 4.96,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 39",
+      "url": "https://www.edmundoptics.com/1921",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -100.0,
+      "bfl_stated_mm": -102.31,
+      "bfl_traced_mm": -102.308,
+      "efl_error_pct": 0.0,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 5.034,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 4.96,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "lambda:XHR-7612U-248-45P",
+  "vendor": "lambda",
+  "part_number": "XHR-7612U-248-45P",
+  "title": "Excimer Laser Mirrors, Ø76.2 mm",
+  "category": "mirror",
+  "family": "Excimer Laser Mirrors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "XHR-7612U-248-45P",
+    "url": "https://www.lambda.cc/product/excimer-laser-mirrors/?attribute_product=High+Reflector+Mirrors+%28XHR%29+-+Excimer+Laser+Mirrors&attribute_dimension=3.0%22+dia+x+0.5%22+t&attribute_material=UV+Grade+Fused+Silica&attribute_wavelength=248nm&attribute_aoi=45%C2%B0&attribute_polarization=P-pol",
+    "currency": "USD",
+    "unit_price": 550.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:48Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 248.0,
+        "max_nm": 248.0,
+        "spec": "HR"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "Excimer Laser Mirrors; wavelength 248nm; AOI/pol 45°; pol P-pol"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 12.7,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=13042",
+      "retrieved_at": "2026-12-12T23:23:48Z"
+    }
+  ],
+  "checks": {}
+}

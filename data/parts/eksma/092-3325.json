@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:092-3325",
+  "vendor": "eksma",
+  "part_number": "092-3325",
+  "title": "Protected Silver Plano Mirrors, 20×30 mm",
+  "category": "mirror",
+  "family": "Protected Silver Plano Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "092-3325",
+    "url": "https://www.eksmaoptics.com/v/092-3325/2782",
+    "currency": "USD",
+    "unit_price": 80.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 76.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 72.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 12000.0,
+        "spec": "R>96%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "Protected Silver; AOI 0 - 45 deg"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 36.056,
+    "outline": "rectangular",
+    "width_mm": 20.0,
+    "height_mm": 30.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-silver-plano-mirrors/551",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

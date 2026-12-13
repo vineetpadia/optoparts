@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFAG-12.7C05-10",
+  "vendor": "optosigma",
+  "part_number": "TFAG-12.7C05-10",
+  "title": "Silver-Coated Mirrors, Ø12.7 mm",
+  "category": "mirror",
+  "family": "Silver-Coated Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFAG-12.7C05-10",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/silver-mirrors/silver-mirror-12-7mm-diameter-wavelength-400-2000nm.html",
+    "currency": "USD",
+    "unit_price": 108.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 2000.0,
+        "spec": "Ravg>97.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ag+Dielectric Multi-layer Coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.7,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/silver-mirrors.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/silver-mirrors/silver-mirror-12-7mm-diameter-wavelength-400-2000nm.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

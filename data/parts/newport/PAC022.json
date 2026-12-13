@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC022",
+  "vendor": "newport",
+  "part_number": "PAC022",
+  "title": "Achromatic Doublet Lens, Visible, 12.7 mm, 25.4 mm EFL, 400-700 nm",
+  "category": "lens",
+  "family": "Visible MgF2 Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC022",
+    "url": "https://www.newport.com/p/PAC022",
+    "currency": "USD",
+    "unit_price": 98.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:05:43Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Visible Single-Layer MgF2; 400-700 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 12.7,
+    "efl_mm": 25.4,
+    "bfl_mm": 22.2,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 17.252,
+        "thickness_mm": 4.5,
+        "material": "N-BAF10"
+      },
+      {
+        "radius_mm": -10.541,
+        "thickness_mm": 1.0,
+        "material": "N-SF10"
+      },
+      {
+        "radius_mm": -116.803,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 4.1,
+    "materials": [
+      "N-BAF10",
+      "N-SF10"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC022",
+      "retrieved_at": "2026-12-13T00:05:43Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/images/images/h23/h4e/8797229318174/PAC022-ZEMAX.zip",
+      "retrieved_at": "2026-12-13T00:05:43Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/images/images/h23/h4e/8797229318174/PAC022-ZEMAX.zip",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "BAFN10",
+        "SF10"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": 25.4,
+      "bfl_stated_mm": 22.2,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 25.413,
+      "bfl_traced_mm": 22.255,
+      "efl_err_pct": 0.0512,
+      "bfl_err_mm": 0.0554,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 4.1,
+      "computed_mm": 4.116,
+      "diff_mm": 0.016
+    }
+  }
+}

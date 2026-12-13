@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:32-994",
+  "vendor": "edmund",
+  "part_number": "32-994",
+  "title": "25mm Dia. x -100mm FL, Uncoated, N-BK7 Double-Concave Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Concave (DCV) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "32-994",
+    "url": "https://www.edmundoptics.com/1756",
+    "currency": "USD",
+    "unit_price": 36.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 36.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 33.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.0,
+    "efl_mm": -100.0,
+    "bfl_mm": -101.64,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -104.2,
+        "thickness_mm": 5.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 104.2,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 6.43,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 38",
+      "url": "https://www.edmundoptics.com/1756",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -99.996,
+      "bfl_stated_mm": -101.64,
+      "bfl_traced_mm": -101.63,
+      "efl_error_pct": 0.004,
+      "bfl_error_mm": 0.01,
+      "edge_thickness_computed_mm": 6.505,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 6.43,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

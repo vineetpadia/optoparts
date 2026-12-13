@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:BB1-E01",
+  "vendor": "thorlabs",
+  "part_number": "BB1-E01",
+  "title": "Ø1\" Broadband Dielectric Mirror, 350 - 400 nm",
+  "category": "mirror",
+  "family": "Fused Silica Broadband Dielectric Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "BB1-E01",
+    "url": "https://www.thorlabs.com/item/bb1-e01",
+    "currency": "USD",
+    "unit_price": 162.69,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 162.69
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:12:02Z"
+  },
+  "coating": {
+    "kind": "broadband-hr-dielectric",
+    "bands": [
+      {
+        "min_nm": 350.0,
+        "max_nm": 400.0,
+        "spec": "RSAVG>99%"
+      },
+      {
+        "min_nm": 350.0,
+        "max_nm": 400.0,
+        "spec": "RPAVG>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "BROADBAND HR, DIELECTRIC"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 21.6
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/bb1-e01",
+      "retrieved_at": "2026-12-12T23:12:02Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bb/bb1/bb1-e01/3538-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:12:02Z"
+    }
+  ],
+  "checks": {}
+}

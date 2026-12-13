@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-30-60NIR1",
+  "vendor": "optosigma",
+  "part_number": "SLB-30-60NIR1",
+  "title": "N-BK7, Plano Concave Lenses (AR 633-1064nm), Ø30 mm, f=-60 mm",
+  "category": "lens",
+  "family": "N-BK7, Plano Concave Lenses (AR 633-1064nm)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-30-60NIR1",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/plano-concave-lens-30mm-diameter-a60mm-focal-length-633-1064nm.html",
+    "currency": "USD",
+    "unit_price": 92.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:27:01Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 633.0,
+        "max_nm": 1064.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Broadband Multilayer antireflection coating (633 - 1064nm)"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 30.0,
+    "efl_mm": -60.0,
+    "bfl_mm": -61.3,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": -31.14,
+        "thickness_mm": 2.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 25.5,
+    "edge_thickness_mm": 5.9,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/n-bk7-plano-concave-lenses-ar-633-1064nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/plano-concave-lens-30mm-diameter-a60mm-focal-length-633-1064nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -60.0,
+      "efl_traced_mm": -60.032,
+      "bfl_stated_mm": -61.3,
+      "bfl_traced_mm": -61.349,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 5.851,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 5.9
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:LLM1277",
+  "vendor": "knight",
+  "part_number": "LLM1277",
+  "title": "Broadband and Wide-Angle Laser Line Mirrors, Ø25.4 mm",
+  "category": "mirror",
+  "family": "Broadband and Wide-Angle Laser Line Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LLM1277",
+    "url": "https://www.knightoptical.com/stock/wide-angle-laser-mirror-uvfs-25-4mmdiax6-35mmthk-hr-99-9-at1030nm-aoi-0-45-llm1277",
+    "currency": "USD",
+    "unit_price": 275.92,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "unknown",
+    "bands": [
+      {
+        "min_nm": 1010.0,
+        "max_nm": 1050.0,
+        "spec": "R>99.9%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "R>99.9%; 1010-1050 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/laser-optics/broadband-and-wide-angle-laser-line-mirrors?p=2",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/wide-angle-laser-mirror-uvfs-25-4mmdiax6-35mmthk-hr-99-9-at1030nm-aoi-0-45-llm1277",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

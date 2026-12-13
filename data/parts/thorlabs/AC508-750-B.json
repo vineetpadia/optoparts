@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC508-750-B",
+  "vendor": "thorlabs",
+  "part_number": "AC508-750-B",
+  "title": "f = 750.0 mm, Ø2\" Achromatic Doublet, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC508-750-B",
+    "url": "https://www.thorlabs.com/item/ac508-750-b",
+    "currency": "USD",
+    "unit_price": 155.9,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 155.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:55:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg <0.5% FROM 650-1050nm, 0 AOI,          PROJECTION"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 50.8,
+    "efl_mm": 750.1,
+    "bfl_mm": 745.0,
+    "design_wavelength_nm": 855.0,
+    "surfaces": [
+      {
+        "radius_mm": 376.8,
+        "thickness_mm": 4.2,
+        "material": "N-BAF10"
+      },
+      {
+        "radius_mm": -291.07,
+        "thickness_mm": 2.5,
+        "material": "SF10"
+      },
+      {
+        "radius_mm": 2910.0,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BAF10",
+      "SF10"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac508-750-b",
+      "retrieved_at": "2026-12-13T00:56:04Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-750-b/7428-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:56:04Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-750-b/7428-s03.zmx",
+      "retrieved_at": "2026-12-13T00:56:04Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 750.1,
+      "efl_traced_mm": 750.001,
+      "bfl_stated_mm": 745.0,
+      "bfl_traced_mm": 744.953,
+      "wavelength_nm": 855.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-750-b/7428-s03.zmx",
+      "max_radius_diff_mm": 0.03,
+      "max_thickness_diff_mm": 0.0,
+      "materials_match": false,
+      "status": "disagree-zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true
+    }
+  }
+}

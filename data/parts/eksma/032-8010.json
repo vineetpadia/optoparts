@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:032-8010",
+  "vendor": "eksma",
+  "part_number": "032-8010",
+  "title": "Nd:YAG Laser Rear Mirrors, Ø25.4 mm, R=100 mm",
+  "category": "mirror",
+  "family": "Nd:YAG Laser Rear Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "032-8010",
+    "url": "https://www.eksmaoptics.com/v/032-8010/828",
+    "currency": "USD",
+    "unit_price": 123.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 116.85
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 110.7
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R>99.7%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "HR; AOI 0 deg"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 100.0,
+    "efl_mm": 50.0,
+    "thickness_mm": null,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/nd-yag-laser-rear-mirrors/160",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

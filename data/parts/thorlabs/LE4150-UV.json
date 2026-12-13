@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LE4150-UV",
+  "vendor": "thorlabs",
+  "part_number": "LE4150-UV",
+  "title": "f = 500.0 mm, Ø2\" UV Fused Silica Positive Meniscus Lens, AR Coating: 245-400 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Positive Meniscus Lenses, UV AR-Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LE4150-UV",
+    "url": "https://www.thorlabs.com/item/le4150-uv",
+    "currency": "USD",
+    "unit_price": 387.66,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 387.66
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:54:48Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI                                                                   www.thor labs.com"
+  },
+  "lens": {
+    "lens_type": "positive-meniscus",
+    "diameter_mm": 50.8,
+    "efl_mm": 501.7,
+    "bfl_mm": 497.0,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 165.37,
+        "thickness_mm": 5.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 582.75,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/le4150-uv",
+      "retrieved_at": "2026-12-12T23:54:58Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4150-uv/4935-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:54:58Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4150-uv/4935-s03.zmx",
+      "retrieved_at": "2026-12-12T23:54:58Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 501.7,
+      "efl_traced_mm": 501.747,
+      "bfl_stated_mm": 497.0,
+      "bfl_traced_mm": 496.978,
+      "wavelength_nm": 588.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4150-uv/4935-s03.zmx",
+      "max_radius_diff_mm": 0.55,
+      "max_thickness_diff_mm": 0.0,
+      "materials_match": true,
+      "status": "disagree-zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true
+    }
+  }
+}

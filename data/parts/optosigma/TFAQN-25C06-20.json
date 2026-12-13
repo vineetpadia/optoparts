@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFAQN-25C06-20",
+  "vendor": "optosigma",
+  "part_number": "TFAQN-25C06-20",
+  "title": "Round Aluminum-Coated Mirrors, Ø25 mm",
+  "category": "mirror",
+  "family": "Round Aluminum-Coated Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFAQN-25C06-20",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-without-protected-coating-synthetic-fused-silica-25mm-i-20.html",
+    "currency": "USD",
+    "unit_price": 147.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "aluminum",
+    "bands": [],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "Al only"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/20",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirrors-circle.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-without-protected-coating-synthetic-fused-silica-25mm-i-20.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

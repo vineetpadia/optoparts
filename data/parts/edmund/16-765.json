@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "edmund:16-765",
+  "vendor": "edmund",
+  "part_number": "16-765",
+  "title": "UltraFast Innovations (UFI) EUV/XUV Attosecond Multilayer Mirrors, Ø25.4 mm, 19 nm, attosecond multilayer",
+  "category": "mirror",
+  "family": "UltraFast Innovations (UFI) EUV/XUV Attosecond Multilayer Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "16-765",
+    "url": "https://www.edmundoptics.com/4149",
+    "currency": "USD",
+    "unit_price": 2520.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "EUV-multilayer",
+    "bands": [
+      {
+        "min_nm": 19.0,
+        "max_nm": 19.0,
+        "spec": "Rs>38%"
+      }
+    ],
+    "aoi_deg": [
+      5.0,
+      5.0
+    ],
+    "text": "attosecond multilayer | Rs > 38% @ 65eV/19nm | DWL 19 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 59",
+      "url": "https://www.edmundoptics.com/4149",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true
+  }
+}

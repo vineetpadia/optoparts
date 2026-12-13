@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "edmund:45-880",
+  "vendor": "edmund",
+  "part_number": "45-880",
+  "title": "15mm Dia. x 22.5mm FL, VIS-NIR BBAR (400-1000nm), N-SF11 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "45-880",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 51.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 51.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 46.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 870.0,
+        "spec": "Ravg<=1.25%"
+      },
+      {
+        "min_nm": 880.0,
+        "max_nm": 880.0,
+        "spec": "Rabs<=0.25%"
+      },
+      {
+        "min_nm": 890.0,
+        "max_nm": 1000.0,
+        "spec": "Ravg<=1.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-NIR BBAR (400-1000nm)"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 15.0,
+    "efl_mm": 22.5,
+    "bfl_mm": 21.29,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 34.36,
+        "thickness_mm": 4.2,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": -34.36,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.54,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 33",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 22.5,
+      "efl_traced_mm": 22.498,
+      "bfl_stated_mm": 21.29,
+      "bfl_traced_mm": 21.289,
+      "efl_error_pct": 0.009,
+      "bfl_error_mm": 0.001,
+      "edge_thickness_computed_mm": 2.543,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 2.54,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

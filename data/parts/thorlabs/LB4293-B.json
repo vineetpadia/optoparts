@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4293-B",
+  "vendor": "thorlabs",
+  "part_number": "LB4293-B",
+  "title": "f = 1000 mm, Ø2\" UV Fused Silica Bi-Convex Lens, AR Coating: 650 - 1050 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, AR Coated: 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4293-B",
+    "url": "https://www.thorlabs.com/item/lb4293-b",
+    "currency": "USD",
+    "unit_price": 327.42,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 327.42
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:36Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 1003.5,
+    "bfl_mm": 1002.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 919.6,
+        "thickness_mm": 3.7,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -919.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4293-b",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4293-b/ctn021863-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1003.5,
+      "efl_traced_mm": 1003.552,
+      "bfl_stated_mm": 1002.3,
+      "bfl_traced_mm": 1002.283,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4293-b/ctn021863-s03.zmx?v"
+    }
+  }
+}

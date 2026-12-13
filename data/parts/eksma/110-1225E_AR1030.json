@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "eksma:110-1225E+AR1030",
+  "vendor": "eksma",
+  "part_number": "110-1225E+AR1030",
+  "title": "UV FS Plano-Convex Lenses, Ø25.4 mm, f=350 mm",
+  "category": "lens",
+  "family": "UV FS Plano-Convex Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "110-1225E+AR1030",
+    "url": "https://www.eksmaoptics.com/v/110-1225e-ar1030/31879",
+    "currency": "USD",
+    "unit_price": 120.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 114.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 108.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1000.0,
+        "max_nm": 1060.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR 1000 nm - 1060 nm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 350.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 355.0,
+    "surfaces": [
+      {
+        "radius_mm": 166.63,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 3.5,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/uv-fs-plano-convex-lenses/127",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/110-1225e/3374",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 350.0,
+      "efl_traced_mm": 350.01,
+      "wavelength_nm": 355.0,
+      "edge_thickness_computed_mm": 3.515,
+      "passed": true,
+      "edge_thickness_stated_mm": 3.5,
+      "bfl_traced_mm": 347.3,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/110-1225e/3374"
+    }
+  }
+}

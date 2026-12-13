@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:53:16Z"
+    "retrieved_at": "2026-12-13T02:08:28Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -36,8 +36,8 @@
     "design_wavelength_nm": 587.6,
     "surfaces": [
       {
-        "radius_mm": 69.0,
-        "thickness_mm": 14.0,
+        "radius_mm": 69.01,
+        "thickness_mm": 14.07,
         "material": "FUSED_SILICA"
       },
       {
@@ -53,28 +53,45 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la4372",
-      "retrieved_at": "2026-12-12T20:53:21Z"
+      "retrieved_at": "2026-12-13T02:08:33Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4372/3321-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:53:21Z"
+      "retrieved_at": "2026-12-13T02:08:33Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4372/3321-s03.zmx",
+      "retrieved_at": "2026-12-13T02:08:33Z"
     }
   ],
   "checks": {
     "prescription": {
       "efl_stated_mm": 150.5,
-      "efl_traced_mm": 150.503,
+      "efl_traced_mm": 150.525,
       "bfl_stated_mm": 140.9,
-      "bfl_traced_mm": 140.904,
-      "edge_thickness_dims_matched": 1,
+      "bfl_traced_mm": 140.878,
       "wavelength_nm": 587.6,
-      "candidates_tested": "exhaustive",
+      "source": "zemax",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4372/3321-s03.zmx",
+      "max_radius_diff_mm": 0.01,
+      "max_thickness_diff_mm": 0.07,
+      "materials_match": true,
+      "status": "disagree-zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true
     }
   }
 }

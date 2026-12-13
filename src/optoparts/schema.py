@@ -20,7 +20,8 @@ SCHEMA_VERSION = 1
 
 
 class Source(BaseModel):
-    kind: Literal["storefront-api", "drawing-pdf", "zemax", "manual"]
+    kind: Literal["storefront-api", "storefront-html", "drawing-pdf", "zemax", "catalog-pdf", "manual"]
+    note: str | None = None
     url: str
     retrieved_at: datetime
 
@@ -92,7 +93,10 @@ class LensSpec(BaseModel):
 
 class MirrorSpec(BaseModel):
     shape: Literal["flat", "concave", "convex"]
-    diameter_mm: float = Field(gt=0)
+    diameter_mm: float = Field(gt=0, description="Diameter; for rectangular mirrors the diagonal")
+    outline: Literal["round", "rectangular"] = "round"
+    width_mm: float | None = Field(None, gt=0, description="Rectangular mirrors only")
+    height_mm: float | None = Field(None, gt=0, description="Rectangular mirrors only")
     roc_mm: float | None = Field(None, gt=0, description="Radius of curvature magnitude; None for flat")
     efl_mm: float | None = Field(None, description="ROC/2 for spherical mirrors")
     thickness_mm: float | None = None
@@ -101,18 +105,32 @@ class MirrorSpec(BaseModel):
     clear_aperture_mm: float | None = None
 
 
+class WaveplateSpec(BaseModel):
+    kind: Literal["zero-order", "low-order", "multiple-order", "achromatic", "air-spaced"] = "zero-order"
+    wavelength_range_nm: tuple[float, float] | None = Field(None, description="Achromatic plates: operating range")
+    retardation: Literal["lambda/2", "lambda/4"]
+    design_wavelength_nm: float = Field(gt=0)
+    material: str = "crystalline quartz"
+    diameter_mm: float = Field(gt=0, description="Outer diameter of the plate or mount")
+    clear_aperture_mm: float | None = None
+    mounted: bool = False
+    wavefront_distortion: str | None = None
+    retardation_tolerance: str | None = None
+
+
 class Part(BaseModel):
     schema_version: int = SCHEMA_VERSION
     id: str = Field(description="'<vendor>:<part number>'")
     vendor: str
     part_number: str
     title: str
-    category: Literal["lens", "mirror"]
+    category: Literal["lens", "mirror", "waveplate"]
     family: str | None = None
     offer: Offer
     coating: Coating | None = None
     lens: LensSpec | None = None
     mirror: MirrorSpec | None = None
+    waveplate: WaveplateSpec | None = None
     sources: list[Source]
     checks: dict = Field(default_factory=dict, description="Automated consistency checks performed at import")
 
@@ -122,4 +140,6 @@ class Part(BaseModel):
             raise ValueError("lens part without lens spec")
         if self.category == "mirror" and self.mirror is None:
             raise ValueError("mirror part without mirror spec")
+        if self.category == "waveplate" and self.waveplate is None:
+            raise ValueError("waveplate part without waveplate spec")
         return self

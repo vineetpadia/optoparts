@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LF4348-UV",
+  "vendor": "thorlabs",
+  "part_number": "LF4348-UV",
+  "title": "f = -300.0 mm, Ø1\" UV Fused Silica Negative Meniscus Lens, AR Coating: 245-400 nm",
+  "category": "lens",
+  "family": "Ø1\" UV Fused Silica Negative Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LF4348-UV",
+    "url": "https://www.thorlabs.com/item/lf4348-uv",
+    "currency": "USD",
+    "unit_price": 133.46,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 133.46
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:03:23Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI                                                    NAME           DATE"
+  },
+  "lens": {
+    "lens_type": "negative-meniscus",
+    "diameter_mm": 25.4,
+    "efl_mm": -300.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 546.0,
+    "surfaces": [
+      {
+        "radius_mm": -71.35,
+        "thickness_mm": 3.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -150.0,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lf4348-uv",
+      "retrieved_at": "2026-12-13T00:03:33Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4348-uv/4940-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:03:33Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4348-uv/4940-s03.zmx",
+      "retrieved_at": "2026-12-13T00:03:33Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -300.0,
+      "efl_traced_mm": -299.975,
+      "bfl_stated_mm": null,
+      "bfl_traced_mm": -304.612,
+      "wavelength_nm": 546.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4348-uv/4940-s03.zmx",
+      "status": "zmx-adopted",
+      "zmx_orientation": "reversed",
+      "zmx_reproduces_stated_efl_bfl": true,
+      "drawing": "ambiguous prescription: multiple geometries reproduce EFL/BFL"
+    }
+  }
+}

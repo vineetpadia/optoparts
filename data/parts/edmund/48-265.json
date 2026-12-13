@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "edmund:48-265",
+  "vendor": "edmund",
+  "part_number": "48-265",
+  "title": "6mm Dia. x -6mm FL, VIS 0° BBAR (425-675nm), N-SF11 Plano-Concave Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Concave (PCV) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "48-265",
+    "url": "https://www.edmundoptics.com/1921",
+    "currency": "USD",
+    "unit_price": 45.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 45.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 40.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 675.0,
+        "spec": "Ravg<=0.4%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS 0° BBAR (425-675nm)"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 6.0,
+    "efl_mm": -6.0,
+    "bfl_mm": -6.84,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -4.71,
+        "thickness_mm": 1.5,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.35,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 39",
+      "url": "https://www.edmundoptics.com/1921",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -6.0,
+      "efl_traced_mm": -6.002,
+      "bfl_stated_mm": -6.84,
+      "bfl_traced_mm": -6.843,
+      "efl_error_pct": 0.036,
+      "bfl_error_mm": 0.003,
+      "edge_thickness_computed_mm": 2.351,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.35,
+      "edge_thickness_note": "concave face with flat annulus: stated ET matches the geometry at Ø5.40 mm (full Ø6 mm: 2.579 mm)",
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

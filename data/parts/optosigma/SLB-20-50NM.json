@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-20-50NM",
+  "vendor": "optosigma",
+  "part_number": "SLB-20-50NM",
+  "title": "N-BK7, Plano Concave Lenses (AR 400-700nm), Ø20 mm, f=-50 mm",
+  "category": "lens",
+  "family": "N-BK7, Plano Concave Lenses (AR 400-700nm)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-20-50NM",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/plano-concave-lens-20mm-diameter-a50mm-focal-length-400-700nm.html",
+    "currency": "USD",
+    "unit_price": 70.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:02Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Broadband Multilayer antireflection coating (400 - 700nm)"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 20.0,
+    "efl_mm": -50.0,
+    "bfl_mm": -51.3,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": -25.95,
+        "thickness_mm": 2.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 17.0,
+    "edge_thickness_mm": 4.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/n-bk7-plano-concave-lenses-ar-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:02Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-concave-spherical-lenses/plano-concave-lens-20mm-diameter-a50mm-focal-length-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -50.0,
+      "efl_traced_mm": -50.027,
+      "bfl_stated_mm": -51.3,
+      "bfl_traced_mm": -51.344,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 4.004,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 4.0
+    }
+  }
+}

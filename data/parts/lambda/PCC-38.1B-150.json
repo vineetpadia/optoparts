@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "lambda:PCC-38.1B-150",
+  "vendor": "lambda",
+  "part_number": "PCC-38.1B-150",
+  "title": "Plano Concave Lens – BK7A & UV Grade Fused Silica, Ø38.1 mm, f=-291.2 mm",
+  "category": "lens",
+  "family": "Plano Concave Lens – BK7A & UV Grade Fused Silica",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "PCC-38.1B-150",
+    "url": "https://www.lambda.cc/product/plano-concave-lens-bk7a-uv-grade-fused-silica-pcc/?attribute_diameter=1.5%22+dia&attribute_material=BK7+Grade+A&attribute_radius=150+mm",
+    "currency": "USD",
+    "unit_price": 50.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 38.1,
+    "efl_mm": -291.2,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": -150.0,
+        "thickness_mm": 3.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 32.385,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3444",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [10529]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -291.2,
+      "efl_traced_mm": -291.216,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 4.215,
+      "passed": true,
+      "bfl_traced_mm": -293.196,
+      "independent_checks": [],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length",
+      "focal_length_source": "catalogue",
+      "radius_source": "store",
+      "catalogue_lines": [
+        10529
+      ],
+      "catalogue_focal_columns_verified": [
+        {
+          "wavelength_nm": 633.0,
+          "f_mm": -291.2
+        }
+      ],
+      "tc_independently_verified": false,
+      "material_note": "vendor states 'BK7 grade A'; modelled as Schott N-BK7"
+    }
+  }
+}

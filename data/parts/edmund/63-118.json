@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "edmund:63-118",
+  "vendor": "edmund",
+  "part_number": "63-118",
+  "title": "Dual Band Laser Line Mirrors, Ø50 mm, 532, 1064 nm, dual band",
+  "category": "mirror",
+  "family": "Dual Band Laser Line Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "63-118",
+    "url": "https://www.edmundoptics.com/4266",
+    "currency": "USD",
+    "unit_price": 307.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-laser-line",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "R 99.5% @ DWL"
+      },
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "R 99.5% @ DWL"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "dual band | DWL 532, 1064 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 10.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 67",
+      "url": "https://www.edmundoptics.com/4266",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {}
+}

@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:56:50Z"
+    "retrieved_at": "2026-12-12T23:11:33Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/lb4545-uv",
-      "retrieved_at": "2026-12-12T21:56:55Z"
+      "retrieved_at": "2026-12-12T23:11:33Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4545-uv/4327-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:56:55Z"
+      "retrieved_at": "2026-12-12T23:11:33Z"
     }
   ],
   "checks": {
@@ -78,9 +81,14 @@
       "bfl_stated_mm": 299.1,
       "bfl_traced_mm": 300.133,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 588.0,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4545-uv/4327-s03.zmx?v=011"
     }
   }
 }

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:065-8100B",
+  "vendor": "eksma",
+  "part_number": "065-8100B",
+  "title": "Broadband Laser Rear Mirrors @ 720-880 nm, Ø50.8 mm, R=1000 mm",
+  "category": "mirror",
+  "family": "Broadband Laser Rear Mirrors @ 720-880 nm",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "065-8100B",
+    "url": "https://www.eksmaoptics.com/v/065-8100b/3239",
+    "currency": "USD",
+    "unit_price": 339.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 305.1
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 288.15
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 720.0,
+        "max_nm": 880.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "HR; AOI 0 deg; pol —"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 1000.0,
+    "efl_mm": 500.0,
+    "thickness_mm": null,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/broadband-laser-rear-mirrors-720-880-nm/131",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

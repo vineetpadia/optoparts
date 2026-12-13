@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFVM-25.4C05-532",
+  "vendor": "optosigma",
+  "part_number": "TFVM-25.4C05-532",
+  "title": "Wide-Angle, Laser Line Mirrors, Ø25.4 mm",
+  "category": "mirror",
+  "family": "Wide-Angle, Laser Line Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFVM-25.4C05-532",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/wide-angle-dielectric-mirrors/wide-angle-dielectric-mirror-25-4mm-diameter-5mm-thick-wavelength-532nm.html",
+    "currency": "USD",
+    "unit_price": 173.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:00Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "Dielectric multi-layer coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/laser-line-mirrors/wide-angle-laser-line-mirrors.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/wide-angle-dielectric-mirrors/wide-angle-dielectric-mirror-25-4mm-diameter-5mm-thick-wavelength-532nm.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    }
+  ],
+  "checks": {}
+}

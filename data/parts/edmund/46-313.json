@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:46-313",
+  "vendor": "edmund",
+  "part_number": "46-313",
+  "title": "9mm Dia. x -27mm FL, UV-AR (250-425nm), UV Fused Silica Plano-Concave Lens",
+  "category": "lens",
+  "family": "TECHSPEC® UV Fused Silica Plano-Concave (PCV) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "46-313",
+    "url": "https://www.edmundoptics.com/2029",
+    "currency": "USD",
+    "unit_price": 150.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 150.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 120.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 425.0,
+        "spec": "Ravg<=0.75%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV-AR (250-425nm)"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 9.0,
+    "efl_mm": -27.0,
+    "bfl_mm": -28.42,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -12.4,
+        "thickness_mm": 2.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.73,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 37",
+      "url": "https://www.edmundoptics.com/2029",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -27.0,
+      "efl_traced_mm": -27.047,
+      "bfl_stated_mm": -28.42,
+      "bfl_traced_mm": -28.418,
+      "efl_error_pct": 0.174,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 2.845,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.73,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

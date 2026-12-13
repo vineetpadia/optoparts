@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:MQD5033",
+  "vendor": "knight",
+  "part_number": "MQD5033",
+  "title": "Plane Mirrors, Ø50 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MQD5033",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-precision-1-4-wave-grade-dielectric-99-visible-50mmdia-x-6mmthk-mqd5033",
+    "currency": "USD",
+    "unit_price": 240.47,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 700.0,
+        "spec": "R~99%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Dielectric (99% visible); 450-700 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=7",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-precision-1-4-wave-grade-dielectric-99-visible-50mmdia-x-6mmthk-mqd5033",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

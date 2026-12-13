@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "knight:MEG1607",
+  "vendor": "knight",
+  "part_number": "MEG1607",
+  "title": "Plane Mirrors, 25×16 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MEG1607",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-gold-97-at750-far-ir-25x16x3mmthk-meg1607",
+    "currency": "USD",
+    "unit_price": 34.06,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "gold",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Gold (97%@750-FAR IR); 750-FAR IR nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 29.682,
+    "outline": "rectangular",
+    "width_mm": 25.0,
+    "height_mm": 16.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=2",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-gold-97-at750-far-ir-25x16x3mmthk-meg1607",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

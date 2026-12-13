@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:33:05Z"
+    "retrieved_at": "2026-12-13T01:06:26Z"
   },
   "coating": {
     "kind": "V-coat",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la1978-780",
-      "retrieved_at": "2026-12-12T20:33:10Z"
+      "retrieved_at": "2026-12-13T01:06:26Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1978-780/21805-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:33:10Z"
+      "retrieved_at": "2026-12-13T01:06:26Z"
     }
   ],
   "checks": {
@@ -78,6 +81,7 @@
       "bfl_stated_mm": 746.06,
       "bfl_traced_mm": 746.036,
       "edge_thickness_dims_matched": 0,
+      "edge_thickness_dims_matched_loose": 0,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true

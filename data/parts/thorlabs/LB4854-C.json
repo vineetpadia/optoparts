@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4854-C",
+  "vendor": "thorlabs",
+  "part_number": "LB4854-C",
+  "title": "f=20 mm, Ø1/2\" UV Fused Silica Bi-Convex Lens,  AR Coating: 1050 - 1700 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, AR Coated: 1050 - 1700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4854-C",
+    "url": "https://www.thorlabs.com/item/lb4854-c",
+    "currency": "USD",
+    "unit_price": 119.48,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 119.48
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:36Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 1050nm-1700nm,                  DRAWN        GG       28/SEP/12             BI CONVEX LENS, -C COAT"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 20.0,
+    "bfl_mm": 18.5,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 17.7,
+        "thickness_mm": 4.2,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -17.7,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4854-c",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4854-c/25010-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 20.0,
+      "efl_traced_mm": 20.052,
+      "bfl_stated_mm": 18.5,
+      "bfl_traced_mm": 18.556,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4854-c/25010-s03.zmx?v=011"
+    }
+  }
+}

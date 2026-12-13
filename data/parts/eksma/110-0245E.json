@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "eksma:110-0245E",
+  "vendor": "eksma",
+  "part_number": "110-0245E",
+  "title": "BK7 Plano-Convex Lenses, Ø25.4 mm, f=450 mm",
+  "category": "lens",
+  "family": "BK7 Plano-Convex Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "110-0245E",
+    "url": "https://www.eksmaoptics.com/v/110-0245e/3416",
+    "currency": "USD",
+    "unit_price": 24.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 22.8
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 21.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:29Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 450.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 546.0,
+    "surfaces": [
+      {
+        "radius_mm": 233.43,
+        "thickness_mm": 3.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 2.7,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/bk7-plano-convex-lenses/104",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/110-0245e/3416",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 450.0,
+      "efl_traced_mm": 450.007,
+      "wavelength_nm": 546.0,
+      "edge_thickness_computed_mm": 2.654,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.7,
+      "bfl_traced_mm": 448.031,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/110-0245e/3416",
+      "material_note": "vendor states 'BK7'; modelled as Schott N-BK7"
+    }
+  }
+}

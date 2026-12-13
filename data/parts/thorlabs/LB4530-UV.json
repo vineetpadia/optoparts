@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4530-UV",
+  "vendor": "thorlabs",
+  "part_number": "LB4530-UV",
+  "title": "f = 175.0 mm, Ø1\" UV Fused Silica Bi-Convex Lens, AR Coating: 290 - 370 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, UV AR Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4530-UV",
+    "url": "https://www.thorlabs.com/item/lb4530-uv",
+    "currency": "USD",
+    "unit_price": 85.6,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 85.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:33Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 290.0,
+        "max_nm": 370.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BOTH SIDES"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 175.0,
+    "bfl_mm": 174.0,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 160.6,
+        "thickness_mm": 3.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -160.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4530-uv",
+      "retrieved_at": "2026-12-12T23:11:33Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4530-uv/4324-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:33Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 175.0,
+      "efl_traced_mm": 175.672,
+      "bfl_stated_mm": 174.0,
+      "bfl_traced_mm": 174.64,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

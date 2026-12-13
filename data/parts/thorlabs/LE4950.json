@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LE4950",
+  "vendor": "thorlabs",
+  "part_number": "LE4950",
+  "title": "Ø1\" UV Fused Silica, Positive Meniscus Lens, f = 1000.0 mm, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Positive Meniscus Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LE4950",
+    "url": "https://www.thorlabs.com/item/le4950",
+    "currency": "USD",
+    "unit_price": 108.67,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 108.67
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:54:03Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "positive-meniscus",
+    "diameter_mm": 25.4,
+    "efl_mm": 1000.0,
+    "bfl_mm": 998.0,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 348.0,
+        "thickness_mm": 2.18,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 1425.69,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/le4950",
+      "retrieved_at": "2026-12-12T23:54:13Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4950/4210-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:54:13Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4950/4210-s03.zmx",
+      "retrieved_at": "2026-12-12T23:54:13Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 1000.0,
+      "efl_traced_mm": 1003.562,
+      "bfl_stated_mm": 998.0,
+      "bfl_traced_mm": 1001.586,
+      "wavelength_nm": 588.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le4/le4950/4210-s03.zmx",
+      "status": "zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true,
+      "drawing": "ambiguous prescription: multiple geometries reproduce EFL/BFL"
+    }
+  }
+}

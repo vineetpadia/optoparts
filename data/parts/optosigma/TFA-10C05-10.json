@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFA-10C05-10",
+  "vendor": "optosigma",
+  "part_number": "TFA-10C05-10",
+  "title": "Round Aluminum-Coated Mirrors, Ø10 mm",
+  "category": "mirror",
+  "family": "Round Aluminum-Coated Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFA-10C05-10",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-bk7-10mm-5mm-thick-i-10.html",
+    "currency": "USD",
+    "unit_price": 29.75,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "Al+MgF 2"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 10.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirrors-circle.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/broadband-metallic-mirrors/aluminum-mirrors/circle-aluminum-mirrors/aluminum-mirror-bk7-10mm-5mm-thick-i-10.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {}
+}

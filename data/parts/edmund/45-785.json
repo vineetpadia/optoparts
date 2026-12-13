@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "edmund:45-785",
+  "vendor": "edmund",
+  "part_number": "45-785",
+  "title": "6mm Dia. x 15mm FL, NIR II BBAR (750-1550nm), N-LaK22/N-SF6 Achromatic Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Near-IR (NIR) Achromatic Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "45-785",
+    "url": "https://www.edmundoptics.com/1938",
+    "currency": "USD",
+    "unit_price": 113.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 113.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 90.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 750.0,
+        "max_nm": 1550.0,
+        "spec": "Ravg<=0.7%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR II BBAR (750-1550nm)"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 6.0,
+    "efl_mm": 15.0,
+    "bfl_mm": 12.42,
+    "design_wavelength_nm": 880.0,
+    "surfaces": [
+      {
+        "radius_mm": 8.8,
+        "thickness_mm": 3.0,
+        "material": "N-LAK22"
+      },
+      {
+        "radius_mm": -7.93,
+        "thickness_mm": 1.2,
+        "material": "N-SF6"
+      },
+      {
+        "radius_mm": -71.17,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 3.61,
+    "materials": [
+      "N-LAK22",
+      "N-SF6"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 43",
+      "url": "https://www.edmundoptics.com/1938",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 15.0,
+      "efl_traced_mm": 15.0,
+      "bfl_stated_mm": 12.42,
+      "bfl_traced_mm": 12.421,
+      "efl_error_pct": 0.003,
+      "bfl_error_mm": 0.001,
+      "edge_thickness_computed_mm": 3.61,
+      "wavelength_nm": 880.0,
+      "orientation": "as listed",
+      "edge_thickness_stated_mm": 3.61,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT1, CT2, ET, R1, R2, R3, glass)"
+    }
+  }
+}

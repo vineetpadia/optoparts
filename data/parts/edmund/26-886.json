@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-886",
+  "vendor": "edmund",
+  "part_number": "26-886",
+  "title": "Yb:YAG ZERODUR Laser Line Mirrors, Ø20 mm, 515 nm, 45° AOI",
+  "category": "mirror",
+  "family": "Yb:YAG ZERODUR Laser Line Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-886",
+    "url": "https://www.edmundoptics.com/4451",
+    "currency": "USD",
+    "unit_price": 217.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-laser-line",
+    "bands": [
+      {
+        "min_nm": 515.0,
+        "max_nm": 515.0,
+        "spec": "Rabs>99.80% (45°)"
+      },
+      {
+        "min_nm": 509.0,
+        "max_nm": 520.0,
+        "spec": "Ravg>99.5% (45°)"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "45° AOI | Rabs > 99.80% @ 515nm @ 45° AOI Ravg > 99.5% @ 509 - 520nm @ 45° AOI | DWL 515 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 20.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": "ZERODUR",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 63",
+      "url": "https://www.edmundoptics.com/4451",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 104",
+      "url": "https://www.edmundoptics.com/4450",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 104,
+        "family": "4450",
+        "unit_price": 219.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFM-30C05-282",
+  "vendor": "optosigma",
+  "part_number": "TFM-30C05-282",
+  "title": "90-Degree, Laser Line Mirrors, Ø30 mm",
+  "category": "mirror",
+  "family": "90-Degree, Laser Line Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFM-30C05-282",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/laser-line-mirrors/laser-line-mirror-30mm-diameter-5mm-thick-281-8nm-wavelength.html",
+    "currency": "USD",
+    "unit_price": 261.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:26:59Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 281.8,
+        "max_nm": 281.8,
+        "spec": "R>99.3%"
+      }
+    ],
+    "aoi_deg": [
+      42.0,
+      48.0
+    ],
+    "text": "Dielectric multi-layer coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 30.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/laser-line-mirrors/laser-line-mirrors.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/laser-line-mirrors/laser-line-mirror-30mm-diameter-5mm-thick-281-8nm-wavelength.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    }
+  ],
+  "checks": {}
+}

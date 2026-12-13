@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC254-200-AB",
+  "vendor": "thorlabs",
+  "part_number": "AC254-200-AB",
+  "title": "f = 200.0 mm, Ø1\" Achromatic Doublet, ARC: 400 - 1100 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 1100 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC254-200-AB",
+    "url": "https://www.thorlabs.com/item/ac254-200-ab",
+    "currency": "USD",
+    "unit_price": 121.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 121.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:50:19Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 1100.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.4,
+    "efl_mm": 200.0,
+    "bfl_mm": 194.15,
+    "design_wavelength_nm": 707.0,
+    "surfaces": [
+      {
+        "radius_mm": 117.1235,
+        "thickness_mm": 5.0,
+        "material": "N-LAK22"
+      },
+      {
+        "radius_mm": -142.1181,
+        "thickness_mm": 3.0,
+        "material": "N-SF10"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-LAK22",
+      "N-SF10"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac254-200-ab",
+      "retrieved_at": "2026-12-13T00:50:24Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-200-ab/ttn157601-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:50:24Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-200-ab/ttn157601-s03.zmx",
+      "retrieved_at": "2026-12-13T00:50:24Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 200.0,
+      "efl_traced_mm": 199.247,
+      "bfl_stated_mm": 194.15,
+      "bfl_traced_mm": 194.163,
+      "wavelength_nm": 707.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-200-ab/ttn157601-s03.zmx",
+      "status": "zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true,
+      "drawing": "ambiguous prescription: multiple geometries reproduce EFL/BFL"
+    }
+  }
+}

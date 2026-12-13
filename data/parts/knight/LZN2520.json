@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "knight:LZN2520",
+  "vendor": "knight",
+  "part_number": "LZN2520",
+  "title": "Zinc Selenide plano-convex lens, Ø25.4 mm, f=194.4 mm",
+  "category": "lens",
+  "family": "UV & IR Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LZN2520",
+    "url": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-25-4mmdia-x-194-4mm-fl-lzn2520",
+    "currency": "USD",
+    "unit_price": 421.87,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 194.4,
+    "bfl_mm": null,
+    "design_wavelength_nm": 10600.0,
+    "surfaces": [
+      {
+        "radius_mm": 272.7,
+        "thickness_mm": 2.3,
+        "material": "ZNSE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "ZNSE"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/infared-lenses",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-25-4mmdia-x-194-4mm-fl-lzn2520",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 194.4,
+      "efl_traced_mm": 194.4,
+      "wavelength_nm": 10600.0,
+      "edge_thickness_computed_mm": 2.004,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": 193.442,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT traced; reproduces stated EFL",
+      "wavelength_source": "measured at 10.6 micron",
+      "source": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-25-4mmdia-x-194-4mm-fl-lzn2520"
+    }
+  }
+}

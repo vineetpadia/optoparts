@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "knight:LFL2524",
+  "vendor": "knight",
+  "part_number": "LFL2524",
+  "title": "Calcium Fluoride (UV Grade) bi-convex lens, Ø25 mm, f=26.8 mm",
+  "category": "lens",
+  "family": "UV & IR Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LFL2524",
+    "url": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-biconvex-lens-25mm-dia-x-26-8mm-f-l-lfl2524",
+    "currency": "USD",
+    "unit_price": 410.33,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 26.8,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 21.53,
+        "thickness_mm": 10.0,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": -21.53,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/infared-lenses?p=5",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-biconvex-lens-25mm-dia-x-26-8mm-f-l-lfl2524",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 26.8,
+      "efl_traced_mm": 26.745,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 1.999,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": 22.992,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT traced; reproduces stated EFL",
+      "wavelength_source": "Measured at 633nm",
+      "source": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-biconvex-lens-25mm-dia-x-26-8mm-f-l-lfl2524"
+    }
+  }
+}

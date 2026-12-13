@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "edmund:45-333",
+  "vendor": "edmund",
+  "part_number": "45-333",
+  "title": "λ/4 First Surface Mirrors, 25 x 25 mm, Enhanced Aluminum",
+  "category": "mirror",
+  "family": "λ/4 First Surface Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "45-333",
+    "url": "https://www.edmundoptics.com/1927",
+    "currency": "USD",
+    "unit_price": 80.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 64.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "enhanced-aluminum",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 650.0,
+        "spec": "Ravg>95%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Enhanced Aluminum | Average Reflectance >95% from 450 - 650nm (0.45 - 0.65µm) | (spec: Main Catalog p.89)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 35.355,
+    "outline": "rectangular",
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "BOROFLOAT®",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 93",
+      "url": "https://www.edmundoptics.com/1927",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true
+  }
+}

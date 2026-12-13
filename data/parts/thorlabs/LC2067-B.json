@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC2067-B",
+  "vendor": "thorlabs",
+  "part_number": "LC2067-B",
+  "title": "N-SF11 Plano-Concave Lens, f = -9.0 mm, Ø9 mm, AR Coating: 650-1050 nm",
+  "category": "lens",
+  "family": "N-SF11 Plano-Concave Lenses, AR Coated 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC2067-B",
+    "url": "https://www.thorlabs.com/item/lc2067-b",
+    "currency": "USD",
+    "unit_price": 40.36,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 40.36
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:16Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,                  MFG APPR.     PM      12/23/2009"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 9.0,
+    "efl_mm": -9.0,
+    "bfl_mm": -10.0,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -7.0,
+        "thickness_mm": 2.0,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lc2067-b",
+      "retrieved_at": "2026-12-12T23:11:16Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2067-b/5432-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:16Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -9.0,
+      "efl_traced_mm": -8.92,
+      "bfl_stated_mm": -10.0,
+      "bfl_traced_mm": -10.041,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2067-b/5432-s03.zmx?v=0116"
+    }
+  }
+}

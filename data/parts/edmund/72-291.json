@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "edmund:72-291",
+  "vendor": "edmund",
+  "part_number": "72-291",
+  "title": "4mm Dia. x 8mm FL, VIS-NIR BBAR (400-1000nm), UV Fused Silica Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® UV Fused Silica Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "72-291",
+    "url": "https://www.edmundoptics.com/2027",
+    "currency": "USD",
+    "unit_price": 137.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 137.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 110.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 870.0,
+        "spec": "Ravg<=1.25%"
+      },
+      {
+        "min_nm": 880.0,
+        "max_nm": 880.0,
+        "spec": "Rabs<=0.25%"
+      },
+      {
+        "min_nm": 890.0,
+        "max_nm": 1000.0,
+        "spec": "Ravg<=1.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS-NIR BBAR (400-1000nm)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 4.0,
+    "efl_mm": 8.0,
+    "bfl_mm": 6.91,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 3.67,
+        "thickness_mm": 1.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.01,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 25",
+      "url": "https://www.edmundoptics.com/2027",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 8.0,
+      "efl_traced_mm": 8.005,
+      "bfl_stated_mm": 6.91,
+      "bfl_traced_mm": 6.908,
+      "efl_error_pct": 0.063,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 1.007,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.01,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

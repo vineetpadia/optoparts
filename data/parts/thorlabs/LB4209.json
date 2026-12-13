@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4209",
+  "vendor": "thorlabs",
+  "part_number": "LB4209",
+  "title": "f = 30.0 mm, Ø6 mm UV Fused Silica Bi-Convex Lens, Uncoated",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4209",
+    "url": "https://www.thorlabs.com/item/lb4209",
+    "currency": "USD",
+    "unit_price": 58.4,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 58.4
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:30Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 6.0,
+    "efl_mm": 30.0,
+    "bfl_mm": 29.4,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": 27.3,
+        "thickness_mm": 1.8,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -27.3,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4209",
+      "retrieved_at": "2026-12-12T23:11:30Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4209/3392-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 30.0,
+      "efl_traced_mm": 30.086,
+      "bfl_stated_mm": 29.4,
+      "bfl_traced_mm": 29.463,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

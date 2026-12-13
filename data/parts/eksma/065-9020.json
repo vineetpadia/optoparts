@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:065-9020",
+  "vendor": "eksma",
+  "part_number": "065-9020",
+  "title": "Femtoline Laser Rear Mirrors @ 800 nm, Ø50.8 mm, R=200 mm",
+  "category": "mirror",
+  "family": "Femtoline Laser Rear Mirrors @ 800 nm",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "065-9020",
+    "url": "https://www.eksmaoptics.com/v/065-9020/3369",
+    "currency": "USD",
+    "unit_price": 214.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 192.6
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 181.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 780.0,
+        "max_nm": 820.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "HR; AOI 0 deg"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "convex",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 200.0,
+    "efl_mm": 100.0,
+    "thickness_mm": null,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/femtoline-laser-rear-mirrors-800-nm/144",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

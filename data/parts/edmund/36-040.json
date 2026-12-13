@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "edmund:36-040",
+  "vendor": "edmund",
+  "part_number": "36-040",
+  "title": "First Surface Mirrors, Ø12.7 mm, Protected Silver",
+  "category": "mirror",
+  "family": "First Surface Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "36-040",
+    "url": "https://www.edmundoptics.com/1754",
+    "currency": "USD",
+    "unit_price": 33.5,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 25.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 800.0,
+        "spec": "Ravg>98%"
+      },
+      {
+        "min_nm": 2000.0,
+        "max_nm": 10000.0,
+        "spec": "Ravg>98%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Silver | Average Reflectance >98% from 450 - 800nm (0.45 - 0.8µm); Average Reflectance >98% from 2000 - 10,000nm (2.0 - 10.0µm) | (spec: Main Catalog p.89)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.7,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 2.0,
+    "substrate": "Float Glass",
+    "surface_accuracy": "4-6λ per inch",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 98",
+      "url": "https://www.edmundoptics.com/1754",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true
+  }
+}

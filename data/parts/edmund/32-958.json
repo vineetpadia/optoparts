@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:32-958",
+  "vendor": "edmund",
+  "part_number": "32-958",
+  "title": "9mm Dia. x 27mm FL, Uncoated, N-BK7 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "32-958",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 30.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 30.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 27.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 9.0,
+    "efl_mm": 27.0,
+    "bfl_mm": 25.34,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 13.95,
+        "thickness_mm": 2.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.75,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 12",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 27.0,
+      "efl_traced_mm": 26.993,
+      "bfl_stated_mm": 25.34,
+      "bfl_traced_mm": 25.345,
+      "efl_error_pct": 0.025,
+      "bfl_error_mm": 0.005,
+      "edge_thickness_computed_mm": 1.754,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.75,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

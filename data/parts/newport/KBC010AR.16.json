@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "newport:KBC010AR.16",
+  "vendor": "newport",
+  "part_number": "KBC010AR.16",
+  "title": "Bi-Concave Lens, N-BK7, 6.35 mm Diameter, -12.5 mm EFL, 650-1000nm",
+  "category": "lens",
+  "family": "NIR N-BK7 Bi-Concave Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "KBC010AR.16",
+    "url": "https://www.newport.com/p/KBC010AR.16",
+    "currency": "USD",
+    "unit_price": 74.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T01:11:23Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1000.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.16; NIR Multilayer; 650-1000 nm"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 6.35,
+    "efl_mm": -12.5,
+    "bfl_mm": -13.29,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": -13.333,
+        "thickness_mm": 2.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 13.333,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 5.715,
+    "edge_thickness_mm": 3.12,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/KBC010AR.16",
+      "retrieved_at": "2026-12-13T01:11:23Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/resources/hd9/h5b/9899989041182/KBC010AR.16/KBC010AR.16.zmx",
+      "retrieved_at": "2026-12-13T01:11:23Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/resources/hd9/h5b/9899989041182/KBC010AR.16/KBC010AR.16.zmx",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "BK7"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": -12.5,
+      "bfl_stated_mm": -13.29,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": -12.502,
+      "bfl_traced_mm": -13.3,
+      "efl_err_pct": 0.014,
+      "bfl_err_mm": 0.0104,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.12,
+      "computed_mm": 3.267,
+      "diff_mm": 0.147
+    }
+  }
+}

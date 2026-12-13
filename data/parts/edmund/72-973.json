@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "edmund:72-973",
+  "vendor": "edmund",
+  "part_number": "72-973",
+  "title": "Broadband Dielectric Spherical Mirrors, Ø76.2 mm, EFL 76.2 mm, 320 - 450nm Coating",
+  "category": "mirror",
+  "family": "Broadband Dielectric Spherical Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "72-973",
+    "url": "https://www.edmundoptics.com/4589",
+    "currency": "USD",
+    "unit_price": 464.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "dielectric-broadband",
+    "bands": [
+      {
+        "min_nm": 320.0,
+        "max_nm": 450.0,
+        "spec": "Ravg>99%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "320 - 450nm Coating | Average Reflectivity >99%"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 152.4,
+    "efl_mm": 76.2,
+    "thickness_mm": null,
+    "substrate": "BOROFLOAT®",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 115",
+      "url": "https://www.edmundoptics.com/4589",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true,
+    "diameter_inch_vs_mm": {
+      "inch": 3.0,
+      "mm": 76.2,
+      "passed": true
+    },
+    "efl_inch_vs_mm": {
+      "inch": 3.0,
+      "mm": 76.2,
+      "passed": true
+    },
+    "roc_vs_efl": {
+      "roc_mm": 152.4,
+      "efl_mm": 76.2,
+      "derived": "ROC = 2f (only EFL printed)"
+    },
+    "table_note": "table columns are offset under their headers (Inches | Tol. | mm ...); mm diameter is the 3rd cell"
+  }
+}

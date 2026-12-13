@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LA6003",
+  "vendor": "thorlabs",
+  "part_number": "LA6003",
+  "title": "Plano-Convex Lens, f=60mm, Dia=25.4mm, MgF<sub>2</sub>",
+  "category": "lens",
+  "family": "N-BK7 Plano-Convex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LA6003",
+    "url": "https://www.thorlabs.com/item/la6003",
+    "currency": "USD",
+    "unit_price": 307.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 307.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:30:18Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "UNCOATED BOTH SIDES"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 60.0,
+    "bfl_mm": 55.5,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 22.6,
+        "thickness_mm": 6.0,
+        "material": "MGF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "MGF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/la6003",
+      "retrieved_at": "2026-12-12T23:30:23Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la6/la6003/7254-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:30:23Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 60.0,
+      "efl_traced_mm": 59.95,
+      "bfl_stated_mm": 55.5,
+      "bfl_traced_mm": 55.593,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 633.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

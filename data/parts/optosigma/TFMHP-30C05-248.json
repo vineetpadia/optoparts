@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFMHP-30C05-248",
+  "vendor": "optosigma",
+  "part_number": "TFMHP-30C05-248",
+  "title": "Dielectric Mirrors for High Power Laser, Ø30 mm",
+  "category": "mirror",
+  "family": "Dielectric Mirrors for High Power Laser",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFMHP-30C05-248",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirror-high-power-30mm-diameter-248nm-wavelength.html",
+    "currency": "USD",
+    "unit_price": 509.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:59Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 248.0,
+        "max_nm": 248.0,
+        "spec": "R>98%"
+      }
+    ],
+    "aoi_deg": [
+      42.0,
+      48.0
+    ],
+    "text": "Dielectric multi-layer coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 30.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 27.0
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirrors-for-high-power-laser.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirror-high-power-30mm-diameter-248nm-wavelength.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    }
+  ],
+  "checks": {}
+}

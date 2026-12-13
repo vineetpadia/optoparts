@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "newport:KPX600-C",
+  "vendor": "newport",
+  "part_number": "KPX600-C",
+  "title": "Plano-Convex Lens, ValuMax, N-BK7, 25.4 mm, 150 mm EFL, 400-700 nm",
+  "category": "lens",
+  "family": "MgF2 Visible N-BK7 Plano-Convex Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "KPX600-C",
+    "url": "https://www.newport.com/p/KPX600-C",
+    "currency": "USD",
+    "unit_price": 31.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:59:43Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "-C; Visible Single-Layer MgF2; 400-700 nm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 150.0,
+    "bfl_mm": 147.33,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 77.44,
+        "thickness_mm": 4.04,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 3.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/KPX600-C",
+      "retrieved_at": "2026-12-12T23:59:43Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 150.0,
+      "bfl_stated_mm": 147.33,
+      "wavelength_nm": 546.1,
+      "efl_traced_mm": 149.29,
+      "bfl_traced_mm": 146.63,
+      "efl_err_pct": 0.4731,
+      "bfl_err_mm": 0.6998,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.0,
+      "computed_mm": 2.992,
+      "diff_mm": 0.008
+    }
+  }
+}

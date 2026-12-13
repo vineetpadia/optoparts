@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PF20-03-M01",
+  "vendor": "thorlabs",
+  "part_number": "PF20-03-M01",
+  "title": "Ø2\" Protected Gold Mirror",
+  "category": "mirror",
+  "family": "Protected Gold Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PF20-03-M01",
+    "url": "https://www.thorlabs.com/item/pf20-03-m01",
+    "currency": "USD",
+    "unit_price": 123.94,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 123.94
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:12:02Z"
+  },
+  "coating": {
+    "kind": "protected-gold",
+    "bands": [
+      {
+        "min_nm": 800.0,
+        "max_nm": 20000.0,
+        "spec": "RAVG>96%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "PROTECTED GOLD"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 12.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 45.7
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pf20-03-m01",
+      "retrieved_at": "2026-12-12T23:12:02Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf2/pf20-03-m01/15615-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:12:02Z"
+    }
+  ],
+  "checks": {}
+}

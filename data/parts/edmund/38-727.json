@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "edmund:38-727",
+  "vendor": "edmund",
+  "part_number": "38-727",
+  "title": "25.4mm Dia. x 250mm FL, 1064nm laser V-coat, UV Fused Silica Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Laser Grade PCX Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "38-727",
+    "url": "https://www.edmundoptics.com/3212",
+    "currency": "USD",
+    "unit_price": 231.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "Rabs<0.25%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "1064nm laser V-coat"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 250.0,
+    "bfl_mm": 247.36,
+    "design_wavelength_nm": 355.0,
+    "surfaces": [
+      {
+        "radius_mm": 119.02,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 3.27,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Laser Optics L262, page 87",
+      "url": "https://www.edmundoptics.com/3212",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 250.0,
+      "efl_traced_mm": 250.004,
+      "bfl_stated_mm": 247.36,
+      "bfl_traced_mm": 247.294,
+      "efl_error_pct": 0.002,
+      "bfl_error_mm": 0.066,
+      "edge_thickness_computed_mm": 3.32,
+      "wavelength_nm": 355.0,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 3.27,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

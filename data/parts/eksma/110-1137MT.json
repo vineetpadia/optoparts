@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "eksma:110-1137MT",
+  "vendor": "eksma",
+  "part_number": "110-1137MT",
+  "title": "Femtoline Uncoated Thin Lenses, Ø12.5 mm, f=500 mm",
+  "category": "lens",
+  "family": "Femtoline Uncoated Thin Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "110-1137MT",
+    "url": "https://www.eksmaoptics.com/v/110-1137mt/30779",
+    "currency": "USD",
+    "unit_price": 72.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 64.8
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 61.2
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 12.5,
+    "efl_mm": 500.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 800.0,
+    "surfaces": [
+      {
+        "radius_mm": 226.5,
+        "thickness_mm": 1.1,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.25,
+    "edge_thickness_mm": 1.0,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/femtoline-uncoated-thin-lenses/117",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/110-1137mt/30779",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 500.0,
+      "efl_traced_mm": 499.65,
+      "wavelength_nm": 800.0,
+      "edge_thickness_computed_mm": 1.014,
+      "passed": true,
+      "edge_thickness_stated_mm": 1.0,
+      "bfl_traced_mm": 498.893,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/110-1137mt/30779"
+    }
+  }
+}

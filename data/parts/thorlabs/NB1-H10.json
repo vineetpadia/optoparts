@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:NB1-H10",
+  "vendor": "thorlabs",
+  "part_number": "NB1-H10",
+  "title": "Ø1\" Ar Ion Laser Mirror, 458-528 nm, 0° AOI",
+  "category": "mirror",
+  "family": "Argon Ion Laser Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "NB1-H10",
+    "url": "https://www.thorlabs.com/item/nb1-h10",
+    "currency": "USD",
+    "unit_price": 120.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 120.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:46:45Z"
+  },
+  "coating": {
+    "kind": "reflective-coating",
+    "bands": [
+      {
+        "min_nm": 458.0,
+        "max_nm": 528.0,
+        "spec": "RSAVG&RPAVG>99.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "REFLECTIVE COATING"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/nb1-h10",
+      "retrieved_at": "2026-12-13T00:46:49Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/n/nb/nb1/nb1-h10/5370-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:46:49Z"
+    }
+  ],
+  "checks": {}
+}

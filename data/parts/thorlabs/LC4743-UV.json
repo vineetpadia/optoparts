@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC4743-UV",
+  "vendor": "thorlabs",
+  "part_number": "LC4743-UV",
+  "title": "UV Grade Fused Silica Plano-Concave Lens, UV Coated, Wavelength 290-370nm",
+  "category": "lens",
+  "family": "UV Fused Silica Plano-Concave Lenses, UV AR-Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC4743-UV",
+    "url": "https://www.thorlabs.com/item/lc4743-uv",
+    "currency": "USD",
+    "unit_price": 260.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 260.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:17Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "BOTH SIDES"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 50.8,
+    "efl_mm": -100.0,
+    "bfl_mm": -102.4,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": -46.0,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lc4743-uv",
+      "retrieved_at": "2026-12-12T23:11:17Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc4/lc4743-uv/4355-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:17Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -100.338,
+      "bfl_stated_mm": -102.4,
+      "bfl_traced_mm": -103.081,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

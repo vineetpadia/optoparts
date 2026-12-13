@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "eksma:110-1527ET",
+  "vendor": "eksma",
+  "part_number": "110-1527ET",
+  "title": "Femtoline Uncoated Thin Lenses, Ø50.8 mm, f=500 mm",
+  "category": "lens",
+  "family": "Femtoline Uncoated Thin Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "110-1527ET",
+    "url": "https://www.eksmaoptics.com/v/110-1527et/4274",
+    "currency": "USD",
+    "unit_price": 216.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 194.4
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 183.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 500.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 800.0,
+    "surfaces": [
+      {
+        "radius_mm": 226.66,
+        "thickness_mm": 3.9,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": 2.5,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/femtoline-uncoated-thin-lenses/117",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/110-1527et/4274",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 500.0,
+      "efl_traced_mm": 500.003,
+      "wavelength_nm": 800.0,
+      "edge_thickness_computed_mm": 2.472,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.5,
+      "bfl_traced_mm": 497.32,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/110-1527et/4274"
+    }
+  }
+}

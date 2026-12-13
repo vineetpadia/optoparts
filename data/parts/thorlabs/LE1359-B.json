@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LE1359-B",
+  "vendor": "thorlabs",
+  "part_number": "LE1359-B",
+  "title": "BK7 Positive Meniscus Lens",
+  "category": "lens",
+  "family": "N-BK7 Positive Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LE1359-B",
+    "url": "https://www.thorlabs.com/item/le1359-b",
+    "currency": "USD",
+    "unit_price": 40.6,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 40.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:40Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "positive-meniscus",
+    "diameter_mm": 50.8,
+    "efl_mm": 400.0,
+    "bfl_mm": 395.0,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 135.8,
+        "thickness_mm": 5.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 393.4,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/le1359-b",
+      "retrieved_at": "2026-12-12T23:11:40Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le1/le1359-b/4847-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:40Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 400.0,
+      "efl_traced_mm": 399.996,
+      "bfl_stated_mm": 395.0,
+      "bfl_traced_mm": 394.989,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 633.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

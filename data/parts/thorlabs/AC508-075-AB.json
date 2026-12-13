@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC508-075-AB",
+  "vendor": "thorlabs",
+  "part_number": "AC508-075-AB",
+  "title": "<p>f = 75.1 mm, Ø2\" Achromatic Doublet, ARC: 400 - 1100 nm</p>",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 1100 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC508-075-AB",
+    "url": "https://www.thorlabs.com/item/ac508-075-ab",
+    "currency": "USD",
+    "unit_price": 181.48,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 181.48
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:56:54Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 1100.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 50.8,
+    "efl_mm": 75.1,
+    "bfl_mm": 61.9,
+    "design_wavelength_nm": 707.0,
+    "surfaces": [
+      {
+        "radius_mm": 50.8,
+        "thickness_mm": 20.0,
+        "material": "H-ZBAF16"
+      },
+      {
+        "radius_mm": -41.7,
+        "thickness_mm": 3.0,
+        "material": "H-ZF13"
+      },
+      {
+        "radius_mm": -247.7,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "H-ZBAF16",
+      "H-ZF13"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac508-075-ab",
+      "retrieved_at": "2026-12-13T00:56:59Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-075-ab/ac508-075-ab-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:56:59Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-075-ab/ac508-075-ab-s03.zmx",
+      "retrieved_at": "2026-12-13T00:56:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 75.1,
+      "efl_traced_mm": 75.055,
+      "bfl_stated_mm": 61.9,
+      "bfl_traced_mm": 61.936,
+      "edge_thickness_dims_matched": 0,
+      "edge_thickness_dims_matched_loose": 0,
+      "wavelength_nm": 707.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac5/ac508-075-ab/ac508-075-ab-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.01,
+      "max_thickness_diff_mm": 0.0
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "edmund:84-303",
+  "vendor": "edmund",
+  "part_number": "84-303",
+  "title": "30mm Dia. x 60mm FL, UV-VIS (250-700nm), UV Fused Silica Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® UV Fused Silica Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "84-303",
+    "url": "https://www.edmundoptics.com/2027",
+    "currency": "USD",
+    "unit_price": 216.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 216.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 173.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV-VIS (250-700nm)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 30.0,
+    "efl_mm": 60.0,
+    "bfl_mm": 55.89,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 27.51,
+        "thickness_mm": 6.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.55,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 26",
+      "url": "https://www.edmundoptics.com/2027",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 27",
+      "url": "https://www.edmundoptics.com/2027",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 60.0,
+      "efl_traced_mm": 60.005,
+      "bfl_stated_mm": 55.89,
+      "bfl_traced_mm": 55.891,
+      "efl_error_pct": 0.008,
+      "bfl_error_mm": 0.001,
+      "edge_thickness_computed_mm": 1.551,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.55,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    },
+    "catalog_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 26,
+        "prices_usd": [
+          216.0,
+          173.0
+        ],
+        "used": true
+      },
+      {
+        "catalog": "Main Catalog",
+        "page": 27,
+        "prices_usd": [
+          216.0,
+          173.0
+        ],
+        "used": false
+      }
+    ]
+  }
+}

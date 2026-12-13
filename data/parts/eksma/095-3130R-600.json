@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:095-3130R-600",
+  "vendor": "eksma",
+  "part_number": "095-3130R-600",
+  "title": "Protected Gold Spherical Mirrors, Ø50.8 mm, R=600 mm",
+  "category": "mirror",
+  "family": "Protected Gold Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "095-3130R-600",
+    "url": "https://www.eksmaoptics.com/v/095-3130r-600/5357",
+    "currency": "USD",
+    "unit_price": 239.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 227.05
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 215.1
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-gold",
+    "bands": [
+      {
+        "min_nm": 900.0,
+        "max_nm": 1200.0,
+        "spec": "R>98%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Gold"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 600.0,
+    "efl_mm": 300.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-gold-spherical-mirrors/163",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

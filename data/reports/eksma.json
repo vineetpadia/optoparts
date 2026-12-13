@@ -1,0 +1,98 @@
+{
+  "vendor": "eksma",
+  "finished_at": "2026-12-13T02:07:30+00:00",
+  "imported": 2573,
+  "out_of_scope": 0,
+  "skipped": {
+    "not an optic (mount/accessory)": 26,
+    "unverifiable prescription: no centre thickness stated": 24,
+    "no radius of curvature stated": 18,
+    "unsupported material: BaF2 resolves to CDGM BAF2 glass in the materials DB, not barium fluoride": 14,
+    "stated edge thickness inconsistent with stated CT and radii": 13,
+    "traced EFL does not reproduce stated focal length": 9,
+    "out of scope: asphere/axicon/beam shaper": 6,
+    "out of scope: lens assembly": 4,
+    "out of scope: lens kit": 3,
+    "out of scope: cylindrical lens": 2,
+    "out of scope: beamsplitter/dichroic/output coupler": 2,
+    "unsupported surface shapes: Convex/Concave": 2,
+    "variant page geometry does not match the family table row": 1
+  },
+  "skip_examples": {
+    "out of scope: lens assembly": [
+      "family:https://www.eksmaoptics.com/p/f-theta-lens-for-1064-nm/62",
+      "family:https://www.eksmaoptics.com/p/high-power-f-theta-lenses/63",
+      "family:https://www.eksmaoptics.com/p/f-theta-lens-for-532-nm/64",
+      "family:https://www.eksmaoptics.com/p/standard-f-theta-lenses/562"
+    ],
+    "out of scope: asphere/axicon/beam shaper": [
+      "family:https://www.eksmaoptics.com/p/conical-lenses-axicons/99",
+      "family:https://www.eksmaoptics.com/p/aspheric-lenses/102",
+      "family:https://www.eksmaoptics.com/p/suprasil-aspheric-lenses/125",
+      "family:https://www.eksmaoptics.com/p/top-hat-beam-shaping-lens-fbs2/540",
+      "family:https://www.eksmaoptics.com/p/top-hat-beam-shaping-lens-fbsl/541"
+    ],
+    "out of scope: lens kit": [
+      "family:https://www.eksmaoptics.com/p/cylindrical-lens-kits/100",
+      "family:https://www.eksmaoptics.com/p/bk7-series-lens-kit/105",
+      "family:https://www.eksmaoptics.com/p/uv-fs-series-lens-kits/128"
+    ],
+    "out of scope: cylindrical lens": [
+      "family:https://www.eksmaoptics.com/p/plano-concave-cylindrical-lenses/122",
+      "family:https://www.eksmaoptics.com/p/plano-convex-cylindrical-lenses/124"
+    ],
+    "out of scope: beamsplitter/dichroic/output coupler": [
+      "family:https://www.eksmaoptics.com/p/dichroic-mirrors/133",
+      "family:https://www.eksmaoptics.com/p/dichroic-mirrors-with-high-transmission/134"
+    ],
+    "not an optic (mount/accessory)": [
+      "family:https://www.eksmaoptics.com/p/motorized-mirror-beamsplitter-mount-940-0060/249",
+      "family:https://www.eksmaoptics.com/p/adapter-for-mirror-at-45-deg-840-0115/306",
+      "family:https://www.eksmaoptics.com/p/beamsplitter-mirror-mounts-840-3120-b/316",
+      "family:https://www.eksmaoptics.com/p/compact-mirror-mount-840-0090/318",
+      "family:https://www.eksmaoptics.com/p/flipping-mirror-beamsplitter-mount-840-0155/323"
+    ],
+    "stated edge thickness inconsistent with stated CT and radii": [
+      "111-0116E",
+      "110-0407E",
+      "114-0104E",
+      "114-0106E",
+      "114-0204E"
+    ],
+    "no radius of curvature stated": [
+      "110-1106MT+AR1030",
+      "110-1126MT+AR1030",
+      "112-1112MT+AR1030",
+      "110-1117MT+AR515",
+      "110-1126MT+AR515"
+    ],
+    "traced EFL does not reproduce stated focal length": [
+      "110-1109MT+AR343",
+      "110-1115MT+AR343",
+      "110-1109MT+ARD1030",
+      "110-1115MT+ARD1030",
+      "110-1109MT+ARB800"
+    ],
+    "variant page geometry does not match the family table row": [
+      "110-1245ET+AR800HT"
+    ],
+    "unsupported material: BaF2 resolves to CDGM BAF2 glass in the materials DB, not barium fluoride": [
+      "541-7105",
+      "541-7204",
+      "541-7205",
+      "541-7210",
+      "541-7225"
+    ],
+    "unverifiable prescription: no centre thickness stated": [
+      "541-7207",
+      "541-7212",
+      "541-7213",
+      "541-7214",
+      "542-7105"
+    ],
+    "unsupported surface shapes: Convex/Concave": [
+      "565-6251",
+      "565-6765"
+    ]
+  }
+}

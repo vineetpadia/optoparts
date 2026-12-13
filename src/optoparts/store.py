@@ -63,6 +63,17 @@ def covers_wavelength(d: dict, wl: float) -> bool:
     return any(b["min_nm"] <= wl <= b["max_nm"] for b in bands)
 
 
+PRICE_STALE_DAYS = 365
+
+
+def price_age(retrieved_at: str) -> tuple[int, bool]:
+    """Days since the price was retrieved, and whether it is older than PRICE_STALE_DAYS."""
+    from datetime import datetime, timezone
+    t = datetime.fromisoformat(retrieved_at.replace("Z", "+00:00"))
+    days = (datetime.now(timezone.utc) - t).days
+    return days, days > PRICE_STALE_DAYS
+
+
 def summary(d: dict) -> dict:
     s = {"id": d["id"], "title": d["title"], "category": d["category"],
          "price": d["offer"]["unit_price"], "currency": d["offer"]["currency"],
@@ -72,14 +83,30 @@ def summary(d: dict) -> dict:
         L = d["lens"]
         s.update(lens_type=L["lens_type"], efl_mm=L["efl_mm"], diameter_mm=L["diameter_mm"],
                  materials=L.get("materials"))
+    elif d["category"] == "waveplate":
+        W = d["waveplate"]
+        s.update(retardation=W["retardation"], design_wavelength_nm=W["design_wavelength_nm"],
+                 diameter_mm=W["diameter_mm"], mounted=W["mounted"])
     else:
         M = d["mirror"]
         s.update(shape=M["shape"], efl_mm=M.get("efl_mm"), diameter_mm=M["diameter_mm"],
                  substrate=M.get("substrate"))
     c = d.get("coating") or {}
     s["coating"] = c.get("kind")
+    s["price_age_days"], s["price_stale"] = price_age(d["offer"]["retrieved_at"])
     s["coating_bands"] = [f"{b['min_nm']:g}-{b['max_nm']:g} nm {b['spec']}" for b in c.get("bands", [])]
     return s
+
+
+def _wp_covers(d: dict, wl: float, tol_nm: float = 10.0) -> bool:
+    """Waveplates are specified at one design wavelength (+/- tol)."""
+    w = d.get("waveplate")
+    if not w:
+        return False
+    if w.get("wavelength_range_nm"):
+        lo, hi = w["wavelength_range_nm"]
+        return lo <= wl <= hi
+    return abs(w["design_wavelength_nm"] - wl) <= tol_nm
 
 
 def search(category: str | None = None, lens_type: str | None = None, mirror_shape: str | None = None,
@@ -92,7 +119,7 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
     for d in load_all():
         if category and d["category"] != category:
             continue
-        spec = d.get("lens") or d.get("mirror")
+        spec = d.get("lens") or d.get("mirror") or {}
         if lens_type and (d["category"] != "lens" or d["lens"]["lens_type"] != lens_type):
             continue
         if mirror_shape and (d["category"] != "mirror" or d["mirror"]["shape"] != mirror_shape):
@@ -101,9 +128,9 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
         if efl_mm is not None:
             if f is None or abs(f - efl_mm) > abs(efl_mm) * efl_tolerance_pct / 100:
                 continue
-        if diameter_mm is not None and abs(spec["diameter_mm"] - diameter_mm) > diameter_tolerance_mm:
+        if diameter_mm is not None and abs((spec.get("diameter_mm") or d.get("waveplate", {}).get("diameter_mm") or 0) - diameter_mm) > diameter_tolerance_mm:
             continue
-        if wavelength_nm is not None and not covers_wavelength(d, wavelength_nm):
+        if wavelength_nm is not None and not _wp_covers(d, wavelength_nm) and not covers_wavelength(d, wavelength_nm):
             continue
         if material:
             mats = (d.get("lens") or {}).get("materials") or [(d.get("mirror") or {}).get("substrate") or ""]
@@ -127,7 +154,12 @@ def stats() -> dict:
     parts = load_all()
     by: dict[str, int] = {}
     for d in parts:
-        k = d["category"] + ":" + (d["lens"]["lens_type"] if d["category"] == "lens" else d["mirror"]["shape"])
+        if d["category"] == "lens":
+            k = "lens:" + d["lens"]["lens_type"]
+        elif d["category"] == "mirror":
+            k = "mirror:" + d["mirror"]["shape"]
+        else:
+            k = d["category"] + ":" + d["waveplate"]["retardation"]
         by[k] = by.get(k, 0) + 1
     vendors = sorted({d["vendor"] for d in parts})
     oldest = min((d["offer"]["retrieved_at"] for d in parts), default=None)

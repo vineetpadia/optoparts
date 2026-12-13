@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "eksma:111-1104E",
+  "vendor": "eksma",
+  "part_number": "111-1104E",
+  "title": "UV FS Biconvex Lenses, Ø12.7 mm, f=12.7 mm",
+  "category": "lens",
+  "family": "UV FS Biconvex Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "111-1104E",
+    "url": "https://www.eksmaoptics.com/v/111-1104e/354",
+    "currency": "USD",
+    "unit_price": 59.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 56.05
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 53.1
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 12.7,
+    "bfl_mm": null,
+    "design_wavelength_nm": 355.0,
+    "surfaces": [
+      {
+        "radius_mm": 11.03,
+        "thickness_mm": 6.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -11.03,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/uv-fs-biconvex-lenses/126",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/111-1104e/354",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 12.7,
+      "efl_traced_mm": 12.698,
+      "wavelength_nm": 355.0,
+      "edge_thickness_computed_mm": 1.978,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": 10.47,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/111-1104e/354"
+    }
+  }
+}

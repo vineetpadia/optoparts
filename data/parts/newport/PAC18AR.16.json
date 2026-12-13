@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC18AR.16",
+  "vendor": "newport",
+  "part_number": "PAC18AR.16",
+  "title": "Achromatic Lens, NIR, 25.0 mm Diameter, 60.0 mm EFL, 750-1550 nm",
+  "category": "lens",
+  "family": "Near IR Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC18AR.16",
+    "url": "https://www.newport.com/p/PAC18AR.16",
+    "currency": "USD",
+    "unit_price": 147.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:21:03Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 750.0,
+        "max_nm": 1550.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.16E; NIR Multilayer; 750-1550 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.0,
+    "efl_mm": 60.0,
+    "bfl_mm": 52.96,
+    "design_wavelength_nm": 880.0,
+    "surfaces": [
+      {
+        "radius_mm": 36.27,
+        "thickness_mm": 8.0,
+        "material": "N-LAK22"
+      },
+      {
+        "radius_mm": -33.8,
+        "thickness_mm": 4.0,
+        "material": "N-SF6"
+      },
+      {
+        "radius_mm": -248.86,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 24.0,
+    "edge_thickness_mm": 9.46,
+    "materials": [
+      "N-LAK22",
+      "N-SF6"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC18AR.16",
+      "retrieved_at": "2026-12-13T00:21:03Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/npresources/h25/h47/9902666219550/PAC18AR.16/PAC18AR.16.zmx",
+      "retrieved_at": "2026-12-13T00:21:03Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/npresources/h25/h47/9902666219550/PAC18AR.16/PAC18AR.16.zmx",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "N-LAK22",
+        "N-SF6"
+      ],
+      "zmx_wavelength_nm": 880.0
+    },
+    "prescription": {
+      "efl_stated_mm": 60.0,
+      "bfl_stated_mm": 52.96,
+      "wavelength_nm": 880.0,
+      "efl_traced_mm": 59.997,
+      "bfl_traced_mm": 52.955,
+      "efl_err_pct": 0.0043,
+      "bfl_err_mm": 0.0048,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 9.46,
+      "computed_mm": 9.464,
+      "diff_mm": 0.004
+    }
+  }
+}

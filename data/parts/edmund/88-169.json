@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "edmund:88-169",
+  "vendor": "edmund",
+  "part_number": "88-169",
+  "title": "50mm Dia. x 150mm FL, Uncoated, CaF2 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Calcium Fluoride PCX Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "88-169",
+    "url": "https://www.edmundoptics.com/3637",
+    "currency": "USD",
+    "unit_price": 530.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 50.0,
+    "efl_mm": 150.0,
+    "bfl_mm": 145.21,
+    "design_wavelength_nm": 266.0,
+    "surfaces": [
+      {
+        "radius_mm": 69.31,
+        "thickness_mm": 7.0,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.33,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Laser Optics L262, page 90",
+      "url": "https://www.edmundoptics.com/3637",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 71",
+      "url": "https://www.edmundoptics.com/3637",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 150.0,
+      "efl_traced_mm": 149.991,
+      "bfl_stated_mm": 145.21,
+      "bfl_traced_mm": 145.204,
+      "efl_error_pct": 0.006,
+      "bfl_error_mm": 0.006,
+      "edge_thickness_computed_mm": 2.334,
+      "wavelength_nm": 266.0,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.33,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate CAF2)"
+    },
+    "catalog_listings": [
+      {
+        "catalog": "Laser Optics L262",
+        "page": 90,
+        "prices_usd": [
+          530.0
+        ],
+        "used": true
+      },
+      {
+        "catalog": "Main Catalog",
+        "page": 71,
+        "prices_usd": [
+          530.0,
+          423.0
+        ],
+        "used": false
+      }
+    ]
+  }
+}

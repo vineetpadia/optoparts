@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LE1156-B",
+  "vendor": "thorlabs",
+  "part_number": "LE1156-B",
+  "title": "Ø1\" N-BK7 Positive Meniscus Lens, f = 125 mm, ARC: 650 - 1050 nm",
+  "category": "lens",
+  "family": "N-BK7 Positive Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LE1156-B",
+    "url": "https://www.thorlabs.com/item/le1156-b",
+    "currency": "USD",
+    "unit_price": 38.13,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 38.13
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:42Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,            MFG APPR.    DD      12/09/2009"
+  },
+  "lens": {
+    "lens_type": "positive-meniscus",
+    "diameter_mm": 25.4,
+    "efl_mm": 124.6,
+    "bfl_mm": 121.2,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 40.6,
+        "thickness_mm": 3.3,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 106.9,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/le1156-b",
+      "retrieved_at": "2026-12-12T23:11:42Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le1/le1156-b/4833-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:42Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 124.6,
+      "efl_traced_mm": 124.556,
+      "bfl_stated_mm": 121.2,
+      "bfl_traced_mm": 121.107,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/le/le1/le1156-b/4833-s03.zmx?v=0116"
+    }
+  }
+}

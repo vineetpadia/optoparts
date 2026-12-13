@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-613",
+  "vendor": "edmund",
+  "part_number": "11-613",
+  "title": "Low Cost Nd:YAG Multi-Line Mirrors, Ø25.4 mm, 266, 355, 532, 1064 nm, 45° AOI",
+  "category": "mirror",
+  "family": "Low Cost Nd:YAG Multi-Line Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-613",
+    "url": "https://www.edmundoptics.com/4214",
+    "currency": "USD",
+    "unit_price": 145.0,
+    "tiers": [
+      {
+        "min_quantity": 11,
+        "unit_price": 122.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-laser-line",
+    "bands": [
+      {
+        "min_nm": 266.0,
+        "max_nm": 266.0,
+        "spec": "Rabs>98%"
+      },
+      {
+        "min_nm": 355.0,
+        "max_nm": 355.0,
+        "spec": "Rabs>98%"
+      },
+      {
+        "min_nm": 532.0,
+        "max_nm": 532.0,
+        "spec": "Rabs>98%"
+      },
+      {
+        "min_nm": 1064.0,
+        "max_nm": 1064.0,
+        "spec": "Rabs>97%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "45° AOI | Rabs >98% @ 266, 355, 532nm, Rabs >97% @ 1064nm | DWL 266, 355, 532, 1064 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/8",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 66",
+      "url": "https://www.edmundoptics.com/4214",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 105",
+      "url": "https://www.edmundoptics.com/4214",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true,
+    "tiers_source": "Main Catalog p.105 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 105,
+        "family": "4214",
+        "unit_price": 145.0
+      }
+    ]
+  }
+}

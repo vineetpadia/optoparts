@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PFR14-P02",
+  "vendor": "thorlabs",
+  "part_number": "PFR14-P02",
+  "title": "35 mm x 52 mm Protected Silver Mirror",
+  "category": "mirror",
+  "family": "Protected Silver Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PFR14-P02",
+    "url": "https://www.thorlabs.com/item/pfr14-p02",
+    "currency": "USD",
+    "unit_price": 623.08,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 623.08
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:31:44Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 2000.0,
+        "spec": "RAGE>97%"
+      },
+      {
+        "min_nm": 2000.0,
+        "max_nm": 20000.0,
+        "spec": "RAGE>95%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "PROTECTED SILVER"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 62.68,
+    "outline": "rectangular",
+    "width_mm": 35.0,
+    "height_mm": 52.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 2.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pfr14-p02",
+      "retrieved_at": "2026-12-13T00:31:44Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pfr/pfr14-p02/ttn120748-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:31:44Z"
+    }
+  ],
+  "checks": {}
+}

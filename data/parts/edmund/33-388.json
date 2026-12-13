@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:33-388",
+  "vendor": "edmund",
+  "part_number": "33-388",
+  "title": "12mm Dia. x 24mm FL, Uncoated, N-BK7 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "33-388",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 34.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 34.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 30.75
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.0,
+    "efl_mm": 24.0,
+    "bfl_mm": 22.65,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 24.11,
+        "thickness_mm": 4.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -24.11,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.48,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 30",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 24.0,
+      "efl_traced_mm": 24.005,
+      "bfl_stated_mm": 22.65,
+      "bfl_traced_mm": 22.648,
+      "efl_error_pct": 0.02,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 2.483,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 2.48,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

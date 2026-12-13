@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "lambda:PCX-19.1U-200",
+  "vendor": "lambda",
+  "part_number": "PCX-19.1U-200",
+  "title": "Plano Convex Lenses – UV Grade Fused Silica, Ø19.1 mm, f=200 mm",
+  "category": "lens",
+  "family": "Plano Convex Lenses – UV Grade Fused Silica",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "PCX-19.1U-200",
+    "url": "https://www.lambda.cc/product/plano-convex-lenses-uv-grade-fused-silica-pcx/?attribute_material=UV+Grade+Fused+Silica&attribute_diameter=0.75%22+dia&attribute_focal-length=200+mm+%40+250nm",
+    "currency": "USD",
+    "unit_price": 85.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 19.1,
+    "efl_mm": 200.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 250.0,
+    "surfaces": [
+      {
+        "radius_mm": 101.7,
+        "thickness_mm": 4.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 16.235,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3436",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [3091, 10350]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 200.0,
+      "efl_traced_mm": 200.415,
+      "wavelength_nm": 250.0,
+      "edge_thickness_computed_mm": 3.551,
+      "passed": true,
+      "bfl_traced_mm": 197.762,
+      "independent_checks": [
+        "store FL-to-ROC table"
+      ],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length",
+      "focal_length_source": "store",
+      "radius_source": "catalogue",
+      "catalogue_lines": [
+        3091,
+        10350
+      ],
+      "tc_independently_verified": false,
+      "store_roc_table_mm": 101.7,
+      "store_roc_table_agrees": true,
+      "material_note": "Corning 7980 per vendor"
+    }
+  }
+}

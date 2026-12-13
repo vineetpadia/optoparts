@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:34:30Z"
+    "retrieved_at": "2026-12-13T01:07:26Z"
   },
   "coating": {
     "kind": "uncoated",
@@ -53,16 +53,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la1509",
-      "retrieved_at": "2026-12-12T20:34:35Z"
+      "retrieved_at": "2026-12-13T01:07:26Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1509/3252-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:34:35Z"
+      "retrieved_at": "2026-12-13T01:07:26Z"
     }
   ],
   "checks": {
@@ -72,6 +75,7 @@
       "bfl_stated_mm": 97.3,
       "bfl_traced_mm": 97.279,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true

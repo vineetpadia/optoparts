@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "edmund:68-015",
+  "vendor": "edmund",
+  "part_number": "68-015",
+  "title": "25mm Dia. x -25mm FL, NIR II BBAR (750-1550nm), N-SF11 Double-Concave Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Concave (DCV) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "68-015",
+    "url": "https://www.edmundoptics.com/1756",
+    "currency": "USD",
+    "unit_price": 51.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 51.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 45.75
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 750.0,
+        "max_nm": 1550.0,
+        "spec": "Ravg<=0.7%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR II BBAR (750-1550nm)"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.0,
+    "efl_mm": -25.0,
+    "bfl_mm": -25.69,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -39.78,
+        "thickness_mm": 2.5,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": 39.78,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 6.05,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 39",
+      "url": "https://www.edmundoptics.com/1756",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -25.0,
+      "efl_traced_mm": -25.001,
+      "bfl_stated_mm": -25.69,
+      "bfl_traced_mm": -25.692,
+      "efl_error_pct": 0.006,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 6.05,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 6.05,
+      "edge_thickness_note": "concave face with flat annulus: stated ET matches the geometry at Ø23.50 mm (full Ø25 mm: 6.530 mm)",
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

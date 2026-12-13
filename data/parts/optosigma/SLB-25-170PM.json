@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-25-170PM",
+  "vendor": "optosigma",
+  "part_number": "SLB-25-170PM",
+  "title": "N-BK7, Plano Convex Lenses (AR 400-700nm), Ø25 mm, f=170 mm",
+  "category": "lens",
+  "family": "N-BK7, Plano Convex Lenses (AR 400-700nm)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-25-170PM",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/plano-convex-lens-25mm-diameter-170mm-focal-length-400-700nm.html",
+    "currency": "USD",
+    "unit_price": 69.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:03Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Broadband Multilayer antireflection coating (400 - 700nm)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 170.0,
+    "bfl_mm": 168.1,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 88.23,
+        "thickness_mm": 2.9,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 21.25,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/n-bk7-plano-convex-lenses-ar-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:03Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/plano-convex-spherical-lenses/plano-convex-lens-25mm-diameter-170mm-focal-length-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:03Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 170.0,
+      "efl_traced_mm": 170.092,
+      "bfl_stated_mm": 168.1,
+      "bfl_traced_mm": 168.182,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 2.01,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0
+    }
+  }
+}

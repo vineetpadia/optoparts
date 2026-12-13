@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "lambda:PCX-25.4B-038",
+  "vendor": "lambda",
+  "part_number": "PCX-25.4B-038",
+  "title": "Plano Convex Lens – BK7A, Ø25.4 mm, f=38 mm",
+  "category": "lens",
+  "family": "Plano Convex Lens – BK7A",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "PCX-25.4B-038",
+    "url": "https://www.lambda.cc/product/plano-convex-lens-bk7a-pcx/?attribute_material=BK7+Grade+A&attribute_diameter=1.0%22+dia&attribute_focal-length=038+mm+%40+633nm",
+    "currency": "USD",
+    "unit_price": 65.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 38.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 19.57,
+        "thickness_mm": 6.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 21.59,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3433",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [10234, 17104]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 38.0,
+      "efl_traced_mm": 37.994,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 1.819,
+      "passed": true,
+      "bfl_traced_mm": 33.704,
+      "independent_checks": [
+        "store FL-to-ROC table"
+      ],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length",
+      "focal_length_source": "store",
+      "radius_source": "catalogue",
+      "catalogue_lines": [
+        10234,
+        17104
+      ],
+      "tc_independently_verified": false,
+      "store_roc_table_mm": 19.57,
+      "store_roc_table_agrees": true,
+      "material_note": "vendor states 'BK7 grade A'; modelled as Schott N-BK7"
+    }
+  }
+}

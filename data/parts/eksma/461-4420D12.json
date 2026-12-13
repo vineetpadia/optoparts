@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "eksma:461-4420D12",
+  "vendor": "eksma",
+  "part_number": "461-4420D12",
+  "title": "Low-order quartz λ/4 waveplate, 780 nm, Ø12.7 mm unmounted",
+  "category": "waveplate",
+  "family": "Low-order quartz waveplates",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "461-4420D12",
+    "url": "https://www.eksmaoptics.com",
+    "currency": "EUR",
+    "unit_price": 105.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2022-05-10T00:00:00Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": {
+    "kind": "low-order",
+    "retardation": "lambda/4",
+    "design_wavelength_nm": 780.0,
+    "material": "crystalline quartz",
+    "diameter_mm": 12.7,
+    "clear_aperture_mm": 11.0,
+    "mounted": false,
+    "wavefront_distortion": "λ/10 @ 633 nm",
+    "retardation_tolerance": "<λ/300 over wavelength range"
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "EKSMA_Optics_Optical_Components2022.pdf; price is catalogue price (not live); stock not verified",
+      "url": "https://www.eksmaoptics.com",
+      "retrieved_at": "2022-05-10T00:00:00Z"
+    }
+  ],
+  "checks": {
+    "price_source": "catalogue",
+    "catalog_rev": "20220510"
+  }
+}

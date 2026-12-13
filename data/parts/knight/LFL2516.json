@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "knight:LFL2516",
+  "vendor": "knight",
+  "part_number": "LFL2516",
+  "title": "Calcium Fluoride (UV Grade) plano-convex lens, Ø25 mm, f=161.3 mm",
+  "category": "lens",
+  "family": "UV & IR Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LFL2516",
+    "url": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-planoconvex-lens-25mm-dia-x-161-3mm-fl-lfl2516",
+    "currency": "USD",
+    "unit_price": 349.59,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 161.3,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 69.75,
+        "thickness_mm": 3.1,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/infared-lenses?p=5",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-planoconvex-lens-25mm-dia-x-161-3mm-fl-lfl2516",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 161.3,
+      "efl_traced_mm": 161.129,
+      "wavelength_nm": 633.0,
+      "edge_thickness_computed_mm": 1.971,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": 158.966,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT traced; reproduces stated EFL",
+      "wavelength_source": "Measured at 633nm",
+      "source": "https://www.knightoptical.com/stock/calcium-fluoride-caf2-uv-grade-planoconvex-lens-25mm-dia-x-161-3mm-fl-lfl2516"
+    }
+  }
+}

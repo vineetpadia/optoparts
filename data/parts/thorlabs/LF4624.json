@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LF4624",
+  "vendor": "thorlabs",
+  "part_number": "LF4624",
+  "title": "f = -200.0 mm, Ø1\" UV Fused Silica, Negative Meniscus Lens, Uncoated",
+  "category": "lens",
+  "family": "Ø1\" UV Fused Silica Negative Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LF4624",
+    "url": "https://www.thorlabs.com/item/lf4624",
+    "currency": "USD",
+    "unit_price": 111.85,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 111.85
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:02:53Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "negative-meniscus",
+    "diameter_mm": 25.4,
+    "efl_mm": -200.0,
+    "bfl_mm": -198.5,
+    "design_wavelength_nm": 546.0,
+    "surfaces": [
+      {
+        "radius_mm": 150.0,
+        "thickness_mm": 3.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 56.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lf4624",
+      "retrieved_at": "2026-12-13T00:03:03Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4624/4220-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:03:03Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4624/4220-s03.zmx",
+      "retrieved_at": "2026-12-13T00:03:03Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -200.0,
+      "efl_traced_mm": -199.933,
+      "bfl_stated_mm": -198.5,
+      "bfl_traced_mm": -198.463,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 546.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf4/lf4624/4220-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.01,
+      "max_thickness_diff_mm": 0.0
+    }
+  }
+}

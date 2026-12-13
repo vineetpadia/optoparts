@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "edmund:29-914",
+  "vendor": "edmund",
+  "part_number": "29-914",
+  "title": "Broadband Dielectric λ/10 Mirrors, 12.5 x 12.5 mm, VIS (400 - 750nm)",
+  "category": "mirror",
+  "family": "Broadband Dielectric λ/10 Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "29-914",
+    "url": "https://www.edmundoptics.com/3591",
+    "currency": "USD",
+    "unit_price": 92.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 74.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-broadband",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 750.0,
+        "spec": "Ravg>98% (0-45°)"
+      },
+      {
+        "min_nm": 400.0,
+        "max_nm": 750.0,
+        "spec": "Ravg>99% (0°)"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "VIS (400 - 750nm) | Ravg >98% @ 400 - 750nm (0 - 45°); Ravg >99% @ 400 - 750nm (0°)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 17.678,
+    "outline": "rectangular",
+    "width_mm": 12.5,
+    "height_mm": 12.5,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 79",
+      "url": "https://www.edmundoptics.com/3591",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 94",
+      "url": "https://www.edmundoptics.com/3591",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true,
+    "tiers_source": "Main Catalog p.94 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 94,
+        "family": "3591",
+        "unit_price": 92.0
+      }
+    ]
+  }
+}

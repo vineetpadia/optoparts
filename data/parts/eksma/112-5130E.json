@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "eksma:112-5130E",
+  "vendor": "eksma",
+  "part_number": "112-5130E",
+  "title": "Plano-Concave Lenses, Ø12.7 mm, f=-250 mm",
+  "category": "lens",
+  "family": "Plano-Concave Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "112-5130E",
+    "url": "https://www.eksmaoptics.com/v/112-5130e/5064",
+    "currency": "USD",
+    "unit_price": 84.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 79.8
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 75.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -250.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 3000.0,
+    "surfaces": [
+      {
+        "radius_mm": -104.57,
+        "thickness_mm": 1.8,
+        "material": "CAF2"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "CAF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/plano-concave-lenses/123",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/112-5130e/5064",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -250.0,
+      "efl_traced_mm": -250.257,
+      "wavelength_nm": 3000.0,
+      "edge_thickness_computed_mm": 1.993,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": -251.527,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/112-5130e/5064"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "edmund:17-288",
+  "vendor": "edmund",
+  "part_number": "17-288",
+  "title": "High Performance Low GDD Ultrafast Mirrors, Ø50.8 mm, low GDD",
+  "category": "mirror",
+  "family": "High Performance Low GDD Ultrafast Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "17-288",
+    "url": "https://www.edmundoptics.com/3924",
+    "currency": "USD",
+    "unit_price": 720.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast",
+    "bands": [
+      {
+        "min_nm": 507.0,
+        "max_nm": 527.0,
+        "spec": "Rp>99.8%"
+      },
+      {
+        "min_nm": 1000.0,
+        "max_nm": 1070.0,
+        "spec": "Rs>99.9%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "low GDD | Rp>99.8% @507-527nm; Rs>99.9% @1000-1070nm | GDD: <50fs2 @ 510 - 525nm (p-pol) <20fs2 @ 1000 - 1070nm (s-pol)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.53,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 74",
+      "url": "https://www.edmundoptics.com/3924",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 77",
+      "url": "https://www.edmundoptics.com/4249",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "other_listings": [
+      {
+        "catalog": "Laser Optics Catalog (L262)",
+        "page": 77,
+        "family": "4249",
+        "unit_price": 720.0
+      }
+    ]
+  }
+}

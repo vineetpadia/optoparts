@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "edmund:25-534",
+  "vendor": "edmund",
+  "part_number": "25-534",
+  "title": "Laser Line Mirrors, Ø25 mm, 755 nm, 0° AOI",
+  "category": "mirror",
+  "family": "Laser Line Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "25-534",
+    "url": "https://www.edmundoptics.com/3760",
+    "currency": "USD",
+    "unit_price": 183.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "dielectric-laser-line",
+    "bands": [
+      {
+        "min_nm": 755.0,
+        "max_nm": 755.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "0° AOI | R >99% @ DWL | DWL 755 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 104",
+      "url": "https://www.edmundoptics.com/3760",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true
+  }
+}

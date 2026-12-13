@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:097-3125FR-600",
+  "vendor": "eksma",
+  "part_number": "097-3125FR-600",
+  "title": "Enhanced Silver Spherical Mirrors, Ø76.2 mm, R=600 mm",
+  "category": "mirror",
+  "family": "Enhanced Silver Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "097-3125FR-600",
+    "url": "https://www.eksmaoptics.com/v/097-3125fr-600/5663",
+    "currency": "USD",
+    "unit_price": 634.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 570.6
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 538.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1100.0,
+        "spec": "R>98%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Silver; AOI -"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 600.0,
+    "efl_mm": 300.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/enhanced-silver-spherical-mirrors/136",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

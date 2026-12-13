@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:43:05Z"
+    "retrieved_at": "2026-12-13T01:14:51Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la1832-c",
-      "retrieved_at": "2026-12-12T20:43:10Z"
+      "retrieved_at": "2026-12-13T01:14:51Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la1/la1832-c/19316-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:43:10Z"
+      "retrieved_at": "2026-12-13T01:14:51Z"
     }
   ],
   "checks": {
@@ -78,6 +81,7 @@
       "bfl_stated_mm": 247.4,
       "bfl_traced_mm": 248.338,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 632.8,
       "candidates_tested": "exhaustive",
       "passed": true

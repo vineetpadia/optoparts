@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "knight:LCM9318",
+  "vendor": "knight",
+  "part_number": "LCM9318",
+  "title": "Concave Mirrors, Ø70 mm, R=209.2 mm",
+  "category": "mirror",
+  "family": "Concave Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LCM9318",
+    "url": "https://www.knightoptical.com/stock/concave-mirror-70mmdia-lcm9318",
+    "currency": "USD",
+    "unit_price": 131.36,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Aluminium+SiO2"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 70.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 209.2,
+    "efl_mm": 104.6,
+    "thickness_mm": null,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/concave-mirrors?p=2",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/concave-mirror-70mmdia-lcm9318",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

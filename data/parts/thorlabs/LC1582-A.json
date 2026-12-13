@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:15:12Z"
+    "retrieved_at": "2026-12-12T23:11:14Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/lc1582-a",
-      "retrieved_at": "2026-12-12T21:15:17Z"
+      "retrieved_at": "2026-12-12T23:11:14Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc1/lc1582-a/4781-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:15:17Z"
+      "retrieved_at": "2026-12-12T23:11:14Z"
     }
   ],
   "checks": {
@@ -78,9 +81,14 @@
       "bfl_stated_mm": -77.0,
       "bfl_traced_mm": -76.998,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc1/lc1582-a/4781-s03.zmx?v=0116"
     }
   }
 }

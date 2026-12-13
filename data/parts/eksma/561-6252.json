@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "eksma:561-6252",
+  "vendor": "eksma",
+  "part_number": "561-6252",
+  "title": "Zinc Selenide (ZnSe) Lenses, Ø25.4 mm, f=63.5 mm",
+  "category": "lens",
+  "family": "Zinc Selenide (ZnSe) Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "561-6252",
+    "url": "https://www.eksmaoptics.com/v/561-6252/1246",
+    "currency": "USD",
+    "unit_price": 234.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 222.3
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 210.6
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "V-coat",
+    "bands": [
+      {
+        "min_nm": 10600.0,
+        "max_nm": 10600.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR 10600 nm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 63.5,
+    "bfl_mm": null,
+    "design_wavelength_nm": 10600.0,
+    "surfaces": [
+      {
+        "radius_mm": 89.07,
+        "thickness_mm": 2.91,
+        "material": "ZNSE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "ZNSE"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/zinc-selenide-znse-lenses/232",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/561-6252/1246",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 63.5,
+      "efl_traced_mm": 63.495,
+      "wavelength_nm": 10600.0,
+      "edge_thickness_computed_mm": 2.0,
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0,
+      "bfl_traced_mm": 62.284,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/561-6252/1246"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TCA-15C05-50",
+  "vendor": "optosigma",
+  "part_number": "TCA-15C05-50",
+  "title": "Aluminum Concave Mirror Substrates Protective Coated, Ø15 mm, R=50 mm",
+  "category": "mirror",
+  "family": "Aluminum Concave Mirror Substrates Protective Coated",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TCA-15C05-50",
+    "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-protective-coated-15mm-diameter-25mm-focal-length.html",
+    "currency": "USD",
+    "unit_price": 110.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:58Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Al+MgF 2"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 15.0,
+    "roc_mm": 50.0,
+    "efl_mm": 25.0,
+    "thickness_mm": 4.4,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/2",
+    "clear_aperture_mm": 12.75
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-substrates-protective-coated.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-protective-coated-15mm-diameter-25mm-focal-length.html",
+      "retrieved_at": "2026-12-12T22:26:58Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 50.0,
+      "f_stated_mm": 25.0,
+      "passed": true
+    }
+  }
+}

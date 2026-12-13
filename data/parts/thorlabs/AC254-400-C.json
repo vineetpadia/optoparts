@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC254-400-C",
+  "vendor": "thorlabs",
+  "part_number": "AC254-400-C",
+  "title": "f = 400.0 mm, Ø1\" Achromatic Doublet, ARC: 1050 - 1700  nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 1050 - 1700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC254-400-C",
+    "url": "https://www.thorlabs.com/item/ac254-400-c",
+    "currency": "USD",
+    "unit_price": 120.45,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 120.45
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:51:54Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg <0.5% FROM 1050-1700nm, AOI: 0°"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.4,
+    "efl_mm": 400.1,
+    "bfl_mm": 386.7,
+    "design_wavelength_nm": 1330.0,
+    "surfaces": [
+      {
+        "radius_mm": 70.0,
+        "thickness_mm": 4.2,
+        "material": "SF2"
+      },
+      {
+        "radius_mm": -93.11,
+        "thickness_mm": 2.5,
+        "material": "N-SF6HT"
+      },
+      {
+        "radius_mm": 151.36,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "SF2",
+      "N-SF6HT"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac254-400-c",
+      "retrieved_at": "2026-12-13T00:52:00Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-400-c/7456-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:52:00Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-400-c/7456-s03.zmx",
+      "retrieved_at": "2026-12-13T00:52:00Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 400.1,
+      "efl_traced_mm": 400.113,
+      "bfl_stated_mm": 386.7,
+      "bfl_traced_mm": 386.709,
+      "wavelength_nm": 1330.0,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-400-c/7456-s03.zmx",
+      "max_radius_diff_mm": 0.04,
+      "max_thickness_diff_mm": 0.0,
+      "materials_match": false,
+      "status": "disagree-zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true
+    }
+  }
+}

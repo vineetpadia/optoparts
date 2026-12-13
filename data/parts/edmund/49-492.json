@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:49-492",
+  "vendor": "edmund",
+  "part_number": "49-492",
+  "title": "25mm Dia. x 50mm FL, NIR I BBAR (600-1050nm), N-BK7 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "49-492",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 50.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 50.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 45.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1050.0,
+        "spec": "Ravg<=0.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR I BBAR (600-1050nm)"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 50.0,
+    "bfl_mm": 48.29,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 50.8,
+        "thickness_mm": 5.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -50.8,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.88,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 33",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.0,
+      "efl_traced_mm": 49.987,
+      "bfl_stated_mm": 48.29,
+      "bfl_traced_mm": 48.311,
+      "efl_error_pct": 0.026,
+      "bfl_error_mm": 0.021,
+      "edge_thickness_computed_mm": 1.876,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 1.88,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

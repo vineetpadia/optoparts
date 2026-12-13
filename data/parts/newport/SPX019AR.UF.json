@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "newport:SPX019AR.UF",
+  "vendor": "newport",
+  "part_number": "SPX019AR.UF",
+  "title": "Plano-Convex Lens, Fused Silica, 25.4 mm, 75.6 mm EFL, 660-1380 nm",
+  "category": "lens",
+  "family": "NIR Ultrafast UVFS Plano-Convex Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "SPX019AR.UF",
+    "url": "https://www.newport.com/p/SPX019AR.UF",
+    "currency": "USD",
+    "unit_price": 279.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T01:35:33Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 660.0,
+        "max_nm": 1380.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.UF; Ultrafast Optimized Broadband Multilayer; 660-1380 nm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 75.6,
+    "bfl_mm": 71.89,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 34.7,
+        "thickness_mm": 5.408,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": 3.0,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/SPX019AR.UF",
+      "retrieved_at": "2026-12-13T01:35:33Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 75.6,
+      "bfl_stated_mm": 71.89,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 75.696,
+      "bfl_traced_mm": 71.988,
+      "efl_err_pct": 0.1269,
+      "bfl_err_mm": 0.0978,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.0,
+      "computed_mm": 3.0,
+      "diff_mm": 0.0
+    }
+  }
+}

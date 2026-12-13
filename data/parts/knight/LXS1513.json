@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "knight:LXS1513",
+  "vendor": "knight",
+  "part_number": "LXS1513",
+  "title": "UVFS bi-convex lens, Ø12.5 mm, f=15 mm",
+  "category": "lens",
+  "family": "Biconvex Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LXS1513",
+    "url": "https://www.knightoptical.com/stock/biconvex-lens-uvfs-12-5mmdia-x-15mm-f-l-uncoated-lxs1513",
+    "currency": "USD",
+    "unit_price": 85.07,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.5,
+    "efl_mm": 15.0,
+    "bfl_mm": 13.3,
+    "design_wavelength_nm": 587.0,
+    "surfaces": [
+      {
+        "radius_mm": 12.9889,
+        "thickness_mm": 4.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -12.9889,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.4,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/biconvex-lenses",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/biconvex-lens-uvfs-12-5mmdia-x-15mm-f-l-uncoated-lxs1513",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 15.0,
+      "efl_traced_mm": 15.0,
+      "wavelength_nm": 587.0,
+      "edge_thickness_computed_mm": 1.395,
+      "passed": true,
+      "edge_thickness_stated_mm": 1.4,
+      "bfl_stated_mm": 13.3,
+      "bfl_traced_mm": 13.33,
+      "bfl_orientation": "reference",
+      "independent_checks": [
+        "edge thickness",
+        "BFL"
+      ],
+      "method": "radius derived from stated EFL, CT and n(λ) (lensmaker equation, symmetric lens assumed); EFL check is circular, accepted only because the independent stated quantities below are reproduced",
+      "wavelength_source": "Focal Length (@ 587nm)",
+      "source": "https://www.knightoptical.com/stock/biconvex-lens-uvfs-12-5mmdia-x-15mm-f-l-uncoated-lxs1513"
+    }
+  }
+}

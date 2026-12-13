@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-409",
+  "vendor": "edmund",
+  "part_number": "11-409",
+  "title": "50.8mm Dia. x 75mm FL, BBAR 8-12µm, ZnSe Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Zinc Selenide PCX Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-409",
+    "url": "https://www.edmundoptics.com/3892",
+    "currency": "USD",
+    "unit_price": 1535.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 8000.0,
+        "max_nm": 12000.0,
+        "spec": "Ravg<=0.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 8-12µm"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 75.0,
+    "bfl_mm": 72.71,
+    "design_wavelength_nm": 10600.0,
+    "surfaces": [
+      {
+        "radius_mm": 105.2,
+        "thickness_mm": 5.5,
+        "material": "ZNSE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.39,
+    "materials": [
+      "ZNSE"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Laser Optics L262, page 91",
+      "url": "https://www.edmundoptics.com/3892",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 72",
+      "url": "https://www.edmundoptics.com/3892",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 75.0,
+      "efl_traced_mm": 74.994,
+      "bfl_stated_mm": 72.71,
+      "bfl_traced_mm": 72.705,
+      "efl_error_pct": 0.008,
+      "bfl_error_mm": 0.005,
+      "edge_thickness_computed_mm": 2.388,
+      "wavelength_nm": 10600.0,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.39,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate ZNSE)"
+    },
+    "catalog_listings": [
+      {
+        "catalog": "Laser Optics L262",
+        "page": 91,
+        "prices_usd": [
+          1535.0
+        ],
+        "used": true
+      },
+      {
+        "catalog": "Main Catalog",
+        "page": 72,
+        "prices_usd": [
+          1535.0,
+          1380.0
+        ],
+        "used": false
+      }
+    ]
+  }
+}

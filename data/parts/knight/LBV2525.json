@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "knight:LBV2525",
+  "vendor": "knight",
+  "part_number": "LBV2525",
+  "title": "N-BK7 or equivalent bi-convex lens, Ø25 mm, f=25 mm",
+  "category": "lens",
+  "family": "Biconvex Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LBV2525",
+    "url": "https://www.knightoptical.com/stock/biconvex-lens-bk7-25mmdia-x-25mm-f-l-uncoated-lbv2525",
+    "currency": "USD",
+    "unit_price": 30.58,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 25.0,
+    "bfl_mm": 22.0,
+    "design_wavelength_nm": 587.0,
+    "surfaces": [
+      {
+        "radius_mm": 24.3013,
+        "thickness_mm": 8.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -24.3013,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.6,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/biconvex-lenses?p=3",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/biconvex-lens-bk7-25mmdia-x-25mm-f-l-uncoated-lbv2525",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 25.0,
+      "efl_traced_mm": 25.0,
+      "wavelength_nm": 587.0,
+      "edge_thickness_computed_mm": 1.577,
+      "passed": true,
+      "edge_thickness_stated_mm": 1.6,
+      "bfl_stated_mm": 22.0,
+      "bfl_traced_mm": 22.021,
+      "bfl_orientation": "reference",
+      "independent_checks": [
+        "edge thickness",
+        "BFL"
+      ],
+      "method": "radius derived from stated EFL, CT and n(λ) (lensmaker equation, symmetric lens assumed); EFL check is circular, accepted only because the independent stated quantities below are reproduced",
+      "wavelength_source": "Focal Length (@ 587nm)",
+      "source": "https://www.knightoptical.com/stock/biconvex-lens-bk7-25mmdia-x-25mm-f-l-uncoated-lbv2525",
+      "material_note": "vendor states 'N-BK7 or equivalent'; modelled as N-BK7 (equivalent glass may differ slightly)"
+    }
+  }
+}

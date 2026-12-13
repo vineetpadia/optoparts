@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:ACN127-025-A1",
+  "vendor": "thorlabs",
+  "part_number": "ACN127-025-A1",
+  "title": "f = -25.0 mm, Ø1/2\" Unmounted Visible Achromat, AR-Coating: 400-700 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "ACN127-025-A1",
+    "url": "https://www.thorlabs.com/item/acn127-025-a1",
+    "currency": "USD",
+    "unit_price": 54.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 54.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:18:28Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "A1  400nm-700nm  RAVG<0.5%"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 12.7,
+    "efl_mm": -25.0,
+    "bfl_mm": -27.0,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -16.9,
+        "thickness_mm": 2.5,
+        "material": "N-BAF10"
+      },
+      {
+        "radius_mm": 16.5,
+        "thickness_mm": 1.5,
+        "material": "SFL6"
+      },
+      {
+        "radius_mm": 97.7,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BAF10",
+      "SFL6"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/acn127-025-a1",
+      "retrieved_at": "2026-12-13T00:18:34Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/acn/acn127-025-a1/7473-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:18:34Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -25.0,
+      "efl_traced_mm": -25.055,
+      "bfl_stated_mm": -27.0,
+      "bfl_traced_mm": -27.187,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC085AR.14",
+  "vendor": "newport",
+  "part_number": "PAC085AR.14",
+  "title": "Achromatic Doublet Lens, Visible, 38.1 mm, 400 mm EFL, 430-700 nm",
+  "category": "lens",
+  "family": "Visible Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC085AR.14",
+    "url": "https://www.newport.com/p/PAC085AR.14",
+    "currency": "USD",
+    "unit_price": 177.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:14:53Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 430.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.14; Visible Multilayer; 430-700 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 38.1,
+    "efl_mm": 400.0,
+    "bfl_mm": 395.1,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 243.196,
+        "thickness_mm": 6.5,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -179.334,
+        "thickness_mm": 4.0,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": -537.615,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 9.4,
+    "materials": [
+      "N-BK7",
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC085AR.14",
+      "retrieved_at": "2026-12-13T00:14:53Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 400.0,
+      "bfl_stated_mm": 395.1,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 400.053,
+      "bfl_traced_mm": 395.201,
+      "efl_err_pct": 0.0133,
+      "bfl_err_mm": 0.1013,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes"
+    },
+    "edge_thickness": {
+      "stated_mm": 9.4,
+      "computed_mm": 9.415,
+      "diff_mm": 0.015
+    }
+  }
+}

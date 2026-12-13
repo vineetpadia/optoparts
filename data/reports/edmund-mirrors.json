@@ -1,0 +1,131 @@
+{
+  "vendor": "edmund-mirrors",
+  "finished_at": "2026-12-12T23:11:33+00:00",
+  "imported": 1455,
+  "out_of_scope": 0,
+  "skipped": {
+    "uncoated substrate (not a mirror)": 20,
+    "out of scope: right-angle prism mirror": 5,
+    "out of scope: off-axis parabolic": 5,
+    "uncoated substrates, not mirrors": 4,
+    "sold as a matched pair": 2,
+    "price table has no text layer (vector outlines)": 2,
+    "out of scope: elliptical outline": 2,
+    "out of scope: dichroic filter (hot mirror)": 2,
+    "out of scope: steering mirror assembly": 2,
+    "curved mirror without stated ROC or focal length": 2,
+    "out of scope: dichroic beamsplitter": 1,
+    "not a mirror (window)": 1,
+    "coated price is substrate code + coating adder (no single listed price); uncoated items are not mirr": 1,
+    "price table has no text layer (vector outlines); flats imported from the Laser Optics catalog": 1,
+    "price tables have no text layer (vector outlines); imported from the Laser Optics catalog": 1,
+    "no family web code printed with this table; imported from the Laser Optics catalog (p.67)": 1,
+    "spec cells split irregularly in the text layer; imported from the Laser Optics catalog (p.68)": 1,
+    "price table has no text layer (vector outlines); imported from the Laser Optics catalog": 1,
+    "out of scope: mount": 1,
+    "out of scope: ellipsoidal": 1,
+    "out of scope: parabolic": 1,
+    "out of scope: dichroic filter (cold mirror)": 1,
+    "out of scope: rod prism mirror": 1,
+    "coated price is substrate code + coating adder (no single listed price)": 1,
+    "out of scope: diffuse reflector foil": 1
+  },
+  "skip_examples": {
+    "out of scope: dichroic beamsplitter": [
+      "family:4528@laserp121 Yb-Doped Dichroic Mirrors"
+    ],
+    "sold as a matched pair": [
+      "family:4058@laserp69 UFI Ultra-Broadband Complementary Chirped Mirror Pairs",
+      "family:4058@mainp108 UFI Ultra-Broadband Complementary Chirped Mirror Pairs"
+    ],
+    "out of scope: right-angle prism mirror": [
+      "family:3592@laserp78 Broadband Dielectric Coated Right Angle Mirrors",
+      "family:4300@mainp100 \u03bb/20 Fused Silica Right Angle Mirrors",
+      "family:3592@mainp101 Broadband Dielectric Coated Right Angle Mirrors",
+      "family:1930@mainp101 Right Angle Mirrors",
+      "family:2233@mainp101 90\u00b0 Specialty Mirrors"
+    ],
+    "uncoated substrates, not mirrors": [
+      "family:3930@laserp80 Laser Mirror Substrates",
+      "family:4081@laserp81 Superpolished Substrates",
+      "family:4572@mainp100 ZERODUR\u00ae Mirror Substrates",
+      "family:3930@mainp109 Laser Mirror Substrates"
+    ],
+    "not a mirror (window)": [
+      "family:3950@laserp80 Uncoated Laser Window Substrates"
+    ],
+    "coated price is substrate code + coating adder (no single listed price); uncoated items are not mirr": [
+      "family:1669@mainp90 Precision Optical Flat Mirrors"
+    ],
+    "price table has no text layer (vector outlines)": [
+      "family:3754@mainp90 \u03bb/20 First Surface Mirrors",
+      "family:3889@mainp114 Concave Laser Line Mirrors"
+    ],
+    "out of scope: elliptical outline": [
+      "family:1729@mainp92 \u03bb/8 Precision Elliptical Flat Mirrors",
+      "family:4588@mainp95 Broadband Dielectric Elliptical Flat Mirrors"
+    ],
+    "price table has no text layer (vector outlines); flats imported from the Laser Optics catalog": [
+      "family:3863@mainp93 Extreme Ultraviolet (EUV) Mirrors"
+    ],
+    "price tables have no text layer (vector outlines); imported from the Laser Optics catalog": [
+      "family:4002@mainp97 Ultrafast-Enhanced Silver Laser Mirrors"
+    ],
+    "no family web code printed with this table; imported from the Laser Optics catalog (p.67)": [
+      "family:4266@mainp102 TECHSPEC\u00ae Dual Band Laser Line Mirrors"
+    ],
+    "spec cells split irregularly in the text layer; imported from the Laser Optics catalog (p.68)": [
+      "family:4448@mainp105 Polarization Maintaining Mirrors"
+    ],
+    "price table has no text layer (vector outlines); imported from the Laser Optics catalog": [
+      "family:4249@mainp107 Dual Band Low GDD Ultrafast Mirrors"
+    ],
+    "out of scope: off-axis parabolic": [
+      "family:3899@mainp110 Off-Axis Parabolic Mirrors",
+      "family:3899@mainp111 100\u00c5 Off-Axis Parabolic Mirrors (continued)",
+      "family:4397@mainp112 High Performance Fused Silica OAP Mirrors",
+      "family:4412@mainp112 Ultraviolet OAP Mirrors",
+      "family:3912@mainp113 OAP Mirrors with Alignment Through Holes"
+    ],
+    "out of scope: mount": [
+      "family:3900@mainp112 Off-Axis Parabolic Mirror Mounting Plates"
+    ],
+    "out of scope: ellipsoidal": [
+      "family:3994@mainp113 Off-Axis Ellipsoidal Mirrors"
+    ],
+    "out of scope: parabolic": [
+      "family:1660@mainp114 Precision Parabolic Mirrors"
+    ],
+    "out of scope: dichroic filter (hot mirror)": [
+      "family:3150@mainp166 High Performance Hot Mirrors",
+      "family:1492@mainp166 Hot Mirrors"
+    ],
+    "out of scope: dichroic filter (cold mirror)": [
+      "family:3149@mainp167 High Performance Cold Mirrors"
+    ],
+    "out of scope: rod prism mirror": [
+      "family:1413@mainp211 45\u00b0 Rod Mirrors"
+    ],
+    "out of scope: steering mirror assembly": [
+      "family:4054@mainp301 Optotune Fast Steering Mirrors",
+      "family:4314@mainp301 Optotune Fine Steering Mirrors"
+    ],
+    "coated price is substrate code + coating adder (no single listed price)": [
+      "family:1669@mainp456 Precision Optical Flat Mirrors (testing section)"
+    ],
+    "out of scope: diffuse reflector foil": [
+      "family:4657@mainp466 Acktar Diffusive Mirror Foils"
+    ],
+    "curved mirror without stated ROC or focal length": [
+      "edmund:16-766",
+      "edmund:16-767"
+    ],
+    "uncoated substrate (not a mirror)": [
+      "edmund:43-335",
+      "edmund:43-338",
+      "edmund:43-341",
+      "edmund:43-344",
+      "edmund:49-595"
+    ]
+  }
+}

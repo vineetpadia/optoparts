@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LB4915-B",
+  "vendor": "thorlabs",
+  "part_number": "LB4915-B",
+  "title": "f = 50 mm, Ø1/2\" UV Fused Silica Bi-Convex Lens, AR Coating: 650 - 1050 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Convex Lenses, AR Coated: 650 - 1050 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LB4915-B",
+    "url": "https://www.thorlabs.com/item/lb4915-b",
+    "currency": "USD",
+    "unit_price": 115.56,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 115.56
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:36Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 50.2,
+    "bfl_mm": 49.2,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 45.6,
+        "thickness_mm": 2.7,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -45.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lb4915-b",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4915-b/ctn021821-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:36Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.2,
+      "efl_traced_mm": 50.199,
+      "bfl_stated_mm": 49.2,
+      "bfl_traced_mm": 49.264,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lb/lb4/lb4915-b/ctn021821-s03.zmx?v"
+    }
+  }
+}

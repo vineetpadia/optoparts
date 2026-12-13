@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:092-3225FR+50",
+  "vendor": "eksma",
+  "part_number": "092-3225FR+50",
+  "title": "Enhanced Silver Spherical Mirrors, Ø25.4 mm, R=50 mm",
+  "category": "mirror",
+  "family": "Enhanced Silver Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "092-3225FR+50",
+    "url": "https://www.eksmaoptics.com/v/092-3225fr-50/5882",
+    "currency": "USD",
+    "unit_price": 185.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 166.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 157.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 600.0,
+        "max_nm": 1100.0,
+        "spec": "R>98.5%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Protected Silver; AOI 0 deg"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "convex",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 50.0,
+    "efl_mm": 25.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/enhanced-silver-spherical-mirrors/136",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

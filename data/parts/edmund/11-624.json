@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-624",
+  "vendor": "edmund",
+  "part_number": "11-624",
+  "title": "25.4mm Dia. x 300.35mm FL, Ultrafast BBAR 1900-2200nm, Corning 7979 (IR grade fused silica) Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Ultrafast Thin Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-624",
+    "url": "https://www.edmundoptics.com/3928",
+    "currency": "USD",
+    "unit_price": 208.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1900.0,
+        "max_nm": 2200.0,
+        "spec": "Rabs<0.15%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ultrafast BBAR 1900-2200nm; substrate Corning 7979 (IR grade fused silica)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.4,
+    "efl_mm": 300.35,
+    "bfl_mm": 299.25,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 137.7,
+        "thickness_mm": 1.6,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.01,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Laser Optics L262, page 85",
+      "url": "https://www.edmundoptics.com/3928",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 300.35,
+      "efl_traced_mm": 300.352,
+      "bfl_stated_mm": 299.25,
+      "bfl_traced_mm": 299.255,
+      "efl_error_pct": 0.001,
+      "bfl_error_mm": 0.005,
+      "edge_thickness_computed_mm": 1.013,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.01,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

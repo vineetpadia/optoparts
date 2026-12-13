@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:087-9311HHR",
+  "vendor": "eksma",
+  "part_number": "087-9311HHR",
+  "title": "High Power Laser Mirrors for Femtosecond Applications, Ø76.2 mm",
+  "category": "mirror",
+  "family": "High Power Laser Mirrors for Femtosecond Applications",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "087-9311HHR",
+    "url": "https://www.eksmaoptics.com/v/087-9311hhr/4547",
+    "currency": "USD",
+    "unit_price": 1620.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 1458.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 1377.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 930.0,
+        "max_nm": 1130.0,
+        "spec": "R>99.8%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "HR; AOI 45 deg; pol avg"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/high-power-laser-mirrors-for-femtosecond-applications/146",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

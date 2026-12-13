@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLSQ-08B-15P",
+  "vendor": "optosigma",
+  "part_number": "SLSQ-08B-15P",
+  "title": "Fused Silica, BiConvex Lenses (Uncoated), Ø8 mm, f=15.5 mm",
+  "category": "lens",
+  "family": "Fused Silica, BiConvex Lenses (Uncoated)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLSQ-08B-15P",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-synthetic-fused-silica-8mm-diameter-15-5mm-focal-length.html",
+    "currency": "USD",
+    "unit_price": 116.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:27:00Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 8.0,
+    "efl_mm": 15.5,
+    "bfl_mm": 14.5,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 13.8,
+        "thickness_mm": 2.7,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -13.8,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 7.2,
+    "edge_thickness_mm": 1.5,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/fused-silica-biconvex-lenses-uncoated.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-synthetic-fused-silica-8mm-diameter-15-5mm-focal-length.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 15.5,
+      "efl_traced_mm": 15.474,
+      "bfl_stated_mm": 14.5,
+      "bfl_traced_mm": 14.52,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 1.515,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 1.5
+    }
+  }
+}

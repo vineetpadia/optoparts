@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFVMQ-12.7C05-7/11",
+  "vendor": "optosigma",
+  "part_number": "TFVMQ-12.7C05-7/11",
+  "title": "Wide-Angle, Fused Silica, Broadband Dielectric Mirrors, Ø12.7 mm",
+  "category": "mirror",
+  "family": "Wide-Angle, Fused Silica, Broadband Dielectric Mirrors",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFVMQ-12.7C05-7/11",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/broadband-dielectric-mirror/12-7mm-broadband-mirror-700-1100nm-99pct-avg-reflectivity-fused-silica-5mm-thk.html",
+    "currency": "USD",
+    "unit_price": 104.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T22:27:00Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 700.0,
+        "max_nm": 1100.0,
+        "spec": "Ravg>99%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Dielectric multi-layer coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.7,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 5.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 11.43
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/broadband-dielectric-mirror/broadband-dielectric-mirrors.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/broadband-dielectric-mirror/12-7mm-broadband-mirror-700-1100nm-99pct-avg-reflectivity-fused-silica-5mm-thk.html",
+      "retrieved_at": "2026-12-12T22:27:00Z"
+    }
+  ],
+  "checks": {}
+}

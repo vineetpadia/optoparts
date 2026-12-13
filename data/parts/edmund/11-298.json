@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "edmund:11-298",
+  "vendor": "edmund",
+  "part_number": "11-298",
+  "title": "Yb:YAG Laser Line Mirrors, 9.53 x 6.35 mm, 1030 nm, 45° AOI",
+  "category": "mirror",
+  "family": "Yb:YAG Laser Line Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "11-298",
+    "url": "https://www.edmundoptics.com/3978",
+    "currency": "USD",
+    "unit_price": 147.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-laser-line",
+    "bands": [
+      {
+        "min_nm": 1030.0,
+        "max_nm": 1030.0,
+        "spec": "Rabs>99.8%"
+      },
+      {
+        "min_nm": 1019.7,
+        "max_nm": 1040.3,
+        "spec": "Rabs>99.5%"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "45° AOI | Rabs >99.8% @ DWL; Rabs >99.5% @ ± 1% of DWL | (spec: Main Catalog p.103) | DWL 1030 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 11.452,
+    "outline": "rectangular",
+    "width_mm": 9.53,
+    "height_mm": 6.35,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.18,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 62",
+      "url": "https://www.edmundoptics.com/3978",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 103",
+      "url": "https://www.edmundoptics.com/3978",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": false,
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 103,
+        "family": "3978",
+        "unit_price": 147.0
+      }
+    ],
+    "table_note": "laser-catalog spec box prints 'Rabs >99.8% @ 515nm' for every DWL; the main catalog's 'Rabs >99.8% @ DWL, Rabs >99.5% @ ±1% of DWL' (p.103) is used"
+  }
+}

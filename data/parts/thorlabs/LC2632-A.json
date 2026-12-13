@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:19:07Z"
+    "retrieved_at": "2026-12-12T23:11:16Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/lc2632-a",
-      "retrieved_at": "2026-12-12T21:19:12Z"
+      "retrieved_at": "2026-12-12T23:11:16Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2632-a/5439-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:19:12Z"
+      "retrieved_at": "2026-12-12T23:11:16Z"
     }
   ],
   "checks": {
@@ -78,9 +81,14 @@
       "bfl_stated_mm": -13.0,
       "bfl_traced_mm": -12.972,
       "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2632-a/5439-s03.zmx?v=0116"
     }
   }
 }

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFMHPQ-50C08-1030",
+  "vendor": "optosigma",
+  "part_number": "TFMHPQ-50C08-1030",
+  "title": "Dielectric Mirrors for High Power Yb Laser, Ø50 mm",
+  "category": "mirror",
+  "family": "Dielectric Mirrors for High Power Yb Laser",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TFMHPQ-50C08-1030",
+    "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirrors-for-high-power-yb-laser-i-50-mm-i-1030-nm.html",
+    "currency": "USD",
+    "unit_price": 714.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:59Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 1030.0,
+        "max_nm": 1030.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      42.0,
+      48.0
+    ],
+    "text": "Dielectric multi-layer coating"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 8.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 45.0
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirrors-for-high-power-yb-laser.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/products/optics/mirrors/dielectric-mirrors/high-power-mirrors/dielectric-mirrors-for-high-power-yb-laser-i-50-mm-i-1030-nm.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:095-0215R+2000",
+  "vendor": "eksma",
+  "part_number": "095-0215R+2000",
+  "title": "Protected Aluminium Spherical Mirrors, Ø50.8 mm, R=2000 mm",
+  "category": "mirror",
+  "family": "Protected Aluminium Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "095-0215R+2000",
+    "url": "https://www.eksmaoptics.com/v/095-0215r-2000/31482",
+    "currency": "USD",
+    "unit_price": 153.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 145.35
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 137.7
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 300.0,
+        "max_nm": 12000.0,
+        "spec": "R>86%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Aluminum; AOI -"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "convex",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 2000.0,
+    "efl_mm": 1000.0,
+    "thickness_mm": null,
+    "substrate": "N-BK7",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-aluminium-spherical-mirrors/162",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

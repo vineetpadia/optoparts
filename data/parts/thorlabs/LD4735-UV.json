@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LD4735-UV",
+  "vendor": "thorlabs",
+  "part_number": "LD4735-UV",
+  "title": "f = -75.3 mm, Ø1\" UV Fused Silica Bi-Concave Lens, AR Coating: 245 - 400 nm",
+  "category": "lens",
+  "family": "UV Fused Silica Bi-Concave Lenses, UV AR Coated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LD4735-UV",
+    "url": "https://www.thorlabs.com/item/ld4735-uv",
+    "currency": "USD",
+    "unit_price": 139.83,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 139.83
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:39Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 245.0,
+        "max_nm": 400.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR 245-400nm, Ravg<0.5% 0 AOI                             NAME           DATE"
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -75.3,
+    "bfl_mm": -76.4,
+    "design_wavelength_nm": 588.0,
+    "surfaces": [
+      {
+        "radius_mm": -69.6,
+        "thickness_mm": 3.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": 69.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 22.86,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ld4735-uv",
+      "retrieved_at": "2026-12-12T23:11:39Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/ld/ld4/ld4735-uv/4367-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:39Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -75.3,
+      "efl_traced_mm": -75.313,
+      "bfl_stated_mm": -76.4,
+      "bfl_traced_mm": -76.503,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 588.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/ld/ld4/ld4735-uv/4367-s03.zmx?v=011"
+    }
+  }
+}

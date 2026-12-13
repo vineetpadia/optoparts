@@ -16,12 +16,16 @@ MATERIALS_DIR = Path(__file__).resolve().parents[2] / "data" / "materials"
 # Vendor/trade names -> canonical file stem. Keys are normalised with _norm().
 ALIASES = {
     "UVFS": "FUSED_SILICA", "FUSEDSILICA": "FUSED_SILICA", "SIO2": "FUSED_SILICA",
-    "UVFUSEDSILICA": "FUSED_SILICA", "F_SILICA": "FUSED_SILICA", "CORNING7980": "FUSED_SILICA",
+    "UVFUSEDSILICA": "FUSED_SILICA", "SYNTHETICFUSEDSILICA": "FUSED_SILICA", "F_SILICA": "FUSED_SILICA", "CORNING7980": "FUSED_SILICA",
     "CALCIUMFLUORIDE": "CAF2", "SAPPHIRE": "SAPPHIRE", "AL2O3": "SAPPHIRE",
     "ZINCSELENIDE": "ZNSE", "ZINCSULFIDE": "ZNS", "GERMANIUM": "GE", "SILICON": "SI",
     "MAGNESIUMFLUORIDE": "MGF2", "BARIUMFLUORIDE": "BAF2",
     # legacy Schott names -> current equivalents
     "BK7": "N-BK7", "LAKN22": "N-LAK22", "SK16": "N-SK16", "BAK1": "N-BAK1",
+    # Zemax catalogue names (keys are normalised, so F_SILICA -> FSILICA) and vendor spellings
+    "FSILICA": "FUSED_SILICA", "SILICA": "FUSED_SILICA", "UVGRADEFUSEDSILICA": "FUSED_SILICA",
+    "BAFN10": "N-BAF10",
+    "ZINCSULPHIDE": "ZNS",  # British spelling (Knight Optical)
 }
 
 

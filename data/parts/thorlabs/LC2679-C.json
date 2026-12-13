@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LC2679-C",
+  "vendor": "thorlabs",
+  "part_number": "LC2679-C",
+  "title": "N-SF11 Plano-Concave Lens, f = -29.8 mm, Ø1\", AR Coating: 1050-1700 nm",
+  "category": "lens",
+  "family": "N-SF11 Plano-Concave Lenses, AR Coated 1050 - 1700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LC2679-C",
+    "url": "https://www.thorlabs.com/item/lc2679-c",
+    "currency": "USD",
+    "unit_price": 47.36,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 47.36
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:16Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 1050.0,
+        "max_nm": 1700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 1050-1700nm, AOI: 0°,    DRAWN        MG       28/AUG/13                 PCC LENS, -C COAT"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -29.8,
+    "bfl_mm": -31.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -23.4,
+        "thickness_mm": 3.5,
+        "material": "N-SF11"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-SF11"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lc2679-c",
+      "retrieved_at": "2026-12-12T23:11:16Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2679-c/5444-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:16Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -29.8,
+      "efl_traced_mm": -29.82,
+      "bfl_stated_mm": -31.7,
+      "bfl_traced_mm": -31.781,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true,
+      "radius_from_unprefixed_dimension": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lc/lc2/lc2679-c/5444-s03.zmx?v=0116"
+    }
+  }
+}

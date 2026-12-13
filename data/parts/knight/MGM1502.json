@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:MGM1502",
+  "vendor": "knight",
+  "part_number": "MGM1502",
+  "title": "Plane Mirrors, 15×15 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MGM1502",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-ali-mgf2-85-uv-15x15x3mmthk-mgm1502",
+    "currency": "USD",
+    "unit_price": 26.27,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 180.0,
+        "max_nm": 650.0,
+        "spec": "R~85%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ali/MgF₂ (85% UV); 180-650 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 21.213,
+    "outline": "rectangular",
+    "width_mm": 15.0,
+    "height_mm": 15.0,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=10",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-ali-mgf2-85-uv-15x15x3mmthk-mgm1502",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

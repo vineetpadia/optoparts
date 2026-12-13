@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:CM750-200-M01",
+  "vendor": "thorlabs",
+  "part_number": "CM750-200-M01",
+  "title": "Ø75 mm Gold-Coated Concave Mirror, f = 200.0 mm",
+  "category": "mirror",
+  "family": "Concave Mirrors: Protected Gold (800 nm - 20 µm)",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "CM750-200-M01",
+    "url": "https://www.thorlabs.com/item/cm750-200-m01",
+    "currency": "USD",
+    "unit_price": 217.73,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 217.73
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:40:39Z"
+  },
+  "coating": {
+    "kind": "protected-gold",
+    "bands": [
+      {
+        "min_nm": 800.0,
+        "max_nm": 20000.0,
+        "spec": "RAVG>96%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "PROTECTED GOLD"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 75.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 400.0,
+    "efl_mm": 200.0,
+    "thickness_mm": 12.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/cm750-200-m01",
+      "retrieved_at": "2026-12-13T00:40:44Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cm/cm7/cm750-200-m01/17592-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:40:44Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_title_f": {
+      "roc_mm": 400.0,
+      "f_title_mm": 200.0,
+      "passed": true
+    }
+  }
+}

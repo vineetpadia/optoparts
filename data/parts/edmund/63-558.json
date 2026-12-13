@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:63-558",
+  "vendor": "edmund",
+  "part_number": "63-558",
+  "title": "30mm Dia. x 100mm FL, Uncoated, N-BK7 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "63-558",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 46.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 46.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 41.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 30.0,
+    "efl_mm": 100.0,
+    "bfl_mm": 98.34,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 102.5,
+        "thickness_mm": 5.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -102.5,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.79,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 32",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 100.0,
+      "efl_traced_mm": 99.999,
+      "bfl_stated_mm": 98.34,
+      "bfl_traced_mm": 98.337,
+      "efl_error_pct": 0.001,
+      "bfl_error_mm": 0.003,
+      "edge_thickness_computed_mm": 2.793,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 2.79,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T20:25:19Z"
+    "retrieved_at": "2026-12-12T23:12:02Z"
   },
   "coating": {
     "kind": "unprotected-gold",
@@ -35,29 +35,35 @@
       0.0,
       45.0
     ],
-    "text": "UNPROTECTED GOLD                                               PROJECTION"
+    "text": "UNPROTECTED GOLD"
   },
   "lens": null,
   "mirror": {
     "shape": "flat",
     "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
     "roc_mm": null,
     "efl_mm": null,
-    "thickness_mm": 0.1,
+    "thickness_mm": 6.0,
     "substrate": "FUSED_SILICA",
     "surface_accuracy": "λ/10",
     "clear_aperture_mm": 22.9
   },
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/pf10-03-m03",
-      "retrieved_at": "2026-12-12T20:25:19Z"
+      "retrieved_at": "2026-12-12T23:12:02Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf1/pf10-03-m03-10/ttn038681-e0w.pdf",
-      "retrieved_at": "2026-12-12T20:25:19Z"
+      "retrieved_at": "2026-12-12T23:12:02Z"
     }
   ],
   "checks": {}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "edmund:62-476",
+  "vendor": "edmund",
+  "part_number": "62-476",
+  "title": "25mm Dia. x -40mm FL, λ/4 MgF2 @ 550nm, N-BaF10/N-SF10 Achromatic Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Negative Achromatic Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "62-476",
+    "url": "https://www.edmundoptics.com/1926",
+    "currency": "USD",
+    "unit_price": 125.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 125.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 100.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.75%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "λ/4 MgF2 @ 550nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.0,
+    "efl_mm": -40.0,
+    "bfl_mm": -44.4,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -27.82,
+        "thickness_mm": 3.0,
+        "material": "N-BAF10"
+      },
+      {
+        "radius_mm": 19.65,
+        "thickness_mm": 5.5,
+        "material": "N-SF10"
+      },
+      {
+        "radius_mm": 201.68,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 11.69,
+    "materials": [
+      "N-BAF10",
+      "N-SF10"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 46",
+      "url": "https://www.edmundoptics.com/1926",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -40.0,
+      "efl_traced_mm": -39.999,
+      "bfl_stated_mm": -44.4,
+      "bfl_traced_mm": -44.402,
+      "efl_error_pct": 0.002,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 11.854,
+      "wavelength_nm": 587.6,
+      "orientation": "as listed",
+      "edge_thickness_stated_mm": 11.69,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT1, CT2, ET, R1, R2, R3, glass)"
+    }
+  }
+}

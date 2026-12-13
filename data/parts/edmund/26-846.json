@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "edmund:26-846",
+  "vendor": "edmund",
+  "part_number": "26-846",
+  "title": "Low GDD Dielectric Ultrafast Laser Mirrors, Ø50.8 mm, 2000 nm, low GDD",
+  "category": "mirror",
+  "family": "Low GDD Dielectric Ultrafast Laser Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "26-846",
+    "url": "https://www.edmundoptics.com/4408",
+    "currency": "USD",
+    "unit_price": 391.0,
+    "tiers": [
+      {
+        "min_quantity": 6,
+        "unit_price": 380.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast",
+    "bands": [
+      {
+        "min_nm": 2000.0,
+        "max_nm": 2000.0,
+        "spec": "Ravg S&P>99.90% (45°)"
+      },
+      {
+        "min_nm": 1900.0,
+        "max_nm": 2100.0,
+        "spec": "Ravg>99.7% (45°)"
+      }
+    ],
+    "aoi_deg": [
+      45.0,
+      45.0
+    ],
+    "text": "low GDD | R(avg) S & P >99.90% @ 2000nm @ 45° AOI R(avg) >99.7% @ 1900 - 2100nm @ 45° AOI | GDD: ±40 fs2 @ 1900 - 2100nm @ 45° AOI (s-pol) ±100 fs2 @ 1970 - 2030nm @ 45° AOI (p-pol) | DWL 2000 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 50.8,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 9.53,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/8",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 75",
+      "url": "https://www.edmundoptics.com/4408",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 107",
+      "url": "https://www.edmundoptics.com/4408",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "tiers_source": "Main Catalog p.107 (same qty-1 price)",
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 107,
+        "family": "4408",
+        "unit_price": 391.0
+      }
+    ]
+  }
+}

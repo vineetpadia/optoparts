@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLB-30B-40PM",
+  "vendor": "optosigma",
+  "part_number": "SLB-30B-40PM",
+  "title": "N-BK7, BiConvex Lenses (AR 400-700nm), Ø30 mm, f=41.3 mm",
+  "category": "lens",
+  "family": "N-BK7, BiConvex Lenses (AR 400-700nm)",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "SLB-30B-40PM",
+    "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-30mm-diameter-41-3mm-focal-length-400-700nm.html",
+    "currency": "USD",
+    "unit_price": 105.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:27:01Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Broadband Multilayer antireflection coating (400 - 700nm)"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 30.0,
+    "efl_mm": 41.3,
+    "bfl_mm": 38.7,
+    "design_wavelength_nm": 546.1,
+    "surfaces": [
+      {
+        "radius_mm": 41.52,
+        "thickness_mm": 7.6,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -41.52,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 25.5,
+    "edge_thickness_mm": 2.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/n-bk7-biconvex-lenses-ar-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/lenses/spherical-lenses/bi-convex-spherical-lenses/biconvex-lens-30mm-diameter-41-3mm-focal-length-400-700nm.html",
+      "retrieved_at": "2026-12-12T22:27:01Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 41.3,
+      "efl_traced_mm": 41.313,
+      "bfl_stated_mm": 38.7,
+      "bfl_traced_mm": 38.73,
+      "bfl_orientation": "reference",
+      "wavelength_nm": 546.1,
+      "edge_thickness_computed_mm": 1.992,
+      "source": "vendor table (r, tc, material)",
+      "passed": true,
+      "edge_thickness_stated_mm": 2.0
+    }
+  }
+}

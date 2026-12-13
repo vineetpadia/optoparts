@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "newport:KBX037",
+  "vendor": "newport",
+  "part_number": "KBX037",
+  "title": "Bi-Convex Lens, N-BK7, 12.7 mm Diameter, 62.9 mm EFL, Uncoated",
+  "category": "lens",
+  "family": "Uncoated N-BK7 Bi-Convex Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "KBX037",
+    "url": "https://www.newport.com/p/KBX037",
+    "currency": "USD",
+    "unit_price": 38.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:29:23Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 12.7,
+    "efl_mm": 62.9,
+    "bfl_mm": 61.69,
+    "design_wavelength_nm": 589.0,
+    "surfaces": [
+      {
+        "radius_mm": 64.392,
+        "thickness_mm": 3.628,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -64.392,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": 3.0,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/KBX037",
+      "retrieved_at": "2026-12-13T00:29:23Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/images/images/h00/hbd/8797128720414/KBX037-ZEMAX.zip",
+      "retrieved_at": "2026-12-13T00:29:23Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/images/images/h00/hbd/8797128720414/KBX037-ZEMAX.zip",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "N-BK7"
+      ],
+      "zmx_wavelength_nm": 546.1
+    },
+    "prescription": {
+      "efl_stated_mm": 62.9,
+      "bfl_stated_mm": 61.69,
+      "wavelength_nm": 589.0,
+      "efl_traced_mm": 62.91,
+      "bfl_traced_mm": 61.702,
+      "efl_err_pct": 0.0155,
+      "bfl_err_mm": 0.0122,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 3.0,
+      "computed_mm": 3.0,
+      "diff_mm": 0.0
+    }
+  }
+}

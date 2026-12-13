@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-667",
+  "vendor": "edmund",
+  "part_number": "70-667",
+  "title": "Broadband Dielectric λ/4 Mirrors, Ø12.5 mm, Dielectric Mirror (400-750nm)",
+  "category": "mirror",
+  "family": "Broadband Dielectric λ/4 Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-667",
+    "url": "https://www.edmundoptics.com/4536",
+    "currency": "USD",
+    "unit_price": 69.5,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "dielectric-broadband",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 750.0,
+        "spec": "Ravg>98% (0-45°, all polarizations)"
+      },
+      {
+        "min_nm": 400.0,
+        "max_nm": 750.0,
+        "spec": "Ravg>99% (0-45°, s-polarizations)"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "Dielectric Mirror (400-750nm) | Ravg >98% @ 400 - 750nm (0-45°, All Polarizations); Ravg >99% @ 400 - 750nm (0-45°, S-Polarizations)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.5,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 2.0,
+    "substrate": "BOROFLOAT®",
+    "surface_accuracy": "λ/4 (typical)",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 95",
+      "url": "https://www.edmundoptics.com/4536",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": false
+  }
+}

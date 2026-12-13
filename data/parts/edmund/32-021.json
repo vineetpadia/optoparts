@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:32-021",
+  "vendor": "edmund",
+  "part_number": "32-021",
+  "title": "6mm Dia. x 6mm FL, Uncoated, N-SF5 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "32-021",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 32.25,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 32.25
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 29.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 6.0,
+    "efl_mm": 6.0,
+    "bfl_mm": 5.19,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 7.59,
+        "thickness_mm": 2.54,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": -7.59,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.29,
+    "materials": [
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 30",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 6.0,
+      "efl_traced_mm": 6.048,
+      "bfl_stated_mm": 5.19,
+      "bfl_traced_mm": 5.234,
+      "efl_error_pct": 0.807,
+      "bfl_error_mm": 0.044,
+      "edge_thickness_computed_mm": 1.304,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 1.29,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-590",
+  "vendor": "edmund",
+  "part_number": "67-590",
+  "title": "3mm Dia. x 3mm FL, NIR II BBAR (750-1550nm), N-SF5 Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-590",
+    "url": "https://www.edmundoptics.com/1748",
+    "currency": "USD",
+    "unit_price": 71.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 71.5
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 64.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 750.0,
+        "max_nm": 1550.0,
+        "spec": "Ravg<=0.7%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "NIR II BBAR (750-1550nm)"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 3.0,
+    "efl_mm": 3.0,
+    "bfl_mm": 2.21,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 3.5,
+        "thickness_mm": 2.3,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": -3.5,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.62,
+    "materials": [
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 31",
+      "url": "https://www.edmundoptics.com/1748",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 3.0,
+      "efl_traced_mm": 2.998,
+      "bfl_stated_mm": 2.21,
+      "bfl_traced_mm": 2.205,
+      "efl_error_pct": 0.082,
+      "bfl_error_mm": 0.005,
+      "edge_thickness_computed_mm": 1.625,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 1.62,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

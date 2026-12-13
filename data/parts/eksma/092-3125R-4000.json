@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "eksma:092-3125R-4000",
+  "vendor": "eksma",
+  "part_number": "092-3125R-4000",
+  "title": "Protected Silver Spherical Mirrors, Ø25.4 mm, R=4000 mm",
+  "category": "mirror",
+  "family": "Protected Silver Spherical Mirrors",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "092-3125R-4000",
+    "url": "https://www.eksmaoptics.com/v/092-3125r-4000/5057",
+    "currency": "USD",
+    "unit_price": 96.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 91.2
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 86.4
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 12000.0,
+        "spec": "R>96%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Silver; AOI -"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 4000.0,
+    "efl_mm": 2000.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/protected-silver-spherical-mirrors/164",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

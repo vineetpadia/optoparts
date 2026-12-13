@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "knight:LZN5400",
+  "vendor": "knight",
+  "part_number": "LZN5400",
+  "title": "Zinc Selenide plano-convex lens, Ø5 mm, f=401.1 mm",
+  "category": "lens",
+  "family": "UV & IR Lenses",
+  "offer": {
+    "vendor": "knight",
+    "sku": "LZN5400",
+    "url": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-5mmdia-x-401-1mm-fl-lzn5400",
+    "currency": "USD",
+    "unit_price": 421.87,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 5.0,
+    "efl_mm": 401.1,
+    "bfl_mm": null,
+    "design_wavelength_nm": 10600.0,
+    "surfaces": [
+      {
+        "radius_mm": 562.6,
+        "thickness_mm": 1.0,
+        "material": "ZNSE"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.0,
+    "materials": [
+      "ZNSE"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-lenses/infared-lenses?p=2",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "product page",
+      "url": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-5mmdia-x-401-1mm-fl-lzn5400",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 401.1,
+      "efl_traced_mm": 401.06,
+      "wavelength_nm": 10600.0,
+      "edge_thickness_computed_mm": 0.994,
+      "passed": true,
+      "edge_thickness_stated_mm": 1.0,
+      "bfl_traced_mm": 400.644,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT traced; reproduces stated EFL",
+      "wavelength_source": "measured at 10.6 micron",
+      "source": "https://www.knightoptical.com/stock/zinc-selenide-znse-planoconvex-lens-5mmdia-x-401-1mm-fl-lzn5400"
+    }
+  }
+}

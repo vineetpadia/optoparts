@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:ACN127-050-A",
+  "vendor": "thorlabs",
+  "part_number": "ACN127-050-A",
+  "title": "f = -50 mm, Ø1/2\" Achromatic Doublet, ARC: 400 - 700 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "ACN127-050-A",
+    "url": "https://www.thorlabs.com/item/acn127-050-a",
+    "currency": "USD",
+    "unit_price": 72.15,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 72.15
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:19:43Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg <0.5% FROM 400-700 nm, 0 AOI, ON OUTER OPTICAL                                                                  www.thor labs.com"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 12.7,
+    "efl_mm": -50.0,
+    "bfl_mm": -52.3,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": -25.55,
+        "thickness_mm": 1.5,
+        "material": "N-BAK4"
+      },
+      {
+        "radius_mm": 25.55,
+        "thickness_mm": 2.2,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": 372.7,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 11.43,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BAK4",
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/acn127-050-a",
+      "retrieved_at": "2026-12-13T00:19:53Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/acn/acn127-050-a/acn127-050-a-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:19:53Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "prescription",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/acn/acn127-050-a/acn127-050-a-s03.zmx",
+      "retrieved_at": "2026-12-13T00:19:53Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -50.0,
+      "efl_traced_mm": -50.007,
+      "bfl_stated_mm": -52.3,
+      "bfl_traced_mm": -52.262,
+      "wavelength_nm": 587.6,
+      "source": "zemax",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/acn/acn127-050-a/acn127-050-a-s03.zmx",
+      "status": "zmx-adopted",
+      "zmx_orientation": "same",
+      "zmx_reproduces_stated_efl_bfl": true,
+      "drawing": "no prescription candidate reproduces the stated EFL/BFL"
+    }
+  }
+}

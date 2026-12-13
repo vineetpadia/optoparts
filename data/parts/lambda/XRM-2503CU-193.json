@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "lambda:XRM-2503CU-193",
+  "vendor": "lambda",
+  "part_number": "XRM-2503CU-193",
+  "title": "Excimer Cavity Rear Mirrors, Ø25.4 mm",
+  "category": "mirror",
+  "family": "Excimer Cavity Rear Mirrors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "XRM-2503CU-193",
+    "url": "https://www.lambda.cc/product/excimer-cavity-rear-mirrors-xrm/?attribute_dimension=1.0%E2%80%B3+dia+x+3.0mm+t&attribute_material=UV+Grade+CaF2&attribute_wavelength=193+nm",
+    "currency": "USD",
+    "unit_price": 340.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 193.0,
+        "max_nm": 193.0,
+        "spec": "R>99.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Excimer Cavity Rear Mirrors; wavelength 193 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 3.0,
+    "substrate": "CAF2",
+    "surface_accuracy": null,
+    "clear_aperture_mm": 21.59
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3249",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {}
+}

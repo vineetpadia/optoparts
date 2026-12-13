@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC080-010-A",
+  "vendor": "thorlabs",
+  "part_number": "AC080-010-A",
+  "title": "f = 10 mm, Ø8 mm Achromatic Doublet, ARC: 400 - 700 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC080-010-A",
+    "url": "https://www.thorlabs.com/item/ac080-010-a",
+    "currency": "USD",
+    "unit_price": 58.81,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 58.81
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:12:38Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg <0.5% FROM 400-700nm, 0 AOI,                                                                www.thor labs.com"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 8.0,
+    "efl_mm": 10.0,
+    "bfl_mm": 6.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 7.1,
+        "thickness_mm": 4.5,
+        "material": "N-BAF10"
+      },
+      {
+        "radius_mm": -5.3,
+        "thickness_mm": 2.0,
+        "material": "N-SF6HT"
+      },
+      {
+        "radius_mm": -22.7,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 7.2,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BAF10",
+      "N-SF6HT"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac080-010-a",
+      "retrieved_at": "2026-12-13T00:12:48Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac0/ac080-010-a/20514-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:12:48Z"
+    },
+    {
+      "kind": "zemax",
+      "note": "cross-check",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac0/ac080-010-a/20514-s03.zmx",
+      "retrieved_at": "2026-12-13T00:12:48Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 10.0,
+      "efl_traced_mm": 10.117,
+      "bfl_stated_mm": 6.7,
+      "bfl_traced_mm": 6.7,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac0/ac080-010-a/20514-s03.zmx",
+      "status": "agree",
+      "zmx_orientation": "same",
+      "max_radius_diff_mm": 0.05,
+      "max_thickness_diff_mm": 0.0
+    }
+  }
+}

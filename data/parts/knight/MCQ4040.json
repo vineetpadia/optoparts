@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "knight:MCQ4040",
+  "vendor": "knight",
+  "part_number": "MCQ4040",
+  "title": "Concave Mirrors, Ø40 mm, R=80 mm",
+  "category": "mirror",
+  "family": "Concave Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MCQ4040",
+    "url": "https://www.knightoptical.com/stock/concave-mirror-40mmdia-x-40mm-f-l-mcq4040",
+    "currency": "USD",
+    "unit_price": 48.93,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 650.0,
+        "spec": "R~88%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Ali/SiO2 (88% visible); 450-650 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 40.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 80.0,
+    "efl_mm": 40.0,
+    "thickness_mm": null,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/concave-mirrors",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/concave-mirror-40mmdia-x-40mm-f-l-mcq4040",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 80.0,
+      "f_stated_mm": 40.0,
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LF1547-B",
+  "vendor": "thorlabs",
+  "part_number": "LF1547-B",
+  "title": "Ø1\" N-BK7 Negative Meniscus Lens, f = -150 mm, ARC: 650-1050 nm",
+  "category": "lens",
+  "family": "Ø1\" N-BK7 Negative Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LF1547-B",
+    "url": "https://www.thorlabs.com/item/lf1547-b",
+    "currency": "USD",
+    "unit_price": 37.18,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 37.18
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:45Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 650.0,
+        "max_nm": 1050.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "BBAR Ravg<0.5% FROM 650nm-1050nm,           MFG APPR.     DD      12/09/2009"
+  },
+  "lens": {
+    "lens_type": "negative-meniscus",
+    "diameter_mm": 25.4,
+    "efl_mm": -149.5,
+    "bfl_mm": -148.0,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 100.0,
+        "thickness_mm": 3.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 43.1,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lf1547-b",
+      "retrieved_at": "2026-12-12T23:11:45Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf1/lf1547-b/4889-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:45Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -149.5,
+      "efl_traced_mm": -149.251,
+      "bfl_stated_mm": -148.0,
+      "bfl_traced_mm": -147.725,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf1/lf1547-b/4889-s03.zmx?v=0116"
+    }
+  }
+}

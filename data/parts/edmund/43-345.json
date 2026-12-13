@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "edmund:43-345",
+  "vendor": "edmund",
+  "part_number": "43-345",
+  "title": "λ/4 Precision Spherical Mirrors, Ø25.4 mm, EFL 101.6 mm, Protected Aluminum",
+  "category": "mirror",
+  "family": "λ/4 Precision Spherical Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "43-345",
+    "url": "https://www.edmundoptics.com/1752",
+    "currency": "USD",
+    "unit_price": 129.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "Ravg>85%"
+      },
+      {
+        "min_nm": 400.0,
+        "max_nm": 2000.0,
+        "spec": "Ravg>90%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Aluminum | Average Reflectance >85% from 400 - 700nm (0.4 - 0.7µm); Average Reflectance >90% from 400 - 2000nm (0.4 - 2.0µm) | (spec: Main Catalog p.89)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 203.2,
+    "efl_mm": 101.6,
+    "thickness_mm": null,
+    "substrate": "BOROFLOAT®",
+    "surface_accuracy": "λ/4",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 115",
+      "url": "https://www.edmundoptics.com/1752",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": true,
+    "diameter_inch_vs_mm": {
+      "inch": 1.0,
+      "mm": 25.4,
+      "passed": true
+    },
+    "efl_inch_vs_mm": {
+      "inch": 4.0,
+      "mm": 101.6,
+      "passed": true
+    },
+    "roc_vs_efl": {
+      "roc_mm": 203.2,
+      "efl_mm": 101.6,
+      "derived": "ROC = 2f (only EFL printed)"
+    }
+  }
+}

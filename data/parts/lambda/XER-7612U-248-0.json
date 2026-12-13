@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "lambda:XER-7612U-248-0",
+  "vendor": "lambda",
+  "part_number": "XER-7612U-248-0",
+  "title": "Excimer Enhanced Aluminum Mirrors, Ø76.2 mm",
+  "category": "mirror",
+  "family": "Excimer Enhanced Aluminum Mirrors",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "XER-7612U-248-0",
+    "url": "https://www.lambda.cc/product/excimer-enhanced-aluminum-mirrors-xer/?attribute_dimension=3.0%22+dia+x+0.5%22+t&attribute_material=UV+Grade+Fused+Silica&attribute_wavelength=248+nm&attribute_aoi-polarization=0",
+    "currency": "USD",
+    "unit_price": 650.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 248.0,
+        "max_nm": 248.0,
+        "spec": "HR"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "Excimer Enhanced Aluminum Mirrors; wavelength 248 nm; AOI/pol 0"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 76.2,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 12.7,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": 64.77
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3281",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {}
+}

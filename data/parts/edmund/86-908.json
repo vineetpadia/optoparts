@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "edmund:86-908",
+  "vendor": "edmund",
+  "part_number": "86-908",
+  "title": "75mm Dia. x 150mm FL, VIS 0° BBAR (425-675nm), N-BK7 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "86-908",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 142.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 142.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 128.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 425.0,
+        "max_nm": 675.0,
+        "spec": "Ravg<=0.4%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "VIS 0° BBAR (425-675nm)"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 75.0,
+    "efl_mm": 150.0,
+    "bfl_mm": 142.45,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 77.52,
+        "thickness_mm": 11.45,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 1.78,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 19",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 150.0,
+      "efl_traced_mm": 150.0,
+      "bfl_stated_mm": 142.45,
+      "bfl_traced_mm": 142.452,
+      "efl_error_pct": 0.0,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 1.776,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 1.78,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

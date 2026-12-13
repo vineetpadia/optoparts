@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "edmund:70-093",
+  "vendor": "edmund",
+  "part_number": "70-093",
+  "title": "Ultra-Thin First Surface Mirrors, 12.5 x 12.5 mm, Protected Aluminum (400 - 700nm)",
+  "category": "mirror",
+  "family": "Ultra-Thin First Surface Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "70-093",
+    "url": "https://www.edmundoptics.com/4516",
+    "currency": "USD",
+    "unit_price": 48.75,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "Ravg>=85% (45°)"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Protected Aluminum (400 - 700nm) | Ravg ≥85% @ 400 - 700nm @ 45° AOI"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 17.678,
+    "outline": "rectangular",
+    "width_mm": 12.5,
+    "height_mm": 12.5,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 0.1,
+    "substrate": "SCHOTT D 263® T eco",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 100",
+      "url": "https://www.edmundoptics.com/4516",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "coating_text_in_text_layer": false
+  }
+}

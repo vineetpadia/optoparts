@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "lambda:PCC-25.4U-10000",
+  "vendor": "lambda",
+  "part_number": "PCC-25.4U-10000",
+  "title": "Plano Concave Lens – BK7A & UV Grade Fused Silica, Ø25.4 mm, f=-19665.7 mm",
+  "category": "lens",
+  "family": "Plano Concave Lens – BK7A & UV Grade Fused Silica",
+  "offer": {
+    "vendor": "lambda",
+    "sku": "PCC-25.4U-10000",
+    "url": "https://www.lambda.cc/product/plano-concave-lens-bk7a-uv-grade-fused-silica-pcc/?attribute_diameter=1.0%22+dia&attribute_material=UV+Grade+Fused+Silica&attribute_radius=10000+mm",
+    "currency": "USD",
+    "unit_price": 100.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:23:49Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "supplied uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -19665.7,
+    "bfl_mm": null,
+    "design_wavelength_nm": 250.0,
+    "surfaces": [
+      {
+        "radius_mm": -10000.0,
+        "thickness_mm": 3.0,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 21.59,
+    "edge_thickness_mm": null,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.lambda.cc/wp-json/wc/store/v1/products?type=variation&parent=3444",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "text lines [3443, 10668]",
+      "url": "https://www.lambda.cc/wp-content/uploads/2020/02/Lambda-Research-Optics-Inc.-Catalog.pdf",
+      "retrieved_at": "2026-12-12T23:23:49Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -19665.7,
+      "efl_traced_mm": -19706.53,
+      "wavelength_nm": 250.0,
+      "edge_thickness_computed_mm": 3.008,
+      "passed": true,
+      "bfl_traced_mm": -19708.52,
+      "independent_checks": [],
+      "method": "radius + centre thickness from vendor catalogue PDF (OCR text) traced; radius reproduces stated focal length",
+      "focal_length_source": "catalogue",
+      "radius_source": "store",
+      "catalogue_lines": [
+        3443,
+        10668
+      ],
+      "catalogue_focal_columns_verified": [
+        {
+          "wavelength_nm": 250.0,
+          "f_mm": -19665.7
+        }
+      ],
+      "tc_independently_verified": false,
+      "material_note": "Corning 7980 per vendor"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "edmund:12-330",
+  "vendor": "edmund",
+  "part_number": "12-330",
+  "title": "UltraFast Innovations (UFI) Highly-Dispersive Ultrafast Mirrors, Ø12.7 mm, highly dispersive",
+  "category": "mirror",
+  "family": "UltraFast Innovations (UFI) Highly-Dispersive Ultrafast Mirrors",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "12-330",
+    "url": "https://www.edmundoptics.com/3936",
+    "currency": "USD",
+    "unit_price": 454.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-02-13T21:25:51Z"
+  },
+  "coating": {
+    "kind": "dielectric-ultrafast-dispersive",
+    "bands": [
+      {
+        "min_nm": 780.0,
+        "max_nm": 830.0,
+        "spec": "Ravg>99.8% (p-polarization)"
+      },
+      {
+        "min_nm": 800.0,
+        "max_nm": 800.0,
+        "spec": "Rabs>99.9% (p-polarization)"
+      }
+    ],
+    "aoi_deg": [
+      5.0,
+      5.0
+    ],
+    "text": "highly dispersive | Ravg >99.8%, GDD = -1300 fs2 @ 780 - 830nm (p-polarization) Rabs >99.9% @ 800nm (typical, p-polarization) | GDD: -1300fs2 @ 780 - 830nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.7,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.35,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10 (irregularity)",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Laser Optics Catalog (L262), page 71 (family codes printed for this table: 4158, 3933)",
+      "url": "https://www.edmundoptics.com/4158",
+      "retrieved_at": "2026-02-13T21:25:51Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Main Catalog, page 108",
+      "url": "https://www.edmundoptics.com/3936",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "other_listings": [
+      {
+        "catalog": "Main Catalog",
+        "page": 108,
+        "family": "3936",
+        "unit_price": 454.0
+      }
+    ],
+    "family_code": "Laser Optics Catalog (L262) prints several codes (4158, 3933); using 3936 from Main Catalog p.108",
+    "table_note": "column headed 'Reflection at DWL (%)' holds the thickness (6.35 mm per spec box)"
+  }
+}

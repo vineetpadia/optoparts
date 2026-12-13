@@ -20,7 +20,7 @@
     ],
     "buyable": true,
     "in_stock": true,
-    "retrieved_at": "2026-12-12T21:05:56Z"
+    "retrieved_at": "2026-12-12T23:11:11Z"
   },
   "coating": {
     "kind": "broadband-AR",
@@ -59,16 +59,19 @@
     ]
   },
   "mirror": null,
+  "waveplate": null,
   "sources": [
     {
       "kind": "storefront-api",
+      "note": null,
       "url": "https://www.thorlabs.com/item/la4016-uv",
-      "retrieved_at": "2026-12-12T21:06:01Z"
+      "retrieved_at": "2026-12-12T23:11:11Z"
     },
     {
       "kind": "drawing-pdf",
+      "note": null,
       "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4016-uv/la4016-uv-e0w.pdf",
-      "retrieved_at": "2026-12-12T21:06:01Z"
+      "retrieved_at": "2026-12-12T23:11:11Z"
     }
   ],
   "checks": {
@@ -78,9 +81,14 @@
       "bfl_stated_mm": 998.7,
       "bfl_traced_mm": 998.848,
       "edge_thickness_dims_matched": 0,
+      "edge_thickness_dims_matched_loose": 0,
       "wavelength_nm": 587.6,
       "candidates_tested": "exhaustive",
       "passed": true
+    },
+    "zemax_crosscheck": {
+      "status": "unavailable",
+      "reason": "offline mode: https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4016-uv/la4016-uv-s03.zmx?"
     }
   }
 }

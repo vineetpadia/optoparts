@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "eksma:111-0504E",
+  "vendor": "eksma",
+  "part_number": "111-0504E",
+  "title": "BK7 Biconvex Lenses, Ø50.8 mm, f=50 mm",
+  "category": "lens",
+  "family": "BK7 Biconvex Lenses",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "111-0504E",
+    "url": "https://www.eksmaoptics.com/v/111-0504e/3785",
+    "currency": "USD",
+    "unit_price": 62.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 58.9
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 55.8
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:29Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 50.8,
+    "efl_mm": 50.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 546.0,
+    "surfaces": [
+      {
+        "radius_mm": 49.06,
+        "thickness_mm": 15.6,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -49.06,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 45.72,
+    "edge_thickness_mm": 1.4,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/bk7-biconvex-lenses/103",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/111-0504e/3785",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.0,
+      "efl_traced_mm": 50.004,
+      "wavelength_nm": 546.0,
+      "edge_thickness_computed_mm": 1.426,
+      "passed": true,
+      "edge_thickness_stated_mm": 1.4,
+      "bfl_traced_mm": 44.574,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/111-0504e/3785",
+      "material_note": "vendor states 'BK7'; modelled as Schott N-BK7"
+    }
+  }
+}

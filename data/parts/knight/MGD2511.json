@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "knight:MGD2511",
+  "vendor": "knight",
+  "part_number": "MGD2511",
+  "title": "Plane Mirrors, Ø25 mm",
+  "category": "mirror",
+  "family": "Plane Mirrors",
+  "offer": {
+    "vendor": "knight",
+    "sku": "MGD2511",
+    "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-dielectric-98-visible-25mmdia-x-1-1mmthk-mgd2511",
+    "currency": "USD",
+    "unit_price": 69.92,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:02:02Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 700.0,
+        "spec": "R>98%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "Dielectric (>98% visible); 450-700 nm"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 1.1,
+    "substrate": null,
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "category table",
+      "url": "https://www.knightoptical.com/stock/optical-mirrors/plane-mirrors?p=18",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": null,
+      "url": "https://www.knightoptical.com/stock/plane-mirror-general-purpose-grade-dielectric-98-visible-25mmdia-x-1-1mmthk-mgd2511",
+      "retrieved_at": "2026-12-13T00:02:02Z"
+    }
+  ],
+  "checks": {}
+}

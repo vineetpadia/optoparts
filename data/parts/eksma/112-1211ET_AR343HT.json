@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "eksma:112-1211ET+AR343HT",
+  "vendor": "eksma",
+  "part_number": "112-1211ET+AR343HT",
+  "title": "Femtoline Thin AR Lenses @ 333-353 nm, Ø25.4 mm, f=-100 mm",
+  "category": "lens",
+  "family": "Femtoline Thin AR Lenses @ 333-353 nm",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "112-1211ET+AR343HT",
+    "url": "https://www.eksmaoptics.com/v/112-1211et-ar343ht/5524",
+    "currency": "USD",
+    "unit_price": 258.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 232.2
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 219.3
+      }
+    ],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-13T02:07:29Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 333.0,
+        "max_nm": 353.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR 333 nm - 353 nm"
+  },
+  "lens": {
+    "lens_type": "plano-concave",
+    "diameter_mm": 25.4,
+    "efl_mm": -100.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 800.0,
+    "surfaces": [
+      {
+        "radius_mm": -45.36,
+        "thickness_mm": 1.5,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": 21.59,
+    "edge_thickness_mm": 3.3,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/femtoline-thin-ar-lenses-333-353-nm/110",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    },
+    {
+      "kind": "storefront-html",
+      "note": "variant specifications",
+      "url": "https://www.eksmaoptics.com/v/112-1211et-ar1030/5514",
+      "retrieved_at": "2026-12-13T02:07:29Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -100.062,
+      "wavelength_nm": 800.0,
+      "edge_thickness_computed_mm": 3.314,
+      "passed": true,
+      "edge_thickness_stated_mm": 3.3,
+      "bfl_traced_mm": -101.094,
+      "independent_checks": [
+        "edge thickness"
+      ],
+      "method": "stated radii + CT (variant page) traced; reproduces stated EFL; stated ET consistent",
+      "source": "https://www.eksmaoptics.com/v/112-1211et-ar1030/5514"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LD1903-B",
+  "vendor": "thorlabs",
+  "part_number": "LD1903-B",
+  "title": "BK7 B Coated Bi-Concave Lens, Dia = 12.70mm, f = -30.00mm",
+  "category": "lens",
+  "family": "N-BK7 and N-SF11 Bi-Concave Lenses, Uncoated",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LD1903-B",
+    "url": "https://www.thorlabs.com/item/ld1903-b",
+    "currency": "USD",
+    "unit_price": 23.5,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 23.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:37Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "bi-concave",
+    "diameter_mm": 12.7,
+    "efl_mm": -30.0,
+    "bfl_mm": null,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": -31.4,
+        "thickness_mm": 3.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 31.4,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ld1903-b",
+      "retrieved_at": "2026-12-12T23:11:37Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/ld/ld1/ld1903-b/4212-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:37Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -30.0,
+      "efl_traced_mm": -29.993,
+      "bfl_stated_mm": null,
+      "bfl_traced_mm": -30.968,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 633.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

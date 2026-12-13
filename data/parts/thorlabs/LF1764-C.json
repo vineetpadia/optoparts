@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:LF1764-C",
+  "vendor": "thorlabs",
+  "part_number": "LF1764-C",
+  "title": "BK7 Negative Meniscus Lens",
+  "category": "lens",
+  "family": "Ø1\" N-BK7 Negative Meniscus Lenses",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "LF1764-C",
+    "url": "https://www.thorlabs.com/item/lf1764-c",
+    "currency": "USD",
+    "unit_price": 48.9,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 48.9
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-12T23:11:44Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": null
+  },
+  "lens": {
+    "lens_type": "negative-meniscus",
+    "diameter_mm": 50.8,
+    "efl_mm": -100.0,
+    "bfl_mm": -99.2,
+    "design_wavelength_nm": 633.0,
+    "surfaces": [
+      {
+        "radius_mm": 200.0,
+        "thickness_mm": 5.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": 40.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/lf1764-c",
+      "retrieved_at": "2026-12-12T23:11:44Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lf/lf1/lf1764-c/4914-e0w.pdf",
+      "retrieved_at": "2026-12-12T23:11:44Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": -100.0,
+      "efl_traced_mm": -99.965,
+      "bfl_stated_mm": -99.2,
+      "bfl_traced_mm": -99.115,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 633.0,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

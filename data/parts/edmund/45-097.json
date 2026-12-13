@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:45-097",
+  "vendor": "edmund",
+  "part_number": "45-097",
+  "title": "25mm Dia. x 25mm FL, Uncoated, N-SF5 Plano-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Plano-Convex (PCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "45-097",
+    "url": "https://www.edmundoptics.com/1747",
+    "currency": "USD",
+    "unit_price": 35.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 35.0
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 31.5
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "plano-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 25.0,
+    "bfl_mm": 20.22,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 16.82,
+        "thickness_mm": 8.0,
+        "material": "N-SF5"
+      },
+      {
+        "radius_mm": null,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.43,
+    "materials": [
+      "N-SF5"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 16",
+      "url": "https://www.edmundoptics.com/1747",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 25.0,
+      "efl_traced_mm": 25.004,
+      "bfl_stated_mm": 20.22,
+      "bfl_traced_mm": 20.221,
+      "efl_error_pct": 0.014,
+      "bfl_error_mm": 0.001,
+      "edge_thickness_computed_mm": 2.434,
+      "wavelength_nm": 587.6,
+      "orientation": "curved side first",
+      "edge_thickness_stated_mm": 2.43,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, glass)"
+    }
+  }
+}

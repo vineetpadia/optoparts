@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TCAN-15C05-800",
+  "vendor": "optosigma",
+  "part_number": "TCAN-15C05-800",
+  "title": "Aluminum Concave Mirror Substrates Without Protective Coating, Ø15 mm, R=800 mm",
+  "category": "mirror",
+  "family": "Aluminum Concave Mirror Substrates Without Protective Coating",
+  "offer": {
+    "vendor": "optosigma",
+    "sku": "TCAN-15C05-800",
+    "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-without-protective-coating-15mm-diameter-400mm-focal-length.html",
+    "currency": "USD",
+    "unit_price": 99.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": false,
+    "retrieved_at": "2026-12-12T22:26:59Z"
+  },
+  "coating": {
+    "kind": "protected-aluminum",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Aluminum (Without protective coating)"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "concave",
+    "diameter_mm": 15.0,
+    "roc_mm": 800.0,
+    "efl_mm": 400.0,
+    "thickness_mm": 5.0,
+    "substrate": "N-BK7",
+    "surface_accuracy": "λ/2",
+    "clear_aperture_mm": 12.75
+  },
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-substrates-without-protective-coating.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    },
+    {
+      "kind": "storefront-api",
+      "url": "https://www.optosigma.com/us_en/optics/mirrors/curved-mirrors/aluminum-concave-mirror-without-protective-coating-15mm-diameter-400mm-focal-length.html",
+      "retrieved_at": "2026-12-12T22:26:59Z"
+    }
+  ],
+  "checks": {
+    "roc_vs_stated_f": {
+      "roc_mm": 800.0,
+      "f_stated_mm": 400.0,
+      "passed": true
+    }
+  }
+}

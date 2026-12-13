@@ -1,0 +1,109 @@
+{
+  "vendor": "edmund-lenses",
+  "finished_at": "2026-12-12T22:58:22+00:00",
+  "imported": 3916,
+  "out_of_scope": 0,
+  "skipped": {
+    "table lists no radius, back focal length or edge thickness; cannot verify": 612,
+    "achromat table lists only R1 and R3 (no R2, element thicknesses or glasses); cannot verify": 450,
+    "table lists no radius of curvature or glass type; cannot verify": 238,
+    "table lists no radius or edge thickness (prescription only online); cannot verify": 126,
+    "stated edge thickness inconsistent with radii/thickness/diameter": 45,
+    "no listed price (call for pricing)": 31,
+    "traced EFL does not reproduce stated EFL": 16,
+    "table lists no glass types; cannot verify": 8,
+    "table printed as an image (no text layer)": 2
+  },
+  "skip_examples": {
+    "table printed as an image (no text layer)": [
+      "table:main:p36:Best Form Spherical Lenses / Positive Meniscus Lenses",
+      "table:main:p44:TECHSPEC\u00ae YAG-BBAR Coated Achromatic Lenses"
+    ],
+    "traced EFL does not reproduce stated EFL": [
+      "29-094",
+      "71-335",
+      "29-095",
+      "71-342",
+      "71-336"
+    ],
+    "table lists no radius, back focal length or edge thickness; cannot verify": [
+      "88-963",
+      "88-980",
+      "88-997",
+      "89-014",
+      "89-031"
+    ],
+    "table lists no radius of curvature or glass type; cannot verify": [
+      "45-588",
+      "65-257",
+      "65-273",
+      "45-951",
+      "67-423"
+    ],
+    "stated edge thickness inconsistent with radii/thickness/diameter": [
+      "22-413",
+      "26-600",
+      "26-606",
+      "22-420",
+      "26-601"
+    ],
+    "achromat table lists only R1 and R3 (no R2, element thicknesses or glasses); cannot verify": [
+      "47-721",
+      "49-270",
+      "45-089",
+      "49-271",
+      "45-090"
+    ],
+    "table lists no glass types; cannot verify": [
+      "31-402",
+      "42-817",
+      "30-976",
+      "54-567",
+      "50-107"
+    ],
+    "no listed price (call for pricing)": [
+      "25-551",
+      "25-552",
+      "25-564",
+      "25-553",
+      "25-565"
+    ],
+    "table lists no radius or edge thickness (prescription only online); cannot verify": [
+      "34-064",
+      "34-087",
+      "34-110",
+      "34-065",
+      "34-088"
+    ]
+  },
+  "summary": {
+    "by_lens_type": {
+      "plano-convex": 2570,
+      "bi-convex": 910,
+      "plano-concave": 239,
+      "bi-concave": 99,
+      "achromatic-doublet": 98
+    },
+    "by_source_catalog": {
+      "Main Catalog": 3611,
+      "Laser Optics L262": 305
+    },
+    "efl_error_pct": {
+      "median": 0.01,
+      "max": 0.807
+    },
+    "bfl_error_mm": {
+      "median": 0.004,
+      "max": 1.359
+    },
+    "edge_thickness_error_mm": {
+      "median": 0.003,
+      "max": 0.247
+    }
+  },
+  "catalogs": [
+    "edmund-2026-main-catalog.pdf",
+    "edmund-2026-laser-optics-L262.pdf",
+    "edmund-2026-imaging-optics-V263.pdf"
+  ]
+}

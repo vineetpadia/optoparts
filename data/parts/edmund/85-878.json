@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "edmund:85-878",
+  "vendor": "edmund",
+  "part_number": "85-878",
+  "title": "50mm Dia. x 100mm FL, UV-VIS (250-700nm), N-FK5/F2 Achromatic Lens",
+  "category": "lens",
+  "family": "TECHSPEC® Near-UV (NUV) Achromatic Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "85-878",
+    "url": "https://www.edmundoptics.com/3189",
+    "currency": "USD",
+    "unit_price": 277.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 277.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 221.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 250.0,
+        "max_nm": 700.0,
+        "spec": "Ravg<=1.5%"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "UV-VIS (250-700nm)"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 50.0,
+    "efl_mm": 100.0,
+    "bfl_mm": 87.39,
+    "design_wavelength_nm": 405.0,
+    "surfaces": [
+      {
+        "radius_mm": 50.95,
+        "thickness_mm": 16.0,
+        "material": "N-FK5"
+      },
+      {
+        "radius_mm": -50.95,
+        "thickness_mm": 5.0,
+        "material": "F2"
+      },
+      {
+        "radius_mm": -197.88,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 12.86,
+    "materials": [
+      "N-FK5",
+      "F2"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 44",
+      "url": "https://www.edmundoptics.com/3189",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 100.0,
+      "efl_traced_mm": 100.001,
+      "bfl_stated_mm": 87.39,
+      "bfl_traced_mm": 87.389,
+      "efl_error_pct": 0.001,
+      "bfl_error_mm": 0.001,
+      "edge_thickness_computed_mm": 12.859,
+      "wavelength_nm": 405.0,
+      "orientation": "as listed",
+      "edge_thickness_stated_mm": 12.86,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT1, CT2, ET, R1, R2, R3, glass)"
+    }
+  }
+}

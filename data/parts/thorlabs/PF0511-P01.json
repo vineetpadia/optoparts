@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PF0511-P01",
+  "vendor": "thorlabs",
+  "part_number": "PF0511-P01",
+  "title": "Ø1/2\" (12.7 mm) Zerodur<sup>®</sup> Protected Silver Mirror",
+  "category": "mirror",
+  "family": "Metallic Zerodur® Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PF0511-P01",
+    "url": "https://www.thorlabs.com/item/pf0511-p01",
+    "currency": "USD",
+    "unit_price": 97.23,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 97.23
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:29:44Z"
+  },
+  "coating": {
+    "kind": "protected-silver",
+    "bands": [
+      {
+        "min_nm": 450.0,
+        "max_nm": 2000.0,
+        "spec": "RAVG>97%"
+      },
+      {
+        "min_nm": 2000.0,
+        "max_nm": 20000.0,
+        "spec": "RAVG>95%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "PROTECTED SILVER"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 12.7,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": null,
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 11.43
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pf0511-p01",
+      "retrieved_at": "2026-12-13T00:29:44Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf0/pf0511-p01/ttn045140-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:29:44Z"
+    }
+  ],
+  "checks": {}
+}

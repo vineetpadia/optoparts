@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:NB07-K04",
+  "vendor": "thorlabs",
+  "part_number": "NB07-K04",
+  "title": "Ø19 mm Nd:YAG Mirror, 262 - 266 nm, 0° to 45° AOI",
+  "category": "mirror",
+  "family": "Nd:YAG Laser Line Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "NB07-K04",
+    "url": "https://www.thorlabs.com/item/nb07-k04",
+    "currency": "USD",
+    "unit_price": 151.26,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 151.26
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:44:04Z"
+  },
+  "coating": {
+    "kind": "reflective-coating",
+    "bands": [
+      {
+        "min_nm": 262.0,
+        "max_nm": 266.0,
+        "spec": "RSAVG>99.0%"
+      },
+      {
+        "min_nm": 262.0,
+        "max_nm": 266.0,
+        "spec": "RPAVG>99.0%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "REFLECTIVE COATING"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 19.0,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": 15.2
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/nb07-k04",
+      "retrieved_at": "2026-12-13T00:44:09Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/n/nb/nb0/nb07-k04/ttn024109-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:44:09Z"
+    }
+  ],
+  "checks": {}
+}

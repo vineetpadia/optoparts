@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:AC254-250-A1",
+  "vendor": "thorlabs",
+  "part_number": "AC254-250-A1",
+  "title": "f = 250.0 mm, Ø1\" Unmounted Visible Achromat, AR-Coating: 400-700 nm",
+  "category": "lens",
+  "family": "Unmounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "AC254-250-A1",
+    "url": "https://www.thorlabs.com/item/ac254-250-a1",
+    "currency": "USD",
+    "unit_price": 71.25,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 71.25
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:49:50Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 400.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "A1  400nm-700nm  RAVG<0.5%"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.4,
+    "efl_mm": 250.0,
+    "bfl_mm": 246.7,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 137.1,
+        "thickness_mm": 4.0,
+        "material": "N-BK7"
+      },
+      {
+        "radius_mm": -111.5,
+        "thickness_mm": 2.0,
+        "material": "SF2"
+      },
+      {
+        "radius_mm": -459.2,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": null,
+    "materials": [
+      "N-BK7",
+      "SF2"
+    ]
+  },
+  "mirror": null,
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/ac254-250-a1",
+      "retrieved_at": "2026-12-13T00:49:50Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/a/ac/ac2/ac254-250-a1/7370-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:49:50Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 250.0,
+      "efl_traced_mm": 250.045,
+      "bfl_stated_mm": 246.7,
+      "bfl_traced_mm": 246.768,
+      "edge_thickness_dims_matched": 1,
+      "edge_thickness_dims_matched_loose": 1,
+      "wavelength_nm": 587.6,
+      "candidates_tested": "exhaustive",
+      "passed": true
+    }
+  }
+}

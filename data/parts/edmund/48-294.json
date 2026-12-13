@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "edmund:48-294",
+  "vendor": "edmund",
+  "part_number": "48-294",
+  "title": "25mm Dia. x 50mm FL, Uncoated, UV Fused Silica Double-Convex Lens",
+  "category": "lens",
+  "family": "TECHSPEC® UV Fused Silica Double-Convex (DCX) Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "48-294",
+    "url": "https://www.edmundoptics.com/2028",
+    "currency": "USD",
+    "unit_price": 145.0,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 145.0
+      },
+      {
+        "min_quantity": 6,
+        "unit_price": 116.0
+      }
+    ],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2025-12-04T13:58:59Z"
+  },
+  "coating": {
+    "kind": "uncoated",
+    "bands": [],
+    "aoi_deg": null,
+    "text": "Uncoated"
+  },
+  "lens": {
+    "lens_type": "bi-convex",
+    "diameter_mm": 25.0,
+    "efl_mm": 50.0,
+    "bfl_mm": 48.02,
+    "design_wavelength_nm": 587.6,
+    "surfaces": [
+      {
+        "radius_mm": 44.94,
+        "thickness_mm": 5.66,
+        "material": "FUSED_SILICA"
+      },
+      {
+        "radius_mm": -44.94,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 2.11,
+    "materials": [
+      "FUSED_SILICA"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 catalog Main Catalog, page 34",
+      "url": "https://www.edmundoptics.com/2028",
+      "retrieved_at": "2025-12-04T13:58:59Z"
+    }
+  ],
+  "checks": {
+    "prescription": {
+      "efl_stated_mm": 50.0,
+      "efl_traced_mm": 50.001,
+      "bfl_stated_mm": 48.02,
+      "bfl_traced_mm": 48.022,
+      "efl_error_pct": 0.003,
+      "bfl_error_mm": 0.002,
+      "edge_thickness_computed_mm": 2.113,
+      "wavelength_nm": 587.6,
+      "orientation": "symmetric",
+      "edge_thickness_stated_mm": 2.11,
+      "passed": true,
+      "source": "catalog table (DIA, EFL, BFL, CT, ET, R1, substrate FUSED_SILICA)"
+    }
+  }
+}

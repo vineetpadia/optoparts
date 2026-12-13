@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "eksma:082-9200B",
+  "vendor": "eksma",
+  "part_number": "082-9200B",
+  "title": "Broadband Laser Rear Mirrors @ 720-880 nm, Ø25.4 mm, R=2000 mm",
+  "category": "mirror",
+  "family": "Broadband Laser Rear Mirrors @ 720-880 nm",
+  "offer": {
+    "vendor": "eksma",
+    "sku": "082-9200B",
+    "url": "https://www.eksmaoptics.com/v/082-9200b/4443",
+    "currency": "USD",
+    "unit_price": 218.0,
+    "tiers": [
+      {
+        "min_quantity": 5,
+        "unit_price": 196.2
+      },
+      {
+        "min_quantity": 10,
+        "unit_price": 185.3
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T02:07:30Z"
+  },
+  "coating": {
+    "kind": "dielectric",
+    "bands": [
+      {
+        "min_nm": 720.0,
+        "max_nm": 880.0,
+        "spec": "R>99%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      0.0
+    ],
+    "text": "HR; AOI 0 deg; pol —"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "convex",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": 2000.0,
+    "efl_mm": 1000.0,
+    "thickness_mm": null,
+    "substrate": "FUSED_SILICA",
+    "surface_accuracy": null,
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-html",
+      "note": "family variant table",
+      "url": "https://www.eksmaoptics.com/p/broadband-laser-rear-mirrors-720-880-nm/131",
+      "retrieved_at": "2026-12-13T02:07:30Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "newport:PAC17AR.15",
+  "vendor": "newport",
+  "part_number": "PAC17AR.15",
+  "title": "Achromatic Lens, Broadband, 25.00 mm, 75.00 mm EFL, 345-700 nm",
+  "category": "lens",
+  "family": "UV-VIS Achromatic Lenses",
+  "offer": {
+    "vendor": "newport",
+    "sku": "PAC17AR.15",
+    "url": "https://www.newport.com/p/PAC17AR.15",
+    "currency": "USD",
+    "unit_price": 170.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-12-13T00:20:33Z"
+  },
+  "coating": {
+    "kind": "broadband-AR",
+    "bands": [
+      {
+        "min_nm": 345.0,
+        "max_nm": 700.0,
+        "spec": "AR"
+      }
+    ],
+    "aoi_deg": null,
+    "text": "AR.15; 345-700 nm"
+  },
+  "lens": {
+    "lens_type": "achromatic-doublet",
+    "diameter_mm": 25.0,
+    "efl_mm": 75.0,
+    "bfl_mm": 71.45,
+    "design_wavelength_nm": 405.0,
+    "surfaces": [
+      {
+        "radius_mm": 45.5,
+        "thickness_mm": 5.5,
+        "material": "N-FK5"
+      },
+      {
+        "radius_mm": -36.34,
+        "thickness_mm": 2.5,
+        "material": "N-F2"
+      },
+      {
+        "radius_mm": -96.6,
+        "thickness_mm": 0.0,
+        "material": "AIR"
+      }
+    ],
+    "clear_aperture_mm": null,
+    "edge_thickness_mm": 5.44,
+    "materials": [
+      "N-FK5",
+      "N-F2"
+    ]
+  },
+  "mirror": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://api.p1.mks.com/occ/v2/newport/products/PAC17AR.15",
+      "retrieved_at": "2026-12-13T00:20:33Z"
+    },
+    {
+      "kind": "zemax",
+      "note": null,
+      "url": "https://www.newport.com/medias/sys_master/npresources/h01/h86/9902504607774/PAC17AR.15/PAC17AR.15.zmx",
+      "retrieved_at": "2026-12-13T00:20:33Z"
+    }
+  ],
+  "checks": {
+    "zmx_crosscheck": {
+      "url": "https://www.newport.com/medias/sys_master/npresources/h01/h86/9902504607774/PAC17AR.15/PAC17AR.15.zmx",
+      "agrees": true,
+      "zmx_trace_passed": true,
+      "zmx_glasses": [
+        "N-FK5",
+        "F2HT"
+      ],
+      "zmx_wavelength_nm": 405.0
+    },
+    "prescription": {
+      "efl_stated_mm": 75.0,
+      "bfl_stated_mm": 71.45,
+      "wavelength_nm": 405.0,
+      "efl_traced_mm": 74.913,
+      "bfl_traced_mm": 71.11,
+      "efl_err_pct": 0.1163,
+      "bfl_err_mm": 0.3402,
+      "passed": true,
+      "source": "listing-attributes",
+      "candidates_tested": "listing attributes + ZMX"
+    },
+    "edge_thickness": {
+      "stated_mm": 5.44,
+      "computed_mm": 5.437,
+      "diff_mm": 0.003
+    }
+  }
+}

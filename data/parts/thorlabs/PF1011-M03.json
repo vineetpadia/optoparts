@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "thorlabs:PF1011-M03",
+  "vendor": "thorlabs",
+  "part_number": "PF1011-M03",
+  "title": "Ø1\" (25.4 mm) Zerodur<sup>®</sup> Unprotected Gold Mirror",
+  "category": "mirror",
+  "family": "Metallic Zerodur® Mirrors",
+  "offer": {
+    "vendor": "thorlabs",
+    "sku": "PF1011-M03",
+    "url": "https://www.thorlabs.com/item/pf1011-m03",
+    "currency": "USD",
+    "unit_price": 129.65,
+    "tiers": [
+      {
+        "min_quantity": 1,
+        "unit_price": 129.65
+      }
+    ],
+    "buyable": true,
+    "in_stock": true,
+    "retrieved_at": "2026-12-13T00:30:14Z"
+  },
+  "coating": {
+    "kind": "unprotected-gold",
+    "bands": [
+      {
+        "min_nm": 800.0,
+        "max_nm": 20000.0,
+        "spec": "RAVG>97%"
+      }
+    ],
+    "aoi_deg": [
+      0.0,
+      45.0
+    ],
+    "text": "UNPROTECTED GOLD"
+  },
+  "lens": null,
+  "mirror": {
+    "shape": "flat",
+    "diameter_mm": 25.4,
+    "outline": "round",
+    "width_mm": null,
+    "height_mm": null,
+    "roc_mm": null,
+    "efl_mm": null,
+    "thickness_mm": 6.0,
+    "substrate": null,
+    "surface_accuracy": "λ/10",
+    "clear_aperture_mm": null
+  },
+  "waveplate": null,
+  "sources": [
+    {
+      "kind": "storefront-api",
+      "note": null,
+      "url": "https://www.thorlabs.com/item/pf1011-m03",
+      "retrieved_at": "2026-12-13T00:30:14Z"
+    },
+    {
+      "kind": "drawing-pdf",
+      "note": null,
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pf/pf1/pf1011-m03/ttn045202-e0w.pdf",
+      "retrieved_at": "2026-12-13T00:30:14Z"
+    }
+  ],
+  "checks": {}
+}
