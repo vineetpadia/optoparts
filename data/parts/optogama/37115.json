@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optogama:37115",
+  "vendor": "optogama",
+  "part_number": "37115",
+  "title": "Optogama 37115 multiwavelength mirror",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "multiwavelength",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "wavelengths_nm": "254-266 + 340-355",
+      "AOI_deg": 45.0,
+      "reflectance": ">99%"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Optogama_catalog_2026_.pdf, PDF page 102",
+      "url": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf#page=102",
+      "retrieved_at": "2026-12-13T16:47:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 102
+  }
+}

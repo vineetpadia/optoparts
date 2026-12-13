@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optogama:6475",
+  "vendor": "optogama",
+  "part_number": "6475",
+  "title": "Optogama 6475 bandpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 730.0,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "peak_transmission": "≥70%"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Optogama_catalog_2026_.pdf, PDF page 135",
+      "url": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf#page=135",
+      "retrieved_at": "2026-12-13T16:47:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 135
+  }
+}

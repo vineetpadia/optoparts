@@ -1,0 +1,140 @@
+{
+  "status": "downloaded; not imported",
+  "pdfs": [
+    {
+      "path": "computar/computar_ProductCatalog2026_v2.3.pdf",
+      "sha256": "ab6919164aac3bef15d6bf7b33d57d601bd99d2f144b5e5a07795bc719f24944",
+      "bytes": 17192387,
+      "source": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf",
+      "pages": 68,
+      "alphanumeric_chars": 106335,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "cvi/N124-002.pdf",
+      "sha256": "f7e04eccc9c2811f30574e372035a8e3d59f2b1427d32de80daa4c750fa25f57",
+      "bytes": 7154453,
+      "source": "https://physique.ens-lyon.fr/sites/default/files/materiel-physique-notices/N124-002.pdf",
+      "pages": 7,
+      "alphanumeric_chars": 16091,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "cvi/mellesgriot_lgb_lgc_lgg_lgh_lgj_lgl_datasheet.pdf",
+      "sha256": "b237b9e84ad521b80baac017b53e45c6e2d1a62b5b175b2cea6a2d35bfe070f6",
+      "bytes": 3118769,
+      "source": "https://www.artisantg.com/info/mellesgriot_lgb_lgc_lgg_lgh_lgj_lgl_datasheet.pdf",
+      "pages": 4,
+      "alphanumeric_chars": 6010,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fujinon/famv_e_20220902.pdf",
+      "sha256": "5aa60d3cc88a6e71ba5739d8661e5c0b84966582fdbbf300cfecae8cc36b0007",
+      "bytes": 7217843,
+      "source": "https://asset.fujifilm.com/www/au/files/2022-09/a49858dc5a5539809d5d4433ff6b749a/famv_e_20220902.pdf",
+      "pages": 10,
+      "alphanumeric_chars": 0,
+      "likely_needs_ocr": true
+    },
+    {
+      "path": "iridian/Color-Filter-Product-Sheet-2016.pdf",
+      "sha256": "1c4d37909a1c586c1572dad50e122451e259e636fd2435d8a7b582ca8a5464f1",
+      "bytes": 2413388,
+      "source": "https://www.iridian.ca/wp-content/uploads/2016/05/Color-Filter-Product-Sheet-2016.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 1056,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "iridian/Iridian-Filters-for-qPCR-instruments-1.pdf",
+      "sha256": "6ad9d6421e57d3f74d8d728b681b1db87f66b3f1dce79db892d6154a010bebac",
+      "bytes": 9945573,
+      "source": "https://www.iridian.ca/wp-content/uploads/2023/03/Iridian-Filters-for-qPCR-instruments-1.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3010,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "layertec/LAYERTEC_Catalog.pdf",
+      "sha256": "a83cc547c1ad10a67d2571ed139a95a8e929a9d105523a21d908b3264bb961a4",
+      "bytes": 38205935,
+      "source": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf",
+      "pages": 204,
+      "alphanumeric_chars": 328869,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "mitutoyo/E14020.pdf",
+      "sha256": "52809eda5ae160735d173f87a40b5ff01e717cda6464a80cea48301f4b69ff81",
+      "bytes": 10228518,
+      "source": "https://www2.mitutoyo.co.jp/eng/support/service/catalog/04/E14020.pdf",
+      "pages": 23,
+      "alphanumeric_chars": 70212,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "moritex/Catalog_Lens_EN.pdf",
+      "sha256": "d6690dec3b170903d4d3c42bd86918ec94ddb6c9a2a8ab8163397e5334428a64",
+      "bytes": 1124750,
+      "source": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf",
+      "pages": 33,
+      "alphanumeric_chars": 43728,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "moritex/Catalog_Lighting_EN.pdf",
+      "sha256": "9955f37e199f089a7405a1353adb615b4b49c24ee5e68e4be86757410d4988ba",
+      "bytes": 488218,
+      "source": "https://www.moritex.com/editor/file/20261110/Catalog_Lighting_EN.pdf",
+      "pages": 10,
+      "alphanumeric_chars": 12204,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "omega/Raman_Filters_Flyer.pdf",
+      "sha256": "62ba2e9191dcb2951f6930ee3fca1d949f2d7afb724c338eeb2279b0217ef534",
+      "bytes": 485067,
+      "source": "https://www.omegafilters.com/sites/default/files/2020-09/Raman_Filters_Flyer.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 2850,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "omega/UV_Sterilization_APP_Flyer_NoPrice.pdf",
+      "sha256": "235fd03593bcf35be7a1bf9af578f1b8cde0e6bc72e90bd4eec575c4322288ef",
+      "bytes": 447320,
+      "source": "https://www.omegafilters.com/sites/default/files/2021-01/UV_Sterilization_APP_Flyer_NoPrice.pdf",
+      "pages": 1,
+      "alphanumeric_chars": 1419,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ross/RossDatasheet_Coatings_2017_final.pdf",
+      "sha256": "9268984e39ce7c66986eef94a1c148b2ba29424b813615b7b854c46892cf840e",
+      "bytes": 147902,
+      "source": "https://www.rossoptical.com/hubfs/RossDatasheet_Coatings_2017_final.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 5628,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ross/RossDatasheet_cylinders_draft06_2017.pdf",
+      "sha256": "1e2b9767c5a9ce3690e6a0c8df8ee9dcc411e666d16b8f4dc881acf8fa37c2dd",
+      "bytes": 912413,
+      "source": "https://www.rossoptical.com/hubfs/RossDatasheet_cylinders_draft06_2017.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3473,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ultrafast-innovations/UFI_Product_Catalogue.pdf",
+      "sha256": "9ec6275f7826c2e2dcb110d0cd2cdd227ad104c968f9c540a471fb8782cf8b07",
+      "bytes": 15627275,
+      "source": "https://www.ultrafast-innovations.com/fileadmin/user_upload/UserData/Files/UFI_Product_Catalogue.pdf",
+      "pages": 360,
+      "alphanumeric_chars": 145642,
+      "likely_needs_ocr": false
+    }
+  ]
+}

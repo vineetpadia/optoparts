@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "unice:UL908K",
+  "vendor": "unice",
+  "part_number": "UL908K",
+  "title": "UL908K right angle prism",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "right-angle",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "A_mm": 20.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf, PDF page 49",
+      "url": "https://www.unice-eo.com/archive/catalog/2019%20Catalog-English/2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf#page=49",
+      "retrieved_at": "2026-12-13T17:01:11Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 49
+  }
+}

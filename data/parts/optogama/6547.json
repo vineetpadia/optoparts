@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optogama:6547",
+  "vendor": "optogama",
+  "part_number": "6547",
+  "title": "Optogama 6547 wavelength separator beamsplitter",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "wavelength-separator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "AOI_deg": 0.0,
+      "coating": "R>99.5%@770-830 nm T>95%@510-535 nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Optogama_catalog_2026_.pdf, PDF page 106",
+      "url": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf#page=106",
+      "retrieved_at": "2026-12-13T16:47:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 106
+  }
+}

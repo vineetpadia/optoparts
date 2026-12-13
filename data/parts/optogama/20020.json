@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optogama:20020",
+  "vendor": "optogama",
+  "part_number": "20020",
+  "title": "Optogama 20020 holder system",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "holder-system",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "description": "XY holders (Reflection) XYIND-2R-B Black anodized aluminium 50 x 50 x 50 mm (H x W x L)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Optogama_catalog_2026_.pdf, PDF page 177",
+      "url": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf#page=177",
+      "retrieved_at": "2026-12-13T16:47:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 177
+  }
+}

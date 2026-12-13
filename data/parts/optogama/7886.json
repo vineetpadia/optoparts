@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "optogama:7886",
+  "vendor": "optogama",
+  "part_number": "7886",
+  "title": "Optogama 7886 manual attenuator",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "manual-attenuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 355.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Optogama_catalog_2026_.pdf, PDF page 159",
+      "url": "https://4lasers.com/storage/app/media/Catalog%202026/Optogama_catalog_2026_.pdf#page=159",
+      "retrieved_at": "2026-12-13T16:47:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 159
+  }
+}

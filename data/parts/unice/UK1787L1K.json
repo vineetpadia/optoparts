@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "unice:UK1787L1K",
+  "vendor": "unice",
+  "part_number": "UK1787L1K",
+  "title": "UK1787L1K plano concave cylindrical lens",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 25.4,
+    "length_mm": 28.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -25.4,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf, PDF page 35",
+      "url": "https://www.unice-eo.com/archive/catalog/2019%20Catalog-English/2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf#page=35",
+      "retrieved_at": "2026-12-13T17:01:11Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

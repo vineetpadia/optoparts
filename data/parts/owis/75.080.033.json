@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "owis:75.080.033",
+  "vendor": "owis",
+  "part_number": "75.080.033",
+  "title": "ODL 33 optical delay line",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optical-delay-line",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "model": "ODL 33"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "OWIS_catalog_OptCom.pdf, PDF page 184",
+      "url": "https://www.owis.eu/fileadmin/user_upload/PDF-Files/Download_Area/Catalogs/OWIS_catalog_OptCom.pdf#page=184",
+      "retrieved_at": "2026-12-13T16:59:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 184
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "owis:20.126.0075",
+  "vendor": "owis",
+  "part_number": "20.126.0075",
+  "title": "SL 12/16-75-M6 column",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "column",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "model": "SL 12/16-75-M6"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "OWIS_catalog_OptCom.pdf, PDF page 174",
+      "url": "https://www.owis.eu/fileadmin/user_upload/PDF-Files/Download_Area/Catalogs/OWIS_catalog_OptCom.pdf#page=174",
+      "retrieved_at": "2026-12-13T16:59:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 174
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "unice:PLCX-25.4-463.5-C-1064",
+  "vendor": "unice",
+  "part_number": "PLCX-25.4-463.5-C-1064",
+  "title": "PLCX-25.4-463.5-C-1064 plano convex lens",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 900.0,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "L%E7%B3%BB%E5%88%97_Optics-1.pdf, PDF page 5",
+      "url": "https://www.unice-eo.com/archive/catalog/2017%20Catalog/L%E7%B3%BB%E5%88%97_Optics-1.pdf#page=5",
+      "retrieved_at": "2026-12-13T17:01:29Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

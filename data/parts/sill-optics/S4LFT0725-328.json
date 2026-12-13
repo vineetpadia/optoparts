@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "sill-optics:S4LFT0725-328",
+  "vendor": "sill-optics",
+  "part_number": "S4LFT0725-328",
+  "title": "Sill Optics S4LFT0725-328 f theta lens",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "f-theta",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      1030.0,
+      1090.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 254.0,
+    "attributes": {
+      "scan_width_mm": 140.0,
+      "scan_height_mm": 140.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf, PDF page 5",
+      "url": "https://www.unice-eo.com/archive/Download/Sill%20Optics/SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf#page=5",
+      "retrieved_at": "2026-12-13T17:01:42Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

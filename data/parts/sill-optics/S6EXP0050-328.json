@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "sill-optics:S6EXP0050-328",
+  "vendor": "sill-optics",
+  "part_number": "S6EXP0050-328",
+  "title": "Sill Optics S6EXP0050-328 beam expander",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beam-expander",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 85.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      1030.0,
+      1090.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": "5.0",
+      "input_aperture_mm": 8.0,
+      "output_aperture_mm": 31.0,
+      "thread": "M30x1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf, PDF page 8",
+      "url": "https://www.unice-eo.com/archive/Download/Sill%20Optics/SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf#page=8",
+      "retrieved_at": "2026-12-13T17:01:42Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

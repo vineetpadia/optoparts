@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "kohzu:ZM05A-C1S",
+  "vendor": "kohzu",
+  "part_number": "ZM05A-C1S",
+  "title": "ZM05A-C1S manual vertical stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "vertical-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "kohzuCatalog23.pdf, PDF page 122",
+      "url": "https://www.kohzuprecision.com/wp-content/themes/kohzu/assets/pdf/kohzuCatalog23.pdf#page=122",
+      "retrieved_at": "2026-12-13T16:59:09Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 122
+  }
+}
