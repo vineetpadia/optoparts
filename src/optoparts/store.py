@@ -86,6 +86,8 @@ def summary(d: dict) -> dict:
                  materials=L.get("materials"))
     elif d.get("component"):
         C = d["component"]
+        if d['category'] == 'imaging-lens':
+            s['attributes'] = C.get('attributes', {})
         s.update({k: C.get(k) for k in ("subtype", "diameter_mm", "width_mm", "height_mm", "length_mm", "thickness_mm", "material",
                                          "wavelength_range_nm", "center_wavelength_nm", "bandwidth_nm",
                                          "cut_wavelength_nm", "optical_density", "efl_mm") if C.get(k) is not None})
@@ -128,7 +130,8 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
            diameter_mm: float | None = None, diameter_tolerance_mm: float = 0.6,
            wavelength_nm: float | None = None, material: str | None = None,
            max_price: float | None = None, text: str | None = None,
-           sort: str = "price", limit: int = 20, subtype: str | None = None) -> dict:
+           sort: str = "price", limit: int = 20, subtype: str | None = None,
+           mount: str | None = None, magnification_x: float | None = None) -> dict:
     hits = []
     for d in load_all():
         if category and d["category"] != category:
@@ -136,6 +139,13 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
         spec = d.get("lens") or d.get("mirror") or d.get("component") or d.get("waveplate") or {}
         if subtype and spec.get("subtype") != subtype:
             continue
+        if mount is not None or magnification_x is not None:
+            attrs = spec.get('attributes') or {}
+            designation = str(attrs.get('mount', '')).casefold()
+            if mount is not None and mount.casefold() not in (designation, designation.split(' (')[0]):
+                continue
+            if magnification_x is not None and attrs.get('magnification_x', attrs.get('magnification')) != magnification_x:
+                continue
         if lens_type and (d["category"] != "lens" or d["lens"]["lens_type"] != lens_type):
             continue
         if mirror_shape and (d["category"] != "mirror" or d["mirror"]["shape"] != mirror_shape):

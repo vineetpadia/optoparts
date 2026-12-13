@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "edmund:15-632",
+  "vendor": "edmund",
+  "part_number": "15-632",
+  "title": "Cw Series Fixed Focal Length Lenses, 12mm, C-Mount, f/2.8",
+  "category": "imaging-lens",
+  "family": "Cw Series Fixed Focal Length Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "15-632",
+    "url": "https://www.edmundoptics.com/4115",
+    "currency": "USD",
+    "unit_price": 458.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-focal-length",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 12.0,
+    "attributes": {
+      "mount": "C-Mount",
+      "f_number": 2.8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 95",
+      "url": "https://www.edmundoptics.com/4115",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:58-256",
+  "vendor": "edmund",
+  "part_number": "58-256",
+  "title": "GoldTL Telecentric Lenses, 0.73X, 98-123mm WD, C-Mount",
+  "category": "imaging-lens",
+  "family": "GoldTL Telecentric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "58-256",
+    "url": "https://www.edmundoptics.com/1630",
+    "currency": "USD",
+    "unit_price": 2255.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification_x": 0.73,
+      "mount": "C-Mount",
+      "working_distance_min_mm": 98,
+      "working_distance_max_mm": 123
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 159",
+      "url": "https://www.edmundoptics.com/1630",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

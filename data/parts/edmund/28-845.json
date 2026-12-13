@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "edmund:28-845",
+  "vendor": "edmund",
+  "part_number": "28-845",
+  "title": "Mounted Machine Vision Filters for SWIR, M37 x 0.75, 1550/35 nm bandpass",
+  "category": "filter",
+  "family": "Mounted Machine Vision Filters for SWIR",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "28-845",
+    "url": "https://www.edmundoptics.com/4298",
+    "currency": "USD",
+    "unit_price": 370.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 39.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.5,
+    "clear_aperture_mm": 32.5,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1550.0,
+    "bandwidth_nm": 35.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "M37 x 0.75",
+      "mounted": true,
+      "interference": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 185",
+      "url": "https://www.edmundoptics.com/4298",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:88-603",
+  "vendor": "edmund",
+  "part_number": "88-603",
+  "title": "CobaltTL Telecentric Lenses, 0.55X, 150mm WD, C-Mount",
+  "category": "imaging-lens",
+  "family": "CobaltTL Telecentric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "88-603",
+    "url": "https://www.edmundoptics.com/4152",
+    "currency": "USD",
+    "unit_price": 2545.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification_x": 0.55,
+      "working_distance_mm": 150,
+      "mount": "C-Mount",
+      "variant": "Standard"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 154",
+      "url": "https://www.edmundoptics.com/4152",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

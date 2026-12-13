@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "edmund:34-013",
+  "vendor": "edmund",
+  "part_number": "34-013",
+  "title": "TitanTL Telecentric Lenses, 0.066X, 377mm WD, C-Mount",
+  "category": "imaging-lens",
+  "family": "TitanTL Telecentric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "34-013",
+    "url": "https://www.edmundoptics.com/3766",
+    "currency": "USD",
+    "unit_price": 11830.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification_x": 0.066,
+      "working_distance_mm": 377,
+      "mount": "C-Mount",
+      "variant": "Standard"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 148",
+      "url": "https://www.edmundoptics.com/3766",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

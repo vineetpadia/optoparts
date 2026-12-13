@@ -36,6 +36,8 @@ def main(argv=None) -> None:
     s = sub.add_parser("search")
     s.add_argument("--category")
     s.add_argument("--subtype")
+    s.add_argument("--mount")
+    s.add_argument("--magnification", type=float)
     s.add_argument("--lens-type")
     s.add_argument("--efl", type=float)
     s.add_argument("--diameter", type=float)
@@ -51,6 +53,7 @@ def main(argv=None) -> None:
     elif a.cmd == "search":
         print(json.dumps(store.search(category=a.category, subtype=a.subtype, lens_type=a.lens_type, efl_mm=a.efl,
                                       diameter_mm=a.diameter, wavelength_nm=a.wavelength,
+                                      mount=a.mount, magnification_x=a.magnification,
                                       max_price=a.max_price, text=a.text, limit=a.limit), indent=2))
     elif a.cmd == "serve":
         from .mcp_server import main as serve

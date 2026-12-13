@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "edmund:67-311",
+  "vendor": "edmund",
+  "part_number": "67-311",
+  "title": "CompactTL Telecentric Lenses, 0.8X, 65mm WD, C-Mount, In-Line",
+  "category": "imaging-lens",
+  "family": "CompactTL Telecentric Lenses",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "67-311",
+    "url": "https://www.edmundoptics.com/3146",
+    "currency": "USD",
+    "unit_price": 1275.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification_x": 0.8,
+      "working_distance_mm": 65,
+      "mount": "C-Mount",
+      "variant": "In-Line",
+      "working_distance_tolerance_mm": 1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 166",
+      "url": "https://www.edmundoptics.com/3146",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

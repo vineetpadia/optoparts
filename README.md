@@ -25,12 +25,14 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 
 In addition to lenses and mirrors, search covers waveplates, filters, beamsplitters,
 polarizers, windows, prisms, aspheres, cylindrical lenses, off-axis parabolic mirrors,
-gratings, objectives, fiber collimators and optomechanics. These additional categories
+gratings, objectives, fiber collimators, optomechanics and machine-vision imaging lenses. These additional categories
 are catalog listings, not ray-trace models. Coverage is partial.
 
 ```sh
 optoparts search --category optomechanics --subtype translation-stage
 optoparts search --category grating --wavelength 800
+optoparts search --category imaging-lens --mount C-Mount --magnification 0.5
+optoparts search --category imaging-lens --mount S-Mount --efl 12.5
 ```
 
 For offline imports, place the Edmund 2026 PDFs under `.cache/catalogs/edmund/`.
@@ -42,6 +44,10 @@ pdftotext -layout .cache/catalogs/edmund/edmund-2026-main-catalog.pdf .cache/cat
 optoparts import edmund_mechanics --dry-run
 optoparts import edmund_specialty --dry-run
 ```
+
+For machine-vision lenses and filters, place `edmund-2026-imaging-optics-V263.pdf`
+in the same catalog directory and run `optoparts import edmund_imaging --dry-run`
+and `optoparts import edmund_telecentric --dry-run`.
 
 Remove `--dry-run` to write records. Other catalog importers: `edmund_filters`,
 `edmund_aspheres`, `edmund_polarization`, `edmund_windows_prisms` (see `--help`).

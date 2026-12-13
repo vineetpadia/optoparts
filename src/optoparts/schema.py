@@ -121,11 +121,11 @@ class WaveplateSpec(BaseModel):
 # Catalogue-only component categories (searchable / BOM-able, not ray traced).
 COMPONENT_CATEGORIES = (
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens",
 )
 ComponentCategory = Literal[
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens",
 ]
 
 

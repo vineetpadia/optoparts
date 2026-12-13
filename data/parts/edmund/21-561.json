@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "edmund:21-561",
+  "vendor": "edmund",
+  "part_number": "21-561",
+  "title": "Mounted Machine Vision Filters, M37 x 0.50, 850/160 nm bandpass",
+  "category": "filter",
+  "family": "Mounted Machine Vision Filters",
+  "offer": {
+    "vendor": "edmund",
+    "sku": "21-561",
+    "url": "https://www.edmundoptics.com/4298",
+    "currency": "USD",
+    "unit_price": 176.0,
+    "tiers": [],
+    "buyable": true,
+    "in_stock": null,
+    "retrieved_at": "2026-03-03T15:16:48Z"
+  },
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 39.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.2,
+    "clear_aperture_mm": 32.5,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 850.0,
+    "bandwidth_nm": 160.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "M37 x 0.50",
+      "mounted": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Edmund Optics 2026 Imaging Optics Catalog (V263), page 185",
+      "url": "https://www.edmundoptics.com/4298",
+      "retrieved_at": "2026-03-03T15:16:48Z"
+    }
+  ],
+  "checks": {}
+}

@@ -23,7 +23,7 @@ mcp = MCPServer(name="optoparts", instructions=INSTRUCTIONS)
 
 @mcp.tool()
 def search_parts(
-    category: str | None = None,  # lens, mirror, waveplate, filter, beamsplitter, polarizer, window, prism, asphere, cylindrical-lens, oap-mirror, grating, objective, fiber-collimator, optomechanics
+    category: str | None = None,  # lens, mirror, waveplate, filter, beamsplitter, polarizer, window, prism, asphere, cylindrical-lens, oap-mirror, grating, objective, fiber-collimator, optomechanics, imaging-lens
     lens_type: Literal["plano-convex", "plano-concave", "bi-convex", "bi-concave", "positive-meniscus",
                        "negative-meniscus", "achromatic-doublet"] | None = None,
     mirror_shape: Literal["flat", "concave", "convex"] | None = None,
@@ -35,11 +35,15 @@ def search_parts(
     max_price: float | None = None,
     text: str | None = None,
     subtype: str | None = None,
+    mount: str | None = None,
+    magnification_x: float | None = None,
     sort: Literal["price", "efl"] = "price",
     limit: int = 20,
 ) -> dict:
     """Search optical and mechanical parts. Use subtype for component types like lens-tube.
 
+    mount: exact mount designation such as C-Mount or S-Mount (case insensitive).
+    magnification_x: nominal magnification, e.g. 0.5 for a 0.5X telecentric lens.
     efl_mm: focal length (negative for diverging lenses; ROC/2 for mirrors).
     diameter_mm: e.g. 12.7 (1/2"), 25.4 (1"), 50.8 (2").
     wavelength_nm: only parts whose coating (or bare material) covers this wavelength.
@@ -48,7 +52,8 @@ def search_parts(
     return store.search(category=category, lens_type=lens_type, mirror_shape=mirror_shape, efl_mm=efl_mm,
                         efl_tolerance_pct=efl_tolerance_pct, diameter_mm=diameter_mm,
                         wavelength_nm=wavelength_nm, material=material, max_price=max_price,
-                        text=text, subtype=subtype, sort=sort, limit=limit)
+                        text=text, subtype=subtype, sort=sort, limit=limit,
+                        mount=mount, magnification_x=magnification_x)
 
 
 @mcp.tool()
