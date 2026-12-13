@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "z-optics:FIL2975-5",
+  "vendor": "z-optics",
+  "part_number": "FIL2975-5",
+  "title": "Z-Optics FIL2975-5 longpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      200.0,
+      1750.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 975.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blocking_OD": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filter-Catalogue-250525.pdf, PDF page 16",
+      "url": "https://z-optics.com/wp-content/uploads/Filter-Catalogue-250525.pdf#page=16",
+      "retrieved_at": "2026-12-13T16:48:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 16
+  }
+}

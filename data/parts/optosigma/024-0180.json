@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:024-0180",
+  "vendor": "optosigma",
+  "part_number": "024-0180",
+  "title": "grin-plano lens 024-0180",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "grin-plano",
+    "diameter_mm": 1.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 3.7,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 633.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "NA": 0.6,
+      "pitch": 0.25,
+      "axial_index": 1.66,
+      "index_constant_per_mm": 0.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Lenses.pdf, PDF page 57",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf#page=57",
+      "retrieved_at": "2026-12-13T16:48:22Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 57
+  }
+}

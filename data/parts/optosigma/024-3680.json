@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:024-3680",
+  "vendor": "optosigma",
+  "part_number": "024-3680",
+  "title": "grin-relay lens 024-3680",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "grin-relay",
+    "diameter_mm": 2.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 301.5,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "pitch": 3.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Lenses.pdf, PDF page 59",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf#page=59",
+      "retrieved_at": "2026-12-13T16:48:22Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 59
+  }
+}

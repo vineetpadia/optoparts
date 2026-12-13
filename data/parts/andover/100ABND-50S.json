@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "andover:100ABND-50S",
+  "vendor": "andover",
+  "part_number": "100ABND-50S",
+  "title": "Andover 100ABND-50S ND-absorptive filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 1.0,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_transmission_%": 10.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Andover_Optical-Filters-Catalog_Rev4.pdf, PDF page 31",
+      "url": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf#page=31",
+      "retrieved_at": "2026-12-13T16:48:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 31
+  }
+}

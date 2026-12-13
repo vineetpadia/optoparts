@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "andover:150FN46-50",
+  "vendor": "andover",
+  "part_number": "150FN46-50",
+  "title": "Andover 150FN46-50 ND-metallic filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-metallic",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": [
+      250.0,
+      2000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 1.5,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_transmission_%": 3.2
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Andover_Optical-Filters-Catalog_Rev4.pdf, PDF page 30",
+      "url": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf#page=30",
+      "retrieved_at": "2026-12-13T16:48:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 30
+  }
+}

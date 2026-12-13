@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "z-optics:FIL0740-10-90-5",
+  "vendor": "z-optics",
+  "part_number": "FIL0740-10-90-5",
+  "title": "Z-Optics FIL0740-10-90-5 bandpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 740.0,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "FWHM_tolerance_nm": 2.0,
+      "transmission_%": 90,
+      "blocking_OD": 5,
+      "blocking_range_nm": "200-1100"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filter-Catalogue-250525.pdf, PDF page 7",
+      "url": "https://z-optics.com/wp-content/uploads/Filter-Catalogue-250525.pdf#page=7",
+      "retrieved_at": "2026-12-13T16:48:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

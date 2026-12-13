@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:035-0360",
+  "vendor": "optosigma",
+  "part_number": "035-0360",
+  "title": "concave mirror 035-0360",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "concave",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 7.7,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "roc_mm": 1000.0,
+      "edge_thickness_mm": 8.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Mirrors.pdf, PDF page 22",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Mirrors.pdf#page=22",
+      "retrieved_at": "2026-12-13T16:48:52Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 22
+  }
+}

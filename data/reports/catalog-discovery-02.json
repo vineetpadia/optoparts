@@ -1,0 +1,95 @@
+{
+  "status": "downloaded and text indexed; not imported",
+  "pdfs": [
+    {
+      "path": "kohzu/kohzuCatalog23.pdf",
+      "sha256": "72e7cd3258fd0d0e1c7fbe4b335738e4feeff92b8761f5b9028e320b3ed58574",
+      "bytes": 38637680,
+      "source": "https://www.kohzuprecision.com/wp-content/themes/kohzu/assets/pdf/kohzuCatalog23.pdf",
+      "pages": 383,
+      "alphanumeric_chars": 645475,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ohara/ohara-pocket-catalog-2023-05.pdf",
+      "sha256": "7d4f5f0cde7a1f65b12f47572b694324f10c10498dd9fdf01ec33819bda13f09",
+      "bytes": 1635686,
+      "source": "https://oharacorp.com/wp-content/uploads/2023/06/ohara-pocket-catalog-2023-05.pdf",
+      "pages": 118,
+      "alphanumeric_chars": 70729,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "optosigma/Motorized_Stages_Product_List_OptoSigma.pdf",
+      "sha256": "4ecc3bf8b8b67b8d5244f7ae27cbd6056a6317e9cc3adc97a02434dde61fa9ba",
+      "bytes": 1203314,
+      "source": "https://www.optosigma.com/media/cms/ressources/motorized-stages/Motorized_Stages_Product_List_OptoSigma.pdf",
+      "pages": 3,
+      "alphanumeric_chars": 2561,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "owis/OWIS_catalog_ManPos.pdf",
+      "sha256": "60df07659b0e7525c06e4d089cfb3124e87cac6f97921a131cb6476bc4075e88",
+      "bytes": 17986637,
+      "source": "https://www.owis.eu/fileadmin/user_upload/PDF-Files/Download_Area/Catalogs/OWIS_catalog_ManPos.pdf",
+      "pages": 148,
+      "alphanumeric_chars": 185202,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "owis/OWIS_catalog_MotPos.pdf",
+      "sha256": "fa44e613695d5bccd3df272bbf664a24be683da34e732cb3035f8b02f44ef9a2",
+      "bytes": 11824958,
+      "source": "https://www.owis.eu/fileadmin/user_upload/PDF-Files/Download_Area/Catalogs/OWIS_catalog_MotPos.pdf",
+      "pages": 232,
+      "alphanumeric_chars": 342791,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "owis/OWIS_catalog_OptCom.pdf",
+      "sha256": "d0635e96d7991cb79564d1793569005a9b220fe72e9eb3138bdb11d4aca3353a",
+      "bytes": 9496218,
+      "source": "https://www.owis.eu/fileadmin/user_upload/PDF-Files/Download_Area/Catalogs/OWIS_catalog_OptCom.pdf",
+      "pages": 200,
+      "alphanumeric_chars": 235417,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "unice/2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf",
+      "sha256": "c4610304c7684641a5ffe508c2b8e327c72f0a05679131542d89e51824ef4683",
+      "bytes": 6022247,
+      "source": "https://www.unice-eo.com/archive/catalog/2019%20Catalog-English/2019%20%E5%AE%8F%E6%83%A0%E5%A4%96%E9%8A%B7%E7%9B%AE%E9%8C%84-B%E7%B3%BB%E5%88%97.pdf",
+      "pages": 56,
+      "alphanumeric_chars": 67494,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "unice/F%E7%B3%BB%E5%88%97_Optics%20for%20Laser%20Cutting%20%26%20Marking.pdf",
+      "sha256": "8fad772d4aeca2c78cca659386f8e382c9bd3f71f6576815fc2bf3f99f9a4fd5",
+      "bytes": 5797176,
+      "source": "https://www.unice-eo.com/archive/catalog/2017%20Catalog/F%E7%B3%BB%E5%88%97_Optics%20for%20Laser%20Cutting%20%26%20Marking.pdf",
+      "pages": 26,
+      "alphanumeric_chars": 49026,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "unice/L%E7%B3%BB%E5%88%97_Optics-1.pdf",
+      "sha256": "98abd7645c972b746cec61d22cea7a6e4831a1e0fcb9028df80a9c43a68315c6",
+      "bytes": 25819978,
+      "source": "https://www.unice-eo.com/archive/catalog/2017%20Catalog/L%E7%B3%BB%E5%88%97_Optics-1.pdf",
+      "pages": 89,
+      "alphanumeric_chars": 192148,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "unice/SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf",
+      "sha256": "54d6c5b044a0d72b4c11a8e319a4e13412e88c3efb929931261305241dd5b977",
+      "bytes": 716892,
+      "source": "https://www.unice-eo.com/archive/Download/Sill%20Optics/SILL%20OPTICS%20Catalogue%20Laser%20Optics%202025.pdf",
+      "pages": 12,
+      "alphanumeric_chars": 12986,
+      "likely_needs_ocr": false
+    }
+  ]
+}

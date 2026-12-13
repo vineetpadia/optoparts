@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:033-0355",
+  "vendor": "optosigma",
+  "part_number": "033-0355",
+  "title": "metallized-flat mirror 033-0355",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "metallized-flat",
+    "diameter_mm": 76.2,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 12.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "surface_flatness": "λ/4"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Mirrors.pdf, PDF page 17",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Mirrors.pdf#page=17",
+      "retrieved_at": "2026-12-13T16:48:52Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}

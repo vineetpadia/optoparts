@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "andover:800FL07-50S",
+  "vendor": "andover",
+  "part_number": "800FL07-50S",
+  "title": "Andover 800FL07-50S shortpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "shortpass",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 800.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cut_point_%": 50
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Andover_Optical-Filters-Catalog_Rev4.pdf, PDF page 40",
+      "url": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf#page=40",
+      "retrieved_at": "2026-12-13T16:48:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40
+  }
+}

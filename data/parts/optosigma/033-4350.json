@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:033-4350",
+  "vendor": "optosigma",
+  "part_number": "033-4350",
+  "title": "metallic-flat mirror 033-4350",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "metallic-flat",
+    "diameter_mm": 19.1,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      250.0,
+      400.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "UV Enhanced Aluminum",
+      "reflectance_%": ">85.0av"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Mirrors.pdf, PDF page 15",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Mirrors.pdf#page=15",
+      "retrieved_at": "2026-12-13T16:48:52Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

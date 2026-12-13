@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:034-1157",
+  "vendor": "optosigma",
+  "part_number": "034-1157",
+  "title": "broadband mirror 034-1157",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "broadband",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      770.0,
+      840.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflectance_%": "≥99.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Mirrors.pdf, PDF page 12",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Mirrors.pdf#page=12",
+      "retrieved_at": "2026-12-13T16:48:52Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 12
+  }
+}

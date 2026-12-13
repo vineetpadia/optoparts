@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:013-2780-A55",
+  "vendor": "optosigma",
+  "part_number": "013-2780-A55",
+  "title": "biconvex lens 013-2780-A55",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "biconvex",
+    "diameter_mm": 38.1,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 11.3,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      425.0,
+      675.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 42.0,
+    "attributes": {
+      "edge_thickness_mm": 2.0,
+      "bfl_mm": 38.1,
+      "radius_mm": 41.52,
+      "coating": "A55"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Lenses.pdf, PDF page 11",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf#page=11",
+      "retrieved_at": "2026-12-13T16:48:22Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

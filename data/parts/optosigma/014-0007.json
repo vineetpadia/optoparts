@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:014-0007",
+  "vendor": "optosigma",
+  "part_number": "014-0007",
+  "title": "plano-convex lens 014-0007",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 5.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.4,
+    "clear_aperture_mm": null,
+    "material": "Fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "edge_thickness_mm": 1.1,
+      "bfl_mm": 24.0,
+      "radius_mm": 11.5,
+      "coating": "uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Lenses.pdf, PDF page 21",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf#page=21",
+      "retrieved_at": "2026-12-13T16:48:22Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 21
+  }
+}

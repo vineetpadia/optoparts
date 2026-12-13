@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:022-0893-A55",
+  "vendor": "optosigma",
+  "part_number": "022-0893-A55",
+  "title": "plano-convex cylindrical-lens 022-0893-A55",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 100.0,
+    "length_mm": null,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      425.0,
+      675.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 250.0,
+    "attributes": {
+      "edge_thickness_mm": 3.6,
+      "bfl_mm": 247.4,
+      "radius_mm": 129.75,
+      "coating": "A55"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Clearance-Lenses.pdf, PDF page 38",
+      "url": "https://www.optosigma.com/pub/media/cms/clearance/Clearance-Lenses.pdf#page=38",
+      "retrieved_at": "2026-12-13T16:48:22Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 38
+  }
+}

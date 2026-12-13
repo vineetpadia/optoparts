@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "z-optics:FIL1720-4",
+  "vendor": "z-optics",
+  "part_number": "FIL1720-4",
+  "title": "Z-Optics FIL1720-4 shortpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "shortpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      200.0,
+      1100.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 720.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blocking_OD": 4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filter-Catalogue-250525.pdf, PDF page 15",
+      "url": "https://z-optics.com/wp-content/uploads/Filter-Catalogue-250525.pdf#page=15",
+      "retrieved_at": "2026-12-13T16:48:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

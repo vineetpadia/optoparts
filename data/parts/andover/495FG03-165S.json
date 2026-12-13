@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "andover:495FG03-165S",
+  "vendor": "andover",
+  "part_number": "495FG03-165S",
+  "title": "Andover 495FG03-165S longpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": null,
+    "width_mm": 165.0,
+    "height_mm": 165.0,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Colored Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Andover_Optical-Filters-Catalog_Rev4.pdf, PDF page 56",
+      "url": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf#page=56",
+      "retrieved_at": "2026-12-13T16:48:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 56
+  }
+}

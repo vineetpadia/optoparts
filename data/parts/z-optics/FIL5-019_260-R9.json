@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "z-optics:FIL5-019/260-R9",
+  "vendor": "z-optics",
+  "part_number": "FIL5-019/260-R9",
+  "title": "Z-Optics FIL5-019/260-R9 neutral-density filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "neutral-density",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      190.0,
+      2600.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.9,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": 12.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filter-Catalogue-250525.pdf, PDF page 20",
+      "url": "https://z-optics.com/wp-content/uploads/Filter-Catalogue-250525.pdf#page=20",
+      "retrieved_at": "2026-12-13T16:48:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

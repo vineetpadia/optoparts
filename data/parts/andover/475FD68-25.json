@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "andover:475FD68-25",
+  "vendor": "andover",
+  "part_number": "475FD68-25",
+  "title": "Andover 475FD68-25 dichroic filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "color": "Blue"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Andover_Optical-Filters-Catalog_Rev4.pdf, PDF page 35",
+      "url": "https://sphereoptics.de/wp-content/uploads/2025/04/Andover_Optical-Filters-Catalog_Rev4.pdf#page=35",
+      "retrieved_at": "2026-12-13T16:48:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}
