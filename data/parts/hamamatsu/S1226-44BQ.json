@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:S1226-44BQ",
+  "vendor": "hamamatsu",
+  "part_number": "S1226-44BQ",
+  "title": "Si photodiode S1226-44BQ",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "photodiode",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Si",
+    "wavelength_range_nm": [
+      190.0,
+      1000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "si_pd_kspd0001e.pdf, PDF page 8",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd0001e.pdf#page=8",
+      "retrieved_at": "2026-12-13T04:10:55Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

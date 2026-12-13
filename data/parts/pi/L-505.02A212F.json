@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pi:L-505.02A212F",
+  "vendor": "pi",
+  "part_number": "L-505.02A212F",
+  "title": "L-505.02A212F linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mass (kg)": "0.4"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT132E-Precision-Positioning-and-Motion-Control-Web.pdf, PDF page 75",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT132E-Precision-Positioning-and-Motion-Control-Web.pdf#page=75",
+      "retrieved_at": "2026-12-13T04:11:06Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 75
+  }
+}

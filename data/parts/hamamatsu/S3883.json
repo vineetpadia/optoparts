@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:S3883",
+  "vendor": "hamamatsu",
+  "part_number": "S3883",
+  "title": "Si photodiode S3883",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "photodiode",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Si",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "photosensitive_diameter_mm": 1.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "si_pd_kspd0001e.pdf, PDF page 15",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si_pd_kspd0001e.pdf#page=15",
+      "retrieved_at": "2026-12-13T04:10:55Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

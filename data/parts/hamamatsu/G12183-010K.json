@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:G12183-010K",
+  "vendor": "hamamatsu",
+  "part_number": "G12183-010K",
+  "title": "InGaAs PIN photodiode G12183-010K",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "photodiode",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "InGaAs",
+    "wavelength_range_nm": [
+      900.0,
+      2600.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "photosensitive_diameter_mm": 1.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "infrared_kird0001e.pdf, PDF page 9",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/infrared_kird0001e.pdf#page=9",
+      "retrieved_at": "2026-12-13T04:11:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

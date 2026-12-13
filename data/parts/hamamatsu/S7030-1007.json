@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:S7030-1007",
+  "vendor": "hamamatsu",
+  "part_number": "S7030-1007",
+  "title": "CCD image sensor S7030-1007",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ccd",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "effective_pixels_horizontal": 1024,
+      "effective_pixels_vertical": 122
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "image_sensor_kmpd0002e.pdf, PDF page 11",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/image_sensor_kmpd0002e.pdf#page=11",
+      "retrieved_at": "2026-12-13T04:11:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

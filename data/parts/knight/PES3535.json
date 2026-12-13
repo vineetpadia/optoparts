@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:PES3535",
+  "vendor": "knight",
+  "part_number": "PES3535",
+  "title": "Equilateral dispersion prism (PES3535)",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "equilateral",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 35.0,
+    "length_mm": 35.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-SF11 or equivalent",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nd": 1.79,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 64",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=64",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 64,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 55.86
+    }
+  }
+}

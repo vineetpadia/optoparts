@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "knight:716FHC5050",
+  "vendor": "knight",
+  "part_number": "716FHC5050",
+  "title": "heat-absorbing filter (716FHC5050)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "heat-absorbing",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 38",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=38",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 38,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 46.06
+    }
+  }
+}

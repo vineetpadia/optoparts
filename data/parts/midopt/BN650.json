@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "midopt:BN650",
+  "vendor": "midopt",
+  "part_number": "BN650",
+  "title": "MidOpt BN650 Narrow Dark Red Bandpass",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      638.0,
+      672.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "MidWest-Optical-Product-Guide.pdf, PDF page 39",
+      "url": "https://www.1stvision.com/lens/MidWest-Optical-Product-Guide.pdf#page=39",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 39
+  }
+}

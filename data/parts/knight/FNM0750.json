@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "knight:FNM0750",
+  "vendor": "knight",
+  "part_number": "FNM0750",
+  "title": "ND-metallic filter OD 0.7 (FNM0750)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-metallic",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.7,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_546nm_%": 19.0,
+      "OD_reference_nm": 546,
+      "range": "Visible/NIR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 42",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=42",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 42,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 37.38
+    }
+  }
+}

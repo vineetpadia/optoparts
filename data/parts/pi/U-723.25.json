@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pi:U-723.25",
+  "vendor": "pi",
+  "part_number": "U-723.25",
+  "title": "U-723.25 xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "x, y",
+      "load capacity in z (N)": "5",
+      "mass without cable (g)": "110",
+      "sensor resolution (nm)": "10"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf, PDF page 53",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf#page=53",
+      "retrieved_at": "2026-12-13T04:11:13Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 53
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "midopt:BP365",
+  "vendor": "midopt",
+  "part_number": "BP365",
+  "title": "MidOpt BP365 Near-UV Bandpass",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      335.0,
+      400.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "173220-product-guide-2024.pdf, PDF page 9",
+      "url": "https://ftp.stemmer-imaging.com/webdavs/docmanager/173220-product-guide-2024.pdf#page=9",
+      "retrieved_at": "2026-12-13T04:11:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

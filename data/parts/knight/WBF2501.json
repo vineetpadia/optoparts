@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:WBF2501",
+  "vendor": "knight",
+  "part_number": "WBF2501",
+  "title": "Barium fluoride window (WBF2501)",
+  "category": "window",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "Barium fluoride",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grade": "Standard",
+      "drilled": false
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 80",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=80",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 80,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 80.5
+    }
+  }
+}

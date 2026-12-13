@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "chroma:RET493lp",
+  "vendor": "chroma",
+  "part_number": "RET493lp",
+  "title": "Chroma RET493lp longpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 493.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "chroma-catalog-en.pdf, PDF page 40",
+      "url": "https://www.chroma.com/assets/documents/chroma-catalog-en.pdf#page=40",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40
+  }
+}

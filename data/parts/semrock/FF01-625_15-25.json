@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "semrock:FF01-625/15-25",
+  "vendor": "semrock",
+  "part_number": "FF01-625/15-25",
+  "title": "Semrock FF01-625/15-25 bandpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 625.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_bandwidth_nm": 15
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "semrock-high-performance-optical-filter-catalog.pdf, PDF page 37",
+      "url": "https://www.idex-hs.com/docs/default-source/catalogs/semrock-high-performance-optical-filter-catalog.pdf#page=37",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 37
+  }
+}

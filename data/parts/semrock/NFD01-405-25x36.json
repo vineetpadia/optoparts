@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "semrock:NFD01-405-25x36",
+  "vendor": "semrock",
+  "part_number": "NFD01-405-25x36",
+  "title": "Semrock NFD01-405-25x36 dichroic filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_laser_nm": 405,
+      "nominal_size_mm": "25x36"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "semrock-high-performance-optical-filter-catalog.pdf, PDF page 57",
+      "url": "https://www.idex-hs.com/docs/default-source/catalogs/semrock-high-performance-optical-filter-catalog.pdf#page=57",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 57
+  }
+}

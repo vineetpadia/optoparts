@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:002FCC25",
+  "vendor": "knight",
+  "part_number": "002FCC25",
+  "title": "CTB colour conversion filter (002FCC25)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colour-conversion",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "conversion": "3200K to 4200K",
+      "type": "CTB"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 36",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=36",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 36,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 26.11
+    }
+  }
+}

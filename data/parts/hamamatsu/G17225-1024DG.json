@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:G17225-1024DG",
+  "vendor": "hamamatsu",
+  "part_number": "G17225-1024DG",
+  "title": "InGaAs image sensor G17225-1024DG",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "image-sensor",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "InGaAs",
+    "wavelength_range_nm": [
+      900.0,
+      1700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "ingaas_is_kmir1037e.pdf, PDF page 9",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/ingaas_is_kmir1037e.pdf#page=9",
+      "retrieved_at": "2026-12-13T04:11:06Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

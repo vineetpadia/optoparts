@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pi:P-621.ZCD",
+  "vendor": "pi",
+  "part_number": "P-621.ZCD",
+  "title": "P-621.ZCD piezo stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "piezo-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "Z",
+      "open-loop travel range (μm)": "140",
+      "closed-loop travel range (μm)": "100",
+      "load capacity (N)": "10",
+      "mass (kg)": "0.17"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT131-Positioning-with-Piezo-Systems-Web.pdf, PDF page 35",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT131-Positioning-with-Piezo-Systems-Web.pdf#page=35",
+      "retrieved_at": "2026-12-13T04:10:58Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

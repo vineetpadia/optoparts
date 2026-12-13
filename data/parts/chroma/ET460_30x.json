@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "chroma:ET460/30x",
+  "vendor": "chroma",
+  "part_number": "ET460/30x",
+  "title": "Chroma ET460/30x bandpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 460.0,
+    "bandwidth_nm": 30.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "chroma-catalog-en.pdf, PDF page 13",
+      "url": "https://www.chroma.com/assets/documents/chroma-catalog-en.pdf#page=13",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 13
+  }
+}

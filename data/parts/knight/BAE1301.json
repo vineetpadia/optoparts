@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "knight:BAE1301",
+  "vendor": "knight",
+  "part_number": "BAE1301",
+  "title": "50:50 plate beamsplitter (BAE1301)",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflection_%": 50,
+      "transmission_%": 50
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 69",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=69",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 69,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 26.46
+    }
+  }
+}

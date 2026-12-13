@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:WGP5000",
+  "vendor": "knight",
+  "part_number": "WGP5000",
+  "title": "Borosilicate or equivalent window (WGP5000)",
+  "category": "window",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": "Borosilicate or equivalent",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grade": "Float",
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 56",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=56",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 56,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 11.55
+    }
+  }
+}

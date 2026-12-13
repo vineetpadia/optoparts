@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "standa:8MTL165-300-LEN4",
+  "vendor": "standa",
+  "part_number": "8MTL165-300-LEN4",
+  "title": "8MTL165-300-LEN4 linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_range_mm": "300"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Standa-Linear-Modules-2025.pdf, PDF page 12",
+      "url": "https://www.standa.lt/PDF/Standa-Linear-Modules-2025.pdf#page=12",
+      "retrieved_at": "2026-12-13T03:57:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 12
+  }
+}

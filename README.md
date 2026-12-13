@@ -1,6 +1,6 @@
 # optoparts
 
-An open, agent-friendly database of **purchasable** optical parts, with verified optical
+An open, agent-friendly database of optical parts and detector specifications, with verified optical
 prescriptions, real prices, an MCP server and a built-in ray tracer, so AI agents can find
 parts, design a system out of them, simulate it, and produce a bill of materials.
 
@@ -10,9 +10,10 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 
 ## Principles
 
-1. **Listed prices only.** Every record has a positive unit price from a storefront or
-   vendor catalog. Catalog prices are historical snapshots, not confirmation of availability.
-   Check `catalog_price`, `price_stale` and the source before ordering.
+1. **No invented prices.** Offers have a positive unit price. Specification-only components
+   have `offer: null` and PDF provenance. Search returns these after priced matches by default;
+   use `--priced-only` or a maximum price to exclude them. A separate `historical_price` is
+   a dated reference, not an active offer. Check source and availability before ordering.
 2. **Prescriptions are verified, not trusted.** Geometry parsed from vendor drawings is
    accepted only if a ray trace reproduces the focal length *and* back focal length printed
    on the same drawing. Ambiguous parses are refused.
@@ -63,7 +64,22 @@ Run `optoparts stats` for live counts.
 5. **Eksma, Lambda Research, Knight Optical**
 6. Broaden catalog coverage and add simulation models for additional optical categories.
 
-Excluded by policy: vendors whose catalog is quote-only (no online price).
+### Specification-only imports
+
+Place the original PDFs in `.cache/catalogs/<vendor>/` with the source URL in
+`<filename>.pdf.url` and `pdftotext -layout` output in `<filename>.pdf.txt`.
+Run from the repository root. Use `--dry-run` to validate without writing.
+
+```sh
+optoparts import filter_catalogs     # chroma, semrock, midopt
+optoparts import hamamatsu_catalog  # detector guides
+optoparts import motion_catalogs    # pi, standa
+optoparts import knight_catalog     # Knight Optical 2022/2023
+optoparts search --category detector --vendor hamamatsu --wavelength 850
+```
+
+These parsers cover selected tables and model designations, not every variant or accessory.
+MidOpt listings use base numbers. Confirm configuration with the supplier.
 
 ## Contributing
 

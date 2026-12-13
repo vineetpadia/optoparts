@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "knight:538FDC50",
+  "vendor": "knight",
+  "part_number": "538FDC50",
+  "title": "Dichroic bandpass filter (538FDC50)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      512.0,
+      565.0
+    ],
+    "center_wavelength_nm": 538.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cut_on_45deg_nm": 490.0,
+      "cut_off_45deg_nm": 518.0,
+      "CWL_45deg_nm": 504.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 33",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=33",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 33,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 41.93
+    }
+  }
+}

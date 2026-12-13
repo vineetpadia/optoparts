@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "knight:WQK1510",
+  "vendor": "knight",
+  "part_number": "WQK1510",
+  "title": "N-BK7 or equivalent window (WQK1510)",
+  "category": "window",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": null,
+    "length_mm": 15.0,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7 or equivalent",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 59",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=59",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 59,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 17.01
+    }
+  }
+}

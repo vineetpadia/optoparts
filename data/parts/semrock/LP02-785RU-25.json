@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "semrock:LP02-785RU-25",
+  "vendor": "semrock",
+  "part_number": "LP02-785RU-25",
+  "title": "Semrock LP02-785RU-25 longpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_laser_nm": 785
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "semrock-raman-optical-filter-catalog-issue-1.1.pdf, PDF page 10",
+      "url": "https://www.idex-hs.com/docs/default-source/catalogs/semrock-raman-optical-filter-catalog-issue-1.1.pdf#page=10",
+      "retrieved_at": "2026-12-13T04:11:04Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

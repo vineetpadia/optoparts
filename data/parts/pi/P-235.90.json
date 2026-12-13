@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pi:P-235.90",
+  "vendor": "pi",
+  "part_number": "P-235.90",
+  "title": "P-235.90 piezo actuator",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "piezo-actuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "closed-loop travel* (μm)": "180"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT131-Positioning-with-Piezo-Systems-Web.pdf, PDF page 153",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT131-Positioning-with-Piezo-Systems-Web.pdf#page=153",
+      "retrieved_at": "2026-12-13T04:10:58Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 153
+  }
+}

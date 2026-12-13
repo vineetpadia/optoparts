@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "knight:FNG0650",
+  "vendor": "knight",
+  "part_number": "FNG0650",
+  "title": "ND-absorptive filter OD 0.6 (FNG0650)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": 2.3,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 0.6,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_546nm_%": 25.0,
+      "OD_reference_nm": 546,
+      "equivalent_glass": "NG5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 40",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=40",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 53.55
+    }
+  }
+}

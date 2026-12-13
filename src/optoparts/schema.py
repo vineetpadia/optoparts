@@ -7,7 +7,7 @@ Conventions
   orientation (for plano-convex: curved side first, i.e. the orientation that focuses
   a collimated beam with least spherical aberration). Radius sign: positive when the
   centre of curvature lies after the surface (+z). ``None`` = flat.
-* Every part MUST carry a real, purchasable price. Quote-only items are rejected.
+* Offers require positive prices. Spec-only catalog components have no offer.
 """
 from __future__ import annotations
 
@@ -121,11 +121,11 @@ class WaveplateSpec(BaseModel):
 # Catalogue-only component categories (searchable / BOM-able, not ray traced).
 COMPONENT_CATEGORIES = (
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector",
 )
 ComponentCategory = Literal[
     "filter", "beamsplitter", "polarizer", "window", "prism", "asphere", "cylindrical-lens",
-    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens",
+    "oap-mirror", "grating", "objective", "fiber-collimator", "optomechanics", "imaging-lens", "detector",
 ]
 
 
@@ -162,7 +162,7 @@ class Part(BaseModel):
     title: str
     category: Literal["lens", "mirror", "waveplate"] | ComponentCategory
     family: str | None = None
-    offer: Offer
+    offer: Offer | None
     coating: Coating | None = None
     lens: LensSpec | None = None
     mirror: MirrorSpec | None = None
@@ -173,6 +173,9 @@ class Part(BaseModel):
 
     @model_validator(mode="after")
     def _spec_matches_category(self):
+        if self.offer is None and (self.category not in COMPONENT_CATEGORIES or not any(
+                s.kind == 'catalog-pdf' and s.url for s in self.sources)):
+            raise ValueError('spec-only parts require a component category and PDF source')
         if self.category == "lens" and self.lens is None:
             raise ValueError("lens part without lens spec")
         if self.category == "mirror" and self.mirror is None:

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pi:N-472.120",
+  "vendor": "pi",
+  "part_number": "N-472.120",
+  "title": "N-472.120 linear actuator",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-actuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel range (mm)": "7.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf, PDF page 93",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf#page=93",
+      "retrieved_at": "2026-12-13T04:11:13Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 93
+  }
+}

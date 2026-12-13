@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "pi:N-480.220RU",
+  "vendor": "pi",
+  "part_number": "N-480.220RU",
+  "title": "N-480.220RU linear actuator",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-actuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf, PDF page 97",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf#page=97",
+      "retrieved_at": "2026-12-13T04:11:13Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 97
+  }
+}

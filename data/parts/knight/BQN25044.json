@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "knight:BQN25044",
+  "vendor": "knight",
+  "part_number": "BQN25044",
+  "title": "50:50 plate beamsplitter (BQN25044)",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": null,
+    "width_mm": 15.0,
+    "height_mm": null,
+    "length_mm": 25.0,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflection_%": 50,
+      "transmission_%": 50
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 70",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=70",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 70,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 47.95
+    }
+  }
+}

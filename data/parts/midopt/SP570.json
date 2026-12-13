@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "midopt:SP570",
+  "vendor": "midopt",
+  "part_number": "SP570",
+  "title": "MidOpt SP570 Blue-Green Shortpass",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "shortpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      410.0,
+      560.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "173220-product-guide-2024.pdf, PDF page 12",
+      "url": "https://ftp.stemmer-imaging.com/webdavs/docmanager/173220-product-guide-2024.pdf#page=12",
+      "retrieved_at": "2026-12-13T04:11:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 12
+  }
+}

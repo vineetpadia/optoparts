@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pi:H-840.G2",
+  "vendor": "pi",
+  "part_number": "H-840.G2",
+  "title": "H-840.G2 hexapod",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "hexapod",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X, Y, Z, θX, θY, θZ",
+      "travel range* x, y (mm)": "±50",
+      "travel range* z (mm)": "±25",
+      "travel range* θx, θy (°)": "±15",
+      "travel range* θz (°)": "±30"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT136-Hexapod-Positioning-Systems.pdf, PDF page 63",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT136-Hexapod-Positioning-Systems.pdf#page=63",
+      "retrieved_at": "2026-12-13T04:11:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 63
+  }
+}

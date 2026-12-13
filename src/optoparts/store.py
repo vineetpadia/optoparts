@@ -75,18 +75,22 @@ def price_age(retrieved_at: str) -> tuple[int, bool]:
 
 
 def summary(d: dict) -> dict:
+    offer = d.get('offer') or {}
+    pdf = next((src for src in d.get('sources', []) if src.get('kind') == 'catalog-pdf'), {})
     s = {"id": d["id"], "title": d["title"], "category": d["category"],
-         "price": d["offer"]["unit_price"], "currency": d["offer"]["currency"],
-         "catalog_price": any(src.get("kind") == "catalog-pdf" for src in d.get("sources", [])),
-         "price_retrieved_at": d["offer"]["retrieved_at"], "in_stock": d["offer"].get("in_stock"),
-         "url": d["offer"]["url"]}
+         "price": offer.get('unit_price'), "currency": offer.get('currency'),
+         "spec_only": not offer, "catalog_price": bool(offer and pdf),
+         "price_retrieved_at": offer.get('retrieved_at'), "in_stock": offer.get('in_stock'),
+         "url": offer.get('url') or pdf.get('url')}
+    if historical := d.get('checks', {}).get('historical_price'):
+        s['historical_price'] = historical
     if d["category"] == "lens":
         L = d["lens"]
         s.update(lens_type=L["lens_type"], efl_mm=L["efl_mm"], diameter_mm=L["diameter_mm"],
                  materials=L.get("materials"))
     elif d.get("component"):
         C = d["component"]
-        if d['category'] == 'imaging-lens':
+        if d['category'] == 'imaging-lens' or not offer:
             s['attributes'] = C.get('attributes', {})
         s.update({k: C.get(k) for k in ("subtype", "diameter_mm", "width_mm", "height_mm", "length_mm", "thickness_mm", "material",
                                          "wavelength_range_nm", "center_wavelength_nm", "bandwidth_nm",
@@ -101,7 +105,7 @@ def summary(d: dict) -> dict:
                  substrate=M.get("substrate"))
     c = d.get("coating") or {}
     s["coating"] = c.get("kind")
-    s["price_age_days"], s["price_stale"] = price_age(d["offer"]["retrieved_at"])
+    s["price_age_days"], s["price_stale"] = price_age(offer['retrieved_at']) if offer else (None, None)
     s["coating_bands"] = [f"{b['min_nm']:g}-{b['max_nm']:g} nm {b['spec']}" for b in c.get("bands", [])]
     return s
 
@@ -131,9 +135,14 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
            wavelength_nm: float | None = None, material: str | None = None,
            max_price: float | None = None, text: str | None = None,
            sort: str = "price", limit: int = 20, subtype: str | None = None,
-           mount: str | None = None, magnification_x: float | None = None) -> dict:
+           mount: str | None = None, magnification_x: float | None = None,
+           priced_only: bool = False, vendor: str | None = None) -> dict:
     hits = []
     for d in load_all():
+        if vendor and d['vendor'].casefold() != vendor.casefold():
+            continue
+        if (priced_only or max_price is not None) and not d.get('offer'):
+            continue
         if category and d["category"] != category:
             continue
         spec = d.get("lens") or d.get("mirror") or d.get("component") or d.get("waveplate") or {}
@@ -173,7 +182,7 @@ def search(category: str | None = None, lens_type: str | None = None, mirror_sha
     if sort == "efl" and efl_mm is not None:
         hits.sort(key=lambda d: abs((d.get("lens") or d.get("mirror") or d["component"])["efl_mm"] - efl_mm))
     else:
-        hits.sort(key=lambda d: d["offer"]["unit_price"])
+        hits.sort(key=lambda d: d['offer']['unit_price'] if d.get('offer') else float('inf'))
     return {"total": len(hits), "results": [summary(d) for d in hits[:limit]]}
 
 
@@ -191,5 +200,6 @@ def stats() -> dict:
             k = d["category"] + ":" + (d.get("component") or {}).get("subtype", "?")
         by[k] = by.get(k, 0) + 1
     vendors = sorted({d["vendor"] for d in parts})
-    oldest = min((d["offer"]["retrieved_at"] for d in parts), default=None)
-    return {"parts": len(parts), "vendors": vendors, "by_type": by, "oldest_price_snapshot": oldest}
+    prices = [d['offer']['retrieved_at'] for d in parts if d.get('offer')]
+    oldest = min(prices, default=None)
+    return {"parts": len(parts), "priced": len(prices), "spec_only": len(parts) - len(prices), "vendors": vendors, "by_type": by, "oldest_price_snapshot": oldest}

@@ -50,7 +50,8 @@ def run(vendor: str, items: Iterable[tuple[str, Callable[[], Part | None]]], ver
         if not dry_run:
             store.save(part)
         ok += 1
-        print(f"  ok   {key}  {part.offer.unit_price} {part.offer.currency}", file=sys.stderr, flush=True)
+        price = f'{part.offer.unit_price} {part.offer.currency}' if part.offer else 'spec only'
+        print(f"  ok   {key}  {price}", file=sys.stderr, flush=True)
     report = {"vendor": vendor, "finished_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "imported": ok, "out_of_scope": out_of_scope,
               "skipped": dict(reasons.most_common()), "skip_examples": examples}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "knight:900DIW12",
+  "vendor": "knight",
+  "part_number": "900DIW12",
+  "title": "900 nm interference bandpass filter (900DIW12)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 900.0,
+    "bandwidth_nm": 60.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "peak_transmission_%": 70.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 29",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=29",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 29,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 58.24
+    }
+  }
+}

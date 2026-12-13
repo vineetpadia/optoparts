@@ -16,7 +16,7 @@ import sys
 
 def vendors() -> list[str]:
     from . import importers
-    return sorted(m.name for m in pkgutil.iter_modules(importers.__path__) if m.name != "base")
+    return sorted(m.name for m in pkgutil.iter_modules(importers.__path__) if m.name != "base" and not m.name.startswith('_'))
 
 
 def main(argv=None) -> None:
@@ -35,6 +35,8 @@ def main(argv=None) -> None:
     sub.add_parser("stats")
     s = sub.add_parser("search")
     s.add_argument("--category")
+    s.add_argument('--vendor')
+    s.add_argument('--priced-only', action='store_true')
     s.add_argument("--subtype")
     s.add_argument("--mount")
     s.add_argument("--magnification", type=float)
@@ -54,6 +56,7 @@ def main(argv=None) -> None:
         print(json.dumps(store.search(category=a.category, subtype=a.subtype, lens_type=a.lens_type, efl_mm=a.efl,
                                       diameter_mm=a.diameter, wavelength_nm=a.wavelength,
                                       mount=a.mount, magnification_x=a.magnification,
+                                      priced_only=a.priced_only, vendor=a.vendor,
                                       max_price=a.max_price, text=a.text, limit=a.limit), indent=2))
     elif a.cmd == "serve":
         from .mcp_server import main as serve

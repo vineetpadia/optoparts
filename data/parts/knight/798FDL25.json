@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "knight:798FDL25",
+  "vendor": "knight",
+  "part_number": "798FDL25",
+  "title": "Dichroic longpass filter (798FDL25)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 798.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cut_on_45deg_nm": 751.0,
+      "transmission": ">95%"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 35",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=35",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 26.11
+    }
+  }
+}

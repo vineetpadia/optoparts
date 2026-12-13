@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pi:N-765.060",
+  "vendor": "pi",
+  "part_number": "N-765.060",
+  "title": "N-765.060 vertical stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "vertical-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "Z",
+      "travel range (mm)": "6.5",
+      "sensor resolution (nm)": "0.5",
+      "load capacity (N)": "25"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf, PDF page 49",
+      "url": "https://www.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/CAT/PI-CAT135E-Precision-and-Dynamics-with-Piezo-Motor-Stages-Web.pdf#page=49",
+      "retrieved_at": "2026-12-13T04:11:13Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 49
+  }
+}

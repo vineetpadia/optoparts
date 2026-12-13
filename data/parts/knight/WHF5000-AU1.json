@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "knight:WHF5000-AU1",
+  "vendor": "knight",
+  "part_number": "WHF5000-AU1",
+  "title": "UV fused silica window (WHF5000-AU1)",
+  "category": "window",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flat",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "AR coated (248-400nm) Both sides"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 61",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=61",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 61,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 109.9
+    }
+  }
+}

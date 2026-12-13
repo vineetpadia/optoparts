@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "semrock:FBP01-450/16-12.5",
+  "vendor": "semrock",
+  "part_number": "FBP01-450/16-12.5",
+  "title": "Semrock FBP01-450/16-12.5 bandpass filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 450.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_bandwidth_nm": 16
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "smk-essential-performance-catalog.pdf, PDF page 7",
+      "url": "https://www.idex-hs.com/docs/default-source/catalogs/smk-essential-performance-catalog.pdf#page=7",
+      "retrieved_at": "2026-12-13T04:10:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

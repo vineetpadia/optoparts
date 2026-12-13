@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "hamamatsu:S3932",
+  "vendor": "hamamatsu",
+  "part_number": "S3932",
+  "title": "Position sensitive detector S3932",
+  "category": "detector",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "psd",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      320.0,
+      1100.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "dimensions": 1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "psd_kpsd0001e.pdf, PDF page 5",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/psd_kpsd0001e.pdf#page=5",
+      "retrieved_at": "2026-12-13T04:11:12Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

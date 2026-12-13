@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "knight:500FDS25",
+  "vendor": "knight",
+  "part_number": "500FDS25",
+  "title": "Dichroic shortpass filter (500FDS25)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "shortpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 500.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "cut_on_nm": 710.0,
+      "cut_off_45deg_nm": 543.0,
+      "cut_on_45deg_nm": 670.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "KO_Catalogue_2020.pdf, PDF page 34",
+      "url": "https://catalogue.knightoptical.com/KO_Catalogue_2020.pdf#page=34",
+      "retrieved_at": "2026-12-13T04:10:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 34,
+    "historical_price": {
+      "currency": "USD",
+      "edition": "2022/2023",
+      "unit_price": 26.11
+    }
+  }
+}
