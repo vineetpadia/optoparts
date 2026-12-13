@@ -1,0 +1,673 @@
+{
+  "vendor": "castech",
+  "kind": "catalog_family_specifications",
+  "orderable_skus": false,
+  "note": "Templates contain unselected options. Main catalog tables are typical specifications. One-element wavelength and aperture arrays are nominal; two elements are interval endpoints.",
+  "sources": [
+    {
+      "filename": "Fiber-Free Space Isolators_CASTECH.pdf",
+      "sha256": "a28f735ca5ba6ee065099ef116d47241462f17132bdbfaaf6e3785c4925e805d",
+      "rows": [
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A01",
+          "fiber": "PM",
+          "center_options_nm": [
+            1030,
+            1064,
+            1080
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A17",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A18",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A22",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A23",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A24",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 20.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A13",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 30.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A02",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 50.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A03",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 50.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A21",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 50.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-D-d-A10",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 50.0,
+          "insertion_loss_lte_db": 0.6,
+          "peak_isolation_gt_db": 50
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A04",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 70.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-D-d-A11",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 100.0,
+          "insertion_loss_lte_db": 0.6,
+          "peak_isolation_gt_db": 50
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A05",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 120.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A20",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 120.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A06",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 200.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-S-d-A16",
+          "fiber": "PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 200.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-EB-p-f-λ-e-b-D-d-A19",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 200.0,
+          "insertion_loss_lte_db": 0.6,
+          "peak_isolation_gt_db": 50
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-WLP-p-f-λ-e-b-S-d-A09",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 50.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-WLP-p-f-λ-e-b-S-d-A07",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 120.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-FF-p-f-λ-e-b-S-d-A14",
+          "fiber": "PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 0.3,
+          "insertion_loss_lte_db": 1.5,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-FF-p-f-λ-e-b-S-d-A08",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 70.0,
+          "insertion_loss_lte_db": 0.4,
+          "peak_isolation_gt_db": 35
+        },
+        {
+          "pdf_page": 2,
+          "family": "fiber-free-space-isolator",
+          "template": "HPISO-FF-p-f-λ-e-b-D-d-A12",
+          "fiber": "Non-PM",
+          "center_options_nm": [
+            1064
+          ],
+          "max_average_power_w": 100.0,
+          "insertion_loss_lte_db": 0.6,
+          "peak_isolation_gt_db": 50
+        }
+      ]
+    },
+    {
+      "filename": "RF Drivers_CASTECH.pdf",
+      "sha256": "fac16c20076c656c9049cad372222d0453697dd731776794e45509c41ed03f77",
+      "rows": [
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-FA-f-vpt-1me-AF",
+          "power_range_w": [
+            2.0,
+            30.0
+          ],
+          "frequency_options_mhz": [
+            27.12,
+            40.68,
+            68.0,
+            80.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-FB-f-vpt-bme-AF",
+          "power_range_w": [
+            50.0,
+            100.0
+          ],
+          "frequency_options_mhz": [
+            27.12,
+            40.68,
+            68.0,
+            80.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-FD-f-vpt-1me-AF",
+          "power_range_w": [
+            2.0,
+            30.0
+          ],
+          "frequency_options_mhz": [
+            27.12,
+            40.68,
+            68.0,
+            80.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-FE-f-vpt-1me-AF",
+          "power_range_w": [
+            0.5,
+            4.0
+          ],
+          "frequency_options_mhz": [
+            200.0,
+            250.0,
+            300.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-FG-f-vpt-bme-AF",
+          "power_range_w": [
+            0.5,
+            4.0
+          ],
+          "frequency_options_mhz": [
+            100.0,
+            200.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-TA-f-vpt-1me-AF",
+          "power_range_w": [
+            0.5,
+            2.0
+          ],
+          "frequency_range_mhz": [
+            70.0,
+            91.0
+          ]
+        },
+        {
+          "pdf_page": 2,
+          "family": "rf-driver",
+          "template": "CARD-TE-f-vpt-1me-AF",
+          "power_range_w": [
+            0.5,
+            4.0
+          ],
+          "frequency_range_mhz": [
+            70.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "castech-laser components 2025-2026.pdf",
+      "sha256": "c572e92a2268d917b9f13f49e445c9ea7f66e401f683a50140be3bbd9d01b377",
+      "rows": [
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            355,
+            422
+          ],
+          "active_aperture_mm": [
+            1.0,
+            3.0
+          ],
+          "frequency_mhz": 100,
+          "frequency_plus_minus_mhz": 25,
+          "material_code": "CQ"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            532,
+            780
+          ],
+          "active_aperture_mm": [
+            1.0,
+            3.0
+          ],
+          "frequency_mhz": 110,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            532,
+            1064
+          ],
+          "active_aperture_mm": [
+            1.0,
+            3.0
+          ],
+          "frequency_mhz": 200,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            532
+          ],
+          "active_aperture_mm": [
+            2.0
+          ],
+          "frequency_mhz": 80,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            633
+          ],
+          "active_aperture_mm": [
+            1.0,
+            3.0
+          ],
+          "frequency_mhz": 20,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            633
+          ],
+          "active_aperture_mm": [
+            1.0,
+            3.0
+          ],
+          "frequency_mhz": 40,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            1064
+          ],
+          "active_aperture_mm": [
+            1.0
+          ],
+          "frequency_mhz": 70,
+          "frequency_plus_minus_mhz": 15,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 19,
+          "family": "acousto-optic-frequency-shifter",
+          "wavelength_nm": [
+            1550
+          ],
+          "active_aperture_mm": [
+            1.5
+          ],
+          "frequency_mhz": 80,
+          "frequency_plus_minus_mhz": null,
+          "material_code": "TE"
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1064
+          ],
+          "frequency_options_mhz": [
+            100,
+            120
+          ],
+          "insertion_loss_lte_db": 1.2,
+          "extinction_ratio_gt_db": 45,
+          "fiber": "10/125",
+          "rise_fall_lte_ns": 45
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1064
+          ],
+          "frequency_options_mhz": [
+            200
+          ],
+          "insertion_loss_lte_db": 2.0,
+          "extinction_ratio_gt_db": 45,
+          "fiber": "PM980-XP",
+          "rise_fall_lt_ns": 10
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1064
+          ],
+          "frequency_options_mhz": [
+            200
+          ],
+          "insertion_loss_lte_db": 2.0,
+          "extinction_ratio_gt_db": 45,
+          "fiber": "PM10/125",
+          "rise_fall_lte_ns": 10
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1064
+          ],
+          "frequency_options_mhz": [
+            250
+          ],
+          "insertion_loss_lte_db": 2.5,
+          "extinction_ratio_gt_db": 45,
+          "fiber": "PM980-XP",
+          "rise_fall_lte_ns": 8
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1064
+          ],
+          "frequency_options_mhz": [
+            300
+          ],
+          "insertion_loss_lte_db": 3.0,
+          "extinction_ratio_gt_db": 45,
+          "fiber": "PM980-XP",
+          "rise_fall_lte_ns": 6
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1550
+          ],
+          "frequency_options_mhz": [
+            80
+          ],
+          "insertion_loss_lte_db": 3.0,
+          "extinction_ratio_gt_db": 55,
+          "fiber": "PM1550-XP",
+          "rise_fall_lte_ns": 40
+        },
+        {
+          "pdf_page": 21,
+          "family": "fiber-coupled-acousto-optic-modulator",
+          "wavelength_nm": [
+            1550
+          ],
+          "frequency_options_mhz": [
+            200
+          ],
+          "insertion_loss_lte_db": 3.0,
+          "extinction_ratio_gt_db": 55,
+          "fiber": "PM1550-XP",
+          "rise_fall_lt_ns": 10
+        },
+        {
+          "pdf_page": 22,
+          "family": "multi-channel-acousto-optic-modulator",
+          "wavelength_nm": [
+            370
+          ],
+          "aperture_mm": [
+            0.2,
+            1.0
+          ],
+          "frequency_mhz": 100,
+          "channels": 5,
+          "channel_crosstalk_gt_db": 20,
+          "diffraction_efficiency_gte_percent": 70
+        },
+        {
+          "pdf_page": 22,
+          "family": "multi-channel-acousto-optic-modulator",
+          "wavelength_nm": [
+            355
+          ],
+          "aperture_mm": [
+            0.2,
+            1.0
+          ],
+          "frequency_mhz": 200,
+          "channels": 10,
+          "channel_crosstalk_gt_db": 20,
+          "diffraction_efficiency_gte_percent": 70
+        },
+        {
+          "pdf_page": 22,
+          "family": "multi-channel-acousto-optic-modulator",
+          "wavelength_nm": [
+            355
+          ],
+          "aperture_mm": [
+            0.2,
+            1.0
+          ],
+          "frequency_mhz": 200,
+          "channels": 16,
+          "channel_crosstalk_gt_db": 20,
+          "diffraction_efficiency_gte_percent": 70
+        },
+        {
+          "pdf_page": 22,
+          "family": "multi-channel-acousto-optic-modulator",
+          "wavelength_nm": [
+            355
+          ],
+          "aperture_mm": [
+            0.2,
+            1.0
+          ],
+          "frequency_mhz": 200,
+          "channels": 24,
+          "channel_crosstalk_gt_db": 20,
+          "diffraction_efficiency_gte_percent": 70
+        }
+      ]
+    }
+  ]
+}
