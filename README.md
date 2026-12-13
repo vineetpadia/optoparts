@@ -1,5 +1,7 @@
 # optoparts
 
+**[Open the parametric parts catalog](https://vineetpadia.github.io/optoparts/)** · [Lenses](https://vineetpadia.github.io/optoparts/?category=lens) · [Filters with spectra](https://vineetpadia.github.io/optoparts/?category=filter&curve=1) · [Optomechanics](https://vineetpadia.github.io/optoparts/?category=optomechanics)
+
 An open, agent-friendly database of optical parts and detector specifications, with verified optical
 prescriptions, real prices, an MCP server and a built-in ray tracer, so AI agents can find
 parts, design a system out of them, simulate it, and produce a bill of materials.
@@ -136,6 +138,21 @@ using the `catalogs` extra. To build an offline SQLite index from the JSON alone
   Respect robots.txt, use `optoparts.http.fetch` (rate limiting + cache), never bypass bot
   protection, and verify geometry against an independent stated quantity.
 * Don't commit vendor files (PDF/ZMX); store only derived facts plus source URLs.
+
+## Browser catalog
+
+Select a product family to load its standard columns and parameters. Checked values in a single list are alternatives; separate lists and numeric bounds are applied together. Missing specifications do not match a required value. Wavelength screening uses reported intervals, exact center wavelengths or stated design wavelengths—not a guarantee of optical performance. Prices sort within currency groups, without exchange-rate conversions.
+
+Choose **Columns** to change the table or **Add parameter** to filter other specifications. Open a part number for the source records, lens surfaces or available spectral data. Select up to four rows to compare, bookmark parts in this browser, or export the entire filtered result set as CSV. The URL records the current filters; bookmarks and comparison selections stay local.
+
+To preview after installing the project, run from a Git checkout:
+
+```bash
+python scripts/build_explorer.py
+python -m http.server 8000 --directory _site
+```
+
+GitHub Actions builds and publishes the static site from `master`. The build validates all part records, uses committed public spectra only, and excludes local vendor downloads and generated databases. No application server or API key is required.
 
 ## Install
 

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Optoparts | Parametric part search</title>
+    <meta
+      name="description"
+      content="Filter and compare optical components by engineering specifications, supplier, part number and price. Inspect prescriptions and transmission curves."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="optics.js"></script>
+    <script defer src="shared.js"></script>
+    <script defer src="catalog.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="controls.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="mark.svg" alt="" width="31" height="31" />Optoparts</a>
+      <form id="lookup" role="search">
+        <input
+          type="search"
+          id="query"
+          placeholder="Search part number, keyword, supplier, or material"
+          aria-label="Catalog search"
+          autocomplete="off"
+        /><kbd>/</kbd><button aria-label="Search"><i data-i="search"></i></button>
+      </form>
+      <div class="spacer"></div>
+      <button id="saved"><i data-i="bookmark"></i>Saved <span id="savedN">0</span></button>
+      <a
+        class="repo"
+        href="https://github.com/vineetpadia/optoparts"
+        aria-label="GitHub repository"
+        target="_blank"
+        rel="noopener"
+        ><i data-i="github"></i>GitHub<i data-i="external"></i
+      ></a>
+    </header>
+    <main>
+      <div id="shade" hidden></div>
+      <aside id="filters" aria-label="Product index">
+        <div class="indexTitle">
+          Product index<button id="hideFilters" class="mobile" aria-label="Close product index">
+            <i data-i="close"></i>
+          </button>
+        </div>
+        <button id="explore"><i data-i="list"></i>All components <small id="count">…</small></button>
+        <nav id="cats"></nav>
+        <div class="foot">
+          <span id="totals"></span><br /><a
+            href="https://github.com/vineetpadia/optoparts/blob/master/DATA_LICENSE"
+            >Data license</a
+          >
+          · <a href="https://github.com/vineetpadia/optoparts/issues">Report an issue</a>
+        </div>
+      </aside>
+      <section class="catalog">
+        <div class="context">
+          <button id="showFilters" class="mobile secondary"><i data-i="list"></i>Index</button>
+          <h1 id="heading">All components</h1>
+          <span id="found" role="status">Loading catalog…</span>
+          <div class="spacer"></div>
+          <button class="link" id="reset">Clear filters</button
+          ><button class="secondary" id="toggleFilters" aria-expanded="true">
+            <i data-i="sliders"></i><span>Hide filters</span>
+          </button>
+        </div>
+        <div id="filterPanel">
+          <div id="bins" aria-label="Parametric filters"></div>
+          <div class="flags">
+            <label><input id="priced" type="checkbox" />With price</label
+            ><label><input id="stock" type="checkbox" />In stock at retrieval</label>
+            <label><input id="curve" type="checkbox" />With spectrum</label>
+            <div class="cap">
+              <label for="maxPrice">Max price</label
+              ><select id="currency" aria-label="Currency">
+                <option>USD</option>
+                <option>EUR</option></select
+              ><input id="maxPrice" type="number" step="any" min="0" placeholder="Any" />
+            </div>
+            <div class="spacer"></div>
+            <button id="addSpec" class="link">+ Add parameter</button>
+          </div>
+        </div>
+        <div id="chips"></div>
+        <div class="tools">
+          <button id="compare" class="primary">
+            <i data-i="compare"></i>Compare (<span id="compareN">0</span>)
+          </button>
+          <button class="secondary" id="columns"><i data-i="columns"></i>Columns</button>
+          <button class="secondary" id="download" title="Download all filtered results as CSV">
+            <i data-i="download"></i>Export CSV
+          </button>
+          <div class="spacer"></div>
+          <label class="pageSize"
+            >Rows
+            <select id="pageSize">
+              <option>25</option>
+              <option selected>50</option>
+              <option>100</option>
+            </select></label
+          >
+          <div id="pages"></div>
+        </div>
+        <div id="items" tabindex="0" aria-label="Matching parts" aria-busy="true">
+          <noscript>Enable JavaScript to browse this catalog.</noscript>
+        </div>
+        <footer>
+          ¹ Prices and stock are snapshots, not live quotes. A dash indicates missing data. Select a part
+          number for specifications and sources.
+        </footer>
+      </section>
+    </main>
+    <dialog id="panel"></dialog>
+    <div id="notice" role="status" hidden></div>
+  </body>
+</html>

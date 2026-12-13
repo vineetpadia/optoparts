@@ -1,0 +1,55 @@
+name: Publish parts catalog
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'web/**'
+      - 'data/parts/**'
+      - 'data/spectra/**'
+      - 'data/vendor_spectra/**'
+      - 'src/optoparts/**'
+      - 'scripts/build_explorer.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy 'pydantic>=2' pyyaml pytest
+      - name: Test builder and validate catalog
+        env:
+          PYTHONPATH: src
+        run: |
+          for file in web/*.js; do node --check "$file"; done
+          python -m pytest -q tests/test_build_explorer.py
+          python scripts/build_explorer.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - uses: actions/deploy-pages@v5
+        id: deployment
