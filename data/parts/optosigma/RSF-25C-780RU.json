@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:RSF-25C-780RU",
+  "vendor": "optosigma",
+  "part_number": "RSF-25C-780RU",
+  "title": "Raman edge filter, 780 nm laser",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.5,
+    "clear_aperture_mm": 22.0,
+    "material": null,
+    "wavelength_range_nm": [
+      790.1,
+      1008.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": 6.0,
+    "efl_mm": null,
+    "attributes": {
+      "laser_wavelength_nm": 780,
+      "average_OD": 6,
+      "transmission_%": ">90"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 39",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=39",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 39
+  }
+}

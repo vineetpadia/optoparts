@@ -33,7 +33,7 @@ def main(argv=None) -> None:
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("import", help="optoparts import <vendor> ...")
     sub.add_parser("stats")
-    sub.add_parser('spectrum', help='Read digitized catalog transmission samples').add_argument('part_id')
+    sub.add_parser('spectrum', help='Read vendor or digitized transmission samples').add_argument('part_id')
     s = sub.add_parser("search")
     s.add_argument("--category")
     s.add_argument('--vendor')
@@ -57,7 +57,7 @@ def main(argv=None) -> None:
     elif a.cmd == 'spectrum':
         record = store.spectrum(a.part_id)
         if not record:
-            p.error(f'no digitized plot for {a.part_id}')
+            p.error(f'no spectrum for {a.part_id}')
         print(json.dumps(record))
     elif a.cmd == "search":
         print(json.dumps(store.search(category=a.category, subtype=a.subtype, lens_type=a.lens_type, efl_mm=a.efl,

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SDM490S",
+  "vendor": "optosigma",
+  "part_number": "SDM490S",
+  "title": "Sharp cut dichroic mirror, 490 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": 26.0,
+    "height_mm": 38.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 490.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "clear_aperture_mm": "23 × 33 ellipse",
+      "reflectance_by_nm_%": "450-482: >99",
+      "transmission_by_nm_%": "499-630: average >90, 630-655: >75"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 40",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=40",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40
+  }
+}

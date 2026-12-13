@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:ALHN-50.8-5",
+  "vendor": "optosigma",
+  "part_number": "ALHN-50.8-5",
+  "title": "Adjustable lens holder (ALHN-50.8-5)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "adjustable-lens-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 50.8,
+      "optic_thickness_min_mm": 0,
+      "optic_thickness_max_mm": 28,
+      "adjustment_axes": 5,
+      "mount": "Plate",
+      "centering_diameter_mm": 6,
+      "focus_plus_minus_mm": 3
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lens-Holders.pdf, PDF page 8",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Lens-Holders.pdf#page=8",
+      "retrieved_at": "2026-12-13T04:11:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

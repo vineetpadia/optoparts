@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:NPCH-10-2660",
+  "vendor": "optosigma",
+  "part_number": "NPCH-10-2660",
+  "title": "Non-polarizing cube half mirror NPCH-10-2660",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-nonpolarizing",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": 10.0,
+    "length_mm": 10.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Synthetic fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 266.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "transmission_%": "50±10"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beamsplitters.pdf, PDF page 4",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beamsplitters.pdf#page=4",
+      "retrieved_at": "2026-12-13T03:56:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

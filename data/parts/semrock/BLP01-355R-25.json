@@ -20,14 +20,18 @@
     "thickness_mm": null,
     "clear_aperture_mm": null,
     "material": null,
-    "wavelength_range_nm": null,
+    "wavelength_range_nm": [
+      364.9,
+      900.0
+    ],
     "center_wavelength_nm": null,
     "bandwidth_nm": null,
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
     "attributes": {
-      "nominal_laser_nm": 355
+      "nominal_laser_nm": 355.0,
+      "passband_average_transmission": ">93%"
     }
   },
   "sources": [
@@ -36,6 +40,12 @@
       "note": "semrock-raman-optical-filter-catalog-issue-1.1.pdf, PDF page 13",
       "url": "https://www.idex-hs.com/docs/default-source/catalogs/semrock-raman-optical-filter-catalog-issue-1.1.pdf#page=13",
       "retrieved_at": "2026-12-13T04:11:04Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "smk-essential-performance-catalog.pdf, PDF page 9",
+      "url": "https://www.idex-hs.com/docs/default-source/catalogs/smk-essential-performance-catalog.pdf#page=9",
+      "retrieved_at": "2026-12-13T04:10:59Z"
     }
   ],
   "checks": {

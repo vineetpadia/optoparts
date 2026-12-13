@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SSH-25RA",
+  "vendor": "optosigma",
+  "part_number": "SSH-25RA",
+  "title": "Automatic shutter (SSH-25RA)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "automatic-shutter",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 25.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Specialized-Holders.pdf, PDF page 20",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Specialized-Holders.pdf#page=20",
+      "retrieved_at": "2026-12-13T04:11:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

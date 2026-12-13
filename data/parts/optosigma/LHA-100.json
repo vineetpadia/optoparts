@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:LHA-100",
+  "vendor": "optosigma",
+  "part_number": "LHA-100",
+  "title": "V groove lens holder (LHA-100)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "v-groove-lens-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_min_mm": 20,
+      "optic_diameter_max_mm": 101.6,
+      "optic_thickness_min_mm": 1,
+      "optic_thickness_max_mm": 7
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lens-Holders.pdf, PDF page 9",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Lens-Holders.pdf#page=9",
+      "retrieved_at": "2026-12-13T04:11:54Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

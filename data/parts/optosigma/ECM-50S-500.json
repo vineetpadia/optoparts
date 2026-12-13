@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:ECM-50S-500",
+  "vendor": "optosigma",
+  "part_number": "ECM-50S-500",
+  "title": "Color correction filter, 626 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "color-correction",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 626.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_transmission_400-600nm_%": 82.7,
+      "transmission_600nm_%": "About 50",
+      "long_absorption_limit_nm": 766,
+      "long_limit_transmission_%": "<0.3",
+      "average_transmission_766-1200nm_%": "<0.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 29",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=29",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 29
+  }
+}

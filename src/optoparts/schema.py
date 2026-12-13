@@ -20,7 +20,7 @@ SCHEMA_VERSION = 1
 
 
 class Source(BaseModel):
-    kind: Literal["storefront-api", "storefront-html", "drawing-pdf", "zemax", "catalog-pdf", "manual"]
+    kind: Literal["storefront-api", "storefront-html", "drawing-pdf", "zemax", "catalog-pdf", "catalog-json", "manual"]
     note: str | None = None
     url: str
     retrieved_at: datetime
@@ -174,8 +174,8 @@ class Part(BaseModel):
     @model_validator(mode="after")
     def _spec_matches_category(self):
         if self.offer is None and (self.category not in COMPONENT_CATEGORIES or not any(
-                s.kind in ('catalog-pdf', 'zemax') and s.url for s in self.sources)):
-            raise ValueError('spec-only parts require a component category and PDF or Zemax source')
+                s.kind in ('catalog-pdf', 'catalog-json', 'zemax') and s.url for s in self.sources)):
+            raise ValueError('spec-only parts require a component category and PDF, catalog JSON or Zemax source')
         if self.category == "lens" and self.lens is None:
             raise ValueError("lens part without lens spec")
         if self.category == "mirror" and self.mirror is None:

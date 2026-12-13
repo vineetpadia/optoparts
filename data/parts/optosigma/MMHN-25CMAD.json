@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:MMHN-25CMAD",
+  "vendor": "optosigma",
+  "part_number": "MMHN-25CMAD",
+  "title": "Mirror adapter (MMHN-25CMAD)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "mirror-adapter",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 25,
+      "alternate_optic_diameter_mm": 25.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirror-Holders.pdf, PDF page 14",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Mirror-Holders.pdf#page=14",
+      "retrieved_at": "2026-12-13T04:11:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

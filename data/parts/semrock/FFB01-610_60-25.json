@@ -20,14 +20,19 @@
     "thickness_mm": null,
     "clear_aperture_mm": null,
     "material": null,
-    "wavelength_range_nm": null,
+    "wavelength_range_nm": [
+      580.0,
+      640.0
+    ],
     "center_wavelength_nm": 610.0,
-    "bandwidth_nm": null,
+    "bandwidth_nm": 69.0,
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
     "attributes": {
-      "nominal_bandwidth_nm": 60
+      "nominal_bandwidth_nm": 60,
+      "gmbw_nm": 60.0,
+      "passband_average_transmission": ">93%"
     }
   },
   "sources": [

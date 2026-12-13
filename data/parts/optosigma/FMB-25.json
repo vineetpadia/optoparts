@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:FMB-25",
+  "vendor": "optosigma",
+  "part_number": "FMB-25",
+  "title": "Flip mount (FMB-25)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "flip-mount",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "repeatability_urad": 25,
+      "weight_kg": 0.04
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirror-Holders.pdf, PDF page 11",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Mirror-Holders.pdf#page=11",
+      "retrieved_at": "2026-12-13T04:11:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

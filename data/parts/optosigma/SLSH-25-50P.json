@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLSH-25-50P",
+  "vendor": "optosigma",
+  "part_number": "SLSH-25-50P",
+  "title": "Sapphire plano-convex lens SLSH-25-50P",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Sapphire",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 50.0,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lenses.pdf, PDF page 59",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Lenses.pdf#page=59",
+      "retrieved_at": "2026-12-13T03:56:38Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 59
+  }
+}

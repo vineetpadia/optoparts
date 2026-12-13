@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:CSMH-15-405",
+  "vendor": "optosigma",
+  "part_number": "CSMH-15-405",
+  "title": "Dielectric cube half mirror CSMH-15-405",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-dielectric",
+    "diameter_mm": null,
+    "width_mm": 15.0,
+    "height_mm": 15.0,
+    "length_mm": 15.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      390.0,
+      410.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beamsplitters.pdf, PDF page 8",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beamsplitters.pdf#page=8",
+      "retrieved_at": "2026-12-13T03:56:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

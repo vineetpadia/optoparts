@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:DLB-50-120PM",
+  "vendor": "optosigma",
+  "part_number": "DLB-50-120PM",
+  "title": "Achromatic lens DLB-50-120PM",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-doublet",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 120.2,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Achromatic-Lenses.pdf, PDF page 4",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Achromatic-Lenses.pdf#page=4",
+      "retrieved_at": "2026-12-13T04:12:07Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

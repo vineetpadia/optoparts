@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:FOP-1DM",
+  "vendor": "optosigma",
+  "part_number": "FOP-1DM",
+  "title": "Fiber holder (FOP-1DM)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fiber-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "centering_plus_minus_mm": 1,
+      "centering_mm_per_turn": 0.5,
+      "fine_centering_mm_per_turn": 0.05,
+      "connector": "FC"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Specialized-Holders.pdf, PDF page 28",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Specialized-Holders.pdf#page=28",
+      "retrieved_at": "2026-12-13T04:11:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 28
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TCEA-113C-17/272-SH27",
+  "vendor": "optosigma",
+  "part_number": "TCEA-113C-17/272-SH27",
+  "title": "Ellipsoidal mirror TCEA-113C-17/272-SH27",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ellipsoidal",
+    "diameter_mm": 113.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "design_thickness_mm": 54,
+      "hole_diameter_mm": 27,
+      "first_focal_length_mm": 17,
+      "second_focal_length_mm": 272
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirrors.pdf, PDF page 29",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Mirrors.pdf#page=29",
+      "retrieved_at": "2026-12-13T03:56:32Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 29
+  }
+}

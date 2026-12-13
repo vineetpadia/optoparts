@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:MS-08-4.35P",
+  "vendor": "optosigma",
+  "part_number": "MS-08-4.35P",
+  "title": "Micro sphere MS-08-4.35P",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ball",
+    "diameter_mm": 8.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "LaSF9",
+    "wavelength_range_nm": [
+      400.0,
+      2000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 4.35,
+    "attributes": {
+      "focal_length_wavelength_nm": 588
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lenses.pdf, PDF page 51",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Lenses.pdf#page=51",
+      "retrieved_at": "2026-12-13T03:56:38Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 51
+  }
+}

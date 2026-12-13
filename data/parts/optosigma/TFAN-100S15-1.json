@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFAN-100S15-1",
+  "vendor": "optosigma",
+  "part_number": "TFAN-100S15-1",
+  "title": "Aluminum flat mirror TFAN-100S15-1",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aluminum-flat",
+    "diameter_mm": null,
+    "width_mm": 100.0,
+    "height_mm": 100.0,
+    "length_mm": null,
+    "thickness_mm": 15.0,
+    "clear_aperture_mm": null,
+    "material": "Hard glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rear_surface": "Polished",
+      "surface_flatness": "λ",
+      "coating": "Al only"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirrors.pdf, PDF page 25",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Mirrors.pdf#page=25",
+      "retrieved_at": "2026-12-13T03:56:32Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

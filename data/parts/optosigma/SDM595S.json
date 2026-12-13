@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SDM595S",
+  "vendor": "optosigma",
+  "part_number": "SDM595S",
+  "title": "Sharp cut dichroic mirror, 595 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": 26.0,
+    "height_mm": 38.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 595.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "clear_aperture_mm": "23 × 33 ellipse",
+      "reflectance_by_nm_%": "520-585: >99",
+      "transmission_by_nm_%": "605-700: average >92, 700-880: >75"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 40",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=40",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40
+  }
+}

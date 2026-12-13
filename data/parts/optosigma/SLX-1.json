@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:SLX-1",
+  "vendor": "optosigma",
+  "part_number": "SLX-1",
+  "title": "Adjustable x ray slit (SLX-1)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "adjustable-x-ray-slit",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blade_travel_mm": 10,
+      "blade_material": "Tantalum"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Specialized-Holders.pdf, PDF page 17",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Specialized-Holders.pdf#page=17",
+      "retrieved_at": "2026-12-13T04:11:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:PAL-20-L-A",
+  "vendor": "optosigma",
+  "part_number": "PAL-20-L-A",
+  "title": "20× long-working-distance objective PAL-20-L-A",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "long-working-distance",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 10.0,
+    "attributes": {
+      "magnification": 20,
+      "NA": 0.3,
+      "working_distance_mm": 31.1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Objective-Lenses.pdf, PDF page 15",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Objective-Lenses.pdf#page=15",
+      "retrieved_at": "2026-12-13T04:12:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

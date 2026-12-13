@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:PAL-20-NIR(780)-LC07",
+  "vendor": "optosigma",
+  "part_number": "PAL-20-NIR(780)-LC07",
+  "title": "20× glass-compensated-nir objective PAL-20-NIR(780)-LC07",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "glass-compensated-nir",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 10.0,
+    "attributes": {
+      "magnification": 20,
+      "NA": 0.45,
+      "working_distance_mm": 17.2
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Objective-Lenses.pdf, PDF page 6",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Objective-Lenses.pdf#page=6",
+      "retrieved_at": "2026-12-13T04:12:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

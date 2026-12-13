@@ -46,7 +46,7 @@ def search_parts(
     """Search optical and mechanical parts. Use subtype for component types like lens-tube.
 
     priced_only: exclude catalog and Zemax entries with no offer.
-    with_spectrum: require a digitized filter plot available through get_spectrum.
+    with_spectrum: require a vendor curve or digitized filter plot available through get_spectrum.
     mount: exact mount designation such as C-Mount or S-Mount (case insensitive).
     magnification_x: nominal magnification, e.g. 0.5 for a 0.5X telecentric lens.
     efl_mm: focal length (negative for diverging lenses; ROC/2 for mirrors).
@@ -64,10 +64,10 @@ def search_parts(
 
 @mcp.tool()
 def get_spectrum(part_id: str) -> dict:
-    """Digitized catalog plot: wavelength nm and transmission %. Not measured data or blocking specs."""
+    """Vendor reference or digitized plot: wavelength nm and transmission %. Check kind and warnings."""
     record = store.spectrum(part_id)
     if record is None:
-        raise ValueError(f'No digitized spectrum for {part_id}')
+        raise ValueError(f'No spectrum for {part_id}')
     return record
 
 

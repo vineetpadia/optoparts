@@ -36,10 +36,17 @@ optoparts search --category imaging-lens --mount C-Mount --magnification 0.5
 optoparts search --category imaging-lens --mount S-Mount --efl 12.5
 ```
 
-Use `optoparts search --category filter --with-spectrum` to find digitized catalog plots.
-`optoparts spectrum 'chroma:ET548/10x'` or MCP `get_spectrum` returns wavelength (nm),
-transmission (%), calibration, source and warnings. Samples are estimates from plot artwork,
-not vendor measurements. Do not use them to infer blocking OD or interpolate missing data.
+Use `optoparts search --category filter --with-spectrum` to find filter curves.
+`optoparts spectrum 'midopt:BP470'` or MCP `get_spectrum` returns wavelength (nm),
+transmission (%), source and warnings. MidOpt Curve Compare numerical reference curves
+in `data/vendor_spectra/` take priority over digitized plots in `data/spectra/`.
+Reference values outside 0–100% are flagged and preserved. Neither source is a guaranteed
+lot measurement. Do not infer blocking OD or interpolate missing data.
+
+`python scripts/midopt_curves.py` reads the cached comparison index and linked JSON files,
+writing normalized records and `.cache/catalogs/midopt/curves.csv`. `--download` fetches
+missing files with a per-host delay. `python scripts/semrock_essential.py` enriches existing
+Semrock filters from the pinned Essential Performance PDF and associates the filter sets.
 
 For offline imports, place the Edmund 2026 PDFs under `.cache/catalogs/edmund/`.
 For the main catalog, generate the matching layout text:

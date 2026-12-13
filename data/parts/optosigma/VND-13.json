@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:VND-13",
+  "vendor": "optosigma",
+  "part_number": "VND-13",
+  "title": "Linear variable reflective ND filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-reflective",
+    "diameter_mm": null,
+    "width_mm": 76.2,
+    "height_mm": 25.4,
+    "length_mm": null,
+    "thickness_mm": 1.6,
+    "clear_aperture_mm": null,
+    "material": "Soda lime glass",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Cr",
+      "transmission_%": "1-92",
+      "steps": "continuous"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 17",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=17",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}

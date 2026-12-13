@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:Case-25C-20-SET",
+  "vendor": "optosigma",
+  "part_number": "Case-25C-20-SET",
+  "title": "Storage case for 20 filters",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "filter-case",
+    "diameter_mm": null,
+    "width_mm": 240.0,
+    "height_mm": 67.0,
+    "length_mm": 100.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "capacity": 20,
+      "compatible_side_or_diameter_mm": 25
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 52",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=52",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 52
+  }
+}

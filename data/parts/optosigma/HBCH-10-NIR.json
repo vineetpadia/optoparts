@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:HBCH-10-NIR",
+  "vendor": "optosigma",
+  "part_number": "HBCH-10-NIR",
+  "title": "Hybrid cube half mirror HBCH-10-NIR",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-hybrid",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": 10.0,
+    "length_mm": 10.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      700.0,
+      1100.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beamsplitters.pdf, PDF page 6",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beamsplitters.pdf#page=6",
+      "retrieved_at": "2026-12-13T03:56:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

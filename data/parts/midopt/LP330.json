@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "midopt:LP330",
+  "vendor": "midopt",
+  "part_number": "LP330",
+  "title": "MidOpt LP330 longpass",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "vendor_categories": "longpass, protective"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-json",
+      "note": "MidOpt Curve Compare",
+      "url": "https://midopt.com/wp-content/themes/midopt/public/data/curve/LP330.min.json",
+      "retrieved_at": "2026-12-13T15:45:41.619112Z"
+    }
+  ],
+  "checks": {}
+}

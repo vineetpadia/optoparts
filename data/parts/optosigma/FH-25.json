@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:FH-25",
+  "vendor": "optosigma",
+  "part_number": "FH-25",
+  "title": "Filter holder (FH-25)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "filter-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 25,
+      "optic_thickness_min_mm": 0,
+      "optic_thickness_max_mm": 3,
+      "optic_side_mm": 25,
+      "filter_capacity": 4,
+      "thickness_max_for_three_filters_mm": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Specialized-Holders.pdf, PDF page 19",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Specialized-Holders.pdf#page=19",
+      "retrieved_at": "2026-12-13T04:11:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 19
+  }
+}

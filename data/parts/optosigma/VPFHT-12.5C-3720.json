@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:VPFHT-12.5C-3720",
+  "vendor": "optosigma",
+  "part_number": "VPFHT-12.5C-3720",
+  "title": "Laser line filter, 372 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 372.0,
+    "bandwidth_nm": 2.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "bandwidth_tolerance_nm": 0.6,
+      "OD5_ranges_nm": "328.1-368.3, 375.7-446.8",
+      "OD6_ranges_nm": "342.0-366.4, 377.6-409.2"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 42",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=42",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 42
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:NF-25C05-80-1064",
+  "vendor": "optosigma",
+  "part_number": "NF-25C05-80-1064",
+  "title": "1064 nm notch filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "notch",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": 80.0,
+    "cut_wavelength_nm": 1064.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "OD": ">4",
+      "bandwidth_tolerance_nm": 8.0,
+      "average_transmission_%": 90,
+      "transmission_ranges_nm": "800-1004, 1124-1400"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 50",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=50",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 50
+  }
+}

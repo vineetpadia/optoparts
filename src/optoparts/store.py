@@ -51,7 +51,8 @@ def _spectra() -> dict[str, Path]:
 def _spectrum_index(directory: Path) -> dict[str, Path]:
     # Index only known files. Never interpolate a user-provided ID into a path.
     return {json.loads(path.read_text())['part_id'].casefold(): path
-            for path in directory.glob('*/*.json')}
+            for folder in (directory, directory.parent / 'vendor_spectra')
+            for path in folder.glob('*/*.json')}
 
 
 def spectrum(part_id: str) -> dict | None:

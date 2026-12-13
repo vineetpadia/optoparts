@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:BE-5-LD",
+  "vendor": "optosigma",
+  "part_number": "BE-5-LD",
+  "title": "5x laser beam expander BE-5-LD",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beam-expander",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      780.0,
+      830.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "expansion_ratio": 5,
+      "input_aperture_mm": 7.2
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beam-Expanders.pdf, PDF page 4",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beam-Expanders.pdf#page=4",
+      "retrieved_at": "2026-12-13T04:12:11Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

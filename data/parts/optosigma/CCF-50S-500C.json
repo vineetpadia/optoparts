@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:CCF-50S-500C",
+  "vendor": "optosigma",
+  "part_number": "CCF-50S-500C",
+  "title": "Color correction filter, 654 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "color-correction",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": "Glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 654.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_transmission_400-600nm_%": 84.2,
+      "transmission_600nm_%": "About 60",
+      "long_absorption_limit_nm": 829,
+      "long_limit_transmission_%": "<3",
+      "average_transmission_829-1200nm_%": "<5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 29",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=29",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 29
+  }
+}

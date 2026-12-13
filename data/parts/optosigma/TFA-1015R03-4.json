@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFA-1015R03-4",
+  "vendor": "optosigma",
+  "part_number": "TFA-1015R03-4",
+  "title": "Aluminum flat mirror TFA-1015R03-4",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aluminum-flat",
+    "diameter_mm": null,
+    "width_mm": 10.0,
+    "height_mm": 15.0,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rear_surface": "Ground",
+      "surface_flatness": "λ/4",
+      "coating": "Al+MgF2 (partially Al+SiO)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirrors.pdf, PDF page 26",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Mirrors.pdf#page=26",
+      "retrieved_at": "2026-12-13T03:56:32Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 26
+  }
+}

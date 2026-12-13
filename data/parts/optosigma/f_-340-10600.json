@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:fθ-340-10600",
+  "vendor": "optosigma",
+  "part_number": "fθ-340-10600",
+  "title": "F-theta lens fθ-340-10600",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "f-theta",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 10600.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 340.0,
+    "attributes": {
+      "working_distance_mm": 344.7
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Focusing-Lenses.pdf, PDF page 7",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Focusing-Lenses.pdf#page=7",
+      "retrieved_at": "2026-12-13T04:12:14Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

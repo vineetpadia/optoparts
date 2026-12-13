@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:DIF-50S-YEL",
+  "vendor": "optosigma",
+  "part_number": "DIF-50S-YEL",
+  "title": "Visible dichroic filter, DIF-50S-YEL",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 1.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      550.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 520.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "incidence_deg": 0,
+      "transmission_%": ">85",
+      "blocking_range_nm": "410-475",
+      "blocking_transmission_%": "<1",
+      "cut_tolerance_nm": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 31",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=31",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 31
+  }
+}

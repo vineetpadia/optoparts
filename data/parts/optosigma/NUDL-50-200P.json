@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:NUDL-50-200P",
+  "vendor": "optosigma",
+  "part_number": "NUDL-50-200P",
+  "title": "Achromatic lens NUDL-50-200P",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 22.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 200.0,
+    "attributes": {
+      "NA": 0.12,
+      "working_distance_mm": 179.9
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Achromatic-Lenses.pdf, PDF page 10",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Achromatic-Lenses.pdf#page=10",
+      "retrieved_at": "2026-12-13T04:12:07Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TFAEFL-200S06-P",
+  "vendor": "optosigma",
+  "part_number": "TFAEFL-200S06-P",
+  "title": "Large aluminum mirror TFAEFL-200S06-P",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aluminum-flat",
+    "diameter_mm": null,
+    "width_mm": 200.0,
+    "height_mm": 200.0,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_reflectance_%": ">90",
+      "surface_flatness": "4–6λ within Ø25.4 mm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirrors.pdf, PDF page 27",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Mirrors.pdf#page=27",
+      "retrieved_at": "2026-12-13T03:56:32Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 27
+  }
+}

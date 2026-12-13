@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:MHD-100",
+  "vendor": "optosigma",
+  "part_number": "MHD-100",
+  "title": "Precision gimbal mirror holder (MHD-100)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "precision-gimbal-mirror-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 100,
+      "optic_thickness_min_mm": 5,
+      "optic_thickness_max_mm": 28
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirror-Holders.pdf, PDF page 25",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Mirror-Holders.pdf#page=25",
+      "retrieved_at": "2026-12-13T04:11:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

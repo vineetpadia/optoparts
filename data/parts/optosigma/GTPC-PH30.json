@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:GTPC-PH30",
+  "vendor": "optosigma",
+  "part_number": "GTPC-PH30",
+  "title": "Polarizing prism holder (GTPC-PH30)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "polarizing-prism-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameters_with_adapters_mm": "15, 25.4, 30"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Specialized-Holders.pdf, PDF page 7",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Specialized-Holders.pdf#page=7",
+      "retrieved_at": "2026-12-13T04:11:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

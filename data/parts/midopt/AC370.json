@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "midopt:AC370",
+  "vendor": "midopt",
+  "part_number": "AC370",
+  "title": "MidOpt AC370 protective",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "protective",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "vendor_categories": "protective, acrylic"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-json",
+      "note": "MidOpt Curve Compare",
+      "url": "https://midopt.com/wp-content/themes/midopt/public/data/curve/AC370.min.json",
+      "retrieved_at": "2026-12-13T15:46:57.530429Z"
+    }
+  ],
+  "checks": {}
+}

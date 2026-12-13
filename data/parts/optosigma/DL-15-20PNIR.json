@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:DL-15-20PNIR",
+  "vendor": "optosigma",
+  "part_number": "DL-15-20PNIR",
+  "title": "Achromatic lens DL-15-20PNIR",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-doublet",
+    "diameter_mm": 15.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      700.0,
+      1550.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 19.9,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Achromatic-Lenses.pdf, PDF page 5",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Achromatic-Lenses.pdf#page=5",
+      "retrieved_at": "2026-12-13T04:12:07Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

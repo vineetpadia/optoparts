@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:PSMH-50C08-10W-308/355",
+  "vendor": "optosigma",
+  "part_number": "PSMH-50C08-10W-308/355",
+  "title": "Laser line plate half mirror PSMH-50C08-10W-308/355",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": null,
+    "material": "Synthetic fused silica",
+    "wavelength_range_nm": [
+      308.0,
+      355.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beamsplitters.pdf, PDF page 14",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beamsplitters.pdf#page=14",
+      "retrieved_at": "2026-12-13T03:56:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

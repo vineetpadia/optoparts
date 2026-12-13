@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:NHOTM-50.8C3.3",
+  "vendor": "optosigma",
+  "part_number": "NHOTM-50.8C3.3",
+  "title": "UV and IR cut filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dichroic",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.3,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      420.0,
+      680.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_transmission_%": ">85",
+      "average_transmission_200-380nm_%": "<1",
+      "average_transmission_730-1500nm_%": "<5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 36",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=36",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 36
+  }
+}

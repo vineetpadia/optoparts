@@ -8,11 +8,13 @@ from pathlib import Path
 
 from .. import store
 from ._catalog import make, run
+from . import _os_filters, _os_beams, _os_lenses, _os_mirrors, _os_mounts
 
 ROOT = Path(__file__).resolve().parents[3] / '.cache/catalogs/optosigma'
 
 
 def filters(pdf):
+    yield from _os_filters.parts(pdf.parent)
     transmission = [('001', .1, .07), ('01', 1, .5), ('05', 5, 1), ('10', 10, 2),
                     ('13', 12.5, 2), ('20', 20, 2), ('25', 25, 2.5), ('30', 30, 3),
                     ('40', 40, 4), ('50', 50, 5), ('70', 70, 5)]
@@ -39,6 +41,7 @@ def filters(pdf):
 
 
 def holders(pdf):
+    yield from _os_mounts._lenses(pdf)
     # Part suffix, compatible optic diameter, thickness limits, aperture, axis height.
     rows = {
         3: [('10S', 10, 2, 7, 7, 15), ('12.7S', 12.7, 2, 7, 10, 15),
@@ -88,6 +91,7 @@ SILICA = 'Synthetic fused silica'
 
 
 def prisms(pdf):
+    yield from _os_beams._prisms(pdf)
     standard = '05 07 10 12.7 15 20 25 25.4 30'
     for series in ('RPB1', 'RPB2', 'RPB3', 'RPB4', 'RPB5'):
         for code in standard.split():
@@ -113,6 +117,7 @@ def prisms(pdf):
 
 
 def cubes(pdf):
+    yield from _os_beams._splitters(pdf)
     four = (10, 12.7, 15, 20)
     three = (10, 15, 20)
     five = (5, *four)
@@ -143,7 +148,23 @@ def cubes(pdf):
                        wavelength_range_nm=band, attributes={'P_transmission_%': tp, 'S_reflectance_%': rs})
 
 
+def lenses(pdf):
+    yield from _os_lenses._economy(pdf)
+    yield from _os_lenses._cylinders(pdf)
+    yield from _os_lenses._special(pdf)
+    yield from _os_lenses._aspheres(pdf)
+
+
 TABLES = {
+    'Mirror-Holders': (_os_mounts._mirrors, '26cfd45012a207f7bf48240d0711e64e045485342ca9107429ccacb23fbe4e25'),
+    'Specialized-Holders': (_os_mounts._special, 'fc8c372b4f5cd1cd7ef59e597e1468fcd98d264e6c8d5d861fb787a4eea82ce3'),
+    'Lenses': (lenses, '183521f7d8b46f702465fe4b2edb8aac0f1024f9c1ede362d98b9174a07b2507'),
+    'Achromatic-Lenses': (_os_lenses._achromats, '974d3cc56fcbaadc2a52721a344b80fc73614e7da8cee35ce80df31344cf2ad4'),
+    'Focusing-Lenses': (_os_lenses._focusing, '046fc7eb8b2e64bdfa64fcbf885762c667901e750798ca054feb1773de0bc71b'),
+    'Objective-Lenses': (_os_lenses._objectives, '148b6710df827da2fab686b90cba2e8fc9e2d23fa2b752c6a88544dd5e9c5bdc'),
+    'Mirrors': (lambda pdf: _os_mirrors.parts(pdf.parent), '99e8d6ea4734a6a0cec9a3dc8abb50e1f411bb87014af39ffcdbae8424db6e5f'),
+    'Beam-Expanders': (_os_beams._expanders, '018422a85620b8eba7352ef625f893231740bed69088e91a233974b47056f9f3'),
+    'Polarizers': (_os_beams._polarizers, '67bea432b4219d3938c91b11513e14bb241195605633005ba4b45b18f9c6a745'),
     'Filters': (filters, 'b65a389e1cc65651ed027f02bd9de5ed8a4bd25bf5f77a2f4dbfa8e731ccb333'),
     'Lens-Holders': (holders, '72fc253d2d780c51e07a24c9620cc60d2bc4dc6d7c78f87d22408e275842b640'),
     'Prisms': (prisms, '60134deb3c715ecb5cec45073600b971dda49776a59cbbed45f78f40681ebe83'),

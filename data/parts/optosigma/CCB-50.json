@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:CCB-50",
+  "vendor": "optosigma",
+  "part_number": "CCB-50",
+  "title": "Corner cube prism CCB-50",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "corner-cube",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": 36.5,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Prisms.pdf, PDF page 10",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Prisms.pdf#page=10",
+      "retrieved_at": "2026-12-13T03:56:21Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

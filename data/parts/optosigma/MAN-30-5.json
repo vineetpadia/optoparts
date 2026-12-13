@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:MAN-30-5",
+  "vendor": "optosigma",
+  "part_number": "MAN-30-5",
+  "title": "Mounted absorptive neutral density filter, 5% average transmission",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ND-absorptive",
+    "diameter_mm": 30.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": 22.0,
+    "material": "Optical glass",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "average_transmission_%": 5,
+      "tolerance_±%": 1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Filters.pdf, PDF page 8",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Filters.pdf#page=8",
+      "retrieved_at": "2026-12-13T03:55:41Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

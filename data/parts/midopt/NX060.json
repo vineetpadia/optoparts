@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "midopt:NX060",
+  "vendor": "midopt",
+  "part_number": "NX060",
+  "title": "MidOpt NX060 neutral-density",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "neutral-density",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "vendor_categories": "neutral-density"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-json",
+      "note": "MidOpt Curve Compare",
+      "url": "https://midopt.com/wp-content/themes/midopt/public/data/curve/NX060.min.json",
+      "retrieved_at": "2026-12-13T15:46:50.942370Z"
+    }
+  ],
+  "checks": {}
+}

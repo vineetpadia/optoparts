@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:CLB-2030-25PM",
+  "vendor": "optosigma",
+  "part_number": "CLB-2030-25PM",
+  "title": "BK7 plano-convex cylindrical lens CLB-2030-25PM",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": 30.0,
+    "height_mm": 20.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "coating": "M",
+      "design_wavelength_nm": 546.1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lenses.pdf, PDF page 37",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Lenses.pdf#page=37",
+      "retrieved_at": "2026-12-13T03:56:38Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 37
+  }
+}

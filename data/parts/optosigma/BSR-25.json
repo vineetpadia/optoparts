@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:BSR-25",
+  "vendor": "optosigma",
+  "part_number": "BSR-25",
+  "title": "Beam steering holder (BSR-25)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beam-steering-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_side_max_mm": 25,
+      "optic_diameter_max_mm": 25,
+      "optic_thickness_min_mm": 3,
+      "optic_thickness_max_mm": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirror-Holders.pdf, PDF page 27",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Mirror-Holders.pdf#page=27",
+      "retrieved_at": "2026-12-13T04:11:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 27
+  }
+}

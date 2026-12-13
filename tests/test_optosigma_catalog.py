@@ -22,7 +22,12 @@ def scans(tmp_path, monkeypatch):
 
 def test_tables(scans):
     rows = list(catalog.parts(scans))
-    assert Counter(p.category for p in rows) == dict(filter=334, optomechanics=70, prism=92, beamsplitter=72)
+    assert Counter(p.category for p in rows) == {
+        'filter': 814, 'optomechanics': 433, 'prism': 142, 'beamsplitter': 204,
+        'catalog-lens': 968, 'polarizer': 70, 'cylindrical-lens': 1112,
+        'catalog-mirror': 306, 'asphere': 57, 'objective': 56, 'window': 3,
+    }
+    assert len({store._path(p).name.casefold() for p in rows}) == len(rows)
     assert len({p.id.casefold() for p in rows}) == len(rows)
     for p in rows:
         assert p.offer is None and p.sources[0].url.endswith(f"#page={p.checks['pdf_page']}")

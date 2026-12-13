@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:RSPMF-10",
+  "vendor": "optosigma",
+  "part_number": "RSPMF-10",
+  "title": "Rochon polarizing prism RSPMF-10",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rochon",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 28.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "MgF2",
+    "wavelength_range_nm": [
+      130.0,
+      7000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Polarizers.pdf, PDF page 15",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Polarizers.pdf#page=15",
+      "retrieved_at": "2026-12-13T04:11:58Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:BEHP-5-532",
+  "vendor": "optosigma",
+  "part_number": "BEHP-5-532",
+  "title": "5x laser beam expander BEHP-5-532",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beam-expander",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 532.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "expansion_ratio": 5,
+      "input_aperture_mm": 6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Beam-Expanders.pdf, PDF page 1",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Beam-Expanders.pdf#page=1",
+      "retrieved_at": "2026-12-13T04:12:11Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 1
+  }
+}

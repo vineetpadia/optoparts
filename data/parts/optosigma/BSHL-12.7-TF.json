@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:BSHL-12.7-TF",
+  "vendor": "optosigma",
+  "part_number": "BSHL-12.7-TF",
+  "title": "Gimbal beamsplitter holder (BSHL-12.7-TF)",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "gimbal-beamsplitter-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 12.7,
+      "optic_thickness_min_mm": 1,
+      "optic_thickness_max_mm": 3,
+      "knobs": false
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirror-Holders.pdf, PDF page 15",
+      "url": "https://www.optosigma.com/media/cms/ressources/optomecanics/Mirror-Holders.pdf#page=15",
+      "retrieved_at": "2026-12-13T04:11:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

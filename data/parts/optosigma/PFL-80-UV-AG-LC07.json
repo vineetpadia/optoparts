@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:PFL-80-UV-AG-LC07",
+  "vendor": "optosigma",
+  "part_number": "PFL-80-UV-AG-LC07",
+  "title": "80× glass-compensated-uv objective PFL-80-UV-AG-LC07",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "glass-compensated-uv",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 2.5,
+    "attributes": {
+      "magnification": 80,
+      "NA": 0.55,
+      "working_distance_mm": 9.78
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Objective-Lenses.pdf, PDF page 1",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Objective-Lenses.pdf#page=1",
+      "retrieved_at": "2026-12-13T04:12:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:HTFM-50.8C11-532-MHG-MP",
+  "vendor": "optosigma",
+  "part_number": "HTFM-50.8C11-532-MHG-MP",
+  "title": "Mounted high surface accuracy mirror HTFM-50.8C11-532-MHG-MP",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "mounted-high-flatness",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 532.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflectance_%": ">99.5",
+      "weight_kg": 0.24,
+      "holder": "MHG-MP50.8"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Mirrors.pdf, PDF page 12",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Mirrors.pdf#page=12",
+      "retrieved_at": "2026-12-13T03:56:32Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 12
+  }
+}

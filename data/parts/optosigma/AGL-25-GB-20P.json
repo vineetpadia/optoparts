@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:AGL-25-GB-20P",
+  "vendor": "optosigma",
+  "part_number": "AGL-25-GB-20P",
+  "title": "Precision polished asphere AGL-25-GB-20P",
+  "category": "asphere",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "polished",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 7.85,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 780.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 20.0,
+    "attributes": {
+      "NA": 0.58,
+      "convex_surface_irregularity_um": "<0.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lenses.pdf, PDF page 57",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Lenses.pdf#page=57",
+      "retrieved_at": "2026-12-13T03:56:38Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 57
+  }
+}

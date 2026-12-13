@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:S-SLB-25-80P",
+  "vendor": "optosigma",
+  "part_number": "S-SLB-25-80P",
+  "title": "Economy plano-convex lens S-SLB-25-80P",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 80.0,
+    "attributes": {
+      "coating": "uncoated",
+      "design_wavelength_nm": 546.1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Lenses.pdf, PDF page 31",
+      "url": "https://www.optosigma.com/media/cms/ressources/optics/Lenses.pdf#page=31",
+      "retrieved_at": "2026-12-13T03:56:38Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 31
+  }
+}
