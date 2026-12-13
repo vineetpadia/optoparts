@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "layertec:141534",
+  "vendor": "layertec",
+  "part_number": "141534",
+  "title": "Thin Film Polarizer 56°, 1042 nm 141534",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "thin-film-polarizer",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.05,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1042.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "B3",
+      "AOI_deg": "56"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 115",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=115",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 115
+  }
+}

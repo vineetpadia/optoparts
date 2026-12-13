@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "computar:V3528-MPY",
+  "vendor": "computar",
+  "part_number": "V3528-MPY",
+  "title": "Computar V3528-MPY fixed-focal lens, 35 mm",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-focal",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 35.0,
+    "attributes": {
+      "mount": "C-Mount",
+      "weight_g": 103.0,
+      "iris_range": "F2.8 - F16.0",
+      "f_number": 2.8,
+      "back_focal_length_mm": 11.9,
+      "minimum_focus_m": 0.3
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 25",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=25",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

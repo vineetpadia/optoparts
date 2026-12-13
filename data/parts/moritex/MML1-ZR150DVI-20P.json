@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML1-ZR150DVI-20P",
+  "vendor": "moritex",
+  "part_number": "MML1-ZR150DVI-20P",
+  "title": "Moritex MML1-ZR150DVI-20P telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 1.0,
+      "working_distance_mm": 150.0,
+      "max_sensor_size_mm": 20.0,
+      "depth_of_field_min_mm": 0.431,
+      "depth_of_field_max_mm": 1.278,
+      "resolution_min_um": 3.6,
+      "resolution_max_um": 10.7,
+      "numerical_aperture_min": 0.031,
+      "numerical_aperture_max": 0.092,
+      "effective_f_number_min": 5.4,
+      "effective_f_number_max": 16.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 18",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=18",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 18
+  }
+}

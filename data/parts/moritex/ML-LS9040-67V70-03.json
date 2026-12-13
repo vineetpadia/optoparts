@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-LS9040-67V70-03",
+  "vendor": "moritex",
+  "part_number": "ML-LS9040-67V70-03",
+  "title": "Moritex ML-LS9040-67V70-03 line-scan lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "line-scan",
+    "diameter_mm": 76.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 73.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 93.3,
+    "attributes": {
+      "f_number": 4.0,
+      "f_number_max": 22.0,
+      "working_distance_min_mm": 310.4,
+      "working_distance_max_mm": 377.0,
+      "magnification_min": 0.28,
+      "magnification_max": 0.35
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 13",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=13",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 13
+  }
+}

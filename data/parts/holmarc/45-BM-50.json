@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:45-BM-50",
+  "vendor": "holmarc",
+  "part_number": "45-BM-50",
+  "title": "Holmarc optic mount adapter 45-BM-50",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optic-mount-adapter",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_size_mm": 50.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 67",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=67",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 67
+  }
+}

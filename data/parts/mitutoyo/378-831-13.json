@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "mitutoyo:378-831-13",
+  "vendor": "mitutoyo",
+  "part_number": "378-831-13",
+  "title": "Mitutoyo BD Plan Apo 2X objective",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope-objective",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 100.0,
+    "attributes": {
+      "model": "BD Plan Apo 2X",
+      "magnification": 2.0,
+      "numerical_aperture": 0.055,
+      "working_distance_mm": 34.0,
+      "resolution_um": 5.0,
+      "depth_of_focus_plus_minus_um": 91.0,
+      "field_number_30_fov_mm": 15.0,
+      "camera_2_3_inch_fov_mm": "3.3×4.4",
+      "mass_g": 340
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "E14020.pdf, PDF page 15",
+      "url": "https://www2.mitutoyo.co.jp/eng/support/service/catalog/04/E14020.pdf#page=15",
+      "retrieved_at": "2026-12-13T17:32:23Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 15
+  }
+}

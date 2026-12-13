@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "computar:TEC-M30110MPC",
+  "vendor": "computar",
+  "part_number": "TEC-M30110MPC",
+  "title": "Computar TEC-M30110MPC telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 3.0,
+      "working_distance_mm": 111.4,
+      "numerical_aperture": 0.094,
+      "mount": "C-Mount",
+      "weight_g": 166.0,
+      "configuration": "with coaxial type"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 45",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=45",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 45
+  }
+}

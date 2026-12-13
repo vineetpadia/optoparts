@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:45-MMH-15",
+  "vendor": "holmarc",
+  "part_number": "45-MMH-15",
+  "title": "Holmarc mirror mount holder 45-MMH-15",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "mirror-mount-holder",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 15.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 68",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=68",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 68
+  }
+}

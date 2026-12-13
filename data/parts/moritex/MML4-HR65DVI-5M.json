@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML4-HR65DVI-5M",
+  "vendor": "moritex",
+  "part_number": "MML4-HR65DVI-5M",
+  "title": "Moritex MML4-HR65DVI-5M telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 4.0,
+      "working_distance_mm": 65.0,
+      "max_sensor_size_mm": 11.1,
+      "depth_of_field_min_mm": 0.06,
+      "depth_of_field_max_mm": 0.24,
+      "resolution_min_um": 2.0,
+      "resolution_max_um": 8.2,
+      "numerical_aperture_min": 0.041,
+      "numerical_aperture_max": 0.167,
+      "effective_f_number_min": 12.1,
+      "effective_f_number_max": 48.6,
+      "coaxial_illumination": true,
+      "variable_iris": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 22",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=22",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 22
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "ultrafast-innovations:UHR 1301",
+  "vendor": "ultrafast-innovations",
+  "part_number": "UHR 1301",
+  "title": "HIGH REFLECTIVE MIRROR UHR 1301",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "high-reflective-mirror",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      500.0,
+      580.0
+    ],
+    "center_wavelength_nm": 540.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "AOI_deg": "3",
+      "nominal_GDD_fs2": 0.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UFI_Product_Catalogue.pdf, PDF page 198",
+      "url": "https://www.ultrafast-innovations.com/fileadmin/user_upload/UserData/Files/UFI_Product_Catalogue.pdf#page=198",
+      "retrieved_at": "2026-12-13T17:30:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 198
+  }
+}

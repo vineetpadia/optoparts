@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "cvi:BS1-800-50-1012-45P",
+  "vendor": "cvi",
+  "part_number": "BS1-800-50-1012-45P",
+  "title": "CVI high energy plate beamsplitter BS1-800-50-1012-45P",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "high-energy-plate",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.175,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 800.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflection_%": 50,
+      "tolerance_%": 4.0,
+      "polarization": "P",
+      "AOI_deg": 45
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 101",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=101",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 101
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "layertec:160821",
+  "vendor": "layertec",
+  "part_number": "160821",
+  "title": "Turning Mirror 45°, 193 nm 160821",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "turning-mirror",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 193.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "C1 f",
+      "AOI_deg": "45"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 102",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=102",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 102
+  }
+}

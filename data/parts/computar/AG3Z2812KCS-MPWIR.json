@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "computar:AG3Z2812KCS-MPWIR",
+  "vendor": "computar",
+  "part_number": "AG3Z2812KCS-MPWIR",
+  "title": "Computar AG3Z2812KCS-MPWIR varifocal lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "varifocal",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "sensor_format": "1/2.7\"",
+      "mount": "CS",
+      "focal_length_min_mm": 2.8,
+      "focal_length_max_mm": 8.5,
+      "f_number": 1.2,
+      "iris_type": "P-iris",
+      "minimum_object_distance_m": 0.5,
+      "weight_g": 66.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 53",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=53",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 53
+  }
+}

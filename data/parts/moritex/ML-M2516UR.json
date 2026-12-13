@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-M2516UR",
+  "vendor": "moritex",
+  "part_number": "ML-M2516UR",
+  "title": "Moritex ML-M2516UR fixed-focal lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-focal",
+    "diameter_mm": 29.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 38.5,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "f_number": 1.6,
+      "f_number_max": 16.0,
+      "closest_magnification": 0.152,
+      "horizontal_angle_deg": 19.4,
+      "vertical_angle_deg": 14.6,
+      "minimum_working_distance_mm": 150.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 5",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=5",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

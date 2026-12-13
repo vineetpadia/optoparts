@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-PAL25-12B",
+  "vendor": "holmarc",
+  "part_number": "HO-PAL25-12B",
+  "title": "Holmarc positive-achromatic lens HO-PAL25-12B",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromatic",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 300.0,
+    "attributes": {
+      "coating": "Broadband AR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 122",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=122",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 122
+  }
+}

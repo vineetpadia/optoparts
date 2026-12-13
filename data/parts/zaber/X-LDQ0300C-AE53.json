@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "zaber:X-LDQ0300C-AE53",
+  "vendor": "zaber",
+  "part_number": "X-LDQ0300C-AE53",
+  "title": "X-LDQ0300C-AE53 linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": 300.0,
+      "min_increment_nm": 50.0,
+      "accuracy_um": 2.5,
+      "repeatability_um": "<0.3",
+      "backlash_um": 0.0,
+      "max_speed_mm_s": 1500.0,
+      "max_acceleration_m_s2": 19.62,
+      "max_centred_load_n": 200.0,
+      "max_cantilever_load_n_cm": 3000.0,
+      "weight_kg": 9.4,
+      "operation": "motorized"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 41",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=41",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 41
+  }
+}

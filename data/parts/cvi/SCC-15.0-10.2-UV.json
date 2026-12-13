@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "cvi:SCC-15.0-10.2-UV",
+  "vendor": "cvi",
+  "part_number": "SCC-15.0-10.2-UV",
+  "title": "CVI plano concave cylindrical lens SCC-15.0-10.2-UV",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": null,
+    "width_mm": 15.0,
+    "height_mm": 15.0,
+    "length_mm": null,
+    "thickness_mm": 2.8,
+    "clear_aperture_mm": null,
+    "material": "Fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -20.0,
+    "attributes": {
+      "radius_mm": 10.2,
+      "edge_thickness_mm": 6.0,
+      "BFL_mm": -21.9
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 70",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=70",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 70
+  }
+}

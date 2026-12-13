@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-MC2517XR-18C-B",
+  "vendor": "moritex",
+  "part_number": "ML-MC2517XR-18C-B",
+  "title": "Moritex ML-MC2517XR-18C-B macro lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro",
+    "diameter_mm": 42.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 68.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "f_number": 1.7,
+      "f_number_max": 16.0,
+      "working_distance_min_mm": 70.0,
+      "working_distance_max_mm": 550.0,
+      "magnification_min": 0.04,
+      "magnification_max": 0.32
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 8",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=8",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

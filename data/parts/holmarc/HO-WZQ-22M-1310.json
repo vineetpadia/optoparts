@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-WZQ-22M-1310",
+  "vendor": "holmarc",
+  "part_number": "HO-WZQ-22M-1310",
+  "title": "Holmarc zero-order waveplate HO-WZQ-22M-1310",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "zero-order",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 22.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1310.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "retardance_waves": 0.25
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 148",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=148",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 148
+  }
+}

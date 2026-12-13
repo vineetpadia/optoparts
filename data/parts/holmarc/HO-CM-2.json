@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-CM-2",
+  "vendor": "holmarc",
+  "part_number": "HO-CM-2",
+  "title": "Holmarc cone mirror HO-CM-2",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cone",
+    "diameter_mm": 2.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 3.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 143",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=143",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 143
+  }
+}

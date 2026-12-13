@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:TSV50-Mu05-01",
+  "vendor": "holmarc",
+  "part_number": "TSV50-Mu05-01",
+  "title": "Holmarc translation stage TSV50-Mu05-01",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "translation-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X",
+      "travel_mm": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 164",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=164",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 164
+  }
+}

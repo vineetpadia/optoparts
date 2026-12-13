@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML016-HR180VI",
+  "vendor": "moritex",
+  "part_number": "MML016-HR180VI",
+  "title": "Moritex MML016-HR180VI telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 0.16,
+      "working_distance_mm": 180.0,
+      "max_sensor_size_mm": 11.1,
+      "depth_of_field_mm": 17.51,
+      "resolution_min_um": 23.5,
+      "resolution_max_um": 67.1,
+      "numerical_aperture_min": 0.005,
+      "numerical_aperture_max": 0.014,
+      "effective_f_number_min": 5.6,
+      "effective_f_number_max": 16.0,
+      "coaxial_illumination": false,
+      "variable_iris": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 22",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=22",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 22
+  }
+}

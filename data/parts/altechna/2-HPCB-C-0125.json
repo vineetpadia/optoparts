@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "altechna:2-HPCB-C-0125",
+  "vendor": "altechna",
+  "part_number": "2-HPCB-C-0125",
+  "title": "cube polarizing beamsplitter 2-HPCB-C-0125",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-polarizing",
+    "diameter_mm": null,
+    "width_mm": 12.7,
+    "height_mm": 12.7,
+    "length_mm": 12.7,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      1020.0,
+      1090.0
+    ],
+    "center_wavelength_nm": 1064.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "Rs_%": ">99.5",
+      "Tp_%": ">97"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "components-for-laser-beam-200x200-en-20230612.pdf, PDF page 12",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2024/01/components-for-laser-beam-200x200-en-20230612.pdf#page=12",
+      "retrieved_at": "2026-12-13T17:38:50Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 12
+  }
+}

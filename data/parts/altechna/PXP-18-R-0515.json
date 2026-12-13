@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "altechna:PXP-18-R-0515",
+  "vendor": "altechna",
+  "part_number": "PXP-18-R-0515",
+  "title": "motorized attenuator PXP-18-R-0515",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "motorized-attenuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 18.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 515.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "configuration": "λ/2 Air-spaced waveplate + 2x TFP",
+      "optimization": "Reflection",
+      "Tmin-Tmax_s_%": "0.3-99%"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "components-for-laser-beam-200x200-en-20230612.pdf, PDF page 20",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2024/01/components-for-laser-beam-200x200-en-20230612.pdf#page=20",
+      "retrieved_at": "2026-12-13T17:38:50Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "cvi:BICC-19.1-20.9-UV",
+  "vendor": "cvi",
+  "part_number": "BICC-19.1-20.9-UV",
+  "title": "CVI bi concave lens BICC-19.1-20.9-UV",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bi-concave",
+    "diameter_mm": 19.1,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -20.0,
+    "attributes": {
+      "BFL_mm": -20.7,
+      "edge_thickness_mm": 6.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 49",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=49",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 49
+  }
+}

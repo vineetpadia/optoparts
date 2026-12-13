@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "layertec:142349",
+  "vendor": "layertec",
+  "part_number": "142349",
+  "title": "Chirped Mirror Pair 0° 142349",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "chirped-mirror-pair",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.35,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "R4",
+      "CC_mm": 75.0,
+      "AOI_deg": "0"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 110",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=110",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 110
+  }
+}

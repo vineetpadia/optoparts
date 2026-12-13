@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-T0528-18C",
+  "vendor": "moritex",
+  "part_number": "ML-T0528-18C",
+  "title": "Moritex ML-T0528-18C fixed-focal lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-focal",
+    "diameter_mm": 40.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 57.3,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 5.0,
+    "attributes": {
+      "closest_magnification": 0.011,
+      "horizontal_angle_deg": 110.8,
+      "vertical_angle_deg": 95.0,
+      "minimum_working_distance_mm": 500.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 7",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=7",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

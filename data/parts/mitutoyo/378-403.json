@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "mitutoyo:378-403",
+  "vendor": "mitutoyo",
+  "part_number": "378-403",
+  "title": "Mitutoyo WLI Plan Apo 50X objective",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope-objective",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 2.0,
+    "attributes": {
+      "model": "WLI Plan Apo 50X",
+      "magnification": 50.0,
+      "numerical_aperture": 0.7,
+      "working_distance_mm": 2.0,
+      "resolution_um": 0.39,
+      "parfocal_length_mm": 60.0,
+      "wli_unit_fov_mm": "0.14×0.11",
+      "camera_2_3_inch_fov_mm": "0.13×0.18",
+      "tube_lens_efl_mm": 100.0,
+      "length_excluding_mounting_screws_mm": 58.0,
+      "mass_g": 300
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "E14020.pdf, PDF page 9",
+      "url": "https://www2.mitutoyo.co.jp/eng/support/service/catalog/04/E14020.pdf#page=9",
+      "retrieved_at": "2026-12-13T17:32:23Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

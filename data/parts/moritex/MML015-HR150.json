@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML015-HR150",
+  "vendor": "moritex",
+  "part_number": "MML015-HR150",
+  "title": "Moritex MML015-HR150 telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 0.15,
+      "working_distance_mm": 150.0,
+      "max_sensor_size_mm": 9.0,
+      "depth_of_field_mm": 28.22,
+      "resolution_um": 35.65,
+      "numerical_aperture": 0.009,
+      "effective_f_number": 7.96,
+      "coaxial_illumination": false,
+      "variable_iris": false
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 25",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=25",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-BMM-EA50",
+  "vendor": "holmarc",
+  "part_number": "HO-BMM-EA50",
+  "title": "Holmarc broadband-metallic mirror HO-BMM-EA50",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "broadband-metallic",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Enhanced Aluminium",
+      "reflectance": ">94%",
+      "band_nm": "400 - 700"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 143",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=143",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 143
+  }
+}

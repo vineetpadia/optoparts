@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "iridian:CSS000002",
+  "vendor": "iridian",
+  "part_number": "CSS000002",
+  "title": "bandpass filter CSS000002",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 27.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.75,
+    "clear_aperture_mm": 21.5,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 634.0,
+    "bandwidth_nm": 70.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "M25.5x0.5",
+      "transmission_%": "94",
+      "substrate_thickness_mm": "1.75 ±0.10",
+      "color": "Light Red",
+      "blocking_nm": "200-1050",
+      "OD_200-550_nm": 3.0,
+      "OD_700-1050_nm": 4.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Color-Filter-Product-Sheet-2016.pdf, PDF page 2",
+      "url": "https://www.iridian.ca/wp-content/uploads/2016/05/Color-Filter-Product-Sheet-2016.pdf#page=2",
+      "retrieved_at": "2026-12-13T17:14:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 2
+  }
+}

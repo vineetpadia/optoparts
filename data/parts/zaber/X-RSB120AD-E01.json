@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "zaber:X-RSB120AD-E01",
+  "vendor": "zaber",
+  "part_number": "X-RSB120AD-E01",
+  "title": "X-RSB120AD-E01 rotation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "microstep_deg": 0.0056,
+      "max_centred_load_n": 500.0,
+      "accuracy_deg": 0.19,
+      "repeatability_deg": "<0.02",
+      "backlash_deg": "<0.19",
+      "min_speed_deg_s": 0.026,
+      "max_speed_deg_s": 1800.0,
+      "max_torque_n_cm": 120.0,
+      "weight_kg": 2.14
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 85",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=85",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 85
+  }
+}

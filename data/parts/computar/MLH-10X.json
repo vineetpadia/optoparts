@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "computar:MLH-10X",
+  "vendor": "computar",
+  "part_number": "MLH-10X",
+  "title": "Computar MLH-10X macro-zoom lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro-zoom",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mount": "C-Mount",
+      "weight_g": 260.0,
+      "iris_range": "F5.6 - F32C",
+      "f_number": 5.6,
+      "focus_range": "150mm - 450mm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 40",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=40",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 40
+  }
+}

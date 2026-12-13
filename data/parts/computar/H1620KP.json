@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "computar:H1620KP",
+  "vendor": "computar",
+  "part_number": "H1620KP",
+  "title": "Computar H1620KP board lens, 16 mm",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "board",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 16.0,
+    "attributes": {
+      "sensor_format": "1/2\"",
+      "mount": "M12",
+      "f_number": 2.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 50",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=50",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 50
+  }
+}

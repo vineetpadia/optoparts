@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "computar:V0828-MPY-R",
+  "vendor": "computar",
+  "part_number": "V0828-MPY-R",
+  "title": "Computar V0828-MPY-R ruggedized lens, 8 mm",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ruggedized",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 8.0,
+    "attributes": {
+      "sensor_format": "1.1\"",
+      "f_number": 2.8,
+      "minimum_working_distance_m": 0.2,
+      "distortion": "-0.6%(y=8.8)",
+      "weight_g": 157.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 52",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=52",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 52
+  }
+}

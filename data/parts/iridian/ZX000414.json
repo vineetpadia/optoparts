@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "iridian:ZX000414",
+  "vendor": "iridian",
+  "part_number": "ZX000414",
+  "title": "notch filter ZX000414",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "notch",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 532.0,
+    "bandwidth_nm": 12.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "series": "narrow"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Iridian%20Notch%20Filter%20Catalogue.pdf, PDF page 1",
+      "url": "https://dvd.ilphotonics.com/Iridian%20Spectral%20Technologies%20-%20thin%20film%20filters%20-%20interference%20filters/Optics/New%20filters/Iridian%20Notch%20Filter%20Catalogue.pdf#page=1",
+      "retrieved_at": "2026-12-13T17:39:09Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 1
+  }
+}

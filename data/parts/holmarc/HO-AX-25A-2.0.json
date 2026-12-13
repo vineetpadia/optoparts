@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-AX-25A-2.0",
+  "vendor": "holmarc",
+  "part_number": "HO-AX-25A-2.0",
+  "title": "Holmarc axicon lens HO-AX-25A-2.0",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "axicon",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.4,
+    "clear_aperture_mm": null,
+    "material": "UV fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axicon_angle_deg": 2.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 124",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=124",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 124
+  }
+}

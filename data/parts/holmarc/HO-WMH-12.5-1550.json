@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-WMH-12.5-1550",
+  "vendor": "holmarc",
+  "part_number": "HO-WMH-12.5-1550",
+  "title": "Holmarc multiple-order waveplate HO-WMH-12.5-1550",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "multiple-order",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1550.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": false,
+      "retardance_waves": 0.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 147",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=147",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 147
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "zaber:T-NA08A25-SV2",
+  "vendor": "zaber",
+  "part_number": "T-NA08A25-SV2",
+  "title": "T-NA08A25-SV2 linear actuator",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-actuator",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": 25.4,
+      "vacuum_rating_torr": 1e-6,
+      "microstep_um": 0.048,
+      "accuracy_um": 15.0,
+      "repeatability_um": "<1",
+      "backlash_um": "<4",
+      "min_speed_um_s": 0.22,
+      "max_speed_mm_s": 8.0,
+      "weight_kg": 0.13,
+      "vacuum_compatible": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 135",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=135",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 135
+  }
+}

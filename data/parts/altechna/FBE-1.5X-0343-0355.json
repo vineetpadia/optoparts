@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "altechna:FBE-1.5X-0343-0355",
+  "vendor": "altechna",
+  "part_number": "FBE-1.5X-0343-0355",
+  "title": "fixed beam expander FBE-1.5X-0343-0355",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-beam-expander",
+    "diameter_mm": 30.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 55.7,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      343.0,
+      355.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "expansion": "1.5x",
+      "max_input_beam_diameter_mm_1/e²": 8.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "components-for-laser-beam-200x200-en-20230612.pdf, PDF page 22",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2024/01/components-for-laser-beam-200x200-en-20230612.pdf#page=22",
+      "retrieved_at": "2026-12-13T17:38:50Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 22
+  }
+}

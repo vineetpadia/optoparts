@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "altechna:2-HCPBTFP-1030-1020",
+  "vendor": "altechna",
+  "part_number": "2-HCPBTFP-1030-1020",
+  "title": "thin film polarizer 2-HCPBTFP-1030-1020",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "thin-film",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1030.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "AOI": "Brewster",
+      "Tp_%": ">99",
+      "Rs_%": ">99.8",
+      "Tp/Ts": ">500:1",
+      "typical_LIDT_s_J/cm2_10ns_10Hz": ">20",
+      "typical_LIDT_p_J/cm2_10ns_10Hz": ">10"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "components-for-laser-beam-200x200-en-20230612.pdf, PDF page 10",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2024/01/components-for-laser-beam-200x200-en-20230612.pdf#page=10",
+      "retrieved_at": "2026-12-13T17:38:50Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

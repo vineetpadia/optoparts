@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "computar:TEC-ML025139SC-MPW",
+  "vendor": "computar",
+  "part_number": "TEC-ML025139SC-MPW",
+  "title": "Computar TEC-ML025139SC-MPW telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mount": "C-Mount",
+      "weight_g": 334.0,
+      "magnification": 0.25,
+      "numerical_aperture": 0.019,
+      "working_distance_min_mm": 119.0,
+      "working_distance_max_mm": 159.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 4",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=4",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

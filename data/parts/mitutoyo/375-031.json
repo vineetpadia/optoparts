@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "mitutoyo:375-031",
+  "vendor": "mitutoyo",
+  "part_number": "375-031",
+  "title": "Mitutoyo CF 1X objective",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope-objective",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "model": "CF 1X",
+      "magnification": 1.0,
+      "numerical_aperture": 0.03,
+      "working_distance_mm": 73.7,
+      "resolution_um": 9.2,
+      "depth_of_focus_plus_minus_um": 306.0,
+      "eyepiece_24_fov_mm": 24.0,
+      "camera_1_2_inch_fov_mm": "4.8×6.4",
+      "mass_g": 45
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "E14020.pdf, PDF page 20",
+      "url": "https://www2.mitutoyo.co.jp/eng/support/service/catalog/04/E14020.pdf#page=20",
+      "retrieved_at": "2026-12-13T17:32:23Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-MC2540BR-16C-G",
+  "vendor": "moritex",
+  "part_number": "ML-MC2540BR-16C-G",
+  "title": "Moritex ML-MC2540BR-16C-G macro lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro",
+    "diameter_mm": 32.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 36.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "working_distance_min_mm": 200.0,
+      "working_distance_max_mm": 700.0,
+      "magnification_min": 0.035,
+      "magnification_max": 0.122
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 9",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=9",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

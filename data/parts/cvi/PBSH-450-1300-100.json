@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "cvi:PBSH-450-1300-100",
+  "vendor": "cvi",
+  "part_number": "PBSH-450-1300-100",
+  "title": "CVI polarizing cube beamsplitter PBSH-450-1300-100",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "polarizing-cube",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      1300.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 113",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=113",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 113
+  }
+}

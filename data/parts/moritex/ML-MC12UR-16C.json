@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-MC12UR-16C",
+  "vendor": "moritex",
+  "part_number": "ML-MC12UR-16C",
+  "title": "Moritex ML-MC12UR-16C macro lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro",
+    "diameter_mm": 31.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 44.9,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 12.0,
+    "attributes": {
+      "working_distance_min_mm": 100.0,
+      "working_distance_max_mm": 550.0,
+      "magnification_min": 0.021,
+      "magnification_max": 0.106
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 9",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=9",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 9
+  }
+}

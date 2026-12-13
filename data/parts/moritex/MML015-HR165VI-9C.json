@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML015-HR165VI-9C",
+  "vendor": "moritex",
+  "part_number": "MML015-HR165VI-9C",
+  "title": "Moritex MML015-HR165VI-9C telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 0.15,
+      "working_distance_mm": 165.0,
+      "max_sensor_size_mm": 9.0,
+      "depth_of_field_min_mm": 14.39,
+      "depth_of_field_max_mm": 39.11,
+      "resolution_um": 18.11,
+      "numerical_aperture_min": 0.0068,
+      "numerical_aperture_max": 0.019,
+      "effective_f_number_min": 4.05,
+      "effective_f_number_max": 11.0,
+      "coaxial_illumination": false,
+      "variable_iris": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 25",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=25",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

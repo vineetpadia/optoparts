@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-MC50AR",
+  "vendor": "moritex",
+  "part_number": "ML-MC50AR",
+  "title": "Moritex ML-MC50AR macro lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro",
+    "diameter_mm": 32.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 80.3,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 50.0,
+    "attributes": {
+      "f_number": 2.8,
+      "f_number_max": 16.0,
+      "working_distance_min_mm": 111.0,
+      "working_distance_max_mm": 148.8,
+      "magnification_min": 0.5,
+      "magnification_max": 0.8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 10",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=10",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

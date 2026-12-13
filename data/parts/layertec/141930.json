@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "layertec:141930",
+  "vendor": "layertec",
+  "part_number": "141930",
+  "title": "Turning Mirror 45° 141930",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "turning-mirror",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "C3",
+      "AOI_deg": "45"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 109",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=109",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 109
+  }
+}

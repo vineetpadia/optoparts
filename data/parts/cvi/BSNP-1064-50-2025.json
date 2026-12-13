@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "cvi:BSNP-1064-50-2025",
+  "vendor": "cvi",
+  "part_number": "BSNP-1064-50-2025",
+  "title": "CVI nonpolarizing plate beamsplitter BSNP-1064-50-2025",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "nonpolarizing-plate",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1064.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflection_%": "50±5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 108",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=108",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 108
+  }
+}

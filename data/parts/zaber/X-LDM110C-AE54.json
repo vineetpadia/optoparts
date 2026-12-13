@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "zaber:X-LDM110C-AE54",
+  "vendor": "zaber",
+  "part_number": "X-LDM110C-AE54",
+  "title": "X-LDM110C-AE54 linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": 110.0,
+      "min_increment_nm": 25.0,
+      "accuracy_um": 1.0,
+      "repeatability_um": "<0.08",
+      "backlash_um": 0.0,
+      "max_speed_mm_s": 1200.0,
+      "max_acceleration_m_s2": 24.5,
+      "max_centred_load_n": 120.0,
+      "max_cantilever_load_n_cm": 1200.0,
+      "weight_kg": 4.84,
+      "operation": "motorized"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 43",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=43",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 43
+  }
+}

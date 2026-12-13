@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "iridian:CSS000003",
+  "vendor": "iridian",
+  "part_number": "CSS000003",
+  "title": "longpass filter CSS000003",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": 27.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.75,
+    "clear_aperture_mm": 21.5,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 850.0,
+    "optical_density": 2.0,
+    "efl_mm": null,
+    "attributes": {
+      "thread": "M25.2 x 0.5",
+      "transmission_%": "> 85",
+      "substrate_thickness_mm": "1.75 ±0.10",
+      "transmission_nm": "880-2000",
+      "rejection_nm": "635-805",
+      "surface_quality": "40-20"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Color-Filter-Product-Sheet-2016.pdf, PDF page 2",
+      "url": "https://www.iridian.ca/wp-content/uploads/2016/05/Color-Filter-Product-Sheet-2016.pdf#page=2",
+      "retrieved_at": "2026-12-13T17:14:56Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 2
+  }
+}

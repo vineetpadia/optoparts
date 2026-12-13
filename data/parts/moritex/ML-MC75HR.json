@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "moritex:ML-MC75HR",
+  "vendor": "moritex",
+  "part_number": "ML-MC75HR",
+  "title": "Moritex ML-MC75HR macro lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "macro",
+    "diameter_mm": 32.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 76.9,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 75.0,
+    "attributes": {
+      "f_number": 3.8,
+      "f_number_max": 16.0,
+      "working_distance_min_mm": 276.4,
+      "working_distance_max_mm": 494.3,
+      "magnification_min": 0.18,
+      "magnification_max": 0.38
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 11",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=11",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML2-SR65DVI-18C-SWIR",
+  "vendor": "moritex",
+  "part_number": "MML2-SR65DVI-18C-SWIR",
+  "title": "Moritex MML2-SR65DVI-18C-SWIR telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      900.0,
+      1700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 2.0,
+      "working_distance_mm": 65.2,
+      "max_sensor_size_mm": 18.5,
+      "depth_of_field_min_mm": 0.16,
+      "depth_of_field_max_mm": 0.44,
+      "resolution_min_um": 6.4,
+      "resolution_max_um": 17.5,
+      "numerical_aperture_min": 0.045,
+      "numerical_aperture_max": 0.124,
+      "effective_f_number_min": 8.0,
+      "effective_f_number_max": 22.0,
+      "mount": "C"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 26",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=26",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 26
+  }
+}

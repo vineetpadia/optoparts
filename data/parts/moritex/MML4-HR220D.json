@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MML4-HR220D",
+  "vendor": "moritex",
+  "part_number": "MML4-HR220D",
+  "title": "Moritex MML4-HR220D telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 4.0,
+      "working_distance_mm": 221.4,
+      "max_sensor_size_mm": 11.0,
+      "depth_of_field_mm": 0.12,
+      "resolution_um": 4.0,
+      "numerical_aperture": 0.08,
+      "effective_f_number": 24.3,
+      "coaxial_illumination": true,
+      "variable_iris": false
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 25",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=25",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

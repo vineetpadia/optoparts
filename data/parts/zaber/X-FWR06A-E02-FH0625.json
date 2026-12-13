@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "zaber:X-FWR06A-E02-FH0625",
+  "vendor": "zaber",
+  "part_number": "X-FWR06A-E02-FH0625",
+  "title": "X-FWR06A-E02-FH0625 filter wheel",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "filter-wheel",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_count": 10.0,
+      "adjacent_change_ms": 57.0,
+      "optic_diameter_mm": 25.0,
+      "accuracy_deg": 0.4,
+      "repeatability_deg": "<0.1",
+      "weight_kg": 1.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 95",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=95",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 95
+  }
+}

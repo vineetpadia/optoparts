@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "computar:VL2528SM6C-MPYIR",
+  "vendor": "computar",
+  "part_number": "VL2528SM6C-MPYIR",
+  "title": "Computar VL2528SM6C-MPYIR fixed-focal lens, 25 mm",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fixed-focal",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "mount": "C-Mount",
+      "weight_g": 166.0,
+      "iris_range": "F2.8 - F16.0",
+      "f_number": 2.8,
+      "back_focal_length_mm": 15.9,
+      "minimum_focus_m": 0.12
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 20",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=20",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

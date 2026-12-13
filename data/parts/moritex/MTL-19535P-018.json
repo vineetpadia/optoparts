@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "moritex:MTL-19535P-018",
+  "vendor": "moritex",
+  "part_number": "MTL-19535P-018",
+  "title": "Moritex MTL-19535P-018 bi-telecentric lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bi-telecentric",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "field_of_view_mm": 195.0,
+      "magnification": 0.18,
+      "working_distance_mm": 365.0,
+      "effective_f_number": 9.2,
+      "resolution_um": 32.4,
+      "mount": "P",
+      "depth_of_field_mm": 22.7
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Catalog_Lens_EN.pdf, PDF page 28",
+      "url": "https://www.moritex.com/editor/file/20261110/Catalog_Lens_EN.pdf#page=28",
+      "retrieved_at": "2026-12-13T17:31:49Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 28
+  }
+}

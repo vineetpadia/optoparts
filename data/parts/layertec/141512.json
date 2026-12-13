@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "layertec:141512",
+  "vendor": "layertec",
+  "part_number": "141512",
+  "title": "Beamsplitter 45°, s-pol. 141512",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beamsplitter",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 0.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "B1",
+      "AOI_deg": "45"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 107",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=107",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 107
+  }
+}

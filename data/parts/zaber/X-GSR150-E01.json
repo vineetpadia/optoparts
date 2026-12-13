@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "zaber:X-GSR150-E01",
+  "vendor": "zaber",
+  "part_number": "X-GSR150-E01",
+  "title": "X-GSR150-E01 goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "microstep_deg": 0.0001875,
+      "max_centred_load_n": 400.0,
+      "min_speed_deg_s": 0.0001138,
+      "max_speed_deg_s": 80.0,
+      "travel_deg": 60.0,
+      "backlash_deg": "<0.018",
+      "accuracy_deg": 0.05,
+      "repeatability_deg": "<0.005",
+      "weight_kg": 4.1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Zaber_Catalog_Brochure.pdf, PDF page 103",
+      "url": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf#page=103",
+      "retrieved_at": "2026-12-13T17:38:44Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 103
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "cvi:LWP-45-RP266-TU400-PW1-2025-UV",
+  "vendor": "cvi",
+  "part_number": "LWP-45-RP266-TU400-PW1-2025-UV",
+  "title": "CVI longpass dichroic beamsplitter LWP-45-RP266-TU400-PW1-2025-UV",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass-dichroic",
+    "diameter_mm": 50.8,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.35,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "reflected_nm": "266",
+      "transmitted_nm": "400"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 106",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=106",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 106
+  }
+}

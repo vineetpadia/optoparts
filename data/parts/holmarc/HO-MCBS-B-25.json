@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-MCBS-B-25",
+  "vendor": "holmarc",
+  "part_number": "HO-MCBS-B-25",
+  "title": "Holmarc metallic-cube beamsplitter HO-MCBS-B-25",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "metallic-cube",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "Broadband AR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 135",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=135",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 135
+  }
+}

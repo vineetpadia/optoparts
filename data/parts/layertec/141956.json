@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "layertec:141956",
+  "vendor": "layertec",
+  "part_number": "141956",
+  "title": "Turning Mirror 22.5 – 45°, 515 – 532 nm 141956",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "turning-mirror",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": 6.35,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      515.0,
+      532.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "substrate": "K2",
+      "AOI_deg": "22.5 – 45"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "LAYERTEC_Catalog.pdf, PDF page 117",
+      "url": "https://www.layertec.de/downloads/LAYERTEC_Catalog.pdf#page=117",
+      "retrieved_at": "2026-12-13T17:29:59Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 117
+  }
+}

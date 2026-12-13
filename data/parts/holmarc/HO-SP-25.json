@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-SP-25",
+  "vendor": "holmarc",
+  "part_number": "HO-SP-25",
+  "title": "Holmarc schmidt prism HO-SP-25",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "schmidt",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "A_mm": 25.0,
+      "B_mm": 12.5,
+      "C_mm": 41.3,
+      "D_mm": 44.4,
+      "E_mm": 36.78
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 131",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=131",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 131
+  }
+}

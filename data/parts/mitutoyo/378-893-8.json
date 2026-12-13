@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "mitutoyo:378-893-8",
+  "vendor": "mitutoyo",
+  "part_number": "378-893-8",
+  "title": "Mitutoyo LCD Plan UV 50X (t0.7) objective",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "microscope-objective",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 4.2,
+    "attributes": {
+      "model": "LCD Plan UV 50X (t0.7)",
+      "magnification": 50.0,
+      "numerical_aperture": 0.41,
+      "working_distance_mm": 12.38,
+      "glass_thickness_mm": 0.7,
+      "efl_266_nm_mm": 4.0,
+      "resolution_um": 0.7,
+      "depth_of_focus_plus_minus_um": 1.6,
+      "field_number_30_fov_mm": 0.32,
+      "field_number_16_fov_mm": 0.32,
+      "camera_2_3_inch_fov_mm": "0.13×0.18",
+      "mass_g": 400
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "E14020.pdf, PDF page 18",
+      "url": "https://www2.mitutoyo.co.jp/eng/support/service/catalog/04/E14020.pdf#page=18",
+      "retrieved_at": "2026-12-13T17:32:23Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 18
+  }
+}

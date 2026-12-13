@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "cvi:SCX-50.8-50.9-UV",
+  "vendor": "cvi",
+  "part_number": "SCX-50.8-50.9-UV",
+  "title": "CVI plano convex cylindrical lens SCX-50.8-50.9-UV",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": null,
+    "width_mm": 50.8,
+    "height_mm": 50.8,
+    "length_mm": null,
+    "thickness_mm": 10.0,
+    "clear_aperture_mm": null,
+    "material": "Fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 100.0,
+    "attributes": {
+      "radius_mm": 50.9,
+      "edge_thickness_mm": 3.2,
+      "BFL_mm": 93.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "CVI_Catalog_2017.pdf, PDF page 66",
+      "url": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf#page=66",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 66
+  }
+}

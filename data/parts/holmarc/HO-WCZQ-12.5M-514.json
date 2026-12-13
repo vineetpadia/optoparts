@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "holmarc:HO-WCZQ-12.5M-514",
+  "vendor": "holmarc",
+  "part_number": "HO-WCZQ-12.5M-514",
+  "title": "Holmarc cemented-true-zero-order waveplate HO-WCZQ-12.5M-514",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cemented-true-zero-order",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 10.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 514.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "retardance_waves": 0.25
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Research_Tools.pdf, PDF page 149",
+      "url": "https://www.holmarc.com/pdf/Research_Tools.pdf#page=149",
+      "retrieved_at": "2026-12-13T17:38:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 149
+  }
+}

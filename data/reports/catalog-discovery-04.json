@@ -1,0 +1,337 @@
+{
+  "pdfs": [
+    {
+      "path": "aerotech/ANT130L-Data-Sheet-D20230223.pdf",
+      "sha256": "a8b5945092fba2ac7503f31b4f6c02bf55ab73c5c97890904f937092264b2e2a",
+      "bytes": 1219229,
+      "source": "https://www.aerotech.com/wp-content/uploads/2023/03/ANT130L-Data-Sheet-D20230223.pdf",
+      "pages": 7,
+      "alphanumeric_chars": 6470,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "aerotech/ANT130LZ.pdf",
+      "sha256": "d23571aece1a37913012f814d37fd465c2e015f804adaa0fabd68194c2f6e924",
+      "bytes": 807076,
+      "source": "https://www.aerotech.com/wp-content/uploads/2020/10/ANT130LZ.pdf",
+      "pages": 5,
+      "alphanumeric_chars": 6201,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "aerotech/ECO225LM.pdf",
+      "sha256": "151c07e4bd45b7dc2e543d9508d053e9a0971a5f0a353047eb424e5c03a05276",
+      "bytes": 903491,
+      "source": "https://www.aerotech.com/wp-content/uploads/2020/10/ECO225LM.pdf",
+      "pages": 7,
+      "alphanumeric_chars": 8179,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "aerotech/ant95-l.pdf",
+      "sha256": "dfaadd93c89ffa519416b99c4a9441fd9056bd2172c1f27b50c639c3920dbd4e",
+      "bytes": 369556,
+      "source": "https://www.aerotech.com/wp-content/uploads/2021/01/ant95-l.pdf",
+      "pages": 11,
+      "alphanumeric_chars": 10066,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "aerotech/eco165lm-1.pdf",
+      "sha256": "3c702e4b5009b560672bbef7a459eeb85589216ec09cad42f3291eaa6f420b89",
+      "bytes": 876184,
+      "source": "https://www.aerotech.com/wp-content/uploads/2020/10/eco165lm-1.pdf",
+      "pages": 7,
+      "alphanumeric_chars": 7891,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "altechna/components-for-laser-beam-200x200-en-20230612.pdf",
+      "sha256": "28e21447fbe5a0c72f4001d7c8bcfe4a5a56c4944ecceee6e5ec8fe5c2736901",
+      "bytes": 8170106,
+      "source": "https://optotec.co.jp/update/wp-content/uploads/2024/01/components-for-laser-beam-200x200-en-20230612.pdf",
+      "pages": 27,
+      "alphanumeric_chars": 27169,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "attocube/attoPremium_Line.pdf",
+      "sha256": "d118d005f653279711dcf9d7bc08cd4300132fe015c18dddfc6882ab6bac30b1",
+      "bytes": 5226661,
+      "source": "https://www.attocube.com/application/files/7115/5360/4699/attoPremium_Line.pdf",
+      "pages": 14,
+      "alphanumeric_chars": 30946,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "attocube/brochure_nanopositioning-cyrogenic-instruments.pdf",
+      "sha256": "844d59f1595caf115adcd918779d9168bcc89e8b31ba160086e208e7c5d4e8b4",
+      "bytes": 8052755,
+      "source": "https://www.attocube.com/application/files/8716/2810/8696/brochure_nanopositioning-cyrogenic-instruments.pdf",
+      "pages": 19,
+      "alphanumeric_chars": 31173,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "castech/CASTECH_CrystalsCatalog_GWU-Lasertechnik_2022-04.pdf",
+      "sha256": "91be698e332f6cf11aee7c0166036edd1fcdd8e8c4068c1cf5f05d12d8103824",
+      "bytes": 2313825,
+      "source": "https://gwu-lasertechnik.de/wp-content/uploads/2022/04/CASTECH_CrystalsCatalog_GWU-Lasertechnik_2022-04.pdf",
+      "pages": 78,
+      "alphanumeric_chars": 78233,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "castech/castech-isolators-and-faraday-rotators-gwu-lasertechnik.pdf",
+      "sha256": "646c18f33ea0e9148c70e24e45e13bad3b88ad6745f00534acf400deb842b446",
+      "bytes": 6705955,
+      "source": "https://gwu-lasertechnik.de/wp-content/uploads/2021/01/castech-isolators-and-faraday-rotators-gwu-lasertechnik.pdf",
+      "pages": 20,
+      "alphanumeric_chars": 0,
+      "likely_needs_ocr": true
+    },
+    {
+      "path": "coherent/corresponding-active-passive-fibers.pdf",
+      "sha256": "35ddd199f2cab34bf4952aa02b94c2102bc37330adf8bfa34515572930cbc28a",
+      "bytes": 48130,
+      "source": "https://www.coherent.com/resources/file/view/key/corresponding-active-passive-fibers",
+      "pages": 2,
+      "alphanumeric_chars": 3300,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "coherent/nugyro.pdf",
+      "sha256": "bc5d05d058dcb007c0445b92477cfe87c391ae4363cad3a2464c576b3df4465d",
+      "bytes": 1103962,
+      "source": "https://www.coherent.com/resources/file/view/key/nugyro",
+      "pages": 2,
+      "alphanumeric_chars": 2623,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "coherent/numatch.pdf",
+      "sha256": "a8482c0cd1422cdf692861e0150870537642d10c94208fbd2318c7c50997d3aa",
+      "bytes": 238990,
+      "source": "https://www.coherent.com/resources/file/view/key/numatch",
+      "pages": 2,
+      "alphanumeric_chars": 2964,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "coherent/nusensor-fibers-brochure.pdf",
+      "sha256": "9fbd27b47721e2302cf823853e46ecad6763332a8cff77a6dbed5433f529c9c4",
+      "bytes": 604477,
+      "source": "https://www.coherent.com/resources/file/view/key/nusensor-fibers-brochure",
+      "pages": 2,
+      "alphanumeric_chars": 3173,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "coherent/nuview-fibers.pdf",
+      "sha256": "5bc2b49aab9f611acf908d8e763d2016036ab5e2c8d5f867965572baa14b5c17",
+      "bytes": 2486389,
+      "source": "https://www.coherent.com/resources/file/view/key/nuview-fibers",
+      "pages": 2,
+      "alphanumeric_chars": 2278,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "coherent/qd-fiber-optic-cable-1030-1090nm-ds.pdf",
+      "sha256": "bdb6d8b64b8d5b4a5f0a85d1527393c2d00c8525d7b00164881726d883c94ed8",
+      "bytes": 668874,
+      "source": "https://www.coherent.com/resources/file/view/key/qd-fiber-optic-cable-1030-1090nm-ds",
+      "pages": 6,
+      "alphanumeric_chars": 4009,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "cvi/CVI_Catalog_2017.pdf",
+      "sha256": "6e690cd22ee446cf7aa1b4c575112d00a8bb3055588a9b4beb1f2fe880eda7ad",
+      "bytes": 6256971,
+      "source": "https://optotec.co.jp/update/wp-content/uploads/2020/08/CVI_Catalog_2017.pdf",
+      "pages": 152,
+      "alphanumeric_chars": 206077,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "dkphotonics/1310-1550nm-high-power-pm-fiber-fused-coupler.pdf",
+      "sha256": "55789fcae15490a8485ae30153de67ab21a62f95696208c960d808525c7a6a09",
+      "bytes": 722833,
+      "source": "https://www.dkphotonics.com/wp-content/uploads/1310-1550nm-high-power-pm-fiber-fused-coupler.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3525,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "dkphotonics/1550nm-1x3-fused-pm-fiber-standard-splitter.pdf",
+      "sha256": "8342b88b821377ab43d91d6ed3dff242724bcd214534b2de2f38fd4488900980",
+      "bytes": 894039,
+      "source": "https://www.dkphotonics.com/wp-content/uploads/1550nm-1x3-fused-pm-fiber-standard-splitter.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3238,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "dkphotonics/1550nm-1x4-1x8-pm-fiber-splitter-module.pdf",
+      "sha256": "5daae20437bb63e51a19383c6fada176ce4d187a41554e466823def736ccd99a",
+      "bytes": 888423,
+      "source": "https://www.dkphotonics.com/wp-content/uploads/1550nm-1x4-1x8-pm-fiber-splitter-module.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3206,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "dkphotonics/1x2-2x2-1550nm-pm-fiber-fused-coupler.pdf",
+      "sha256": "18835d4d985caae4bf351166afc8059c0bffd2cccee2956ce81fb118d33f7c97",
+      "bytes": 966745,
+      "source": "https://www.dkphotonics.com/wp-content/uploads/1x2-2x2-1550nm-pm-fiber-fused-coupler.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3716,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "dkphotonics/1x2-2x2-2050nm-pm-fiber-fused-coupler.pdf",
+      "sha256": "ee8282f8c8ef81c1c825c8e2a74faa0307e69cfcd816432a9bfc2bf4b5a7c718",
+      "bytes": 937328,
+      "source": "https://www.dkphotonics.com/wp-content/uploads/1x2-2x2-2050nm-pm-fiber-fused-coupler.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3778,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "ealing/fac892a6-e790-4071-b450-4807d34786f3.pdf",
+      "sha256": "3532d156cc03680392f6c9a7e98c7314d427266c16110e5663cb54546a4a8c0a",
+      "bytes": 3733662,
+      "source": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fac892a6-e790-4071-b450-4807d34786f3.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 1108,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fibercore/aw_8738_fibercore_brochure_a5_edition_9_web_version-spreads.pdf",
+      "sha256": "fcd7a7e0991a63313c7f408962546a225dc33c8cbd45bf20c060e2fb185175c5",
+      "bytes": 6323295,
+      "source": "https://fibercore.humaneticsgroup.com/sites/default/files/2022-01/aw_8738_fibercore_brochure_a5_edition_9_web_version-spreads.pdf",
+      "pages": 65,
+      "alphanumeric_chars": 101853,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fiberlabs/AMP-FL5221-SB-19-W-DataSheet_1.1.2_en.pdf",
+      "sha256": "9b89727207fd2090194c81935bf08dd600d9bbe41a38b3f92ebae9e7e87f6221",
+      "bytes": 759720,
+      "source": "https://www.fiberlabs.com/wp2/wp-content/uploads/2024/09/AMP-FL5221-SB-19-W-DataSheet_1.1.2_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 4527,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fiberlabs/AMP-FL8015-CB-33-DataSheet_1.1.2_en.pdf",
+      "sha256": "523cdff6f947350b966f582d63eca984c56401e8d0b60d6be1ddabea25f63cb2",
+      "bytes": 765147,
+      "source": "https://www.fiberlabs.com/wp2/wp-content/uploads/2024/09/AMP-FL8015-CB-33-DataSheet_1.1.2_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3625,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fiberlabs/AMP-FL8222-SB-18-PM_DataSheet_1.1.2_en.pdf",
+      "sha256": "da9aee633bcc6d47cc7ac7ac565417ce4ea9dcc5749dacb6145e5afd5d150c4f",
+      "bytes": 774964,
+      "source": "https://www.fiberlabs.com/wp2/wp-content/uploads/2024/09/AMP-FL8222-SB-18-PM_DataSheet_1.1.2_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 4102,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fiberlabs/AMP-FL8401-DataSheet_1.0_en.pdf",
+      "sha256": "017b45acf5a0b0a9c49640632678f2880b9b22892c17fd84dee5ce26857fa077",
+      "bytes": 701681,
+      "source": "https://www.fiberlabs.com/wp2/wp-content/uploads/2024/09/AMP-FL8401-DataSheet_1.0_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3689,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "fiberlabs/AMP-FL8521-DataSheet_1.0_en.pdf",
+      "sha256": "d574ebc9f093294e421b6938f8a4780d5f8312d9dbc6b76ae98019bb44f24acd",
+      "bytes": 705970,
+      "source": "https://www.fiberlabs.com/wp2/wp-content/uploads/2024/09/AMP-FL8521-DataSheet_1.0_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 3371,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "holmarc/5_Physics_Instruments.pdf",
+      "sha256": "5a34ac87f0d0ab0200edeff666ee6d9590a87f9cbaf91a93862bc15b8be56a8e",
+      "bytes": 53656751,
+      "source": "https://www.holmarc.com/pdf/5_Physics_Instruments.pdf",
+      "pages": 296,
+      "alphanumeric_chars": 356500,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "holmarc/Research_Tools.pdf",
+      "sha256": "66d75ce2c191ddd0424c357ceafb7acbf38f57a2c5be6648344ec96cfb5bf69c",
+      "bytes": 54134546,
+      "source": "https://www.holmarc.com/pdf/Research_Tools.pdf",
+      "pages": 368,
+      "alphanumeric_chars": 704921,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "iridian/Iridian%20Notch%20Filter%20Catalogue.pdf",
+      "sha256": "4bccd18f9c132ed07063e1674c83ba1dd7d6b6e0d4f885b05145f1ceed4b7a56",
+      "bytes": 1117268,
+      "source": "https://dvd.ilphotonics.com/Iridian%20Spectral%20Technologies%20-%20thin%20film%20filters%20-%20interference%20filters/Optics/New%20filters/Iridian%20Notch%20Filter%20Catalogue.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 4268,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "omega/Life_Sciences_Expanded.pdf",
+      "sha256": "f368eea4667d27188d05643b9cf8b3fa159aaf35bf7ea470a2361f2f067a8c72",
+      "bytes": 861658,
+      "source": "https://www.omegafilters.com/sites/default/files/documents/TechNotes/Life_Sciences_Expanded.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 2753,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "omega/Vision_Systems_Flyer.pdf",
+      "sha256": "2569be5f4e234e839639623f684ae32ac0c9cea9a1101818cf6c4e08aa37d863",
+      "bytes": 427213,
+      "source": "https://omega-optical.com/wp-content/uploads/2020/09/Vision_Systems_Flyer.pdf",
+      "pages": 1,
+      "alphanumeric_chars": 1958,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "optoman/OPTOMAN_CAM71_HR1030_COM_20211013_V.1.00.pdf",
+      "sha256": "eedeb8b5d35e45571dfe5d33c755c60c1a169305c2fbea0dbce3ad78e8200911",
+      "bytes": 321658,
+      "source": "https://www.sun-ins.com/lineup3/optoman/product/pdf/OPTOMAN_CAM71_HR1030_COM_20211013_V.1.00.pdf",
+      "pages": 3,
+      "alphanumeric_chars": 4500,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "smaract/SmarAct%20Product%20Catalog.pdf",
+      "sha256": "c21068af76056245dfcb791fffc1cf4b84748158295fa5a45c687978d931a252",
+      "bytes": 12544006,
+      "source": "https://www.smaract.com/files/media/files/SmarAct%20Product%20Catalog.pdf",
+      "pages": 196,
+      "alphanumeric_chars": 168239,
+      "likely_needs_ocr": false
+    },
+    {
+      "path": "zaber/Zaber_Catalog_Brochure.pdf",
+      "sha256": "78b74bf01a01920c0c075e076b6e2a6994185dc3b67dc976ea2bf87903027e72",
+      "bytes": 12778799,
+      "source": "https://www.qd-india.com/siteDocs/productBrochures/Zaber_Catalog_Brochure.pdf",
+      "pages": 194,
+      "alphanumeric_chars": 268453,
+      "likely_needs_ocr": false
+    }
+  ]
+}

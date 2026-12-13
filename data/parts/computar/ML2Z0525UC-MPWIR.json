@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "computar:ML2Z0525UC-MPWIR",
+  "vendor": "computar",
+  "part_number": "ML2Z0525UC-MPWIR",
+  "title": "Computar ML2Z0525UC-MPWIR varifocal lens",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "varifocal",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mount": "C-Mount",
+      "weight_g": 172.0,
+      "iris_range": "WIDE：F2.5 - F16.0 TELE：F3.7 - F16.0",
+      "f_number": 2.5,
+      "focal_length_min_mm": 5.5,
+      "focal_length_max_mm": 12.7
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "computar_ProductCatalog2026_v2.3.pdf, PDF page 17",
+      "url": "https://computarganz.s3.us-east-1.amazonaws.com/Computar+Active+Resources/computar_ProductCatalog2026_v2.3.pdf#page=17",
+      "retrieved_at": "2026-12-13T17:31:45Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}
