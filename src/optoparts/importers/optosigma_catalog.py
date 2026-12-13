@@ -63,13 +63,38 @@ def holders(pdf):
             ('100', 100, 4, 18, 93, 60), ('100A', 100, 4, 22, 93, 60),
             ('130', 130, 4, 18, 122, 75), ('150', 150, 5, 20, 142, 85)],
     }
+    # Column C in row order. C038 references RR as a family only; C041 lists
+    # ring dimensions, not holder-to-SKU associations. In particular C039
+    # gives the same thread for LHF-25 and LHF-25.4. Do not assign RR IDs.
+    ring_threads = {
+        3: [10.85, 13.55, 15.85, 20.85, 25.85, 26.25, 30.85, 30.85,
+            40.85, 40.85, 50.85, 50.85, 51.65, 60.85],
+        4: [10.85, 15.85, 20.85, 26.25, 26.25, 30.85, 30.85, 38.95,
+            40.85, 40.85, 50.85, 50.85, 51.65, 52.85, 60.85, 60.85,
+            81.1, 81.1, 101.1, 101.1, 131.1, 151.1],
+    }
     for page, block in rows.items():
-        for code, d, lo, hi, ca, axis in block:
+        # C038: guide specifies female M6, opposite blind tap marked 1/4-20 UNC.
+        # D is measured at the metric face, not the alternate inch face (I).
+        # C039 labels the post thread but does not section the joint.
+        post = {'post_thread': 'M6 x 1'}
+        if page == 3:
+            post = {'post_thread': 'M6 x 1 & 1/4-20', 'post_thread_gender': 'female',
+                    'optical_axis_height_datum': 'D from M6 mounting face only'}
+        for (code, d, lo, hi, ca, axis), ring in zip(block, ring_threads[page], strict=True):
+            pitch = 1 if ring >= 81.1 else 0.75  # C039 Large Lens vs Standards
+            # C038 column I is blank for 10S through 20S.
+            inch = {}
+            if page == 3 and code in ('25S', '25.4S', '30S', '30AS'):
+                inch = {'inch_face_axis_height_mm': 25.4}
+            elif page == 3 and code in ('40S', '40AS', '50S', '50AS', '50.8S', '60AS'):
+                inch = {'inch_face_axis_height_mm': 38.1}
             yield make(pdf, page, f'LHF-{code}', 'optomechanics', 'fixed-lens-holder',
                        f'Fixed lens holder for {d} mm optics', material='Aluminum',
                        clear_aperture_mm=ca, attributes={'optic_diameter_mm': d,
                        'optic_thickness_min_mm': lo, 'optic_thickness_max_mm': hi,
-                       'optical_axis_height_mm': axis, 'finish': 'Black anodized'})
+                       'optical_axis_height_mm': axis, 'finish': 'Black anodized',
+                       'retaining_ring_thread': f'M{ring} x {pitch}', **post, **inch})
 
     for d, outer, inner in [(10, 10.85, 7), (12.7, 13.55, 9.7), (15, 15.85, 12),
                             (20, 20.85, 17), (25, 25.85, 22), (25.4, 26.25, 22),

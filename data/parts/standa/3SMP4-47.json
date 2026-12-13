@@ -30,13 +30,15 @@
       "stud": "M4",
       "stud_gender": "male",
       "bottom_thread": "M6",
-      "bottom_thread_gender": "female"
+      "bottom_thread_gender": "female",
+      "overall_length_mm": 47,
+      "stud_projection_mm": 6
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46; Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole.",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 46; Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole. Dimensions: Overall length includes the 6 mm projection above the shoulder.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=46",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

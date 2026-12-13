@@ -38,13 +38,16 @@
     "efl_mm": null,
     "attributes": {
       "stud": "8-32",
-      "stud_gender": "male"
+      "stud_gender": "male",
+      "stud_preinstalled": true,
+      "end_threads": "8-32 & 1/4-20",
+      "end_threads_gender": "female"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 249: Stud column identifies the preinstalled set screw. Both post ends are female; the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English).",
+      "note": "Edmund Optics 2026 Main Catalog, page 249: Stud column identifies the preinstalled set screw. Both post ends are female; the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English). Drawing notes: End threads are unordered; no stud projection or installed height specified.",
       "url": "https://www.edmundoptics.com/4669",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

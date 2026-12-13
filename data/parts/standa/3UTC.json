@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "table_slot_screw_options": "M6 or 1/4-20",
+      "table_slot_count": 1
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49; Table clamp drawing labels a clearance slot for an M6 or 1/4-20 screw, not a stud.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=49",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

@@ -7,7 +7,7 @@ from mcp.server.mcpserver import MCPServer
 from pydantic import StrictBool, StrictFloat, StrictInt
 from typing_extensions import NotRequired, TypedDict
 
-from . import (bom, compatibility, engineering, equivalents, export, focusing, gaussian,
+from . import (assembly, bom, compatibility, engineering, equivalents, export, focusing, gaussian,
                imaging, materials, mounting, optics, relay, store, throughput)
 
 INSTRUCTIONS = """\
@@ -145,6 +145,18 @@ def spectral_stack(part_ids: list[str], wavelengths_nm: list[StrictFloat],
     Repeat IDs for multiple filters. Set max_gap_nm=0 for exact samples only. Unknowns stay null.
     """
     return throughput.spectral_stack(part_ids, wavelengths_nm, max_gap_nm=max_gap_nm)
+
+
+@mcp.tool()
+def plan_assembly(optic_ids: list[str], beam_height_mm: StrictFloat | None = None, include_base: StrictBool = False,
+                  inventory: dict[str, StrictInt] | None = None, budget: StrictFloat | None = None,
+                  currency: str = 'USD', limit: StrictInt = 3) -> dict[str, Any]:
+    """Rank draft mounts and grouped BOMs for 1–16 round lens IDs, repeats create separate stations.
+
+    include_base requires a direct base candidate. Beam height is conditional only, never verified.
+    Check unresolved stations, missing evidence and prices. limit sets search width and result cap (1–8).
+    """
+    return assembly.plan_assembly(optic_ids, beam_height_mm, include_base, inventory, budget, currency, limit)
 
 
 @mcp.tool()

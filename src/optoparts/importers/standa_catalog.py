@@ -331,6 +331,12 @@ class Interface:
     attributes: dict
     diameter_mm: float | None = None  # Outside diameter, never the accepted bore.
     source_page: int | None = None  # When the ordering and detail pages differ.
+    height_mm: float | None = None
+    thickness_mm: float | None = None
+
+    def dimensions(self):
+        return {key: getattr(self, key) for key in ('diameter_mm', 'height_mm', 'thickness_mm')
+                if getattr(self, key) is not None}
 
 
 # Only post mounting holes, not adjustment screws, clearance holes or the
@@ -384,8 +390,11 @@ def interface_evidence(page, sku, kind, text):
             return Interface(note, dict(hole_thread='M6', hole_thread_gender='female'))
 
     if page == 46 and sku in ('3MP4-20', '3SMP4-47'):
-        return Interface('Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole.',
-                         dict(stud='M4', stud_gender='male', bottom_thread='M6', bottom_thread_gender='female'), 12)
+        overall = {'3MP4-20': 20, '3SMP4-47': 47}[sku]
+        return Interface('Drawing: 12 mm base diameter, projecting M4 stud and M6 bottom hole. '
+                         'Dimensions: Overall length includes the 6 mm projection above the shoulder.',
+                         dict(stud='M4', stud_gender='male', bottom_thread='M6', bottom_thread_gender='female',
+                              overall_length_mm=overall, stud_projection_mm=6), 12)
     if page == 46 and sku == '3SMP-Inch-05-1.5':
         return Interface('Drawing: 0.5 inch base diameter, 8-32 top hole and 1/4-20 bottom hole.',
                          dict(top_thread='8-32', top_thread_gender='female',
@@ -404,11 +413,20 @@ def interface_evidence(page, sku, kind, text):
                                   bottom_thread=row[1], bottom_thread_gender='female'))
         if row and page == 48 and row.groups() == (('0.5', '1/4-20') if inch else ('12', 'M6')):
             bore = float(row[1]) * (25.4 if inch else 1)
-            return Interface('3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole.',
-                             dict(post_diameter_mm=bore, base_thread=row[2], base_thread_gender='female'))
+            attrs = dict(post_diameter_mm=bore, base_thread=row[2], base_thread_gender='female')
+            note = '3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole.'
+            if not inch:
+                attrs['locking_screw_axis_from_top_mm'] = 10
+                note += ' Dimensions: Locking screw axis 10 mm below rim, not a rated insertion depth.'
+            return Interface(note, attrs)
     if page == 47 and sku == '3TPH-13':
-        return Interface('12 mm round post bore and M6 threaded hole in base.',
-                         dict(post_diameter_mm=12, base_thread='M6', base_thread_gender='female'), source_page=49)
+        return Interface('12 mm round post bore and M6 threaded hole in base. '
+                         'Dimensions: M6 hole 7 mm deep. Holder body 76–89 mm, bore 68 mm deep at minimum. '
+                         '50 mm coarse adjustment range; 13 mm fine travel. Not installed post heights.',
+                         dict(post_diameter_mm=12, base_thread='M6', base_thread_gender='female',
+                              base_thread_depth_mm=7, holder_height_min_mm=76, holder_height_max_mm=89,
+                              post_hole_depth_at_min_height_mm=68, coarse_adjustment_range_mm=50,
+                              fine_travel_mm=13), source_page=49)
     if kind in ('post-collar', 'post-clamp'):
         bore = {'3PC8': 12, '3PC8-01': 12, '3PC-05': 12.7, '3PC-05-1': 12.7,
                 '3RPC-12': 12, '3RPC-05': 12.7, '3APC-12-12': 12, '3PC32': 32, '3PC25-01': 25}.get(sku)
@@ -420,13 +438,43 @@ def interface_evidence(page, sku, kind, text):
                          dict(top_thread='M6', top_thread_gender='female',
                               bottom_thread='M6', bottom_thread_gender='female'), 32)
     if page == 49 and kind == 'pedestal':
-        return Interface('3MP25 section: 25 mm rod, M4 top and M6 bottom holes. Adapters sold separately.',
-                         dict(top_thread='M4', top_thread_gender='female',
-                              bottom_thread='M6', bottom_thread_gender='female'), 25)
+        row = re.search(r'(?<!\S)' + re.escape(sku) + r'[ \t]+(\d+)[ \t]+0\.\d+\b', text)
+        if row:
+            return Interface('3MP25 section: 25 mm rod, M4 top and M6 bottom holes. Adapters sold separately. '
+                             'Dimensions: Table H runs from bottom to top face, excluding adapters.',
+                             dict(top_thread='M4', top_thread_gender='female',
+                                  bottom_thread='M6', bottom_thread_gender='female'), 25, height_mm=int(row[1]))
+    if (page, sku) in ((49, '3UTC'), (50, '3TC5'), (50, '3TC6'), (50, '3TC7')):
+        return Interface('Table clamp drawing labels a clearance slot for an M6 or 1/4-20 screw, not a stud.',
+                         dict(table_slot_screw_options='M6 or 1/4-20', table_slot_count=1))
     if page == 50 and sku == '3EXC45':
-        return Interface('Section shows projecting M6 knob thread for post holder; table side is a slot.',
-                         dict(post_holder_stud='M6', post_holder_stud_gender='male'))
-    if (page, sku) in ((52, '3BP120'), (57, '3MB6')):
+        return Interface('Section shows projecting M6 knob thread for post holder; table side is a slot. '
+                         'Dimensions: 9 mm plate, 6.4 mm slot; no table screw designation.',
+                         dict(post_holder_stud='M6', post_holder_stud_gender='male', table_slot_width_mm=6.4),
+                         thickness_mm=9)
+    if page == 50 and sku in ('3BP4-01', '3BP4-02'):
+        return Interface('Section: 9 mm plate, 6.4 mm hole with 12 mm underside counterbore 6.5 mm deep. '
+                         'Table slots 6.4 mm wide. No screw designation or included hardware inferred.',
+                         dict(post_holder_clearance_diameter_mm=6.4, counterbore_diameter_mm=12,
+                              counterbore_depth_mm=6.5, table_slot_width_mm=6.4,
+                              table_slot_count=1 if sku == '3BP4-01' else 2), thickness_mm=9)
+    if page == 52 and sku == '3BP120':
+        return Interface('M6 mounting holes on upper surface at 25 mm centers, not projecting studs. '
+                         'Dimensions: 9 mm plate; four table clearance slots for M6 or 1/4-20 screws. '
+                         'Screw lengths and inclusion not specified.',
+                         dict(top_thread='M6', top_thread_gender='female', top_hole_spacing_mm=25,
+                              table_slot_count=4, table_slot_screw_options='M6 or 1/4-20'), thickness_mm=9)
+    if page == 53 and sku in ('3RBP-39', '3RBP-49'):
+        return Interface('Round base section: 9 mm plate; center clearance hole for M6 or 1/4-20 screw. '
+                         'Optional table fastening by 3TC5 or 3TC6 clamp, not a table stud.',
+                         dict(post_holder_clearance_screw_options='M6 or 1/4-20',
+                              table_clamp_options='3TC5 or 3TC6'), thickness_mm=9)
+    if page == 53 and sku in ('3EXP59-01', '3EXP59-02', '3EXP59-03'):
+        return Interface('3EXP59 side view: 9 mm plate. Instructions specify an M6 screw for the post and '
+                         'an M6 screw to fix the eccentric clamp. Clearance holes also marked for 1/4-20. '
+                         'No screw lengths, pitches or supplied hardware inferred.',
+                         dict(post_attachment_screw_thread='M6', clamp_fixing_screw_thread='M6'), thickness_mm=9)
+    if page == 57 and sku == '3MB6':
         return Interface('M6 mounting holes on upper surface at 25 mm centers, not projecting studs.',
                          dict(top_thread='M6', top_thread_gender='female'))
     if page == 57 and (m := re.search(re.escape(sku) + r'\s+\d+\s+(M[46])\s+upto', text)):
@@ -479,8 +527,7 @@ def catalog_records(root=ROOT, *, require_reviewed=False):
             evidence = interface_evidence(page, sku, kind, text) if reviewed else None
             if evidence:
                 spec['attributes'].update(evidence.attributes)
-                if evidence.diameter_mm is not None:
-                    spec['diameter_mm'] = evidence.diameter_mm
+                spec.update(evidence.dimensions())
             part = make(pdf, page, sku, 'optomechanics', kind, f'{sku} {kind.replace("-", " ")}', **spec)
             if evidence:
                 source = part.sources[0]

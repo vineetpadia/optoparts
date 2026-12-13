@@ -17,27 +17,31 @@ def enrich(record, part, evidence):
         raise ValueError(f'Unexpected record for {part.id}')
     sources = record['sources']
     original = [s for s in sources if s['kind'] == 'catalog-pdf' and s['url'] == part.sources[0].url]
-    if len(original) != 1 or original[0]['note'] not in (f'{PDF}, PDF page {page}', part.sources[0].note):
+    def reviewed_notes(source):
+        return source.note, source.note.partition(' Dimensions:')[0]
+
+    if len(original) != 1 or original[0]['note'] not in (f'{PDF}, PDF page {page}', *reviewed_notes(part.sources[0])):
         raise ValueError(f'Unexpected catalog source for {part.id}')
     detail = part.sources[-1]
     matches = [s for s in sources if s['kind'] == detail.kind and s['url'] == detail.url]
-    if len(matches) > 1 or (matches and detail.url != part.sources[0].url and matches[0]['note'] != detail.note):
+    if len(matches) > 1 or (matches and detail.url != part.sources[0].url and matches[0]['note'] not in reviewed_notes(detail)):
         raise ValueError(f'Conflicting detail source for {part.id}')
     component = record['component']
     attrs = component['attributes']
     for key, value in evidence.attributes.items():
         if attrs.get(key) not in (None, value):
             raise ValueError(f'Conflicting {key} for {part.id}')
-    if evidence.diameter_mm is not None and old.component.diameter_mm not in (None, evidence.diameter_mm):
-        raise ValueError(f'Conflicting diameter for {part.id}')
+    for key, value in evidence.dimensions().items():
+        if getattr(old.component, key) not in (None, value):
+            raise ValueError(f'Conflicting {key} for {part.id}')
     if not matches:
         # Same retrieved PDF, different page for the drawing or specifications.
         sources.append(dict(original[0], url=detail.url, note=detail.note))
     else:
         matches[0]['note'] = detail.note
     attrs.update(evidence.attributes)
-    if evidence.diameter_mm is not None:
-        component['diameter_mm'] = part.component.diameter_mm
+    for key in evidence.dimensions():
+        component[key] = getattr(part.component, key)
     return Part.model_validate(record) != old
 
 

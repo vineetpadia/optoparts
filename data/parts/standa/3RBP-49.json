@@ -17,7 +17,7 @@
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
-    "thickness_mm": null,
+    "thickness_mm": 9.0,
     "clear_aperture_mm": null,
     "material": null,
     "wavelength_range_nm": null,
@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_holder_clearance_screw_options": "M6 or 1/4-20",
+      "table_clamp_options": "3TC5 or 3TC6"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 53",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 53; Round base section: 9 mm plate; center clearance hole for M6 or 1/4-20 screw. Optional table fastening by 3TC5 or 3TC6 clamp, not a table stud.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=53",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

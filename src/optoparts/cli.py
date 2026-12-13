@@ -33,7 +33,8 @@ def _beam_options(parser: argparse.ArgumentParser) -> None:
 
 
 def _design_commands(sub) -> None:
-    from . import bom, compatibility, engineering, equivalents, focusing, gaussian, imaging, mounting, relay, store, throughput
+    from . import (assembly, bom, compatibility, engineering, equivalents, focusing, gaussian,
+                   imaging, mounting, relay, store, throughput)
 
     def command(name, handler, help_text):
         parser = sub.add_parser(name, help=help_text, description=help_text)
@@ -96,6 +97,13 @@ def _design_commands(sub) -> None:
     stack.add_argument("part_ids", nargs="+", help="filter IDs, including repeats; put before --wavelengths")
     stack.add_argument("--wavelengths", dest="wavelengths_nm", type=float, nargs="+", required=True, help="nm")
     stack.add_argument("--max-gap-nm", type=float, default=1.0, help="maximum interpolation interval (default: 1 nm)")
+
+    plan = command('assembly', assembly.plan_assembly, 'Rank draft round-lens mounting systems with grouped BOMs')
+    plan.add_argument('optic_ids', nargs='+', help='1–16 round lens IDs, repeat for separate stations')
+    plan.add_argument('--beam-height', dest='beam_height_mm', type=float, help='conditional target in mm, not verified')
+    plan.add_argument('--include-base', action='store_true', help='require a direct base candidate per station')
+    plan.add_argument('--limit', type=int, default=3, help='search width and maximum systems (1–8, default 3)')
+    _purchasing_options(plan)
 
     chain = command('mount-chain', mounting.check_mounting_chain, 'Check an ordered mounting chain or adjacent subset')
     chain.add_argument('part_ids', nargs='+', help='optic, holder, post, post holder, base, breadboard')

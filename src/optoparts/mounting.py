@@ -101,6 +101,12 @@ def _threads(left: dict, right: dict, left_key: str, right_key: str, *, include_
     studs = []
     if include_studs and first == second == 'female' and a and b and (a | b) <= _THREADS:
         studs = _stud_candidates(a, b)
+    if (left_key, right_key) == ('post_thread', 'stud'):
+        depth = compatibility._mm(_attrs(left).get('post_thread_depth_mm'))
+        projection = compatibility._mm(_attrs(right).get('stud_projection_mm'))
+        if depth and projection and projection > depth:
+            status = 'incompatible'
+            reasons.append(f'Stud projects {projection} mm into a {depth} mm tap; no direct flush seating.')
     return {'status': status, 'evidence': evidence, 'genders': genders, 'shared_designations': shared,
             'stud_candidates': studs,
             'missing': missing, 'reasons': reasons,
@@ -152,9 +158,13 @@ def _height(parts: list[dict], roles: list[str], target: float | None) -> dict:
     if target is None:
         return {"status": "not_requested", "target_mm": None}
     evidence = {}
-    for part, role in zip(parts, roles):
+    for i, (part, role) in enumerate(zip(parts, roles)):
         if role == "holder":
-            for key in ("optical_axis_height_mm", "centerline_height_mm"):
+            keys = ('optical_axis_height_mm', 'centerline_height_mm')
+            if _attrs(part).get('optical_axis_height_datum') == 'D from M6 mounting face only':
+                stud = _attrs(parts[i + 1]).get('stud') if roles[i:i+2] == ['holder', 'post'] else None
+                keys = {'M6 x 1': ('optical_axis_height_mm',), '1/4-20': ('inch_face_axis_height_mm',)}.get(stud, ())
+            for key in keys:
                 if (value := compatibility._mm(_attrs(part).get(key))) is not None:
                     evidence.setdefault(part["id"], {})[key] = value
     missing = ["Installed post height range above the breadboard, including insertion depth and base offset",

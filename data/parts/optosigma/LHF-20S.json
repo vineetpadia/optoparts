@@ -31,7 +31,11 @@
       "optic_thickness_min_mm": 2,
       "optic_thickness_max_mm": 13,
       "optical_axis_height_mm": 20,
-      "finish": "Black anodized"
+      "finish": "Black anodized",
+      "retaining_ring_thread": "M20.85 x 0.75",
+      "post_thread": "M6 x 1 & 1/4-20",
+      "post_thread_gender": "female",
+      "optical_axis_height_datum": "D from M6 mounting face only"
     }
   },
   "sources": [

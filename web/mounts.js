@@ -60,13 +60,21 @@ const mounts = (() => {
   function connection(a, b) {
     return a.after.find((edge) => edge.right === b);
   }
+  async function graph() {
+    loading ??= load();
+    try {
+      return await loading;
+    } catch (error) {
+      loading = null;
+      throw error;
+    }
+  }
   async function open(ids) {
     opened = null;
     showPanel('Mounting links', '<div id="loadingMounts" role="status">Loading mechanical interfaces…</div>');
     const target = $('loadingMounts');
     try {
-      loading ??= load();
-      nodes = await loading;
+      nodes = await graph();
     } catch {
       loading = null;
       if (panel.open && target.isConnected)
@@ -186,6 +194,14 @@ const mounts = (() => {
       <div class="chainActions"><button class="secondary" data-copy>${icon('link')} Copy link</button><button class="secondary" id="mountExport">${icon('download')} BOM CSV</button></div></section>
       <section class="chainOptions"><div class="chainTabs">${tabs}<button data-end="0" aria-pressed="${!chosen}">Review BOM</button></div><div id="chainChoices"></div></section>`;
     $('mountExport').onclick = exportBOM;
+    if (head.level === 0 && tail.level <= 4) {
+      const add = document.createElement('button');
+      add.className = 'primary';
+      add.id = 'toBench';
+      add.textContent = chain.length === 1 ? 'Auto-build on bench' : 'Add chain to bench';
+      add.onclick = () => bench.open(ids);
+      $('mountExport').after(add);
+    }
     $('mountWork').onclick = handle;
     panel.scrollTop = 0;
     if (!chosen) {
@@ -309,5 +325,5 @@ const mounts = (() => {
       }),
     ]);
   }
-  return { init, open, active };
+  return { init, open, active, graph, partLink, evidence };
 })();

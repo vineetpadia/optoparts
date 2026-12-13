@@ -61,7 +61,7 @@ def rows(page: int, text: str):
                 length, a, b, price, bulk = m.groups()
                 for stock, thread in ((a, '1/4-20'), (b, 'M6 x 1')):
                     yield stock, price, (10, bulk), '2786', f'Post Holder, {length}mm, {thread}', ComponentSpec(
-                        subtype='post-holder', length_mm=float(length), attributes={'base_thread': thread})
+                        subtype='post-holder', length_mm=float(length), diameter_mm=25.4, attributes={'base_thread': thread})
         elif page == 248:
             # Two side-by-side tables; the extender column starts at 15-855.
             for length, a, b, price in re.findall(r'\(' + NUM + r'mm\) ' + SKU + ' ' + SKU + ' ' + USD, s):
@@ -134,22 +134,33 @@ def interface_evidence(page: int, code: str, spec: ComponentSpec) -> tuple[dict,
         # The female ends are not identified as top vs bottom. Only the stud
         # column identifies which removable screw the SKU is supplied with.
         stud = {'M4': 'M4 x 0.7', 'M6': 'M6 x 1', '8-32': '8-32', '1/4-20': '1/4-20'}[attrs['stud']]
-        return dict(stud=stud, stud_gender='male'), (
+        ends = 'M4 x 0.7 & M6 x 1' if stud.startswith('M') else '8-32 & 1/4-20'
+        return dict(stud=stud, stud_gender='male', stud_preinstalled=True,
+                    end_threads=ends, end_threads_gender='female'), (
             f'{note}: Stud column identifies the preinstalled set screw. Both post ends are female; '
-            'the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English).')
+            'the text specifies M4 x 0.7 / M6 x 1.0 (metric) or 8-32 / 1/4-20 (English). '
+            'Drawing notes: End threads are unordered; no stud projection or installed height specified.')
     if page == 249 and code == '2786':
         # Use the contact circle in the end view, not the holder outside
         # diameter (25.4 mm) or the thumbscrew knob diameter (13.97 mm).
         return dict(post_diameter_mm=12.7, base_thread_gender='female',
-                    post_hole_depth_mm=round(spec.length_mm - 6.35, 2)), (
+                    post_hole_depth_mm=round(spec.length_mm - 6.35, 2), bore_floor_thickness_mm=6.35,
+                    locking_screw_axis_from_top_mm=12.7, locking_screw_included=True), (
             f'{note}: Post Holders center the 12.7 mm posts described alongside. Drawing shows '
             '12.7 mm contact diameter and internal 1/4-20 or M6 x 1.0 base thread. '
-            'Post hole depth is holder length minus 6.35 mm, not installed insertion depth.')
+            'Post hole depth is holder length minus 6.35 mm, not installed insertion depth. '
+            'Drawing notes: 25.4 mm body OD, 6.35 mm floor, included locking thumbscrew axis '
+            '12.7 mm below rim. Not a minimum insertion or thread engagement specification.')
     if page == 260 and code == '4021':
         thread = {'M4': 'M4 x 0.7', '8-32': '8-32', 'M4 & 8-32': 'M4 x 0.7 & 8-32'}[attrs['post_thread']]
-        return dict(post_thread=thread, post_thread_gender='female'), (
-            f'{note}: Compact Mirror & Lens Mounts post mounting columns select the thread(s); '
-            'section drawing labels the tapped hole M4 x 0.7 or #8-32.')
+        updates = dict(post_thread=thread, post_thread_gender='female')
+        note = (f'{note}: Compact Mirror & Lens Mounts post mounting columns select the thread(s); '
+                'section drawing labels the tapped hole M4 x 0.7 or #8-32.')
+        if '&' not in thread:  # Section shows a single centered tapped hole.
+            updates['post_axis_from_face_mm'] = spec.thickness_mm / 2
+            note += (' Drawing notes: Post axis is T/2 from the face along the optical axis; '
+                     'centerline height is measured from the mounting flat, not the bench.')
+        return updates, note
     if page == 260 and code == '3171':
         return dict(post_thread='1/4-20 & M6 x 1', post_thread_gender='female',
                     centerline_height_mm=attrs['B_mm']), (

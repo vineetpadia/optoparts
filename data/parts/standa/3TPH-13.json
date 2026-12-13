@@ -29,7 +29,13 @@
     "attributes": {
       "post_diameter_mm": 12,
       "base_thread": "M6",
-      "base_thread_gender": "female"
+      "base_thread_gender": "female",
+      "base_thread_depth_mm": 7,
+      "holder_height_min_mm": 76,
+      "holder_height_max_mm": 89,
+      "post_hole_depth_at_min_height_mm": 68,
+      "coarse_adjustment_range_mm": 50,
+      "fine_travel_mm": 13
     }
   },
   "sources": [
@@ -41,7 +47,7 @@
     },
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49; 12 mm round post bore and M6 threaded hole in base.",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 49; 12 mm round post bore and M6 threaded hole in base. Dimensions: M6 hole 7 mm deep. Holder body 76–89 mm, bore 68 mm deep at minimum. 50 mm coarse adjustment range; 13 mm fine travel. Not installed post heights.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=49",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

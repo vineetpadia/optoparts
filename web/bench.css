@@ -1,0 +1,316 @@
+#openBench {
+  background: var(--yellow);
+  color: #173931;
+  font-weight: bold;
+  border-radius: 3px;
+  padding: 6px 11px;
+  white-space: nowrap;
+}
+#openBench:hover {
+  background: #ffe99e;
+}
+.benchPanel .inside {
+  padding: 0 16px 18px;
+}
+#benchWork {
+  font-size: 12px;
+  line-height: 1.45;
+}
+.benchSettings,
+.benchMenu,
+.stationBar,
+.pathSelect,
+.pathSelect label,
+.hardwareLine,
+.benchCheck {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.benchSettings {
+  align-items: flex-end;
+  padding: 13px 0;
+  gap: 10px 16px;
+}
+.benchSettings label {
+  font-weight: 600;
+}
+.benchSettings label:not(.benchCheck) input,
+.benchSettings select {
+  display: block;
+  margin-top: 4px;
+  font-weight: 400;
+  height: 28px;
+}
+.benchSettings input[type='number'] {
+  width: 92px;
+}
+.benchSettings .benchCheck {
+  height: 28px;
+  gap: 5px;
+}
+.benchMenu {
+  border-bottom: 1px solid var(--line);
+  gap: 4px;
+  background: #fff;
+  position: sticky;
+  top: 48px;
+  z-index: 1;
+  padding-bottom: 4px;
+}
+.benchMenu [data-tab] {
+  padding: 7px 12px;
+  font-weight: bold;
+  border-bottom: 3px solid transparent;
+  color: var(--gray);
+}
+.benchMenu [aria-pressed='true'] {
+  color: var(--active);
+  border-color: var(--active);
+  background: var(--tint);
+}
+.benchMenu .link {
+  margin-right: 9px;
+}
+.benchLimit,
+#benchMessage:not(:empty),
+.benchAlert {
+  padding: 6px 10px;
+  background: #fff6da;
+  color: #754808;
+  margin: 8px 0;
+  border-left: 3px solid #dea72c;
+}
+.benchAlert,
+#benchMessage:not(:empty) {
+  background: #ffeae0;
+  border-color: #c84d2b;
+  color: #923217;
+}
+.benchSearch {
+  position: relative;
+}
+#benchFind {
+  width: 100%;
+  height: 33px;
+  padding-left: 9px;
+  font-size: 13px;
+}
+#benchHits:not(:empty) {
+  background: white;
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  border: 1px solid var(--line);
+  box-shadow: 0 3px 12px #00252030;
+  max-height: 32vh;
+  overflow: auto;
+}
+#benchHits button {
+  padding: 8px 10px;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  border-bottom: 1px solid var(--faint);
+}
+#benchHits b {
+  color: var(--link);
+  min-width: 15%;
+}
+.benchSketch {
+  overflow: auto;
+  margin-top: 5px;
+}
+.benchSketch svg {
+  font-size: 13px;
+  fill: #244547;
+  font-weight: bold;
+  width: 100%;
+  min-width: 540px;
+}
+.benchNote {
+  color: #445c66;
+  margin-top: 6px;
+}
+.station {
+  border: 1px solid #b6c6ca;
+  margin-top: 13px;
+  scroll-margin-top: 90px;
+}
+.stationBar {
+  padding: 6px 9px;
+  background: #e9eff0;
+  border-bottom: 1px solid #bacace;
+}
+.stationBar strong {
+  color: white;
+  background: var(--green);
+  border-radius: 3px;
+  padding: 3px 7px;
+}
+.stationBar label input {
+  width: 70px;
+  margin-left: 6px;
+}
+#benchWork a {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  font-weight: bold;
+}
+#benchWork a .icon {
+  display: inline;
+  width: 11px;
+  height: 11px;
+}
+.stationPath {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(138px, 1fr));
+  border-bottom: 1px solid var(--line);
+}
+.stationPath > div {
+  padding: 8px 14px;
+  position: relative;
+}
+.stationPath > div + div:before {
+  content: '›';
+  font-size: 21px;
+  color: #6e898b;
+  position: absolute;
+  top: 17px;
+  left: 0;
+}
+.stationPath small {
+  font-size: 11px;
+}
+.stationBody {
+  padding: 8px 10px;
+}
+.pathSelect label {
+  flex: 1;
+  min-width: 0;
+}
+.pathSelect select {
+  flex: 1;
+  max-width: 100%;
+  width: 170px;
+}
+.pathSelect a {
+  font-size: 12px !important;
+}
+#benchWork .station details {
+  margin: 7px 0 0;
+  padding-top: 6px;
+}
+#benchWork summary {
+  color: var(--link);
+}
+#benchWork details p {
+  font-size: 12px;
+  margin: 7px 0;
+}
+.hardwareLine {
+  padding: 7px;
+  border-bottom: 1px solid var(--line);
+}
+.hardwareLine div {
+  flex: 1;
+}
+.hardwareLine button {
+  margin-left: auto;
+}
+.benchTable {
+  overflow: auto;
+}
+.benchTable table {
+  min-width: 585px;
+  table-layout: auto;
+}
+.benchTable thead {
+  background: #eaf0f2;
+  font-weight: bold;
+}
+.benchTable td:not(:nth-child(2)) {
+  white-space: nowrap;
+}
+@media (max-width: 1060px) {
+  header {
+    gap: 10px;
+  }
+  .repo {
+    display: none;
+  }
+  #lookup {
+    flex: 1;
+  }
+}
+@media (max-width: 800px) {
+  .benchMenu {
+    position: static;
+    gap: 4px;
+  }
+  .benchMenu [data-tab] {
+    padding: 5px 7px;
+  }
+  .benchSettings {
+    gap: 7px;
+  }
+  .benchSettings label {
+    max-width: 100%;
+  }
+  .benchSettings select {
+    max-width: 100%;
+    width: 225px;
+  }
+  .benchPanel .inside {
+    padding: 0 8px 12px;
+  }
+  .pathSelect label {
+    flex: 1 1 100%;
+  }
+  .stationBar {
+    gap: 6px;
+  }
+  .stationPath {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stationPath > div + div:before {
+    display: none;
+  }
+}
+@media (max-width: 690px) {
+  #lookup {
+    flex: 0 0 100%;
+  }
+  #openBench {
+    padding: 4px 7px;
+  }
+  #resumeChain span,
+  #resumeChain .icon,
+  #openBench .icon {
+    display: none;
+  }
+  header {
+    gap: 7px;
+  }
+  #saved {
+    gap: 3px;
+  }
+  #saved .icon {
+    display: none;
+  }
+  .benchSketch svg {
+    min-width: 440px;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 16px;
+  }
+  .brand img {
+    width: 18px;
+  }
+  #savedN {
+    display: none;
+  }
+}

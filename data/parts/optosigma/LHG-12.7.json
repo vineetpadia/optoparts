@@ -30,7 +30,11 @@
       "optic_diameter_mm": 12.7,
       "optic_thickness_min_mm": 2,
       "optic_thickness_max_mm": 5.4,
-      "optical_axis_height_mm": 12.7
+      "optical_axis_height_mm": 12.7,
+      "retaining_ring_thread": "M13.55 x 0.75",
+      "post_thread": "M4",
+      "post_thread_gender": "female",
+      "post_thread_depth_mm": 5
     }
   },
   "sources": [

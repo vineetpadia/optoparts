@@ -30,7 +30,10 @@
       "optic_diameter_mm": 10,
       "optic_thickness_min_mm": 1,
       "optic_thickness_max_mm": 6,
-      "optical_axis_height_mm": 12.5
+      "optical_axis_height_mm": 12.5,
+      "post_thread": "M4 x 0.7",
+      "post_thread_gender": "female",
+      "post_thread_depth_mm": 5
     }
   },
   "sources": [

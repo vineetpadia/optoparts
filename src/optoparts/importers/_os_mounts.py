@@ -122,15 +122,22 @@ def _plates(pdf):
 
 
 def _lenses(pdf):
-    for d, hi, ca, axis in [(12.7, 5.4, 11.5, 12.7), (20, 7, 17.5, 20), (25.4, 7, 23, 20),
-                            (30, 7, 27, 25), (50, 9, 46, 35), (50.8, 9, 47, 35)]:
+    # C037: bottom taps, depth 5 in both drawings. No pitch specified for M4.
+    for d, hi, ca, axis, ring in [(12.7, 5.4, 11.5, 12.7, 13.55), (20, 7, 17.5, 20, 20.85),
+                                  (25.4, 7, 23, 20, 26.25), (30, 7, 27, 25, 30.85),
+                                  (50, 9, 46, 35, 50.85), (50.8, 9, 47, 35, 51.65)]:
         yield _round(pdf, 2, f'LHG-{d}', 'fixed-lens-holder', (25.4, 25) if d == 25.4 else d,
-                     2, hi, ca, optical_axis_height_mm=axis)
+                     2, hi, ca, optical_axis_height_mm=axis, retaining_ring_thread=f'M{ring} x 0.75',
+                     post_thread='M4' if d in (12.7, 20, 25.4) else 'M6 x 1',
+                     post_thread_gender='female', post_thread_depth_mm=5)
+    # C040: pitch in outline headings, depth at post junction; C excludes the post.
     for d, lo, hi, ca, axis in [(10, 1, 6, 7, 12.5), (12.7, 1, 8, 10, 20), (15, 1, 8, 12, 20),
                                 (20, 2, 12, 17, 27.5), (25, 2, 12, 22, 30), (25.4, 2, 12, 22, 30),
                                 (30, 2, 12, 27, 30), (40, 2, 14, 36, 37.5), (50, 2, 14, 46, 42.5),
                                 (50.8, 2, 14, 46, 42.5)]:
-        yield _round(pdf, 5, f'LHCM-{d}', 'two-axis-lens-holder', d, lo, hi, ca, optical_axis_height_mm=axis)
+        yield _round(pdf, 5, f'LHCM-{d}', 'two-axis-lens-holder', d, lo, hi, ca,
+                     optical_axis_height_mm=axis, post_thread='M4 x 0.7' if d in (10, 12.7, 15) else 'M6 x 1',
+                     post_thread_gender='female', post_thread_depth_mm=5)
     for size in (50, 100, 150):
         yield _part(pdf, 6, f'NRS-{size}', 'retaining-ring-spanner', size_min_mm=10, size_max_mm=size)
     for page, suffix, mount in [(7, 'RO', 'Post'), (8, '', 'Plate')]:

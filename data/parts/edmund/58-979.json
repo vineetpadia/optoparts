@@ -28,7 +28,7 @@
   "waveplate": null,
   "component": {
     "subtype": "post-holder",
-    "diameter_mm": null,
+    "diameter_mm": 25.4,
     "width_mm": null,
     "height_mm": null,
     "length_mm": 76.2,
@@ -45,13 +45,16 @@
       "base_thread": "1/4-20",
       "post_diameter_mm": 12.7,
       "base_thread_gender": "female",
-      "post_hole_depth_mm": 69.85
+      "post_hole_depth_mm": 69.85,
+      "bore_floor_thickness_mm": 6.35,
+      "locking_screw_axis_from_top_mm": 12.7,
+      "locking_screw_included": true
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 249: Post Holders center the 12.7 mm posts described alongside. Drawing shows 12.7 mm contact diameter and internal 1/4-20 or M6 x 1.0 base thread. Post hole depth is holder length minus 6.35 mm, not installed insertion depth.",
+      "note": "Edmund Optics 2026 Main Catalog, page 249: Post Holders center the 12.7 mm posts described alongside. Drawing shows 12.7 mm contact diameter and internal 1/4-20 or M6 x 1.0 base thread. Post hole depth is holder length minus 6.35 mm, not installed insertion depth. Drawing notes: 25.4 mm body OD, 6.35 mm floor, included locking thumbscrew axis 12.7 mm below rim. Not a minimum insertion or thread engagement specification.",
       "url": "https://www.edmundoptics.com/2786",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }

@@ -19,6 +19,7 @@ import tempfile
 from zipfile import ZipFile
 
 from optoparts import engineering
+from optoparts.hardware import HardwareIndex
 from optoparts.relationships import RelationshipIndex
 from optoparts.schema import Part
 
@@ -29,6 +30,10 @@ DETAIL_SIZE = 120
 # Explorer-only quantities. Use exact property names and units from the spec
 # or component attributes, not dimensions inferred from titles or prescriptions.
 EXTRA_FIELDS = {
+    "inch_face_axis_height_mm": "Axis height measured from the 1/4-20 mounting face only (mm).",
+    "post_axis_from_face_mm": "Post center from mount face along the optical axis (mm), not beam height.",
+    "locking_screw_axis_from_top_mm": "Locking screw center below post-holder rim (mm), not a rated minimum insertion.",
+    "bore_floor_thickness_mm": "Floor below the post-holder bore (mm).",
     "width_mm": "Catalog width (mm).",
     "height_mm": "Catalog height (mm), not installed height or optical axis height.",
     "length_mm": "Catalog length (mm).",
@@ -169,6 +174,8 @@ def _row(part: Part, raw: dict, chunk: str, curve: bool) -> dict:
                 date=offer.retrieved_at.date().isoformat() if offer else None, curve=curve,
                 specs=_specs(part, raw), material=material, coating=_coating(part),
                 mount=part.component.attributes.get("mount") if part.component else None,
+                stud=part.component.attributes.get('stud') if part.category == 'optomechanics' else None,
+                axisDatum=part.component.attributes.get('optical_axis_height_datum') if part.category == 'optomechanics' else None,
                 chunk=chunk, bands=_bands(part))
 
 
@@ -185,6 +192,7 @@ def _catalog(root: Path, site: Path) -> dict:
     latest = ""
     details, rows = {}, []
     relationships = RelationshipIndex()
+    hardware = HardwareIndex()
     for i, path in enumerate(paths):
         raw = json.loads(path.read_bytes())
         part = Part.model_validate(raw)
@@ -194,6 +202,7 @@ def _catalog(root: Path, site: Path) -> dict:
             raise ValueError(f"Invalid or duplicate part ID {part.id!r}: {path}")
         seen.add(part.id.casefold())
         relationships.add(raw)
+        hardware.add(raw)
         vendors[part.vendor] += 1
         categories[part.category] += 1
         curve = curves.pop(part.id, None)
@@ -217,6 +226,8 @@ def _catalog(root: Path, site: Path) -> dict:
 
     if curves:
         raise ValueError(f"Spectrum without a matching part: {next(iter(curves))}")
+    hardware_file = site / 'data/hardware.json'
+    _write(hardware_file, hardware.build())
     graph = site / 'data/relationships.json'
     network = relationships.build()
     _write(graph, network)
@@ -228,8 +239,9 @@ def _catalog(root: Path, site: Path) -> dict:
             if count := degree[row['id']]:
                 row['links'] = count
         _write(site / name, chunk_rows)
-    with gzip.GzipFile(site / 'data/relationships.json.gz', 'wb', compresslevel=6, mtime=0) as out:
-        out.write(graph.read_bytes())
+    for item in (graph, hardware_file):
+        with gzip.GzipFile(f'{item}.gz', 'wb', compresslevel=6, mtime=0) as out:
+            out.write(item.read_bytes())
     # One compact download for browsers with DecompressionStream. Raw chunks
     # remain available to older browsers and other static catalog clients.
     with gzip.GzipFile(site / 'data/index.json.gz', 'wb', compresslevel=6, mtime=0) as out:

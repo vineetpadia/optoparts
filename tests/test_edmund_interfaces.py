@@ -22,7 +22,9 @@ def test_studs_not_unoriented_female_post_ends(tmp_path, monkeypatch):
     rows = mech.rows(249, '25.4 1.0 #72-781 #72-791 #72-761 #72-771 $5.75')
     for row, stud in zip(rows, ('8-32', '1/4-20', 'M4 x 0.7', 'M6 x 1'), strict=True):
         part = mech.build_part(249, DATE, row)
-        assert part.component.attributes == {'stud': stud, 'stud_gender': 'male'}
+        ends = 'M4 x 0.7 & M6 x 1' if stud.startswith('M') else '8-32 & 1/4-20'
+        assert part.component.attributes == dict(stud=stud, stud_gender='male', stud_preinstalled=True,
+                                                 end_threads=ends, end_threads_gender='female')
         assert part.component.diameter_mm == 12.7
         assert 'page 249' in part.sources[0].note
         assert 'female' in part.sources[0].note
@@ -32,7 +34,12 @@ def test_holder_accepted_post_size_and_base_not_thumbscrew_or_body():
     for i in range(12):
         part = stored(f'58-{970 + i}')
         attrs = part.component.attributes
+        assert part.component.diameter_mm == 25.4
         assert attrs['post_diameter_mm'] == 12.7
+        assert attrs['bore_floor_thickness_mm'] == 6.35
+        assert attrs['locking_screw_axis_from_top_mm'] == 12.7
+        assert attrs['locking_screw_included'] is True
+        assert 'insertion_depth_mm' not in attrs
         assert attrs['base_thread'] == ('M6 x 1' if i < 6 else '1/4-20')
         assert attrs['base_thread_gender'] == 'female'
         assert attrs['post_hole_depth_mm'] == pytest.approx(part.component.length_mm - 6.35)
@@ -57,7 +64,11 @@ def test_mount_pitches_are_specific_to_post_holes():
         assert attrs == {**spec.attributes, **updates}
         assert attrs['post_thread_gender'] == 'female'
         assert part.sources[0].note == note and 'page 260' in note
-    assert stored('13-787').component.attributes['post_thread'] == 'M4 x 0.7'
+    compact = stored('13-787').component
+    assert compact.attributes['post_thread'] == 'M4 x 0.7'
+    assert compact.attributes['post_axis_from_face_mm'] == 6
+    assert compact.attributes['centerline_height_mm'] == 25.4
+    assert 'post_axis_from_face_mm' not in stored('17-716').component.attributes
     assert stored('17-716').component.attributes['post_thread'] == 'M4 x 0.7 & 8-32'
     assert stored('64-561').component.attributes['post_thread'] == '1/4-20 & M6 x 1'
     assert stored('64-561').component.attributes['centerline_height_mm'] == 21.5
@@ -83,6 +94,10 @@ def test_existing_record_patch_is_narrow_and_repeatable(tmp_path, monkeypatch):
     assert record['offer']['unit_price'] == 123.45 and record['checks']['custom']
     assert attrs['barrel_thread'] == 'SM1'
     assert attrs['post_thread'] == 'M4 x 0.7'
+    record['component']['thickness_mm'] = 10
+    with pytest.raises(ValueError, match='Conflicting thickness'):
+        enrich(*args)
+    record['component']['thickness_mm'] = 12
     attrs['post_thread_gender'] = 'male'
     with pytest.raises(ValueError, match='Conflicting post_thread_gender'):
         enrich(*args)

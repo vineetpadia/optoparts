@@ -6,6 +6,11 @@ from optoparts import compatibility, store
 from optoparts.mounting import check_mounting_chain
 
 
+def test_projection_longer_than_tap_excludes_direct_seating():
+    row, = check_mounting_chain(['optosigma:LHCM-12.7', 'standa:3MP4-20'])['checks']
+    assert row['status'] == 'incompatible' and 'flush seating' in str(row['reasons'])
+
+
 CHAIN = ["optosigma:SLB-25-100P", "edmund:13-787", "edmund:72-761", "edmund:58-970",
          "standa:3BP120", "standa:1B-ALE-10-20-015-BL"]
 

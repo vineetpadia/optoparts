@@ -17,7 +17,7 @@
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
-    "thickness_mm": null,
+    "thickness_mm": 9.0,
     "clear_aperture_mm": null,
     "material": null,
     "wavelength_range_nm": null,
@@ -26,12 +26,15 @@
     "cut_wavelength_nm": null,
     "optical_density": null,
     "efl_mm": null,
-    "attributes": {}
+    "attributes": {
+      "post_attachment_screw_thread": "M6",
+      "clamp_fixing_screw_thread": "M6"
+    }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 53",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 53; 3EXP59 side view: 9 mm plate. Instructions specify an M6 screw for the post and an M6 screw to fix the eccentric clamp. Clearance holes also marked for 1/4-20. No screw lengths, pitches or supplied hardware inferred.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=53",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

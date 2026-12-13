@@ -29,13 +29,14 @@
     "attributes": {
       "post_diameter_mm": 12.0,
       "base_thread": "M6",
-      "base_thread_gender": "female"
+      "base_thread_gender": "female",
+      "locking_screw_axis_from_top_mm": 10
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 48; 3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole.",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 48; 3PH/3PHB table and drawings: d is the post bore, D the body, M the bottom hole. Dimensions: Locking screw axis 10 mm below rim, not a rated insertion depth.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=48",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

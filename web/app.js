@@ -291,7 +291,10 @@ function restore() {
   buildBins();
   search(false);
   mounts.init();
-  if (p.has('chain')) mounts.open(p.getAll('chain'));
+  $('openBench').disabled = false;
+  $('openBench').onclick = () => bench.open();
+  if (p.has('bench')) bench.open([], p.get('bench'));
+  else if (p.has('chain')) mounts.open(p.getAll('chain'));
   else if (byId.has(p.get('part'))) detail(p.get('part'));
 }
 function reset(newCat = cat) {

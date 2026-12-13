@@ -31,7 +31,9 @@
       "optic_thickness_min_mm": 4,
       "optic_thickness_max_mm": 22,
       "optical_axis_height_mm": 60,
-      "finish": "Black anodized"
+      "finish": "Black anodized",
+      "retaining_ring_thread": "M101.1 x 1",
+      "post_thread": "M6 x 1"
     }
   },
   "sources": [

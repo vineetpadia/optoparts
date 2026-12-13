@@ -151,6 +151,14 @@ Select **Mounting links** in the filters, then click the chain icon next to a pa
 
 The builder screens neighboring parts only: lens diameter and edge thickness against holder limits, thread designation and gender, or post diameter against the accepted bore. **Partial evidence** means a relevant dimension or thread family agrees but a required bound, pitch or gender is missing. Known conflicts are excluded. No link means there is insufficient evidence for a suggestion, not necessarily that two parts cannot fit. Check fasteners, retention, clearance, actual installed height and supplier drawings before ordering. A chain is not a certified assembly.
 
+### [Optical bench planner](https://vineetpadia.github.io/optoparts/?bench=demo)
+
+Open **Bench** to add up to 16 lens stations, or choose **Auto-build on bench** from a lens's mounting links. An existing chain can be added as a fixed prefix. The planner follows actual catalog links to a mount, post and post holder; **Seek bases** adds a base when a direct candidate exists. Short paths are marked incomplete. Pin a path or choose an alternative to keep it when dimensions change. A copied link preserves the displayed part selections; editing a shared draft saves it to this browser.
+
+- Set a common target axis height in mm. For reviewed mounts and Edmund posts and post holders, the required insertion is `lift + holder length + post length − (target − mount axis offset)`. The chosen stud determines the applicable face on dual-face OptoSigma holders. A **conditional** result puts the post past the locking screw axis but short of the bore bottom and the full post length. This is not a rated range. Without a base the screen assumes direct seating at zero lift; with a base, measure lift from board to holder bottom. A missing datum remains unknown.
+- Choose an optional breadboard and set each **X** coordinate from its left edge. The plan view screens projected post-holder body and documented mount extents on a common centerline, not lens vertex spacing, optical performance, a tapped-hole grid, or full 3D collisions. Check actual clamp, knob, base and cable clearance separately.
+- **Hardware** lists optional screw, stud and retaining-ring candidates. Ring threads are compared to the same vendor's catalog OD and pitch, not matched by lens diameter. Confirm the actual SKU, washer, engagement and included parts. **BOM** combines repeated SKUs, reports recorded prices separately by currency, and flags unpriced items. Export CSV includes the evidence and missing checks.
+
 ### Local preview
 
 To preview after installing the project, run from a Git checkout:
@@ -223,12 +231,15 @@ optoparts focus --wavelength 532 --diameter 5 --working-distance 100 --budget 10
 optoparts relay --wavelength 532 --magnification 1 --input-na 0.02 --max-length 500
 optoparts imaging --sensor-width 8 --sensor-height 6 --pixels-x 1600 --pixels-y 1200 --field-width 16 --feature-um 20 --mount C
 optoparts mount-chain eksma:112-0105E optosigma:LHCM-12.7 --beam-height 75
+optoparts assembly optosigma:SLB-25-100P thorlabs:AC254-050-A --beam-height 76.2 \
+  --inventory '{"optosigma:SLB-25-100P":1}' --limit 3
 ```
 
 - Keplerian expanders use two positive lenses, invert the pupil, and have a real intermediate focus. The reported focus is paraxial, measured from the first lens's rear vertex. Irradiance and damage limits are not assessed.
 - `focus` uses a hard-edged collimated pupil. Working distance is from the rear vertex to the minimum geometric RMS spot, not the effective focal length.
 - `relay` accepts a positive magnification magnitude and reports signed, inverted magnification. Maximum length runs from object to image. For both `focus` and `relay`, pass `image_distance_mm` along with `elements`, `source` and `wavelength_nm` to simulation/export to preserve the evaluated plane.
 - `imaging` screens fixed-magnification lenses for your sensor geometry. Pixel sampling alone cannot establish optical resolution. Unknown image-circle coverage is flagged.
+- `assembly` ranks draft mounting paths for 1–16 lens IDs (repeat IDs for multiple stations). `--include-base` requires direct base links, `--limit` sets the bounded search width and result count (1–8). The grouped BOM applies inventory across all stations. Budget annotates drafts rather than filtering them. Missing stations remain explicit. The browser additionally supports layout, selecting a board and adding optional hardware.
 - `mount-chain` checks two to six adjacent components in this order: optic, holder, post, post holder, base, breadboard. An explicit mismatch rules out direct attachment. The report includes source pages, thread designations and genders. Two tapped holes cannot directly engage: `stud_candidates` may list separate double-ended adapters, not verified fits. Metric thread names without pitch, missing hardware and installed height remain unresolved.
 
 ```bash
@@ -270,6 +281,7 @@ Tools:
 | `select_focusing_lens`, `design_relay` | select a focusing lens or an inverted 4f relay and report the evaluated image plane |
 | `select_imaging_lens` | screen machine-vision lenses by sensor, field, feature size and mount |
 | `check_mounting_chain` | inspect adjacent mechanical interfaces and missing assembly evidence |
+| `plan_assembly` | rank multi-lens mounting drafts with conditional beam-height screening and an inventory-aware BOM |
 | `simulate_system` | sequential real ray trace of parts + gaps: EFL, image distance, RMS/max spot, Airy radius, vignetting, afocal beam output, BOM and total price |
 | `export_system` | export a system to Zemax `.zmx` or a runnable Optiland script (verified against Optiland to <1e-6) |
 | `refractive_index` | n(λ) for ~1250 glasses and crystals |

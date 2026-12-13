@@ -47,21 +47,27 @@ def enrich(record, page, stock, code, spec):
         raise ValueError(f'Unexpected record for {stock}')
     original = f'Edmund Optics 2026 Main Catalog, page {page}'
     sources = [s for s in record['sources'] if s['kind'] == 'catalog-pdf'
-               and s['url'] == mech.family_url(code) and s.get('note') in (original, note)]
+               and s['url'] == mech.family_url(code) and s.get('note') in (original, note.partition(' Drawing notes:')[0], note)]
     if len(sources) != 1:
         raise ValueError(f'Unexpected catalog evidence for {stock}')
     attrs = record['component']['attributes']
     if part.component.length_mm != spec.length_mm:
         raise ValueError(f'Conflicting length for {stock}')
-    for key in ('base_thread', 'top_thread', 'bottom_thread', 'B_mm'):
+    if part.component.thickness_mm != spec.thickness_mm:
+        raise ValueError(f'Conflicting thickness for {stock}')
+    if part.component.diameter_mm not in (None, spec.diameter_mm):
+        raise ValueError(f'Conflicting diameter for {stock}')
+    for key in ('base_thread', 'top_thread', 'bottom_thread', 'B_mm', 'centerline_height_mm'):
         if key in spec.attributes and attrs.get(key) != spec.attributes[key]:
             raise ValueError(f'Conflicting {key} for {stock}')
     for key, value in updates.items():
         if attrs.get(key) not in (None, spec.attributes.get(key), value):
             raise ValueError(f'Conflicting {key} for {stock}')
-    if sources[0]['note'] == note and updates.items() <= attrs.items():
+    if sources[0]['note'] == note and updates.items() <= attrs.items() and part.component.diameter_mm == spec.diameter_mm:
         return False
     sources[0]['note'] = note
+    if spec.diameter_mm is not None:
+        record['component']['diameter_mm'] = spec.diameter_mm
     attrs.update(updates)
     Part.model_validate(record)
     return True

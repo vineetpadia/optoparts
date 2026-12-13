@@ -17,7 +17,7 @@
     "width_mm": null,
     "height_mm": null,
     "length_mm": null,
-    "thickness_mm": null,
+    "thickness_mm": 9.0,
     "clear_aperture_mm": null,
     "material": null,
     "wavelength_range_nm": null,
@@ -28,13 +28,16 @@
     "efl_mm": null,
     "attributes": {
       "top_thread": "M6",
-      "top_thread_gender": "female"
+      "top_thread_gender": "female",
+      "top_hole_spacing_mm": 25,
+      "table_slot_count": 4,
+      "table_slot_screw_options": "M6 or 1/4-20"
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 52; M6 mounting holes on upper surface at 25 mm centers, not projecting studs.",
+      "note": "Standa-Opto-Mechanical-Products-2016-2017.pdf, PDF page 52; M6 mounting holes on upper surface at 25 mm centers, not projecting studs. Dimensions: 9 mm plate; four table clearance slots for M6 or 1/4-20 screws. Screw lengths and inclusion not specified.",
       "url": "https://www.standa.lt/PDF/Standa-Opto-Mechanical-Products-2016-2017.pdf#page=52",
       "retrieved_at": "2026-12-13T03:57:34Z"
     }

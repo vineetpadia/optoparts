@@ -16,6 +16,10 @@
     <script defer src="app.js"></script>
     <link rel="stylesheet" href="mounts.css" />
     <script defer src="mounts.js"></script>
+    <link rel="stylesheet" href="bench.css" />
+    <script defer src="height.js"></script>
+    <script defer src="bench-model.js"></script>
+    <script defer src="bench.js"></script>
     <script defer src="controls.js"></script>
   </head>
   <body>
@@ -31,6 +35,9 @@
         /><kbd>/</kbd><button aria-label="Search"><i data-i="search"></i></button>
       </form>
       <div class="spacer"></div>
+      <button id="openBench" title="Build a multi-lens mounting plan" disabled>
+        <i data-i="layers"></i>Bench
+      </button>
       <button id="resumeChain" hidden title="Resume the last mounting chain">
         <i data-i="link"></i>Chain <span></span>
       </button>

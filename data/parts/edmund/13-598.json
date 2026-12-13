@@ -41,13 +41,14 @@
       "optic_diameter_mm": 12.7,
       "retention": "set screw",
       "post_thread": "M4 x 0.7",
-      "post_thread_gender": "female"
+      "post_thread_gender": "female",
+      "post_axis_from_face_mm": 3.2
     }
   },
   "sources": [
     {
       "kind": "catalog-pdf",
-      "note": "Edmund Optics 2026 Main Catalog, page 260: Compact Mirror & Lens Mounts post mounting columns select the thread(s); section drawing labels the tapped hole M4 x 0.7 or #8-32.",
+      "note": "Edmund Optics 2026 Main Catalog, page 260: Compact Mirror & Lens Mounts post mounting columns select the thread(s); section drawing labels the tapped hole M4 x 0.7 or #8-32. Drawing notes: Post axis is T/2 from the face along the optical axis; centerline height is measured from the mounting flat, not the bench.",
       "url": "https://www.edmundoptics.com/4021",
       "retrieved_at": "2025-12-04T13:58:59Z"
     }
