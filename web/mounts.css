@@ -1,0 +1,340 @@
+/* Mounting relationships and the two-pane chain editor */
+.chainIcon,
+.flags .icon {
+  color: var(--active);
+  margin-left: 4px;
+}
+.chainIcon {
+  width: 19px;
+  height: 20px;
+  flex: none;
+}
+.chainIcon:hover {
+  outline: 1px solid var(--active);
+  border-radius: 3px;
+}
+.flags .icon {
+  width: 14px;
+  margin: 0;
+}
+#resumeChain {
+  font-weight: bold;
+  color: var(--yellow);
+  white-space: nowrap;
+}
+#resumeChain:hover {
+  background: transparent;
+  text-decoration: underline;
+}
+.drawer .actions {
+  flex-wrap: wrap;
+}
+.mountPanel .inside {
+  padding: 0;
+}
+#mountWork {
+  display: grid;
+  grid-template-columns: min(36%, 335px) minmax(0, 1fr);
+  font-size: 12px;
+}
+#mountWork h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  padding-bottom: 8px;
+  justify-content: space-between;
+}
+#mountWork h3 span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--gray);
+}
+.chainDraft {
+  padding: 13px 14px;
+  background: #f6f9f9;
+  border-right: 1px solid var(--line);
+}
+.chainDraft ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chainDraft li {
+  position: relative;
+  padding: 0 0 0 23px;
+}
+.chainDraft li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--active);
+  border-radius: 50%;
+  background: #fff;
+  z-index: 1;
+}
+.chainDraft li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  bottom: -21px;
+  left: 6px;
+  width: 2px;
+  background: #9dbdb4;
+}
+.chainStep {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 0 7px;
+  overflow-wrap: anywhere;
+}
+.chainStep small {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 10.5px;
+  letter-spacing: 0.5px;
+}
+.chainStep button {
+  flex: none;
+  width: 24px;
+  height: 24px;
+}
+#mountWork a {
+  font-weight: bold;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+#mountWork a .icon {
+  display: inline;
+  width: 11px;
+  height: 11px;
+}
+.chainEvidence,
+.chainLimit,
+.chainGap {
+  padding: 8px;
+  border: 1px solid #ced8da;
+  background: white;
+  line-height: 1.45;
+  color: #364750;
+  border-radius: 2px;
+}
+.chainLimit {
+  background: #fff7df;
+  border-color: #e4cf95;
+  color: #634604;
+  margin-top: 10px;
+}
+.chainGap {
+  margin: 6px 0;
+}
+.chainActions,
+.chainSearch,
+.chainSearch label,
+.chainTabs,
+.matchName,
+.nextCount,
+#moreLinks {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.chainActions {
+  margin-top: 12px;
+}
+.chainOptions {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.chainTabs {
+  border-bottom: 1px solid var(--line);
+  background: #f6f9f9;
+  gap: 0;
+}
+.chainTabs button {
+  font-size: 13px;
+  font-weight: bold;
+  padding: 12px 14px;
+  border-bottom: 3px solid transparent;
+}
+.chainTabs button[aria-pressed='true'] {
+  background: white;
+  color: var(--green);
+  border-color: var(--active);
+}
+.chainSearch {
+  gap: 8px 14px;
+  padding: 10px 13px 6px;
+}
+.chainSearch input[type='search'] {
+  flex: 1 1 226px;
+  height: 29px;
+}
+#matchCount {
+  padding: 3px 13px 8px;
+  color: var(--gray);
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 55px;
+}
+#matchRows {
+  max-height: min(58dvh, 600px);
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.matchRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--faint);
+}
+.matchRow:hover {
+  background: #f6fbfa;
+}
+.matchName span {
+  color: var(--gray);
+}
+.matchSpec:not(:empty) {
+  margin-top: 4px;
+  font-weight: bold;
+}
+.apertureNote {
+  color: #824904;
+  margin-top: 4px;
+}
+.chainReview {
+  padding: 16px;
+  line-height: 1.55;
+}
+.chainReview table {
+  margin-top: 10px;
+}
+.chainReview td:first-child {
+  width: 27%;
+}
+.chainReview td:last-child {
+  width: 24%;
+  text-align: right;
+}
+.chainReview thead {
+  font-weight: bold;
+  background: #e7edef;
+}
+.chainTabs button:last-child {
+  margin-left: auto;
+}
+.chainReview small {
+  font-size: 11px;
+}
+#chainChoices {
+  scroll-margin-top: 100px;
+}
+.matchReason {
+  margin-top: 5px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.matchType {
+  display: inline-block;
+  border: 1px solid #a6cbc1;
+  border-radius: 2px;
+  font-weight: 600;
+  background: #e4f1ed;
+  color: #005647;
+  font-size: 11px;
+  padding: 0 5px;
+  margin-right: 3px;
+}
+.matchType.uncertain {
+  background: #fff4d3;
+  border-color: #ebcd80;
+  color: #7a4c00;
+}
+.matchAdd {
+  text-align: right;
+}
+.matchAdd button {
+  color: var(--active);
+  border-color: #87afa5;
+}
+.matchAdd small {
+  margin-top: 4px;
+}
+.nextCount {
+  gap: 4px;
+  margin-top: 4px;
+  font-weight: bold;
+  color: var(--green);
+}
+.nextCount .icon {
+  width: 14px;
+  height: 14px;
+}
+#moreLinks:not(:empty) {
+  justify-content: flex-end;
+  padding: 7px 12px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 800px) {
+  #mountWork {
+    display: block;
+  }
+  .chainDraft {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .chainStep {
+    padding: 7px 0;
+  }
+  .chainStep small {
+    display: inline;
+    margin-right: 6px;
+  }
+  .chainDraft li::before {
+    top: 10px;
+  }
+  .chainDraft li:not(:last-child)::after {
+    top: 15px;
+    bottom: -15px;
+  }
+  .chainEvidence {
+    padding: 5px;
+  }
+  #matchRows {
+    max-height: none;
+    overflow: visible;
+  }
+  .matchRow {
+    gap: 5px;
+    padding: 9px;
+  }
+  .chainTabs button {
+    font-size: 12px;
+    padding: 9px;
+  }
+  .chainSearch {
+    padding: 8px;
+  }
+  .chainActions {
+    margin-top: 8px;
+  }
+  #resumeChain:not([hidden]) ~ .repo {
+    display: none;
+  }
+}
+@media (max-width: 395px) {
+  #resumeChain .icon,
+  #resumeChain span {
+    display: none;
+  }
+  .parts .partBox:has(.chainIcon) .part {
+    max-width: 96px;
+  }
+}

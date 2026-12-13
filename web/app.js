@@ -16,7 +16,7 @@ let columns = [],
   order = '',
   direction = 1,
   customColumns = false;
-const checks = ['priced', 'stock', 'curve'];
+const checks = ['priced', 'stock', 'curve', 'linked'];
 const titles = {
   vendor: 'Supplier',
   subtype: 'Type',
@@ -257,6 +257,7 @@ function url() {
     for (const v of b.choices) p.append(b.key, v);
   }
   if (opened) p.set('part', opened);
+  for (const id of mounts.active()) p.append('chain', id);
   history.replaceState(null, '', location.pathname + (p.size ? '?' + p : ''));
 }
 function restore() {
@@ -289,7 +290,9 @@ function restore() {
   if (![...columns, 'sku'].includes(order)) order = '';
   buildBins();
   search(false);
-  if (byId.has(p.get('part'))) detail(p.get('part'));
+  mounts.init();
+  if (p.has('chain')) mounts.open(p.getAll('chain'));
+  else if (byId.has(p.get('part'))) detail(p.get('part'));
 }
 function reset(newCat = cat) {
   cat = newCat;
@@ -312,7 +315,8 @@ function search(first = true) {
     ccy = $('currency').value,
     priced = $('priced').checked,
     stock = $('stock').checked,
-    curve = $('curve').checked;
+    curve = $('curve').checked,
+    linked = $('linked').checked;
   for (const b of bins) b.counts = new Map();
   const active = bins.filter(selected);
   hits = [];
@@ -323,6 +327,7 @@ function search(first = true) {
       (savedOnly && !saved.has(p.id)) ||
       (priced && p.price == null) ||
       (stock && !p.stock) ||
+      (linked && !p.links) ||
       (curve && !p.curve)
     )
       continue;
@@ -370,6 +375,7 @@ function search(first = true) {
   }
   if (max) chip('maxPrice', `≤ ${max} ${ccy}`);
   if (curve) chip('curve', 'With spectrum');
+  if (linked) chip('linked', 'Mounting links');
   if (stock) chip('stock', 'In stock at retrieval');
   if (priced) chip('priced', 'With price');
   $('chips').innerHTML = chips.join('');
@@ -422,7 +428,7 @@ function header(k) {
   return `<th scope="col" class="${k === 'sku' ? 'pin ' : ''}${order === k ? 'sorted' : ''}" aria-sort="${order !== k ? 'none' : direction === 1 ? 'ascending' : 'descending'}"><button title="${esc(hint)}" data-sort="${k}">${esc(title(k))}<span class="arrow">${order === k ? (direction === 1 ? '▲' : '▼') : '↕'}</span></button></th>`;
 }
 function row(p) {
-  return `<tr data-row="${esc(p.id)}" class="${compared.has(p.id) ? 'selected' : ''}"><td class="pin">${compareBox(p)}</td><td class="pin"><div class="partBox"><button class="part" data-part="${esc(p.id)}" title="${esc(p.title || p.id)}">${esc(p.sku)}</button>${p.curve ? `<span class="curveIcon" title="Transmission spectrum">${icon('spectrum')}</span>` : ''}</div></td>${columns.map((k) => cell(p, k)).join('')}<td class="saveCell">${saveButton(p)}</td></tr>`;
+  return `<tr data-row="${esc(p.id)}" class="${compared.has(p.id) ? 'selected' : ''}"><td class="pin">${compareBox(p)}</td><td class="pin"><div class="partBox"><button class="part" data-part="${esc(p.id)}" title="${esc(p.title || p.id)}">${esc(p.sku)}</button>${p.links ? `<button data-mount="${esc(p.id)}" class="chainIcon" aria-label="Mounting links for ${esc(p.sku)}" title="Explore ${fmt(p.links)} mounting links, including partial matches">${icon('link')}</button>` : ''}${p.curve ? `<span class="curveIcon" title="Transmission spectrum">${icon('spectrum')}</span>` : ''}</div></td>${columns.map((k) => cell(p, k)).join('')}<td class="saveCell">${saveButton(p)}</td></tr>`;
 }
 function render() {
   const count = Math.max(1, Math.ceil(hits.length / size()));

@@ -8,7 +8,7 @@ from zipfile import ZipFile
 
 import pytest
 
-from optoparts import engineering
+from optoparts import engineering, store
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("build_explorer", ROOT / "scripts/build_explorer.py")
@@ -100,6 +100,30 @@ def test_public_format_and_provenance(project):
         assert detail["spectrum"] == read(ROOT / "data" / filename)
 
 
+def test_relationships_only_use_site_records(project, monkeypatch):
+    # Include a pair of tapped holes: graph builds must not query the store for studs.
+    monkeypatch.setattr(store, 'load_all', lambda: pytest.fail('read outside the site records'))
+    for name in ('optosigma/LHF-25S', 'edmund/13-787', 'edmund/15-839'):
+        path = Path(f'data/parts/{name}.json')
+        (project / path).parent.mkdir(exist_ok=True)
+        (project / path).write_bytes((ROOT / path).read_bytes())
+    site = project / 'out'
+    explorer.build(site, project)
+    graph = read(site / 'data/relationships.json')
+    with gzip.open(site / 'data/relationships.json.gz') as compressed:
+        assert json.load(compressed) == graph
+    assert graph['roles'] == {'optosigma:SLB-25-35N': 'optic', 'edmund:13-787': 'holder',
+                              'optosigma:LHF-25S': 'holder'}
+    assert {(a, b, s) for a, b, s, _ in graph['links']} == {
+        ('optosigma:SLB-25-35N', 'edmund:13-787', 'partial'),
+        ('optosigma:SLB-25-35N', 'optosigma:LHF-25S', 'dimensions_match')}
+    assert all('7.0 mm' in graph['reasons'][i] for _, _, _, i in graph['links'])
+    with gzip.open(site / 'data/index.json.gz') as compressed:
+        rows = json.load(compressed)
+    assert {r['id']: r['links'] for r in rows if 'links' in r} == {
+        'optosigma:SLB-25-35N': 2, 'edmund:13-787': 1, 'optosigma:LHF-25S': 1}
+
+
 def test_rebuild_drops_stale_chunks_and_assets(project):
     site = project / "out"
     old = project / "web/old.js"
@@ -110,7 +134,9 @@ def test_rebuild_drops_stale_chunks_and_assets(project):
     explorer.build(site, project)
     assert not (site / "old.js").exists()
     assert {f.name for f in (site / "data").iterdir()} == {
-        "manifest.json", "index.json.gz", "index-0.json", "detail-0.json", "detail-1.json"}
+        "manifest.json", "index.json.gz", "index-0.json", "detail-0.json", "detail-1.json",
+        "relationships.json", "relationships.json.gz"}
+    assert read(site / 'data/relationships.json') == {'roles': {}, 'links': [], 'reasons': []}
     assert read(site / "data/manifest.json")["count"] == 2
     with gzip.open(site / "data/index.json.gz") as index:
         assert json.load(index) == read(site / "data/index-0.json")

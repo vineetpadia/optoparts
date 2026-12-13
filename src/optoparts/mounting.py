@@ -54,13 +54,17 @@ def _stud_candidates(left: set[str], right: set[str]) -> list[dict]:
     return candidates
 
 
-def _threads(left: dict, right: dict, left_key: str, right_key: str) -> dict:
+def _thread_labels(raw) -> set[str]:
+    return {s.strip() for s in raw.split("&")} if isinstance(raw, str) else set()
+
+
+def _threads(left: dict, right: dict, left_key: str, right_key: str, *, include_studs: bool = True) -> dict:
     """Compare only the named interfaces. '&' separates listed alternatives, not '/'."""
     evidence = {left_key: _attrs(left).get(left_key), right_key: _attrs(right).get(right_key)}
     missing = []
     options = []
     for key, raw in evidence.items():
-        labels = {s.strip() for s in raw.split("&")} if isinstance(raw, str) else set()
+        labels = _thread_labels(raw)
         if not labels or not labels <= _THREADS:
             missing.append(f"Unambiguous {key.replace('_', ' ')} designation (component.attributes.{key})")
         options.append(labels)
@@ -94,7 +98,9 @@ def _threads(left: dict, right: dict, left_key: str, right_key: str) -> dict:
         reasons.append(f'Both ends are {first}; no direct engagement. Check whether {hardware} is available.')
     elif missing and status != 'incompatible':
         status = 'unknown'
-    studs = _stud_candidates(a, b) if first == second == 'female' and a and b and (a | b) <= _THREADS else []
+    studs = []
+    if include_studs and first == second == 'female' and a and b and (a | b) <= _THREADS:
+        studs = _stud_candidates(a, b)
     return {'status': status, 'evidence': evidence, 'genders': genders, 'shared_designations': shared,
             'stud_candidates': studs,
             'missing': missing, 'reasons': reasons,
@@ -118,20 +124,26 @@ def _post_diameter(post: dict, holder: dict) -> dict:
             "missing": missing, "reasons": reasons, "limits": "Diameter only; verify clamping and insertion depth."}
 
 
-def _check(left: dict, right: dict, interface: str) -> dict:
-    if interface == "optic_to_holder":
-        return compatibility.check(left, right)
+def _thread_keys(interface: str, right: dict) -> tuple[str, str] | None:
     if interface == "holder_to_post":
         # Prefer a projecting stud over the tapped end into which it is installed.
         key = "top_thread" if "top_thread" in _attrs(right) and "stud" not in _attrs(right) else "stud"
-        return _threads(left, right, "post_thread", key)
-    if interface == "post_to_post_holder":
-        return _post_diameter(left, right)
+        return "post_thread", key
     # Require an explicit mating fastener, not just another threaded hole or a generic thread.
     if interface == "post_holder_to_base":
-        return _threads(left, right, "base_thread", "post_holder_stud")
+        return "base_thread", "post_holder_stud"
     if interface == "base_to_breadboard":
-        return _threads(left, right, "breadboard_stud", "hole_thread")
+        return "breadboard_stud", "hole_thread"
+    return None
+
+
+def _check(left: dict, right: dict, interface: str) -> dict:
+    if interface == "optic_to_holder":
+        return compatibility.check(left, right)
+    if interface == "post_to_post_holder":
+        return _post_diameter(left, right)
+    if keys := _thread_keys(interface, right):
+        return _threads(left, right, *keys)
     return {"status": "unknown", "missing": [],
             "reasons": ["Unsupported adjacency; supply parts in optic, holder, post, post holder, base, breadboard order."]}
 

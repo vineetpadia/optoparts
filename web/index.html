@@ -14,6 +14,8 @@
     <script defer src="shared.js"></script>
     <script defer src="catalog.js"></script>
     <script defer src="app.js"></script>
+    <link rel="stylesheet" href="mounts.css" />
+    <script defer src="mounts.js"></script>
     <script defer src="controls.js"></script>
   </head>
   <body>
@@ -29,6 +31,9 @@
         /><kbd>/</kbd><button aria-label="Search"><i data-i="search"></i></button>
       </form>
       <div class="spacer"></div>
+      <button id="resumeChain" hidden title="Resume the last mounting chain">
+        <i data-i="link"></i>Chain <span></span>
+      </button>
       <button id="saved"><i data-i="bookmark"></i>Saved <span id="savedN">0</span></button>
       <a
         class="repo"
@@ -74,6 +79,10 @@
             <label><input id="priced" type="checkbox" />With price</label
             ><label><input id="stock" type="checkbox" />In stock at retrieval</label>
             <label><input id="curve" type="checkbox" />With spectrum</label>
+            <label
+              title="Includes partial matches. Select the link beside a part number to inspect the evidence."
+              ><input id="linked" type="checkbox" />Mounting links <i data-i="link"></i
+            ></label>
             <div class="cap">
               <label for="maxPrice">Max price</label
               ><select id="currency" aria-label="Currency">

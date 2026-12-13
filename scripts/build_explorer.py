@@ -19,6 +19,7 @@ import tempfile
 from zipfile import ZipFile
 
 from optoparts import engineering
+from optoparts.relationships import RelationshipIndex
 from optoparts.schema import Part
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -183,6 +184,7 @@ def _catalog(root: Path, site: Path) -> dict:
     chunks = []
     latest = ""
     details, rows = {}, []
+    relationships = RelationshipIndex()
     for i, path in enumerate(paths):
         raw = json.loads(path.read_bytes())
         part = Part.model_validate(raw)
@@ -191,6 +193,7 @@ def _catalog(root: Path, site: Path) -> dict:
                 or (part.offer and (part.offer.vendor, part.offer.sku) != (part.vendor, part.part_number))):
             raise ValueError(f"Invalid or duplicate part ID {part.id!r}: {path}")
         seen.add(part.id.casefold())
+        relationships.add(raw)
         vendors[part.vendor] += 1
         categories[part.category] += 1
         curve = curves.pop(part.id, None)
@@ -214,6 +217,19 @@ def _catalog(root: Path, site: Path) -> dict:
 
     if curves:
         raise ValueError(f"Spectrum without a matching part: {next(iter(curves))}")
+    graph = site / 'data/relationships.json'
+    network = relationships.build()
+    _write(graph, network)
+    # Keep only the degree on each search row. Load the full graph on demand.
+    degree = Counter(pid for left, right, *_ in network['links'] for pid in (left, right))
+    for name in chunks:
+        chunk_rows = json.loads((site / name).read_bytes())
+        for row in chunk_rows:
+            if count := degree[row['id']]:
+                row['links'] = count
+        _write(site / name, chunk_rows)
+    with gzip.GzipFile(site / 'data/relationships.json.gz', 'wb', compresslevel=6, mtime=0) as out:
+        out.write(graph.read_bytes())
     # One compact download for browsers with DecompressionStream. Raw chunks
     # remain available to older browsers and other static catalog clients.
     with gzip.GzipFile(site / 'data/index.json.gz', 'wb', compresslevel=6, mtime=0) as out:

@@ -145,6 +145,14 @@ Select a product family to load its standard columns and parameters. Checked val
 
 Choose **Columns** to change the table or **Add parameter** to filter other specifications. Open a part number for the source records, lens surfaces or available spectral data. Select up to four rows to compare, bookmark parts in this browser, or export the entire filtered result set as CSV. The URL records the current filters; bookmarks and comparison selections stay local.
 
+### Mounting links
+
+Select **Mounting links** in the filters, then click the chain icon next to a part number. Start with [a 25 mm lens](https://vineetpadia.github.io/optoparts/?chain=optosigma%3ASLB-25-100P) or [an M4 post](https://vineetpadia.github.io/optoparts/?chain=edmund%3A72-761). Add parts at either end, search within candidates, and use **Links to posts** to find holders with a documented onward connection. **Review BOM** shows recorded prices by currency and flags missing prices. Copy the link to share a draft or export its evidence as CSV. The **Chain** button resumes the last multi-part draft on this device.
+
+The builder screens neighboring parts only: lens diameter and edge thickness against holder limits, thread designation and gender, or post diameter against the accepted bore. **Partial evidence** means a relevant dimension or thread family agrees but a required bound, pitch or gender is missing. Known conflicts are excluded. No link means there is insufficient evidence for a suggestion, not necessarily that two parts cannot fit. Check fasteners, retention, clearance, actual installed height and supplier drawings before ordering. A chain is not a certified assembly.
+
+### Local preview
+
 To preview after installing the project, run from a Git checkout:
 
 ```bash

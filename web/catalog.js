@@ -94,7 +94,7 @@ async function detail(id) {
   url();
   showPanel(
     'Part details',
-    `<div class="product">${art(p)}<div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
+    `<div class="product">${art(p)}<div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}${p.links ? `<button class="primary" data-mount="${esc(p.id)}">${icon('link')} Mounting links (${fmt(p.links)})</button>` : ''}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
     true,
   );
   try {

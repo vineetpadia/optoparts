@@ -35,7 +35,7 @@ jobs:
           PYTHONPATH: src
         run: |
           for file in web/*.js; do node --check "$file"; done
-          python -m pytest -q tests/test_build_explorer.py
+          python -m pytest -q tests/test_build_explorer.py tests/test_relationships.py
           python scripts/build_explorer.py
       - uses: actions/upload-pages-artifact@v3
         with:

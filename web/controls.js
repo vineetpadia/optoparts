@@ -240,7 +240,8 @@ function wire() {
     } else if (d.page) {
       current = +d.page;
       render();
-    } else if (d.part) detail(d.part);
+    } else if (d.mount) mounts.open([d.mount]);
+    else if (d.part) detail(d.part);
     else if (e.target.closest('[data-row]') && !window.getSelection().toString())
       detail(e.target.closest('[data-row]').dataset.row);
   });
@@ -257,10 +258,10 @@ const available = new Set([
   'curve',
   'bands',
 ]);
-async function loadIndex() {
+async function loadPacked(path, fallback) {
   if ('DecompressionStream' in window) {
     try {
-      const r = await fetch('data/index.json.gz');
+      const r = await fetch(path + '.gz');
       if (r.ok) {
         const bytes = await r.arrayBuffer();
         const body = new Response(bytes);
@@ -274,12 +275,12 @@ async function loadIndex() {
       /* Uncompressed fallback for older browsers and hosts. */
     }
   }
-  return (await Promise.all(meta.chunks.map(json))).flat();
+  return fallback ? fallback() : json(path);
 }
 async function init() {
   try {
     meta = await json('data/manifest.json');
-    parts = await loadIndex();
+    parts = await loadPacked('data/index.json', async () => (await Promise.all(meta.chunks.map(json))).flat());
     byId = new Map(parts.map((p) => [p.id, p]));
     if (parts.length !== meta.count || byId.size !== meta.count) throw Error('Catalog version mismatch');
     for (const p of parts) {
