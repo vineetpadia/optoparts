@@ -63,7 +63,10 @@ const groups = {
 const fieldsByCat = {
   lens: 'diameter_mm efl_mm material bands bfl_mm clear_aperture_mm',
   asphere: 'diameter_mm efl_mm numerical_aperture bands bfl_mm',
-  'cylindrical-lens': 'efl_mm width_mm length_mm material bands bfl_mm',
+  'cylindrical-lens': 'efl_mm width_mm height_mm material bands coating',
+  'catalog-lens': 'efl_mm diameter_mm material coating design_wavelength_nm bands',
+  'catalog-mirror': 'diameter_mm thickness_mm bands coating material width_mm',
+  'catalog-waveplate': 'diameter_mm clear_aperture_mm thickness_mm material',
   'imaging-lens': 'mount efl_mm magnification_x working_distance_mm max_sensor_size_mm',
   objective: 'magnification_x numerical_aperture working_distance_mm efl_mm bands',
   filter: 'center_wavelength_nm bandwidth_nm diameter_mm cut_wavelength_nm optical_density bands',
@@ -76,12 +79,12 @@ const fieldsByCat = {
   polarizer: 'diameter_mm bands material clear_aperture_mm',
   waveplate: 'design_wavelength_nm diameter_mm material clear_aperture_mm bands',
   optomechanics: 'travel_mm optic_diameter_mm post_diameter_mm diameter_mm length_mm width_mm',
-  'fiber-collimator': 'efl_mm bands diameter_mm mount',
-  detector: 'bands photosensitive_diameter_mm effective_pixels_horizontal effective_pixels_vertical',
+  'fiber-collimator': 'efl_mm material model_primary_wavelength_nm model_entrance_pupil_mm bands',
+  detector: 'material bands photosensitive_diameter_mm effective_pixels_horizontal effective_pixels_vertical',
   '': 'material diameter_mm efl_mm bands',
 };
 function defaultFields() {
-  return fieldsByCat[cat.replace('catalog-', '')].split(' ');
+  return fieldsByCat[cat].split(' ');
 }
 function defaults() {
   const specs = defaultFields();
