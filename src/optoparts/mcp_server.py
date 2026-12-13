@@ -63,9 +63,11 @@ def search_parts(
 
 
 @mcp.tool()
-def get_spectrum(part_id: str) -> dict:
-    """Vendor reference or digitized plot: wavelength nm and transmission %. Check kind and warnings."""
-    record = store.spectrum(part_id)
+def get_spectrum(part_id: str, min_nm: float = 0, max_nm: float | None = None) -> dict:
+    """Vendor reference or digitized plot: wavelength nm and transmission %. Check kind and warnings.
+    Use inclusive min_nm and max_nm to limit large spectra. Only stored points are returned.
+    """
+    record = store.spectrum(part_id, min_nm, float('inf') if max_nm is None else max_nm)
     if record is None:
         raise ValueError(f'No spectrum for {part_id}')
     return record

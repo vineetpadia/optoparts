@@ -33,7 +33,10 @@ def main(argv=None) -> None:
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("import", help="optoparts import <vendor> ...")
     sub.add_parser("stats")
-    sub.add_parser('spectrum', help='Read vendor or digitized transmission samples').add_argument('part_id')
+    curve = sub.add_parser('spectrum', help='Read vendor or digitized transmission samples')
+    curve.add_argument('part_id')
+    curve.add_argument('--min-nm', type=float, default=0)
+    curve.add_argument('--max-nm', type=float, default=float('inf'))
     s = sub.add_parser("search")
     s.add_argument("--category")
     s.add_argument('--vendor')
@@ -55,7 +58,9 @@ def main(argv=None) -> None:
     if a.cmd == "stats":
         print(json.dumps(store.stats(), indent=2))
     elif a.cmd == 'spectrum':
-        record = store.spectrum(a.part_id)
+        if not 0 <= a.min_nm <= a.max_nm:
+            p.error('Expected 0 <= min-nm <= max-nm')
+        record = store.spectrum(a.part_id, a.min_nm, a.max_nm)
         if not record:
             p.error(f'no spectrum for {a.part_id}')
         print(json.dumps(record))

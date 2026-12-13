@@ -48,6 +48,30 @@ writing normalized records and `.cache/catalogs/midopt/curves.csv`. `--download`
 missing files with a per-host delay. `python scripts/semrock_essential.py` enriches existing
 Semrock filters from the pinned Essential Performance PDF and associates the filter sets.
 
+### Local Semrock SearchLight references
+
+`python scripts/searchlight.py --download --csv` fetches the public SearchLight filter
+and filter-set lists and plotting data in small sequential batches. Cached batches are
+reused; HTTP errors halt the run. Omit `--download` to rebuild offline from a complete
+cache. Do not mix snapshots: move `.cache/catalogs/searchlight/` before a fresh download.
+The local SQLite database and optional `curves.csv.gz`, `matches.csv`, and `filtersets.csv`
+are not committed. `curves` gives design, wavelength in nm, and transmission in percent;
+`matches` maps design IDs to existing products. No SKUs are created from design names.
+Only known size suffixes are removed for matching, not revision or thickness codes.
+
+Restart any running MCP server after building the database. SearchLight curves take
+precedence over PDF artwork for matched parts. To limit output, use for example:
+
+```sh
+optoparts search --vendor semrock --with-spectrum
+optoparts spectrum 'semrock:AF01-504/24-25' --min-nm 503 --max-nm 505
+```
+
+Bounds are inclusive, with no interpolation. Treat the plotted curves as design references,
+not measured lot data or guaranteed blocking specifications.
+
+### Edmund PDFs
+
 For offline imports, place the Edmund 2026 PDFs under `.cache/catalogs/edmund/`.
 For the main catalog, generate the matching layout text:
 

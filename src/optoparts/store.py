@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import json
 import re
+import sqlite3
+from contextlib import closing
 from functools import lru_cache
 from pathlib import Path
 
@@ -50,14 +52,43 @@ def _spectra() -> dict[str, Path]:
 @lru_cache(maxsize=1)
 def _spectrum_index(directory: Path) -> dict[str, Path]:
     # Index only known files. Never interpolate a user-provided ID into a path.
-    return {json.loads(path.read_text())['part_id'].casefold(): path
-            for folder in (directory, directory.parent / 'vendor_spectra')
-            for path in folder.glob('*/*.json')}
+    index = {json.loads(path.read_text())['part_id'].casefold(): path
+             for folder in (directory, directory.parent / 'vendor_spectra')
+             for path in folder.glob('*/*.json')}
+    database = directory.parent.parent / '.cache/catalogs/searchlight/spectra.sqlite'
+    if database.is_file():
+        with closing(sqlite3.connect(database.as_uri() + '?mode=ro', uri=True)) as db:
+            index.update((pid.casefold(), database) for pid, in db.execute('SELECT part_id FROM matches'))
+    return index
 
 
-def spectrum(part_id: str) -> dict | None:
+def spectrum(part_id: str, min_nm: float = 0, max_nm: float = float('inf')) -> dict | None:
+    if not 0 <= min_nm <= max_nm:
+        raise ValueError('Expected 0 <= min_nm <= max_nm')
     path = _spectra().get(part_id.casefold())
-    return json.loads(path.read_text()) if path else None
+    if path is None:
+        return None
+    if path.suffix != '.sqlite':
+        record = json.loads(path.read_text())
+        record['samples'] = [p for p in record['samples'] if min_nm <= p[0] <= max_nm]
+        return record
+    with closing(sqlite3.connect(path.as_uri() + '?mode=ro', uri=True)) as db:
+        row = db.execute('SELECT m.part_id,d.id,d.name,d.retrieved_at,d.batch_sha256 '
+                         'FROM matches m JOIN designs d ON m.design_id=d.id WHERE m.part_id=?',
+                         (part_id,)).fetchone()
+        if not row:
+            return None
+        pid, key, name, stamp, digest = row
+        points = db.execute('SELECT wavelength_nm,transmission_percent FROM samples '
+                            'WHERE design_id=? AND wavelength_nm BETWEEN ? AND ? ORDER BY wavelength_nm',
+                            (key, min_nm, max_nm))
+        return dict(schema_version=1, part_id=pid, vendor='semrock', part_number=pid.split(':', 1)[1],
+                    kind='vendor_reference_curve', vendor_measurement=False,
+                    source=dict(url='https://searchlight.idex-hs.com/', design=name, viewer_id=key,
+                                retrieved_at=stamp, batch_sha256=digest),
+                    warnings=['SearchLight design reference, not a guaranteed specification or lot measurement. '
+                              'Sampling may be sparse. Do not infer blocking OD from the plotting floor.'],
+                    columns=['wavelength_nm', 'transmission_percent'], samples=[list(p) for p in points])
 
 
 def covers_wavelength(d: dict, wl: float) -> bool:
