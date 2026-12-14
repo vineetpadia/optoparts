@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lens thumbnails · Optoparts</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; color: #162f3e; background: #eaf0f2; font: 14px/1.4 Arial, sans-serif }
+  main { max-width: 832px; margin: auto; padding: 22px }
+  header, h2, .key { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap }
+  header { justify-content: space-between; align-items: center }
+  h1 { margin: 0; font-size: 21px; letter-spacing: -.45px }
+  strong { color: #00534b }
+  .key { color: #365062; font-size: 12px; align-items: center; gap: 12px }
+  .key b { margin-right: 4px; color: #16364c; font-size: 14px }
+  h2 { margin: 16px 0 6px; font-size: 14px; line-height: 18px }
+  h2 span { color: #466275; font-size: 12px; font-weight: 400 }
+  h2::before { content: ''; width: 4px; height: 12px; background: #007262; align-self: center }
+  section { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #d7e1e5; border: 1px solid #d7e1e5; border-radius: 5px; overflow: hidden }
+  article { text-align: center; background: white; padding: 12px 0 10px }
+  svg { display: block; width: 100px; height: auto; margin: 0 auto 7px }
+  article b, small { display: block; font-size: 12px }
+  small { color: #536d7b; font-size: 11px }
+  footer { margin-top: 14px; color: #425f6f; font-size: 12px }
+  @media (max-width: 610px) { main { padding: 14px } section { grid-template-columns: repeat(2, minmax(0, 1fr)) } h2 { gap: 5px } }
+</style>
+<main>
+  <header>
+    <h1><strong>Optoparts</strong> &nbsp; / &nbsp; Lens symbols</h1>
+    <div class="key"><span><b>Ø</b>Diameter (mm)</span><span><b>±</b>Effective focal length (mm)</span></div>
+  </header>
+  <h2>Coating <span>Same plano-convex lens · Thorlabs</span></h2>
+  <section id="coatings"></section>
+  <h2>Focal length <span>Fixed diameter and wavelength · Thorlabs</span></h2>
+  <section id="power"></section>
+  <h2>Diameter <span>Fixed focal length and wavelength · Newport</span></h2>
+  <section id="diameter"></section>
+  <h2>Glass profiles <span>Broadband singlets and doublets</span></h2>
+  <section id="profiles"></section>
+  <footer>Each lens is scaled independently. Beam taper illustrates relative convergence or divergence, not a ray trace.<br>Color indicates listed coating wavelengths, not transmission. Infrared uses false color.</footer>
+</main>
+<script src="../web/optics.js"></script>
+<script src="../web/lens-symbol.js"></script>
+<script>
+  function sample(row, sku, efl_mm, diameter_mm, band, surfaces, name = '') {
+    const lens = { diameter_mm, surfaces: surfaces.map(([radius_mm, thickness_mm]) => ({radius_mm, thickness_mm})) };
+    const symbol = lensSymbol({specs: {efl_mm, diameter_mm}, bands: [band]}, lens);
+    document.getElementById(row).insertAdjacentHTML('beforeend', `<article>${symbol}<b>${sku}</b>${name ? `<small>${name}</small>` : ''}</article>`);
+  }
+  for (const nm of [405, 532, 633, 1064]) {
+    sample('coatings', `LA4306-${nm}`, 40.1, 25.4, [nm, nm], [[18.4, 7.1], [null, 0]]);
+  }
+  sample('power', 'LC4252-532', -30.1, 25.4, [532, 532], [[-13.8, 3], [null, 0]]);
+  sample('power', 'LC4888-532', -100.3, 25.4, [532, 532], [[-46, 3.5], [null, 0]]);
+  sample('power', 'LA4380-532', 100.3, 25.4, [532, 532], [[46, 3.8], [null, 0]]);
+  sample('power', 'LA4021-532', 30, 25.4, [532, 532], [[13.8, 10.5], [null, 0]]);
+  for (const [sku, d, ct] of [['KPX061AR.33', 12.7, 3.392], ['KPX094AR.33', 25.4, 4.585], ['KPX187AR.33', 50.8, 9.673], ['KPX223AR.33', 76.2, 19.763]]) {
+    sample('diameter', sku, 100, d, [1064, 1064], [[51.68, ct], [null, 0]]);
+  }
+  sample('profiles', '26-673', -50, 25, [350, 700], [[-52.1, 2.5], [52.1, 0]], 'Biconcave');
+  sample('profiles', 'LF1822-A', -99.7, 25.4, [350, 700], [[100, 3], [33.7, 0]], 'Negative meniscus');
+  sample('profiles', 'AC254-050-A', 50.2, 25.4, [400, 700], [[33.34, 9], [-22.28, 2.5], [-291.07, 0]], 'Achromatic doublet');
+  sample('profiles', 'AC254-100-A', 100.1, 25.4, [400, 700], [[62.8, 4], [-45.7, 2.5], [-128.2, 0]], 'Achromatic doublet');
+</script>
+</html>

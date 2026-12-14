@@ -103,7 +103,11 @@ const money = (p) =>
   p.price == null
     ? 'Spec only'
     : p.price.toLocaleString('en-US', { style: 'currency', currency: p.currency });
-const art = (p) => `<div class="thumb" aria-hidden="true">${opticArt(p.category, p.subtype)}</div>`;
+const art = (p, lens) => {
+  const symbol = ['lens', 'catalog-lens'].includes(p.category) && lensSymbol(p, lens);
+  if (symbol) return `<div class="thumb lens-symbol">${symbol}</div>`;
+  return `<div class="thumb" aria-hidden="true">${opticArt(p.category, p.subtype)}</div>`;
+};
 const clean = (s) =>
   String(s)
     .toLowerCase()

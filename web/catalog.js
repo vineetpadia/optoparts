@@ -94,12 +94,13 @@ async function detail(id) {
   url();
   showPanel(
     'Part details',
-    `<div class="product">${art(p)}<div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}${p.links ? `<button class="primary" data-mount="${esc(p.id)}">${icon('link')} Mounting links (${fmt(p.links)})</button>` : ''}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
+    `<div class="product">${p.category === 'lens' ? '<div class="thumb lens-symbol"></div>' : art(p)}<div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}${p.links ? `<button class="primary" data-mount="${esc(p.id)}">${icon('link')} Mounting links (${fmt(p.links)})</button>` : ''}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
     true,
   );
   try {
     const d = await readPart(p);
     if (opened !== id || !$('details')) return;
+    if (p.category === 'lens') panel.querySelector('.product .thumb').outerHTML = art(p, d.lens);
     const sources = (d.sources || [])
       .map(
         (s) =>
@@ -149,7 +150,7 @@ async function comparison() {
     showPanel(
       `Compare parts (${ids.length}/4)`,
       `<div class="actions"><button class="secondary" data-close>Add more parts</button><button class="secondary" data-csv>Export CSV</button><button class="link" data-empty>Clear all</button></div>
-      <div class="compareWrap"><table class="specTable comparison"><thead><tr><th>Component</th>${rows.map((p) => `<td>${art(p)}<button class="part" data-part="${esc(p.id)}">${esc(p.sku)}</button><button class="link" data-remove="${esc(p.id)}">Remove</button></td>`).join('')}</tr></thead><tbody>${keys.map((k) => `<tr class="${new Set(data.map((d) => d[k])).size > 1 ? 'different' : ''}"><th>${esc(human(k))}</th>${data.map((d) => `<td>${esc(d[k] ?? '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p>Shaded rows differ. Missing data is not a match. Always check mechanical fit and current pricing.</p>`,
+      <div class="compareWrap"><table class="specTable comparison"><thead><tr><th>Component</th>${rows.map((p, i) => `<td>${art(p, raw[i].lens)}<button class="part" data-part="${esc(p.id)}">${esc(p.sku)}</button><button class="link" data-remove="${esc(p.id)}">Remove</button></td>`).join('')}</tr></thead><tbody>${keys.map((k) => `<tr class="${new Set(data.map((d) => d[k])).size > 1 ? 'different' : ''}"><th>${esc(human(k))}</th>${data.map((d) => `<td>${esc(d[k] ?? '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p>Shaded rows differ. Missing data is not a match. Always check mechanical fit and current pricing.</p>`,
     );
     panel.querySelector('[data-csv]').onclick = () =>
       csv('comparison', [['field', ...ids], ...keys.map((k) => [k, ...data.map((d) => d[k])])]);

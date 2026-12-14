@@ -1,3 +1,41 @@
+// Only used for catalog lenses without a drawable prescription.
+function schematicLensProfile(subtype, f) {
+  const hasF = Number.isFinite(f) && f !== 0;
+  const negative = hasF ? f < 0 : subtype.startsWith('negative-');
+  let glass, second;
+  switch (subtype) {
+    case 'plano-convex':
+      glass = 'M-8-20H-4Q20 0-4 20H-8Z';
+      break;
+    case 'plano-concave':
+      glass = 'M-9-20H11Q-8 0 11 20H-9Z';
+      break;
+    case 'bi-convex': case 'biconvex': case 'double-convex':
+      glass = 'M-3-20H3Q22 0 3 20H-3Q-22 0-3-20Z';
+      break;
+    case 'bi-concave': case 'biconcave': case 'double-concave':
+      glass = 'M-15-20H15Q-2 0 15 20H-15Q2 0-15-20Z';
+      break;
+    case 'meniscus': case 'positive-meniscus': case 'negative-meniscus':
+      if (!hasF && subtype === 'meniscus') return '';
+      glass = negative ? 'M-14-20H-2C15-10 15 10-2 20H-14C9 8 9-8-14-20Z'
+        : 'M-11-20H-7C17-10 17 10-7 20H-11C-1 8-1-8-11-20Z';
+      break;
+    case 'achromatic-doublet': case 'positive-achromatic-doublet': case 'negative-achromatic-doublet':
+    case 'positive-achromat': case 'positive-achromatic': case 'negative-achromatic':
+    case 'achromatic': case 'cemented-achromat': case 'diode-laser-doublet':
+      if (!hasF && !/^(positive|negative)-/.test(subtype)) return '';
+      glass = negative ? 'M-16-20H16Q4 0 16 20H-16Q-2 0-16-20Z'
+        : 'M-5-20H5Q23 0 5 20H-5Q-23 0-5-20Z';
+      second = negative ? 'M-3-20H16Q4 0 16 20H-3Q11 0-3-20Z'
+        : 'M-5-20H5Q23 0 5 20H-5Q13 0-5-20Z';
+      break;
+    default:
+      return '';
+  }
+  return `<path d="${glass}"/>${second ? `<path fill="#a3bac8" d="${second}"/>` : ''}`;
+}
+
 // Self-contained catalog illustrations. All geometry and paint names are local;
 // category and subtype only select drawings, never supply markup.
 var opticArt = (() => {

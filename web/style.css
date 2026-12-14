@@ -898,6 +898,10 @@ dialog::backdrop,
 .comparison .thumb {
   height: 70px;
 }
+.product .lens-symbol,
+.comparison .lens-symbol {
+  height: 82px;
+}
 .comparison .part {
   display: block;
   font-weight: bold;
