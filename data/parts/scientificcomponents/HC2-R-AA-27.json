@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:HC2-R-AA-27",
+  "vendor": "scientificcomponents",
+  "part_number": "HC2-R-AA-27",
+  "title": "HC2-R-AA-27 Aluminium rail 500 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optical-rail",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 500.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Aluminium",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rib_thickness_mm": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 99",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=99",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 99
+  }
+}

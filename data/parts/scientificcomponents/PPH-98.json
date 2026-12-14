@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:PPH-98",
+  "vendor": "scientificcomponents",
+  "part_number": "PPH-98",
+  "title": "PPH-98 Precision pinhole 50 µm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "pinhole",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "pinhole_diameter_um": 50.0,
+      "diameter_tolerance_um": 2.0,
+      "thickness_at_aperture_um": 12.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 71",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=71",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 71
+  }
+}

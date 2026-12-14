@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:Off-APMM-292",
+  "vendor": "scientificcomponents",
+  "part_number": "Off-APMM-292",
+  "title": "Off-APMM-292 Protected Gold off-axis parabolic mirror",
+  "category": "oap-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "off-axis-parabolic",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Aluminium",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "angle_deg": 90,
+      "coating": "Protected Gold",
+      "parent_focal_length_mm": 101.6,
+      "Y_offset_mm": 203.2,
+      "reflected_effective_FL": "203.2"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 169",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=169",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 169
+  }
+}

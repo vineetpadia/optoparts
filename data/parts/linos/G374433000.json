@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "linos:G374433000",
+  "vendor": "linos",
+  "part_number": "G374433000",
+  "title": "λ/4 retardation sheet, Ø31.5 mm",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "retardation-sheet",
+    "diameter_mm": 31.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 0.3,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      480.0,
+      640.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 404",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=404",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 404
+  }
+}

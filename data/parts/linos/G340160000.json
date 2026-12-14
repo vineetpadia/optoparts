@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G340160000",
+  "vendor": "linos",
+  "part_number": "G340160000",
+  "title": "plano concave lens, f=-20 mm, Ø12.7 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -20.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "uncoated",
+      "edge_thickness_mm": 6.0,
+      "specification_table_index": 10,
+      "bfl_248nm_mm": -22.32,
+      "s_248nm_mm": 19.66,
+      "efl_193nm_mm": -17.83,
+      "efl_248nm_mm": -19.66
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 268",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=268",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 268
+  }
+}

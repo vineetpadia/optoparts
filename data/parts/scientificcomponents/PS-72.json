@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:PS-72",
+  "vendor": "scientificcomponents",
+  "part_number": "PS-72",
+  "title": "PS-72 pedestal post 50 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "pedestal-post",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "Stainless steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "locking_knobs": "M6"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 35",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=35",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

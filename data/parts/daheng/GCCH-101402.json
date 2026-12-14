@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCCH-101402",
+  "vendor": "daheng",
+  "part_number": "GCCH-101402",
+  "title": "GCCH-101402 argon-ion mirror, 25 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "argon-ion",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": "UV grade fused silica",
+    "wavelength_range_nm": [
+      300.0,
+      308.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 89",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=89",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 89
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "linos:G050425000",
+  "vendor": "linos",
+  "part_number": "G050425000",
+  "title": "Mount N5",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "lens-mount",
+    "diameter_mm": 16.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 8.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": 4.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "E_mm": 0.5,
+      "optic_diameter_mm": 5.0,
+      "min_edge_thickness_mm": 0.8,
+      "max_edge_thickness_mm": 3.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 219",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=219",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 219
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:KSP-656M-M6",
+  "vendor": "optosigma",
+  "part_number": "KSP-656M-M6",
+  "title": "KSP-656M-M6 manual rotation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": 65.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coarse_rotation_deg": 360,
+      "fine_plus_minus_deg": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 232",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=232",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 232
+  }
+}

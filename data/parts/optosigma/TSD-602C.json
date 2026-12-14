@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TSD-602C",
+  "vendor": "optosigma",
+  "part_number": "TSD-602C",
+  "title": "TSD-602C manual XY translation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "translation-stage",
+    "diameter_mm": null,
+    "width_mm": 60.0,
+    "height_mm": null,
+    "length_mm": 60.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "XY",
+      "travel_x_min_mm": -6.5,
+      "travel_x_max_mm": 6.5,
+      "travel_y_min_mm": -6.5,
+      "travel_y_max_mm": 6.5,
+      "actuator_lead_mm_per_rev": 0.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 90",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=90",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 90
+  }
+}

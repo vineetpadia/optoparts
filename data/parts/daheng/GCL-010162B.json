@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCL-010162B",
+  "vendor": "daheng",
+  "part_number": "GCL-010162B",
+  "title": "GCL-010162B plano convex lens, 25.4 mm, f=60 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.7,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 60.0,
+    "attributes": {
+      "back_focal_length_mm": 56.9,
+      "edge_thickness_mm": 1.98
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 14",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=14",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

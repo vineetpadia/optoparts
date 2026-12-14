@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "linos:G033219000",
+  "vendor": "linos",
+  "part_number": "G033219000",
+  "title": "glan thompson polarizer, clear Ø8 mm",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "glan-thompson",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 8.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mount_outer_diameter_mm": 25.0,
+      "mount_length_mm": 25.4,
+      "material_class": "S",
+      "extinction_two_thirds_aperture": "1x10-6"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 393",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=393",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 393
+  }
+}

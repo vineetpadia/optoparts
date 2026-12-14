@@ -15,13 +15,45 @@ def part(sku):
 def test_explicit_catalog_rows():
     records = [part(path.stem) for path in ROOT.glob('*.json')]
     assert Counter(p.category for p in records) == {
-        'beamsplitter': 92, 'catalog-waveplate': 51, 'polarizer': 6, 'optomechanics': 45}
+        'beamsplitter': 100, 'catalog-waveplate': 51, 'polarizer': 12, 'optomechanics': 264,
+        'catalog-lens': 295, 'catalog-mirror': 90, 'filter': 80, 'imaging-lens': 48,
+        'prism': 40, 'cylindrical-lens': 14, 'window': 10}
     assert len({p.id for p in records}) == len(records)
     for p in records:
         assert p.id == f'daheng:{p.part_number}' and p.offer is None
         assert p.sources[0].url == URL + str(p.checks['pdf_page'])
         assert all(s.kind == 'catalog-pdf' and s.url.startswith(URL) for s in p.sources)
     assert not (ROOT / 'GCC-401121.json').exists()  # Page 123 jumps from 112 to 131.
+
+
+def test_rendered_tables_and_omissions():
+    lens = part('GCL-010162B')
+    assert lens.checks['pdf_page'] == 14 and lens.lens is None
+    assert lens.component.attributes['edge_thickness_mm'] == 1.98
+    assert part('GCL-010132').component.thickness_mm == 2.9
+    assert part('GCL-010711').component.efl_mm == -30
+    assert not (ROOT / 'GCL-010122.json').exists()  # Shifted columns on p.13.
+    assert not (ROOT / 'GCL-010154.json').exists()  # Only 154B is listed.
+    assert part('GCO-310101').component.efl_mm is None  # Two conflicting EFL columns.
+    assert part('GCL-030104A').component.attributes['angle_tolerance'] == '±30"'
+    assert part('GCC-101011').component.center_wavelength_nm == 457.9
+    assert part('GCCH-101112').component.wavelength_range_nm == (700, 900)
+    assert part('GCC-102111').component.height_mm == 60
+    assert part('GCC-202119').component.center_wavelength_nm == 980
+    assert part('GCC-301081').component.optical_density == 0.2
+    assert part('GCC-414008').component.attributes['transmission_band_nm'] == '695-850'
+
+
+def test_additional_mechanical_tables():
+    mount = part('GCM-080804M')
+    assert mount.checks['pdf_page'] == 182
+    assert mount.component.attributes['optical_axis_height_mm'] == 26
+    assert mount.component.attributes['optic_diameter_mm'] == 25.4
+    assert mount.component.attributes['post_thread_gender'] == 'female'
+    assert part('GCM-540401').component.attributes['E_mm'] == 15
+    assert part('GCM-720111M').component.width_mm == 40
+    assert part('GCM-720311M').component.width_mm == 60
+    assert part('GCM-125001ASM').component.attributes['travel_mm'] == '±3.25'
 
 
 def test_spectral_and_dimensional_exceptions():

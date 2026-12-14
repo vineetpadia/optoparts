@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:ABB-11",
+  "vendor": "scientificcomponents",
+  "part_number": "ABB-11",
+  "title": "ABB-11 Aluminium breadboard 150 x 100 x 10 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "breadboard",
+    "diameter_mm": null,
+    "width_mm": 100.0,
+    "height_mm": null,
+    "length_mm": 150.0,
+    "thickness_mm": 10.0,
+    "clear_aperture_mm": null,
+    "material": "Aluminium",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 10",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=10",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

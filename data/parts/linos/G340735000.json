@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "linos:G340735000",
+  "vendor": "linos",
+  "part_number": "G340735000",
+  "title": "DLHS308 plane mirror, Ø50 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plane",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 10.0,
+    "clear_aperture_mm": null,
+    "material": "Fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 308.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coating": "DLHS308"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 347",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=347",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 347
+  }
+}

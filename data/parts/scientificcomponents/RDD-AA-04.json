@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:RDD-AA-04",
+  "vendor": "scientificcomponents",
+  "part_number": "RDD-AA-04",
+  "title": "RDD-AA-04 Dovetail rail 450 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dovetail-rail",
+    "diameter_mm": null,
+    "width_mm": 70.0,
+    "height_mm": null,
+    "length_mm": 450.0,
+    "thickness_mm": 15.5,
+    "clear_aperture_mm": null,
+    "material": "Aluminium alloy",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 96",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=96",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 96
+  }
+}

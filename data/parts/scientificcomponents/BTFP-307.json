@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:BTFP-307",
+  "vendor": "scientificcomponents",
+  "part_number": "BTFP-307",
+  "title": "BTFP-307 Broadband thin film polarizer 1030 nm",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "thin-film",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 60.0,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      980.0,
+      1090.0
+    ],
+    "center_wavelength_nm": 1030.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "extinction_ratio": "Rs/Rp>5:1",
+      "transmission_reflection": "Rs > 98%, Rp < 20%",
+      "optimized": "Rs"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 171",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=171",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 171
+  }
+}

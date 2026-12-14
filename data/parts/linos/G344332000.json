@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:G344332000",
+  "vendor": "linos",
+  "part_number": "G344332000",
+  "title": "UV plate beamsplitter, 22×31 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": null,
+    "width_mm": 22.0,
+    "height_mm": null,
+    "length_mm": 31.0,
+    "thickness_mm": 3.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      248.0,
+      400.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "shape": "elliptical",
+      "ratio_R_T": "20:80"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 323",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=323",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 323
+  }
+}

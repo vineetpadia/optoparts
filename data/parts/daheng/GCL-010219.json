@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCL-010219",
+  "vendor": "daheng",
+  "part_number": "GCL-010219",
+  "title": "GCL-010219 bi convex lens, 20.0 mm, f=60.0 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bi-convex",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.7,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 60.0,
+    "attributes": {
+      "back_focal_length_mm": 59.0,
+      "edge_thickness_mm": 3.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 16",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=16",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 16
+  }
+}

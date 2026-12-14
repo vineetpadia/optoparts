@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLD-6047-S8",
+  "vendor": "chuo",
+  "part_number": "TLD-6047-S8",
+  "title": "TLD-6047-S8 manual xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±3",
+      "axes": "XY",
+      "table_width_mm": 60.0,
+      "table_length_mm": 60.0,
+      "sensitivity_mm": 0.001,
+      "parallelism_of_motion_mm": 0.02,
+      "mass_kg": 0.42,
+      "straightness_mm": 0.002,
+      "guide": "HG-VCR (V-groove and cross rollers)",
+      "operating_position": "Side",
+      "clamp_method": "Plate clamp",
+      "material_finish": "Aluminum alloy/black satin anodized finish",
+      "load_capacity_n": 58.8,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 208",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=208",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 208
+  }
+}

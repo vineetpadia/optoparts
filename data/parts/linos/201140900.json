@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:201140900",
+  "vendor": "linos",
+  "part_number": "201140900",
+  "title": "FALCON for 1/10\" 140°",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "hd-micro",
+    "diameter_mm": 1.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 3.25,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 0.86,
+    "attributes": {
+      "f_number": 6.0,
+      "field_of_view_deg": 140.0,
+      "image_circle_mm": 1.84,
+      "working_distance_mm": 6.0,
+      "bfl_mm": 1.43
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 294",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=294",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 294
+  }
+}

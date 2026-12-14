@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "rainbow:CRPV-40.0-25.4-19.1-UV",
+  "vendor": "rainbow",
+  "part_number": "CRPV-40.0-25.4-19.1-UV",
+  "title": "Rainbow Research Optics plano-concave cylindrical-lens CRPV-40.0-25.4-19.1-UV",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": null,
+    "length_mm": 40.0,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "Fused Silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "nominal_f_mm": -37.5,
+      "R_mm": 19.1
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "RainbowCatalog.pdf, PDF page 49",
+      "url": "https://d1li5256ypm7oi.cloudfront.net/rr-optics/2015/04/RainbowCatalog.pdf#page=49",
+      "retrieved_at": "2026-12-14T19:58:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 49
+  }
+}

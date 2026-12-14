@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:G361021419",
+  "vendor": "linos",
+  "part_number": "G361021419",
+  "title": "λ/4 400-700 nm achromatic retarder, Ø14.5 mm, unmounted",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-retarder",
+    "diameter_mm": 14.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 0.56,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      700.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": false,
+      "retardation": "λ/4"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 402",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=402",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 402
+  }
+}

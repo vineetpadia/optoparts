@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "linos:G335517000",
+  "vendor": "linos",
+  "part_number": "G335517000",
+  "title": "VIS cube beamsplitter, 16×16 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube",
+    "diameter_mm": null,
+    "width_mm": 16.0,
+    "height_mm": 16.0,
+    "length_mm": 16.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 321",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=321",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 321
+  }
+}

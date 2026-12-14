@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G402188000",
+  "vendor": "linos",
+  "part_number": "G402188000",
+  "title": "60-60",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": 34.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "load_N": 60.0,
+      "sensitivity_arcmin": 1.0,
+      "range_plus_minus_deg": 20.0,
+      "graduation_deg": 1.0,
+      "rotation_center_B_mm": 50.0,
+      "vernier_arcmin": 5.0,
+      "weight_kg": 0.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 152",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=152",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 152
+  }
+}

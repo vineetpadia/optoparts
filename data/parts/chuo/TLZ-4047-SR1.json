@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLZ-4047-SR1",
+  "vendor": "chuo",
+  "part_number": "TLZ-4047-SR1",
+  "title": "TLZ-4047-SR1 manual vertical stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "vertical-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±6.5",
+      "axes": "Z",
+      "table_width_mm": 40.0,
+      "table_length_mm": 40.0,
+      "sensitivity_mm": 0.003,
+      "mass_kg": 0.23,
+      "straightness_mm": 0.002,
+      "guide": "HG-VCR (V-groove and cross rollers)",
+      "operating_position": "Side",
+      "clamp_method": "Plate clamp",
+      "material_finish": "Aluminum alloy/black satin anodized finish",
+      "load_capacity_n": 19.6,
+      "operation": "manual",
+      "mirror_configuration": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 214",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=214",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 214
+  }
+}

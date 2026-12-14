@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:GOH-25B18R",
+  "vendor": "optosigma",
+  "part_number": "GOH-25B18R",
+  "title": "GOH-25B18R manual goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": null,
+    "length_mm": 25.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rotation_center_height_mm": 18,
+      "alpha_plus_minus_deg": 15,
+      "axes": "αβ",
+      "beta_plus_minus_deg": 20
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 256",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=256",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 256
+  }
+}

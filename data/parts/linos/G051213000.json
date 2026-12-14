@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "linos:G051213000",
+  "vendor": "linos",
+  "part_number": "G051213000",
+  "title": "Set of Rods N 50, 4 ea.",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cage-rod",
+    "diameter_mm": 4.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "quantity": 4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 93",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=93",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 93
+  }
+}

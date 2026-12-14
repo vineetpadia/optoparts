@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TRS-5012",
+  "vendor": "chuo",
+  "part_number": "TRS-5012",
+  "title": "TRS-5012 manual rotation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coarse_travel_deg": 360.0,
+      "fine_travel_deg": "±5",
+      "table_diameter_mm": 50.0,
+      "mass_kg": 0.12,
+      "guide": "Sliding",
+      "load_capacity_n": 19.6,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 222",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=222",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 222
+  }
+}

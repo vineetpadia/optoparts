@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G052212000",
+  "vendor": "linos",
+  "part_number": "G052212000",
+  "title": "biconvex lens, f=5 mm, Ø6 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "biconvex",
+    "diameter_mm": 6.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": 5.0,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 5.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "uncoated",
+      "mount_outer_diameter_mm": 16.0,
+      "edge_thickness_mm": 1.0,
+      "specification_table_index": 4,
+      "bfl_248nm_mm": 4.38,
+      "efl_193nm_mm": 5.01,
+      "efl_248nm_mm": 5.48
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 266",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=266",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 266
+  }
+}

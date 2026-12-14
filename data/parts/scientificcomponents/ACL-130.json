@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:ACL-130",
+  "vendor": "scientificcomponents",
+  "part_number": "ACL-130",
+  "title": "ACL-130 Achromatic doublet +75 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-doublet",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      700.0,
+      1050.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "focal_length_mm": 75.0,
+      "AR_coating": "NIR (700 - 1050 nm)"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 156",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=156",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 156
+  }
+}

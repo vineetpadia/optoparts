@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "linos:G340642000",
+  "vendor": "linos",
+  "part_number": "G340642000",
+  "title": "Silver plane mirror, 40×58 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plane",
+    "diameter_mm": null,
+    "width_mm": 40.0,
+    "height_mm": null,
+    "length_mm": 58.0,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "flatness_lambda": "1/4",
+      "coating": "Silver"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 336",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=336",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 336
+  }
+}

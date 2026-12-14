@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G063851000",
+  "vendor": "linos",
+  "part_number": "G063851000",
+  "title": "biconvex lens, f=30 mm, Ø25.4 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "biconvex",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 7.0,
+    "clear_aperture_mm": 24.0,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 30.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "uncoated",
+      "mount_outer_diameter_mm": 30.0,
+      "edge_thickness_mm": 1.4,
+      "specification_table_index": 14,
+      "bfl_588nm_mm": 27.89,
+      "efl_546nm_mm": 30.18
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 265",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=265",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 265
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCC-302001",
+  "vendor": "daheng",
+  "part_number": "GCC-302001",
+  "title": "GCC-302001 Linearly variable neutral density filter",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-variable-nd",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": null,
+    "length_mm": 76.2,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 115",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=115",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 115
+  }
+}

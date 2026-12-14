@@ -15,19 +15,29 @@ def part(name):
     return json.loads((ROOT / 'parts' / (name + '.json')).read_bytes())
 
 
-def test_source_manifest_and_pages():
-    report = json.loads((ROOT / 'reports/catalog-discovery-05.json').read_bytes())
+@pytest.mark.parametrize('batch', ['05', '06'])
+def test_source_manifest_and_pages(batch):
+    report = json.loads((ROOT / f'reports/catalog-discovery-{batch}.json').read_bytes())
     pdfs = report['pdfs']
     assert len({f['sha256'] for f in pdfs}) == len(pdfs) == report['pdf_count']
     assert sum(f['pages'] for f in pdfs) == report['pages']
-    lookup = {f['source']: f for f in pdfs}
+    documents = pdfs + report.get('previously_indexed', [])
+    lookup = {f['source']: f for f in documents}
+    assert len(lookup) == len(documents)
     cited = {url: set() for url in lookup}
     for vendor, count in report['imported'].items():
         ids = set()
         for path in (ROOT / 'parts' / vendor).glob('*.json'):
             p = Part.model_validate_json(path.read_bytes())
             # Future documents from the same vendor are outside this batch.
-            if p.sources[0].url.split('#')[0] not in lookup:
+            document = lookup.get(p.sources[0].url.split('#')[0])
+            if not document:
+                continue
+            # Batch 06 expands the same Daheng PDF on previously unused pages.
+            pages = document.get('primary_pages')
+            if batch == '05' and vendor == 'daheng':
+                pages = [67, 68, 69, 71, 121, 123, 125, 127, 129, 131, 133, 135, 170, 173, 203, 262, 263, 281, 298]
+            if pages is not None and p.checks['pdf_page'] not in pages:
                 continue
             assert p.vendor == vendor and p.id == f'{vendor}:{p.part_number}'
             assert p.id.casefold() not in ids and p.offer is None

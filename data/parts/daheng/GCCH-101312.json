@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCCH-101312",
+  "vendor": "daheng",
+  "part_number": "GCCH-101312",
+  "title": "GCCH-101312 nd-yag-uv mirror, 25 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "nd-yag-uv",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": "UV grade fused silica",
+    "wavelength_range_nm": [
+      255.0,
+      275.0
+    ],
+    "center_wavelength_nm": 266.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "incidence_deg": 45
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 88",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=88",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 88
+  }
+}

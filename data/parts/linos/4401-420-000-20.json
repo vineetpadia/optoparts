@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "linos:4401-420-000-20",
+  "vendor": "linos",
+  "part_number": "4401-420-000-20",
+  "title": "Focus-Ronar 120 mm, 1064+532 nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "focus-ronar",
+    "diameter_mm": 41.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 24.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": 35.0,
+    "material": "optical glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 120.0,
+    "attributes": {
+      "working_distance_1064nm_mm": 110.7,
+      "working_distance_532nm_mm": 109.8,
+      "coating": "optimized for 1064 nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 415",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=415",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 415
+  }
+}

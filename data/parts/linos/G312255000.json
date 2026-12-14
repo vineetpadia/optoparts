@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "linos:G312255000",
+  "vendor": "linos",
+  "part_number": "G312255000",
+  "title": "plano convex lens, f=12.5 mm, Ø8 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 8.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 2.4,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 12.5,
+    "attributes": {
+      "mounted": false,
+      "coating": "uncoated",
+      "edge_thickness_mm": 1.0,
+      "specification_table_index": 4,
+      "bfl_248nm_mm": 10.91,
+      "efl_248nm_mm": 12.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 258",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=258",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 258
+  }
+}

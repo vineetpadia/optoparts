@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:G030556000",
+  "vendor": "linos",
+  "part_number": "G030556000",
+  "title": "Condenser, two-lens, 105-385 mm, VIS",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "condenser",
+    "diameter_mm": 60.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "B270 / N-BK7",
+    "wavelength_range_nm": [
+      420.0,
+      680.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 32.0,
+    "attributes": {
+      "numerical_aperture": 0.52,
+      "filter_thread": "M55x0.75"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 595",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=595",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 595
+  }
+}

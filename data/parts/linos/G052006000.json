@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G052006000",
+  "vendor": "linos",
+  "part_number": "G052006000",
+  "title": "positive achromat lens, f=20 mm, Ø10 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromat",
+    "diameter_mm": 10.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.1,
+    "clear_aperture_mm": 9.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 20.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "ARB2 VIS",
+      "mount_outer_diameter_mm": 16.0,
+      "edge_thickness_mm": 2.8,
+      "specification_table_index": 2,
+      "h_prime_mm": 0.3,
+      "bfl_546nm_mm": 18.44,
+      "efl_546nm_mm": 20.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 291",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=291",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 291
+  }
+}

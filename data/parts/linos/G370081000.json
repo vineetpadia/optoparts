@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "linos:G370081000",
+  "vendor": "linos",
+  "part_number": "G370081000",
+  "title": "RG 630 colored glass filter, Ø22.2 mm, unmounted",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "colored-glass",
+    "diameter_mm": 22.2,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 630.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": false,
+      "reflection_coefficient_P": 0.915
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 311",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=311",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 311
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G052110000",
+  "vendor": "linos",
+  "part_number": "G052110000",
+  "title": "plano convex lens, f=25 mm, Ø12.5 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 12.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": 11.5,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "uncoated",
+      "mount_outer_diameter_mm": 16.0,
+      "edge_thickness_mm": 1.4,
+      "specification_table_index": 9,
+      "bfl_588nm_mm": 23.27,
+      "efl_546nm_mm": 25.16
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 259",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=259",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 259
+  }
+}

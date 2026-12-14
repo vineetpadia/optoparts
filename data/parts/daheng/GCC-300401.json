@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCC-300401",
+  "vendor": "daheng",
+  "part_number": "GCC-300401",
+  "title": "GCC-300401 longpass filter, 550 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "longpass",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      650.0,
+      2500.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": 550.0,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "blocking_band_nm": "200-530",
+      "transition_nm": 22.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 112",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=112",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 112
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:GOHTA-120B182",
+  "vendor": "optosigma",
+  "part_number": "GOHTA-120B182",
+  "title": "GOHTA-120B182 manual goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": 120.0,
+    "height_mm": null,
+    "length_mm": 120.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rotation_center_height_mm": 182,
+      "alpha_plus_minus_deg": 5,
+      "axes": "αβ",
+      "beta_plus_minus_deg": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 266",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=266",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 266
+  }
+}

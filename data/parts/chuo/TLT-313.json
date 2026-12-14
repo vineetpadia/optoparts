@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLT-313",
+  "vendor": "chuo",
+  "part_number": "TLT-313",
+  "title": "TLT-313 manual xyz stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xyz-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_x_mm": "±5",
+      "travel_y_mm": "±5",
+      "travel_z_mm": "0 to 5",
+      "axes": "XYZ",
+      "table_width_mm": 30.0,
+      "table_length_mm": 30.0,
+      "sensitivity_mm": 0.1,
+      "mass_kg": 0.14,
+      "straightness_mm": 0.02,
+      "guide": "Dovetail",
+      "load_capacity_n": 4.9,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 366",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=366",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 366
+  }
+}

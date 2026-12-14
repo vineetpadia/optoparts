@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G063126000",
+  "vendor": "linos",
+  "part_number": "G063126000",
+  "title": "positive achromat lens, f=60 mm, Ø18 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromat",
+    "diameter_mm": 18.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": 17.0,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 60.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "ARB2 VIS",
+      "mount_outer_diameter_mm": 25.0,
+      "edge_thickness_mm": 4.4,
+      "specification_table_index": 3,
+      "h_prime_mm": 0.2,
+      "bfl_546nm_mm": 56.33,
+      "efl_546nm_mm": 60.11
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 291",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=291",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 291
+  }
+}

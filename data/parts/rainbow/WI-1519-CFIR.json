@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "rainbow:WI-1519-CFIR",
+  "vendor": "rainbow",
+  "part_number": "WI-1519-CFIR",
+  "title": "Rainbow Research Optics plain window WI-1519-CFIR",
+  "category": "window",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plain",
+    "diameter_mm": 38.1,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.0,
+    "clear_aperture_mm": null,
+    "material": "IR CaF2",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "RainbowCatalog.pdf, PDF page 54",
+      "url": "https://d1li5256ypm7oi.cloudfront.net/rr-optics/2015/04/RainbowCatalog.pdf#page=54",
+      "retrieved_at": "2026-12-14T19:58:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 54
+  }
+}

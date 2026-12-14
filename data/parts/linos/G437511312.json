@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "linos:G437511312",
+  "vendor": "linos",
+  "part_number": "G437511312",
+  "title": "Lightweight breadboard 600x600x50 mm, M6",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "breadboard",
+    "diameter_mm": null,
+    "width_mm": 600.0,
+    "height_mm": null,
+    "length_mm": 600.0,
+    "thickness_mm": 50.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "weight_kg": 17,
+      "thread": "M6",
+      "flatness_plus_minus_mm": 0.13
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 208",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=208",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 208
+  }
+}

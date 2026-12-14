@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:KSPT-606MHFP",
+  "vendor": "optosigma",
+  "part_number": "KSPT-606MHFP",
+  "title": "KSPT-606MHFP manual rotation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": null,
+    "width_mm": 60.0,
+    "height_mm": null,
+    "length_mm": 60.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "rotation_plus_minus_deg": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 230",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=230",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 230
+  }
+}

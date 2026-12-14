@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:0703-109-000-20",
+  "vendor": "linos",
+  "part_number": "0703-109-000-20",
+  "title": "Apo-Rodagon HR 5.6/75 -0.5x",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "machine-vision",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 75.0,
+    "attributes": {
+      "mount": "V-groove",
+      "image_circle_mm": 62.0,
+      "magnification_from": -0.65,
+      "magnification_to": -0.35,
+      "f_number": 5.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 435",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=435",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 435
+  }
+}

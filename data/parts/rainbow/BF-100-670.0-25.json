@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "rainbow:BF-100-670.0-25",
+  "vendor": "rainbow",
+  "part_number": "BF-100-670.0-25",
+  "title": "Rainbow Research Optics bandpass filter BF-100-670.0-25",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 670.0,
+    "bandwidth_nm": 25.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "min_Tpeak_%": 50.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "RainbowCatalog.pdf, PDF page 138",
+      "url": "https://d1li5256ypm7oi.cloudfront.net/rr-optics/2015/04/RainbowCatalog.pdf#page=138",
+      "retrieved_at": "2026-12-14T19:58:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 138
+  }
+}

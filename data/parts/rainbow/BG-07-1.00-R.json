@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "rainbow:BG-07-1.00-R",
+  "vendor": "rainbow",
+  "part_number": "BG-07-1.00-R",
+  "title": "Rainbow Research Optics color-glass-bandpass filter BG-07-1.00-R",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "color-glass-bandpass",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BG-7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "RainbowCatalog.pdf, PDF page 144",
+      "url": "https://d1li5256ypm7oi.cloudfront.net/rr-optics/2015/04/RainbowCatalog.pdf#page=144",
+      "retrieved_at": "2026-12-14T19:58:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 144
+  }
+}

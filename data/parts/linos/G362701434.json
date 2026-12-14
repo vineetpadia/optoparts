@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "linos:G362701434",
+  "vendor": "linos",
+  "part_number": "G362701434",
+  "title": "λ/4 633 nm type D retardation plate, Ø10 mm, mounted",
+  "category": "catalog-waveplate",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "retardation-plate",
+    "diameter_mm": 10.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 9.0,
+    "material": "quartz",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 633.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "form": "D",
+      "order": "zero",
+      "mount_outer_diameter_mm": 25.0,
+      "retardation": "λ/4"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 401",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=401",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 400, family specifications",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=400",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 401
+  }
+}

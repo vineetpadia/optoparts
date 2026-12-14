@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLD-947-S1",
+  "vendor": "chuo",
+  "part_number": "TLD-947-S1",
+  "title": "TLD-947-S1 manual xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±7.5",
+      "axes": "XY",
+      "table_width_mm": 90.0,
+      "table_length_mm": 90.0,
+      "sensitivity_mm": 0.003,
+      "mass_kg": 0.85,
+      "straightness_mm": 0.003,
+      "guide": "V-groove and cross rollers",
+      "load_capacity_n": 78.4,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 300",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=300",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 300
+  }
+}

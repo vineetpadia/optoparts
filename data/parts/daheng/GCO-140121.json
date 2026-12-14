@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCO-140121",
+  "vendor": "daheng",
+  "part_number": "GCO-140121",
+  "title": "GCO-140121 3x beam expander, 1064nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "beam-expander",
+    "diameter_mm": 40.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 75.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 1064.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "expansion_ratio": 3.0,
+      "max_input_beam_diameter_mm": 8.0,
+      "input_aperture_mm": 10.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 142",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=142",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 142
+  }
+}

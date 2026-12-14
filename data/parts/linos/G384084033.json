@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:G384084033",
+  "vendor": "linos",
+  "part_number": "G384084033",
+  "title": "DT-Cyan color filter, 25×25 mm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "color",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": null,
+    "length_mm": 25.0,
+    "thickness_mm": 1.1,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 313",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=313",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 312, family specifications",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=312",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 313
+  }
+}

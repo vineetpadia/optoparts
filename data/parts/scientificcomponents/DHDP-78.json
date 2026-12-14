@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:DHDP-78",
+  "vendor": "scientificcomponents",
+  "part_number": "DHDP-78",
+  "title": "DHDP-78 damped heavy duty post 250 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "damped-heavy-duty-post",
+    "diameter_mm": 38.0,
+    "width_mm": null,
+    "height_mm": 250.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "SS 304",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounting_holes": "M6 tapped at both ends"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 35",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=35",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

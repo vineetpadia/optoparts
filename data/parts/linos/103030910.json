@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:103030910",
+  "vendor": "linos",
+  "part_number": "103030910",
+  "title": "FishEye 190° M16 M16x0.5 / 6 mm length",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fisheye",
+    "diameter_mm": 20.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 19.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 1.35,
+    "attributes": {
+      "f_number": 2.8,
+      "diagonal_fov_deg": 190,
+      "image_circle_mm": 3.3,
+      "bfl_mm": 5,
+      "thread": "M16x0.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 445",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=445",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 445
+  }
+}

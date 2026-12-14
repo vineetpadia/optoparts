@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G317707000",
+  "vendor": "linos",
+  "part_number": "G317707000",
+  "title": "aspheric condenser lens, f=27 mm, Ø31.5 mm, unmounted",
+  "category": "asphere",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aspheric-condenser",
+    "diameter_mm": 31.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 12.3,
+    "clear_aperture_mm": null,
+    "material": "crown glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 27.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "uncoated",
+      "edge_thickness_mm": 1.8,
+      "diameter_tolerance_mm": -0.16,
+      "bfl_588nm_mm": 19.5,
+      "efl_546nm_mm": 27.8,
+      "efl_588nm_mm": 27.9
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 275",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=275",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 275
+  }
+}

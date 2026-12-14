@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCM-2003M",
+  "vendor": "daheng",
+  "part_number": "GCM-2003M",
+  "title": "GCM-2003M Large lens holder, 250 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "large-lens-holder",
+    "diameter_mm": null,
+    "width_mm": 350.0,
+    "height_mm": 370.0,
+    "length_mm": null,
+    "thickness_mm": 150.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 250.0,
+      "bore_diameter_mm": 240.0,
+      "H_mm": 210.0,
+      "delta_H_mm": 20.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 190",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=190",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 190
+  }
+}

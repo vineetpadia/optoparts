@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "linos:0009-243-000-42",
+  "vendor": "linos",
+  "part_number": "0009-243-000-42",
+  "title": "inspec.x M NIR 1.4/50",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "machine-vision",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      900.0,
+      1350.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 50.0,
+    "attributes": {
+      "mount": "F-Mount",
+      "image_circle_mm": 43.3,
+      "magnification_from": -0.15,
+      "magnification_to": 0.0,
+      "f_number": 1.4,
+      "coating": "900-1350 nm"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 429",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=429",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 429
+  }
+}

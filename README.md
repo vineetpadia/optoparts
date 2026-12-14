@@ -132,6 +132,21 @@ python scripts/import_daheng.py --dry-run        # polarization, beamsplitters a
 python scripts/import_asahi.py --dry-run         # Asahi Spectra XBPA bandpass filters
 ```
 
+[Discovery batch 06](data/reports/catalog-discovery-06.json) adds seven PDFs (1,804 pages). Six catalogs yielded 6,872 new records, including additional tables from the previously indexed CHUO and Daheng PDFs. The manifest separates new downloads from previously indexed documents and lists primary PDF pages for each import. The two GMT catalogs and Wavelength Opto-Electronic catalog have no records in this batch.
+
+```sh
+python scripts/import_linos_lenses.py --dry-run      # LINOS 105976.pdf, lens tables
+python scripts/import_linos_optics.py --dry-run      # other optics in the same volume
+python scripts/import_linos_mechanics.py --dry-run   # mechanical systems in the same volume
+python scripts/import_rainbow.py --dry-run          # Rainbow Research Optics
+python scripts/import_chuo.py --dry-run             # THK CHUO stage models
+python scripts/import_daheng.py --dry-run           # expanded tables, includes batch 05
+python scripts/import_scientificcomponents.py --dry-run
+python scripts/import_optosigma_manual.py --dry-run # reviewed manual-stage tables
+```
+
+Rainbow mirror blanks are catalog-mirror records, not coated mirrors with known reflectivity. Nominal focal length is not automatically an effective focal length. OptoSigma manual-stage codes come from reviewed tables rather than unverified OCR output.
+
 Grating groove density, blaze angle and blaze wavelength are separate search parameters. A dispersion reference wavelength is not a blaze wavelength. Stage platform dimensions are not housing dimensions; supplied screws do not establish a mating interface. Filter-glass grades in the HOYA and SCHOTT documents are material references, not finished filter SKUs.
 
 These parsers cover selected tables and model designations, not every variant or accessory.

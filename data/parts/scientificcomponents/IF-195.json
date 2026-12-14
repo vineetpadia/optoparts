@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:IF-195",
+  "vendor": "scientificcomponents",
+  "part_number": "IF-195",
+  "title": "IF-195 NIR interference filter 830 nm",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 830.0,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "peak_transmittance_%": 70,
+      "mount_diameter_mm": 25.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 165",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=165",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 165
+  }
+}

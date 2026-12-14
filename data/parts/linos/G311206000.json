@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G311206000",
+  "vendor": "linos",
+  "part_number": "G311206000",
+  "title": "biconvex lens, f=20 mm, Ø18 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "biconvex",
+    "diameter_mm": 18.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 5.8,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 20.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "uncoated",
+      "edge_thickness_mm": 1.4,
+      "specification_table_index": 8,
+      "bfl_248nm_mm": 18.33,
+      "efl_193nm_mm": 18.52,
+      "efl_248nm_mm": 20.36
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 263",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=263",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 263
+  }
+}

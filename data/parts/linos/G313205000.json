@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G313205000",
+  "vendor": "linos",
+  "part_number": "G313205000",
+  "title": "biconcave lens, f=-20 mm, Ø22.4 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "biconcave",
+    "diameter_mm": 22.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -20.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "uncoated",
+      "edge_thickness_mm": 7.5,
+      "specification_table_index": 13,
+      "h_prime_mm": 3.27,
+      "bfl_588nm_mm": -20.4,
+      "efl_546nm_mm": -19.84
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 271",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=271",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 271
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLD-242-MSC",
+  "vendor": "chuo",
+  "part_number": "TLD-242-MSC",
+  "title": "TLD-242-MSC manual xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±50",
+      "axes": "XY",
+      "table_width_mm": 130.0,
+      "table_length_mm": 200.0,
+      "guide": "V-groove and cross rollers",
+      "load_capacity_n": 216.0,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 316",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=316",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 316
+  }
+}

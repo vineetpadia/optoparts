@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "linos:G063080000",
+  "vendor": "linos",
+  "part_number": "G063080000",
+  "title": "KG 1 heat protection filter, Ø22.2 mm, mounted",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "heat-protection",
+    "diameter_mm": 22.2,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": 21.4,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "mounted": true,
+      "max_transmission_range_nm": "350-650",
+      "reflection_coefficient_P": 0.92
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 316",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=316",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 316
+  }
+}

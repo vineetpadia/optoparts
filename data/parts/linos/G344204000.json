@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "linos:G344204000",
+  "vendor": "linos",
+  "part_number": "G344204000",
+  "title": "NIR plate beamsplitter, 30×50 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": null,
+    "width_mm": 30.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "N-BK7",
+    "wavelength_range_nm": [
+      700.0,
+      1200.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 326",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=326",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 326
+  }
+}

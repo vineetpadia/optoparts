@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCO-150113",
+  "vendor": "daheng",
+  "part_number": "GCO-150113",
+  "title": "GCO-150113 Laser focusing lens, 532nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "laser-focusing",
+    "diameter_mm": 41.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 24.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 532.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 77.0,
+    "attributes": {
+      "working_distance_mm": 66.6,
+      "input_aperture_mm": 35.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 150",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=150",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 150
+  }
+}

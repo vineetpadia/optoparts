@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "linos:4401-304-000-21",
+  "vendor": "linos",
+  "part_number": "4401-304-000-21",
+  "title": "F-Theta-Ronar 100 mm, 515-540/532 nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "f-theta-scan",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "optical glass",
+    "wavelength_range_nm": [
+      515.0,
+      540.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 100.0,
+    "attributes": {
+      "scan_width_mm": 58.0,
+      "scan_height_mm": 58.0,
+      "scan_half_angle_deg": 17.7,
+      "beam_diameter_mm": 6.0,
+      "spot_diameter_um": 15.0,
+      "mirror_distances_mm": "16/12",
+      "working_distance_mm": 90.8,
+      "protective_glass": "PG8"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 409",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=409",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 409
+  }
+}

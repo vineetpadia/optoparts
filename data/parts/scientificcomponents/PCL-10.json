@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:PCL-10",
+  "vendor": "scientificcomponents",
+  "part_number": "PCL-10",
+  "title": "PCL-10 plano-convex lens +4000 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-convex",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "edge_thickness_mm": 2.0,
+      "focal_length_mm": 4000.0,
+      "ROC_mm": 2060.36
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 149",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=149",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 149
+  }
+}

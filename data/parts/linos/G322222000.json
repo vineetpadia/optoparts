@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G322222000",
+  "vendor": "linos",
+  "part_number": "G322222000",
+  "title": "positive achromat lens, f=13 mm, Ø6 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromat",
+    "diameter_mm": 6.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.9,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 13.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "ARB2 VIS",
+      "edge_thickness_mm": 4.1,
+      "specification_table_index": 1,
+      "h_prime_mm": 0.2,
+      "bfl_546nm_mm": 10.53,
+      "efl_546nm_mm": 13.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 288",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=288",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 288
+  }
+}

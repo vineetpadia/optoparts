@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G063097000",
+  "vendor": "linos",
+  "part_number": "G063097000",
+  "title": "aspheric condenser lens, f=18 mm, Ø22.4 mm, mounted",
+  "category": "asphere",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "aspheric-condenser",
+    "diameter_mm": 22.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 10.2,
+    "clear_aperture_mm": 21.4,
+    "material": "crown glass",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 18.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "uncoated",
+      "mount_outer_diameter_mm": 25.0,
+      "edge_thickness_mm": 2.5,
+      "diameter_tolerance_mm": -0.13,
+      "bfl_588nm_mm": 11.8,
+      "efl_546nm_mm": 18.7,
+      "efl_588nm_mm": 18.8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 275",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=275",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 275
+  }
+}

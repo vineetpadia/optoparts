@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TAMC-20202-M6",
+  "vendor": "optosigma",
+  "part_number": "TAMC-20202-M6",
+  "title": "TAMC-20202-M6 manual XY translation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "translation-stage",
+    "diameter_mm": null,
+    "width_mm": 200.0,
+    "height_mm": null,
+    "length_mm": 200.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "XY",
+      "travel_x_min_mm": -50.0,
+      "travel_x_max_mm": 50.0,
+      "travel_y_min_mm": -50.0,
+      "travel_y_max_mm": 50.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 134",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=134",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 134
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "rainbow:ADL-25.4-250",
+  "vendor": "rainbow",
+  "part_number": "ADL-25.4-250",
+  "title": "Rainbow Research Optics achromatic-doublet lens ADL-25.4-250",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "achromatic-doublet",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.3,
+    "clear_aperture_mm": null,
+    "material": "BK7-SF5",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 250.0,
+    "attributes": {
+      "BFL_mm": 247.1,
+      "Te_mm": 5.5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "RainbowCatalog.pdf, PDF page 38",
+      "url": "https://d1li5256ypm7oi.cloudfront.net/rr-optics/2015/04/RainbowCatalog.pdf#page=38",
+      "retrieved_at": "2026-12-14T19:58:53Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 38
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLM-412WS",
+  "vendor": "chuo",
+  "part_number": "TLM-412WS",
+  "title": "TLM-412WS manual xz stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xz-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±10",
+      "axes": "XZ",
+      "table_width_mm": 40.0,
+      "table_length_mm": 40.0,
+      "sensitivity_mm": 0.1,
+      "mass_kg": 0.75,
+      "straightness_mm": 0.03,
+      "guide": "Dovetail",
+      "load_capacity_n": 19.6,
+      "operation": "manual",
+      "feed_method": "rack & pinion"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 170",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=170",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 170
+  }
+}

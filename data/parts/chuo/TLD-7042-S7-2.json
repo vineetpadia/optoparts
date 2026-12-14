@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "chuo:TLD-7042-S7-2",
+  "vendor": "chuo",
+  "part_number": "TLD-7042-S7-2",
+  "title": "TLD-7042-S7-2 manual xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "travel_mm": "±6.5",
+      "axes": "XY",
+      "table_width_mm": 70.0,
+      "table_length_mm": 70.0,
+      "sensitivity_mm": 0.001,
+      "parallelism_of_motion_mm": 0.014,
+      "straightness_mm": 0.001,
+      "guide": "HG-VCR (V-groove and cross rollers)",
+      "operating_position": "Side",
+      "clamp_method": "Operator side plate clamp (capable of feeding and clamping the stage on the same surface)",
+      "material_finish": "Stainless steel/black oxide chrome",
+      "load_capacity_n": 239.1,
+      "operation": "manual"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "thkchuocatalog-en.pdf, PDF page 270",
+      "url": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf#page=270",
+      "retrieved_at": "2026-12-14T19:04:05Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 270
+  }
+}

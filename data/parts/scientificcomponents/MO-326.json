@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:MO-326",
+  "vendor": "scientificcomponents",
+  "part_number": "MO-326",
+  "title": "MO-326 10X microscope objective",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "semi-plan-achromatic",
+    "diameter_mm": 25.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 20.0,
+    "attributes": {
+      "magnification_X": 10,
+      "NA": 0.25,
+      "working_distance_mm": 7.9,
+      "cover_glass_mm": 0.17,
+      "parfocal_distance_mm": 45.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 173",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=173",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 173
+  }
+}

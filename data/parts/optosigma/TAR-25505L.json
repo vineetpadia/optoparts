@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "optosigma:TAR-25505L",
+  "vendor": "optosigma",
+  "part_number": "TAR-25505L",
+  "title": "TAR-25505L manual XYZ translation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "translation-stage",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": null,
+    "length_mm": 50.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "XYZ",
+      "travel_x_min_mm": -10.0,
+      "travel_x_max_mm": 10.0,
+      "travel_y_min_mm": -10.0,
+      "travel_y_max_mm": 10.0,
+      "travel_z_min_mm": -10.0,
+      "travel_z_max_mm": 10.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "Manual-Stages.pdf, PDF page 228",
+      "url": "https://www.optosigma.com/media/cms/ressources/manual-stages/Manual-Stages.pdf#page=228",
+      "retrieved_at": "2026-12-14T20:16:30Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 228
+  }
+}

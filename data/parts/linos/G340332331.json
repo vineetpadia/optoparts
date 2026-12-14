@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "linos:G340332331",
+  "vendor": "linos",
+  "part_number": "G340332331",
+  "title": "RAL plane mirror, 60×85 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plane",
+    "diameter_mm": null,
+    "width_mm": 60.0,
+    "height_mm": null,
+    "length_mm": 85.0,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      380.0,
+      10000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "flatness_lambda": "1/10",
+      "coating": "RAL"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 341",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=341",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 341
+  }
+}

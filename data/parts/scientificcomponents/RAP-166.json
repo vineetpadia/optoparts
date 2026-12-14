@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:RAP-166",
+  "vendor": "scientificcomponents",
+  "part_number": "RAP-166",
+  "title": "RAP-166 Precision right-angle prism UVFS",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "right-angle",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "UVFS",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "dimension_AxBxC": "20.0 x 20.0 x 20.0",
+      "angle_tolerance_type": "Precision"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 159",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=159",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 159
+  }
+}

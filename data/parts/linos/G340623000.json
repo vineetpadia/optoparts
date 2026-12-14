@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "linos:G340623000",
+  "vendor": "linos",
+  "part_number": "G340623000",
+  "title": "Silver plane mirror, 22.4×31.5 mm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plane",
+    "diameter_mm": null,
+    "width_mm": 22.4,
+    "height_mm": null,
+    "length_mm": 31.5,
+    "thickness_mm": 3.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "flatness_lambda": "1/2",
+      "shape": "elliptical",
+      "coating": "Silver"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 340",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=340",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 340
+  }
+}

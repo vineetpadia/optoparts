@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "linos:4401-288-000-20",
+  "vendor": "linos",
+  "part_number": "4401-288-000-20",
+  "title": "F-Theta-Ronar 254 mm, 1064/1030-1080 nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "f-theta-scan",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "optical glass",
+    "wavelength_range_nm": [
+      1030.0,
+      1080.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 254.0,
+    "attributes": {
+      "scan_width_mm": 157.0,
+      "scan_height_mm": 157.0,
+      "scan_half_angle_deg": 17.7,
+      "beam_diameter_mm": 20.0,
+      "spot_diameter_um": 25.0,
+      "mirror_distances_mm": "26/23",
+      "working_distance_mm": 296.2,
+      "protective_glass": "PG6"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 411",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=411",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 411
+  }
+}

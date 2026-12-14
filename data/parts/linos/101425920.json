@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "linos:101425920",
+  "vendor": "linos",
+  "part_number": "101425920",
+  "title": "Compact objective 42.5 mm f/6",
+  "category": "objective",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "compact",
+    "diameter_mm": 19.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 42.5,
+    "attributes": {
+      "optimized_magnification": "1:16",
+      "image_circle_mm": 27.0,
+      "bfl_mm": 37.69,
+      "f_number": 6.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 444",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=444",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 444
+  }
+}

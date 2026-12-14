@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G063355000",
+  "vendor": "linos",
+  "part_number": "G063355000",
+  "title": "plano concave lens, f=-150 mm, Ø22.4 mm, mounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plano-concave",
+    "diameter_mm": 22.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": 21.4,
+    "material": "fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -150.0,
+    "attributes": {
+      "mounted": true,
+      "coating": "uncoated",
+      "mount_outer_diameter_mm": 25.0,
+      "edge_thickness_mm": 2.3,
+      "specification_table_index": 12,
+      "bfl_248nm_mm": -149.51,
+      "efl_248nm_mm": -148.52
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 270",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=270",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 270
+  }
+}

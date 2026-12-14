@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:HR-BBM-256",
+  "vendor": "scientificcomponents",
+  "part_number": "HR-BBM-256",
+  "title": "HR-BBM-256 Broadband HR mirror 750-850 nm",
+  "category": "catalog-mirror",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "broadband",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      750.0,
+      850.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "average_reflectivity_%": ">99.0",
+      "AOI_deg": 0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 168",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=168",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 168
+  }
+}

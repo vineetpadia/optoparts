@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:0020-002-000-40",
+  "vendor": "linos",
+  "part_number": "0020-002-000-40",
+  "title": "MeVis-C 1.6/25",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "machine-vision",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      450.0,
+      950.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 25.0,
+    "attributes": {
+      "mount": "C-Mount",
+      "image_circle_mm": 16.0,
+      "magnification_from": -0.1,
+      "magnification_to": 0.0,
+      "f_number": 1.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 426",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=426",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 426
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:DP-156",
+  "vendor": "scientificcomponents",
+  "part_number": "DP-156",
+  "title": "DP-156 Dispersing prism UVFS",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "dispersing",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "UVFS",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "A_mm": 12.7,
+      "L_mm": 12.7,
+      "coating": "Uncoated"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 158",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=158",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 158
+  }
+}

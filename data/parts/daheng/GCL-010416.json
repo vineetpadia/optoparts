@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCL-010416",
+  "vendor": "daheng",
+  "part_number": "GCL-010416",
+  "title": "GCL-010416 bi concave lens, 40.0 mm, f=-100.0 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bi-concave",
+    "diameter_mm": 40.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 4.0,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": -100.0,
+    "attributes": {
+      "back_focal_length_mm": -101.4,
+      "edge_thickness_mm": 7.9
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 20",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=20",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}

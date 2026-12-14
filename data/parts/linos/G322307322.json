@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "linos:G322307322",
+  "vendor": "linos",
+  "part_number": "G322307322",
+  "title": "positive achromat lens, f=80 mm, Ø25.4 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromat",
+    "diameter_mm": 25.4,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 7.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 80.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "ARB2 VIS",
+      "edge_thickness_mm": 4.6,
+      "specification_table_index": 4,
+      "h_prime_mm": 0.8,
+      "bfl_546nm_mm": 77.05,
+      "efl_546nm_mm": 80.34
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 289",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=289",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 289
+  }
+}

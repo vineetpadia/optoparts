@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:0703-089-000-25",
+  "vendor": "linos",
+  "part_number": "0703-089-000-25",
+  "title": "Rodagon-F 4/50",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "machine-vision",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      400.0,
+      750.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 50.0,
+    "attributes": {
+      "mount": "F-Mount",
+      "image_circle_mm": 43.3,
+      "magnification_from": -0.5,
+      "magnification_to": 0.0,
+      "f_number": 4.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 436",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=436",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 436
+  }
+}

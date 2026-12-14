@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCL-010632",
+  "vendor": "daheng",
+  "part_number": "GCL-010632",
+  "title": "GCL-010632 positive achromatic doublet lens, 30.0 mm, f=90.0 mm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromatic-doublet",
+    "diameter_mm": 30.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 8.8,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 90.0,
+    "attributes": {
+      "back_focal_length_mm": 85.7,
+      "edge_thickness_mm": 5.8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 24",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=24",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 24
+  }
+}

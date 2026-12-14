@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "linos:G402175000",
+  "vendor": "linos",
+  "part_number": "G402175000",
+  "title": "RT 60",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "load_N": 25.0,
+      "sensitivity_arcmin": 6.0,
+      "fine_range_plus_minus_deg": 2.5,
+      "concentricity_mm": 0.02,
+      "resolution_arcmin": 1.0,
+      "weight_kg": 0.6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 153",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=153",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 153
+  }
+}

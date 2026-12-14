@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCO-232205",
+  "vendor": "daheng",
+  "part_number": "GCO-232205",
+  "title": "GCO-232205 0.32× bi-telecentric lens, 20×15 mm field",
+  "category": "imaging-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bi-telecentric",
+    "diameter_mm": 44.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 98.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "magnification": 0.32,
+      "field_of_view_mm": "20×15",
+      "working_distance_mm": 75.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 161",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=161",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 161
+  }
+}

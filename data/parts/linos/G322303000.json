@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "linos:G322303000",
+  "vendor": "linos",
+  "part_number": "G322303000",
+  "title": "positive achromat lens, f=120 mm, Ø50 mm, unmounted",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive-achromat",
+    "diameter_mm": 50.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 15.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 120.0,
+    "attributes": {
+      "mounted": false,
+      "coating": "ARB2 VIS",
+      "edge_thickness_mm": 10.3,
+      "specification_table_index": 6,
+      "h_prime_mm": 1.1,
+      "bfl_546nm_mm": 112.88,
+      "efl_546nm_mm": 121.36,
+      "efl_1064nm_mm": 121.82
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 292",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=292",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 292
+  }
+}

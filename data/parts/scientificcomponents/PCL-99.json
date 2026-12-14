@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "scientificcomponents:PCL-99",
+  "vendor": "scientificcomponents",
+  "part_number": "PCL-99",
+  "title": "PCL-99 positive cylindrical lens +1000 mm",
+  "category": "cylindrical-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "positive",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 20.0,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "focal_length_mm": 1000.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "catalog.pdf, PDF page 154",
+      "url": "https://www.scientificcomponents.com/catalog.pdf#page=154",
+      "retrieved_at": "2026-12-14T19:58:18Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 154
+  }
+}

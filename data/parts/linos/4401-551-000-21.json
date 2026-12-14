@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "linos:4401-551-000-21",
+  "vendor": "linos",
+  "part_number": "4401-551-000-21",
+  "title": "F-Theta-Ronar 70 mm, 1064/1030-1080 nm",
+  "category": "catalog-lens",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "f-theta-scan",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "fused silica",
+    "wavelength_range_nm": [
+      1030.0,
+      1080.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": 70.0,
+    "attributes": {
+      "scan_width_mm": 30.0,
+      "scan_height_mm": 30.0,
+      "scan_half_angle_deg": 12.4,
+      "beam_diameter_mm": 14.0,
+      "spot_diameter_um": 10.0,
+      "mirror_distances_mm": "17/12",
+      "working_distance_mm": 87.5,
+      "protective_glass": "PG22",
+      "telecentric": true
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105976.pdf, PDF page 411",
+      "url": "https://www.excelitas.com/sites/default/files/assets/productcategory/document/105976.pdf#page=411",
+      "retrieved_at": "2026-12-14T19:57:48Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 411
+  }
+}
