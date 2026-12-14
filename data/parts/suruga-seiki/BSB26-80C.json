@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:BSB26-80C",
+  "vendor": "suruga-seiki",
+  "part_number": "BSB26-80C",
+  "title": "BSB26-80C manual xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "XY",
+      "travel_mm": "±12.5",
+      "operation": "manual",
+      "guide": "linear ball guide",
+      "table_width_mm": 80,
+      "table_length_mm": 80,
+      "load_capacity_n": 255.8,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M4",
+      "provided_screw_length_mm": 6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "203_BSS_BSB_web_en.pdf, PDF page 35",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/203_BSS_BSB_web_en.pdf#page=35",
+      "retrieved_at": "2026-12-14T19:02:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 35
+  }
+}

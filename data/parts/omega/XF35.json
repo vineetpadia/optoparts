@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF35",
+  "vendor": "omega",
+  "part_number": "XF35",
+  "title": "Omega Optical XF35 single-band fluorescence filter set 535DF35 / 560DCLP / 635DF55",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1019",
+      "excitation_description": "535DF35",
+      "dichroic_sku": "XF2016",
+      "dichroic_description": "560DCLP",
+      "emission_sku": "XF3015",
+      "emission_description": "635DF55"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 8",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=8",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

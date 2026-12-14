@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:B58-70WLAR",
+  "vendor": "suruga-seiki",
+  "part_number": "B58-70WLAR",
+  "title": "B58-70WLAR manual goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axis_count": 1,
+      "travel_deg": "±3.0",
+      "rotation_center_height_mm": 122.0,
+      "rotation_center_height_tolerance_mm": 0.2,
+      "operation": "manual",
+      "guide": "cross roller guide",
+      "mirror_configuration": true,
+      "table_width_mm": 70,
+      "table_length_mm": 70,
+      "load_capacity_n": 49.0,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M4",
+      "provided_screw_length_mm": 8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "207_Ma-Gonio_web_en.pdf, PDF page 23",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/207_Ma-Gonio_web_en.pdf#page=23",
+      "retrieved_at": "2026-12-14T19:02:21Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 23
+  }
+}

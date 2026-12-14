@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF76",
+  "vendor": "omega",
+  "part_number": "XF76",
+  "title": "Omega Optical XF76 single-band fluorescence filter set 405DF40 / 450DCLP / 520DF40",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1008",
+      "excitation_description": "405DF40",
+      "dichroic_sku": "XF2006",
+      "dichroic_description": "450DCLP",
+      "emission_sku": "XF3003",
+      "emission_description": "520DF40"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 8",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=8",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

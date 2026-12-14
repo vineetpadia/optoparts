@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCC-411031",
+  "vendor": "daheng",
+  "part_number": "GCC-411031",
+  "title": "GCC-411031 plate beamsplitter, 670 nm, 12.7 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "plate",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 670.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 133",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=133",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 133
+  }
+}

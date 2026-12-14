@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCC-401002",
+  "vendor": "daheng",
+  "part_number": "GCC-401002",
+  "title": "GCC-401002 cube beamsplitter, 488 nm, 25.4 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 488.0,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 121",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=121",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 121
+  }
+}

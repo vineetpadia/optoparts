@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "union-optic:ELP0125",
+  "vendor": "union-optic",
+  "part_number": "ELP0125",
+  "title": "ELP0125 BK7 equilateral prism",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "equilateral",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 25.4,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "A_mm": 25.4,
+      "apex_angle_deg": 60
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UO_Optical_Element_EN.pdf, PDF page 38",
+      "url": "https://www.u-optic.com/uoptic/catalog/UO_Optical_Element_EN.pdf#page=38",
+      "retrieved_at": "2026-12-14T18:57:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 38
+  }
+}

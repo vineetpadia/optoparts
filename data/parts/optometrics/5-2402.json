@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:5-2402",
+  "vendor": "optometrics",
+  "part_number": "5-2402",
+  "title": "Grazing-incidence holographic grating, 1800 grooves/mm, NORMAL",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "grazing-incidence",
+    "diameter_mm": null,
+    "width_mm": 12.7,
+    "height_mm": 50.8,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "series": "TF",
+      "grooves_per_mm": 1800,
+      "clear_width_mm": 10,
+      "clear_height_mm": 46,
+      "blaze_label": "Vis"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 18",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=18",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 18
+  }
+}

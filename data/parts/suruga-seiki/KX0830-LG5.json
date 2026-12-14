@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KX0830-LG5",
+  "vendor": "suruga-seiki",
+  "part_number": "KX0830-LG5",
+  "title": "KX0830-LG5 motorized linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X",
+      "travel_mm": 30.0,
+      "operation": "motorized",
+      "guide": "crossed roller guide",
+      "table_width_mm": 80,
+      "table_length_mm": 80,
+      "load_capacity_n": 147.0,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M4",
+      "provided_screw_length_mm": 8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "105_Mo-CR_web_en.pdf, PDF page 13",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/105_Mo-CR_web_en.pdf#page=13",
+      "retrieved_at": "2026-12-14T19:01:24Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 13
+  }
+}

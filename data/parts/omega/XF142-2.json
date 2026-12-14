@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF142-2",
+  "vendor": "omega",
+  "part_number": "XF142-2",
+  "title": "Omega Optical XF142-2 single-band fluorescence filter set 685AF30 / 708DRLP / 730AF30",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1096",
+      "excitation_description": "685AF30",
+      "dichroic_sku": "XF2083",
+      "dichroic_description": "708DRLP",
+      "emission_sku": "XF3114",
+      "emission_description": "730AF30"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 7",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=7",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

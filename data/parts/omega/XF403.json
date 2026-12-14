@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF403",
+  "vendor": "omega",
+  "part_number": "XF403",
+  "title": "Omega Optical XF403 single-band fluorescence filter set 380QM50 / 410DRLP / 450QM60",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1415",
+      "excitation_description": "380QM50",
+      "dichroic_sku": "XF2085",
+      "dichroic_description": "410DRLP",
+      "emission_sku": "XF3410",
+      "emission_description": "450QM60"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 4",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=4",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

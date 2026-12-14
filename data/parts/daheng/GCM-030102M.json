@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCM-030102M",
+  "vendor": "daheng",
+  "part_number": "GCM-030102M",
+  "title": "GCM-030102M 12.7 mm post, H=76 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "post",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 76.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "stainless steel",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "weight_g": 75.0,
+      "top_thread": "M4",
+      "top_thread_gender": "female",
+      "bottom_thread": "M6",
+      "bottom_thread_gender": "female"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 262",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=262",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 261: series drawing/specifications",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=261",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 262
+  }
+}

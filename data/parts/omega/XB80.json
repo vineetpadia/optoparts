@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "omega:XB80",
+  "vendor": "omega",
+  "part_number": "XB80",
+  "title": "Omega Optical XB80 standard bandpass",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 486.1,
+    "bandwidth_nm": 10.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "peak_transmission_%": 70,
+      "blocking_OD": 4,
+      "blocking_OD_basis": "minimum",
+      "description": "486.1DF10"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "standard-bandpass-filters.pdf, PDF page 2",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/standard-bandpass-filters.pdf#page=2",
+      "retrieved_at": "2026-12-14T18:52:10Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 2
+  }
+}

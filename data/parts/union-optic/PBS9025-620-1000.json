@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "union-optic:PBS9025-620-1000",
+  "vendor": "union-optic",
+  "part_number": "PBS9025-620-1000",
+  "title": "PBS9025-620-1000 Polarizing beamsplitter cube, 25.4 mm, 620-1000 nm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-polarizing",
+    "diameter_mm": null,
+    "width_mm": 25.4,
+    "height_mm": 25.4,
+    "length_mm": 25.4,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "SF Glass",
+    "wavelength_range_nm": [
+      620.0,
+      1000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "Tp/Ts": ">1000:1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UO_Polarizing_Optic_EN.pdf, PDF page 17",
+      "url": "https://www.u-optic.com/uoptic/catalog/UO_Polarizing_Optic_EN.pdf#page=17",
+      "retrieved_at": "2026-12-14T18:55:42Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}

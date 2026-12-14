@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KXC04015V-P28",
+  "vendor": "suruga-seiki",
+  "part_number": "KXC04015V-P28",
+  "title": "KXC04015V-P28 motorless linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X",
+      "travel_mm": 15.0,
+      "operation": "motorless",
+      "guide": "crossed roller guide",
+      "motor_option": "P28",
+      "table_width_mm": 40,
+      "table_length_mm": 40,
+      "load_capacity_n": 49.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "112_motorless-linear_web_en.pdf, PDF page 39",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/112_motorless-linear_web_en.pdf#page=39",
+      "retrieved_at": "2026-12-14T19:01:47Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 39
+  }
+}

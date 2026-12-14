@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF100-3",
+  "vendor": "omega",
+  "part_number": "XF100-3",
+  "title": "Omega Optical XF100-3 single-band fluorescence filter set 470AF50 / 500DRLP / 545AF75",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1087",
+      "excitation_description": "470AF50",
+      "dichroic_sku": "XF2077",
+      "dichroic_description": "500DRLP",
+      "emission_sku": "XF3105",
+      "emission_description": "545AF75"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 6",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=6",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

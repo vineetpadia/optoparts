@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCC-403131",
+  "vendor": "daheng",
+  "part_number": "GCC-403131",
+  "title": "GCC-403131 cube nonpolarizing beamsplitter, 1200-1600 nm, 12.7 mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-nonpolarizing",
+    "diameter_mm": null,
+    "width_mm": 12.7,
+    "height_mm": 12.7,
+    "length_mm": 12.7,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": [
+      1200.0,
+      1600.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {}
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 131",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=131",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 131
+  }
+}

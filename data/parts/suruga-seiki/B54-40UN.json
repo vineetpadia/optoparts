@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:B54-40UN",
+  "vendor": "suruga-seiki",
+  "part_number": "B54-40UN",
+  "title": "B54-40UN manual goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axis_count": 1,
+      "travel_deg": "±15",
+      "rotation_center_height_mm": 40.0,
+      "operation": "manual",
+      "guide": "dovetail",
+      "table_width_mm": 40,
+      "table_length_mm": 40,
+      "load_capacity_n": 29.4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "207_Ma-Gonio_web_en.pdf, PDF page 7",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/207_Ma-Gonio_web_en.pdf#page=7",
+      "retrieved_at": "2026-12-14T19:02:21Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

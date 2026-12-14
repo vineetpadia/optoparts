@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "union-optic:POP0012-0",
+  "vendor": "union-optic",
+  "part_number": "POP0012-0",
+  "title": "POP0012-0 BK7 porro prism",
+  "category": "prism",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "porro",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": 12.7,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "deviation_arcsec": "<10",
+      "AR_coating_nm": "None"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UO_Optical_Element_EN.pdf, PDF page 36",
+      "url": "https://www.u-optic.com/uoptic/catalog/UO_Optical_Element_EN.pdf#page=36",
+      "retrieved_at": "2026-12-14T18:57:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 36
+  }
+}

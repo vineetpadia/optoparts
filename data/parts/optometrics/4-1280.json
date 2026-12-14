@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:4-1280",
+  "vendor": "optometrics",
+  "part_number": "4-1280",
+  "title": "Transmission grating beamsplitter, 80 lines/mm, 12.7 mm square",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "transmission-grating",
+    "diameter_mm": null,
+    "width_mm": 12.7,
+    "height_mm": 12.7,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Schott B270",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grooves_per_mm": 80,
+      "tolerance_mm": 0.5,
+      "typical_order_-2_632.8nm_%": 5,
+      "typical_order_-1_632.8nm_%": 25,
+      "typical_order_0_632.8nm_%": 25,
+      "typical_order_+1_632.8nm_%": 25,
+      "typical_order_+2_632.8nm_%": 5
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 27",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=27",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 27
+  }
+}

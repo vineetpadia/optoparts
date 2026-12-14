@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCM-081125M",
+  "vendor": "daheng",
+  "part_number": "GCM-081125M",
+  "title": "GCM-081125M Lens/mirror mount, 25.4 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "optic-mount",
+    "diameter_mm": 41.5,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": 23.5,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_mm": 25.4,
+      "post_thread": "M4",
+      "post_thread_gender": "female",
+      "weight_g": 20.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 173",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=173",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 172: series drawing/specifications",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=172",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 173
+  }
+}

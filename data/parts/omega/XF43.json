@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF43",
+  "vendor": "omega",
+  "part_number": "XF43",
+  "title": "Omega Optical XF43 single-band fluorescence filter set 575DF25 / 600DRLP / 630DF30",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1044",
+      "excitation_description": "575DF25",
+      "dichroic_sku": "XF2020",
+      "dichroic_description": "600DRLP",
+      "emission_sku": "XF3028",
+      "emission_description": "630DF30"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 8",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=8",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 8
+  }
+}

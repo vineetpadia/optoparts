@@ -33,6 +33,11 @@ const icon = (key) =>
 document.querySelectorAll('[data-i]').forEach((el) => (el.innerHTML = icon(el.dataset.i)));
 const names = {
   edmund: 'Edmund Optics',
+  'suruga-seiki': 'Suruga Seiki',
+  'union-optic': 'Union Optic',
+  asahi: 'Asahi Spectra',
+  omega: 'Omega Optical',
+  daheng: 'Daheng Optics',
   thorlabs: 'Thorlabs',
   optosigma: 'OptoSigma',
   eksma: 'EKSMA Optics',

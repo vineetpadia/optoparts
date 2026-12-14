@@ -1,0 +1,655 @@
+{
+  "status": "Public literature and datasheets. Documents stored locally only. Counts are distinct imported records citing each PDF in this batch, not claims of availability or exhaustive coverage.",
+  "pdf_count": 64,
+  "pages": 2935,
+  "imported": {
+    "asahi": 69,
+    "daheng": 194,
+    "omega": 415,
+    "optometrics": 1007,
+    "suruga-seiki": 624,
+    "union-optic": 214
+  },
+  "pdfs": [
+    {
+      "path": "asahi/bpfforlightsources.pdf",
+      "sha256": "1f1af795239011aa1c22d3f201a29619ab90609c3b780943d12e8eeb814ab3cd",
+      "bytes": 282181,
+      "source": "https://www.asahi-spectra.com/opticalinstrument/download/bpfforlightsources.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 2547,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 69
+    },
+    {
+      "path": "chuo/thkchuocatalog-en.pdf",
+      "sha256": "53390de4d7f4423221d15d14d85027e915ba200c5adc10e2c082196386fbeac2",
+      "bytes": 76595622,
+      "source": "https://www.thk.com/precisionstage/sg/en/pdf/thkchuocatalog-en.pdf",
+      "pages": 376,
+      "alphanumeric_chars": 514343,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "daheng/China%20Daheng%20Optics%20catalog%202012.pdf",
+      "sha256": "377e466bc74a4d42ca960221541ca17d43c5cf31d3e3f98e86feb7bfa61fa038",
+      "bytes": 24276601,
+      "source": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf",
+      "pages": 317,
+      "alphanumeric_chars": 191667,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 194
+    },
+    {
+      "path": "edmund-filters/Adv_Diagnostics_2021.pdf",
+      "sha256": "6d6c573207003c6925eccbb904c00145ed7ad5ca51ccfda5dba7178bf24f7172",
+      "bytes": 3956604,
+      "source": "https://www.edmundoptics.com/ViewDocument/Adv_Diagnostics_2021.pdf",
+      "pages": 13,
+      "alphanumeric_chars": 33625,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "filter-ccs/FL_BP-filter_e.pdf",
+      "sha256": "7c1a519ba6feae61ae3dc816e422f2a4e72ad4171c487760b7701985aa983c3a",
+      "bytes": 640409,
+      "source": "https://www.ccs-grp.com/ecsuites/media/download/pamphlet/FL_BP-filter_e.pdf",
+      "pages": 4,
+      "alphanumeric_chars": 6960,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "filter-leica/Leica_MacroFluo_Manual_EN.pdf",
+      "sha256": "496c05460d01c2af6ce83e135b0f64f381116b5e581b9dcb0111f8a07bfb4b0a",
+      "bytes": 616163,
+      "source": "https://downloads.leica-microsystems.com/MacroFluo/User%20Manual/Leica_MacroFluo_Manual_EN.pdf",
+      "pages": 38,
+      "alphanumeric_chars": 44560,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "foctek/2015-optics-catalogue-1.pdf",
+      "sha256": "515ff373554363fc40d02b0543420c8c44db9945dcd0cd2012700cc51190dbf7",
+      "bytes": 23980297,
+      "source": "https://optishop.in/wp-content/uploads/2017/07/2015-optics-catalogue-1.pdf",
+      "pages": 129,
+      "alphanumeric_chars": 31284,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "hoya/catalog_e.pdf",
+      "sha256": "f68ff51d25120f6ea3de4990c8a5f1d8b0ca33eca1730b32e45b2b2cd18e2c75",
+      "bytes": 14573076,
+      "source": "https://www.hoyacandeo.co.jp/english/products/eo_pdf/catalog_e.pdf",
+      "pages": 253,
+      "alphanumeric_chars": 394967,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "kinetic-systems/Kinetic-Systems-Inc-Product-Catalog-May-2024-rev1.pdf",
+      "sha256": "f6fc24161213a1ef8fe42e19a16ee9c883653adc027365b2666d535159e0ae4c",
+      "bytes": 26051922,
+      "source": "https://kineticsystems.com/wp-content/uploads/2024/07/Kinetic-Systems-Inc-Product-Catalog-May-2024-rev1.pdf",
+      "pages": 49,
+      "alphanumeric_chars": 110954,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "meadowlark/Polarizer-Broadband-Beamsplitting-DS0225-BB.pdf",
+      "sha256": "a3c3918ccf83fd8c9aa55153b0523dc41d06a23fe42c3e21b6ab64468548125d",
+      "bytes": 428942,
+      "source": "https://www.meadowlark.com/wp-content/uploads/2025/03/Polarizer-Broadband-Beamsplitting-DS0225-BB.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 2766,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "meadowlark/Polarizer-Precision-Linear-DS0225-DP.pdf",
+      "sha256": "81b87d4fa2589d7ee9510542948199e1472a9a3dd7c243c659228f3cdb9c1d4b",
+      "bytes": 508345,
+      "source": "https://www.meadowlark.com/wp-content/uploads/2025/03/Polarizer-Precision-Linear-DS0225-DP.pdf",
+      "pages": 3,
+      "alphanumeric_chars": 3651,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "meadowlark/Waveplates-2022-2.pdf",
+      "sha256": "59533f1539ddce1d86e9d913796fce7055ff0fa3eeb32f82f1c900b682a461bc",
+      "bytes": 3233557,
+      "source": "https://www.meadowlark.com/wp-content/uploads/2022/04/Waveplates-2022-2.pdf",
+      "pages": 23,
+      "alphanumeric_chars": 23412,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "melles-griot/X_21_14-30.pdf",
+      "sha256": "b80c41ed7f283bec9a46f7da624ce68e97b9c7fe10b9aaac38b976b13d937dcf",
+      "bytes": 2842473,
+      "source": "https://www.mavin.com/pdf/X_21_14-30.pdf",
+      "pages": 17,
+      "alphanumeric_chars": 21686,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "misumi/positioning_stages.pdf",
+      "sha256": "4a6d94aaba9bb8fb127cd0e84cdcd8aff9885d09992067b7271ff8a08f302064",
+      "bytes": 31367832,
+      "source": "https://uk.misumi-ec.com/files/images/products/docs/positioning_stages.pdf",
+      "pages": 73,
+      "alphanumeric_chars": 270883,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "omega-new/fluorescence-filters.pdf",
+      "sha256": "c05031591bb570f0a140f2610692d6afcdaed781f8235965510976caaba4f3e6",
+      "bytes": 3123383,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf",
+      "pages": 41,
+      "alphanumeric_chars": 119730,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 134
+    },
+    {
+      "path": "omega-new/laser-edge-longpass-filters.pdf",
+      "sha256": "1fbd9cb8fd6e08193ca36e87e07e7442da959c4ce3169923e5411b158c4e889a",
+      "bytes": 511075,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/laser-edge-longpass-filters.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 8113,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 17
+    },
+    {
+      "path": "omega-new/laser-line-filters.pdf",
+      "sha256": "bb0216e1731e8f732d46db27f7ecd4ff976463558f6ccfb8d3d6194ec7356195",
+      "bytes": 623329,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/laser-line-filters.pdf",
+      "pages": 4,
+      "alphanumeric_chars": 9728,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 103
+    },
+    {
+      "path": "omega-new/standard-bandpass-filters.pdf",
+      "sha256": "50af7912b1122b1a8356e92ba224c85f5a9eded62f18beb3ba31501fc63055b0",
+      "bytes": 550362,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/standard-bandpass-filters.pdf",
+      "pages": 6,
+      "alphanumeric_chars": 10348,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 161
+    },
+    {
+      "path": "optometrics/diffraction-gratings.pdf",
+      "sha256": "eedcbfccadffbd75f8aa06ccd8ebced5839c559cf29ed4b218ac80912c2dc1a9",
+      "bytes": 1355805,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf",
+      "pages": 30,
+      "alphanumeric_chars": 46854,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 1007
+    },
+    {
+      "path": "optometrics/grating-inventory.pdf",
+      "sha256": "f4a2a79fbc2903054128fc061e3e535e4d933b51bdcf4c441a7a0b667ddf529d",
+      "bytes": 253280,
+      "source": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/grating-inventory.pdf",
+      "pages": 3,
+      "alphanumeric_chars": 2871,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "optosigma/Actuators-and-Micrometer-Heads.pdf",
+      "sha256": "90455b6a71f59652083417180417c27b3d35d716c41e35522ce1a23063e5b7c6",
+      "bytes": 10941933,
+      "source": "https://www.optosigma.com/media/cms/ressources/actuators/Actuators-and-Micrometer-Heads.pdf",
+      "pages": 18,
+      "alphanumeric_chars": 88,
+      "likely_needs_ocr": true,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "optosigma/Bases.pdf",
+      "sha256": "32f93bc423640c8a46ffc6cef36e5a7901dfdee7b01adaa36167f3c013adca38",
+      "bytes": 24258373,
+      "source": "https://www.optosigma.com/media/cms/ressources/bases/Bases.pdf",
+      "pages": 44,
+      "alphanumeric_chars": 9,
+      "likely_needs_ocr": true,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "optosigma/Optical-Table.pdf",
+      "sha256": "1bcb6f27d1840b322fab3aa850feb0740cabfa8c7a2681d5050d2bf2c9202baf",
+      "bytes": 9871584,
+      "source": "https://www.optosigma.com/media/cms/ressources/optical-tables/Optical-Table.pdf",
+      "pages": 15,
+      "alphanumeric_chars": 0,
+      "likely_needs_ocr": true,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "piezosystem-jena/19OCT26_Catalog-Brochure_digital.pdf",
+      "sha256": "f377af3ac6f95f0612fda8ecd33ec4aafd36e098691aab89aaa82212d261362d",
+      "bytes": 5752359,
+      "source": "https://www.piezosystem.com/wp-content/uploads/2026/10/19OCT26_Catalog-Brochure_digital.pdf",
+      "pages": 128,
+      "alphanumeric_chars": 161023,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "piezosystem-jena/Catalog.pdf",
+      "sha256": "1e333197727f2136e10b45dbf44cbe58bf144b952f867a213415c1d181c727e9",
+      "bytes": 17979692,
+      "source": "https://www.piezosystem.com/wp-content/uploads/2022/05/Catalog.pdf",
+      "pages": 104,
+      "alphanumeric_chars": 188068,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "piezosystem-jena/MIPOS-Microscopy-Objective-Positioners-Brochure-Sept-2024.pdf",
+      "sha256": "370817a2463e3f51c1eb0addd5a96eea5d82bc6320bf46e69373d80e16cbaacb",
+      "bytes": 1921978,
+      "source": "https://www.piezosystem.com/wp-content/uploads/2025/08/MIPOS-Microscopy-Objective-Positioners-Brochure-Sept-2024.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 7710,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "piezosystem-jena/PSH-Tip-Tilt-Brochure.pdf",
+      "sha256": "bc2a17bc6e1b0ca168c8685a63397a4c36ec31a38f7618064e9f44007d98a840",
+      "bytes": 8512119,
+      "source": "https://www.piezosystem.com/wp-content/uploads/2025/02/PSH-Tip-Tilt-Brochure.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 6681,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "schott-filters/Interference-Properties-2015.pdf",
+      "sha256": "4a641d3ef5042250b68bbd2192720076e44de30057922557ec5b8f5073e412a2",
+      "bytes": 1017476,
+      "source": "https://media.schott.com/api/public/content/3fe6a6bb91ec49a8a7616508fc295e54?download=true&v=c0814737",
+      "pages": 52,
+      "alphanumeric_chars": 45100,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "schott-filters/schott-filter-glass-pocket-catalog-en.pdf",
+      "sha256": "0b15991bf7c75010c65e160f1db4bcd7ab7b647e567754384bbe23572c8df1e0",
+      "bytes": 2749898,
+      "source": "https://lacroixoptics.com/hubfs/schott-filter-glass-pocket-catalog-en.pdf?hsLang=en",
+      "pages": 93,
+      "alphanumeric_chars": 56136,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "schott-filters/schott-optical-filter.pdf",
+      "sha256": "8b1028d3d64cfc6c33839a80e50329f8e69c0e445969d6a8525eda0e0ff58741",
+      "bytes": 6541590,
+      "source": "https://www.fujitok.co.jp/wp-content/uploads/2025/08/schott-optical-filter.pdf",
+      "pages": 169,
+      "alphanumeric_chars": 270326,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/101_KXT_web_en.pdf",
+      "sha256": "43cbebd7be328ee6120c69f6e71db36413cf472402467fa2ee143b2e0d20b97f",
+      "bytes": 1252658,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/101_KXT_web_en.pdf",
+      "pages": 6,
+      "alphanumeric_chars": 7449,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 8
+    },
+    {
+      "path": "suruga-seiki/102_PG_web_en.pdf",
+      "sha256": "bf4a7c89516b3389b4036a9bfabe5986599ace8d9afc3dfe76314bf41510dbfb",
+      "bytes": 11883527,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/102_PG_web_en.pdf",
+      "pages": 46,
+      "alphanumeric_chars": 83540,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/103_KXG_web_en.pdf",
+      "sha256": "f04e01e1e781a9b5912ef4eac389b20c2d232d75e668568a94e5c01e86be27ca",
+      "bytes": 3097493,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/103_KXG_web_en.pdf",
+      "pages": 24,
+      "alphanumeric_chars": 43189,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 16
+    },
+    {
+      "path": "suruga-seiki/104_KXL_web_en.pdf",
+      "sha256": "c36cc684f98fee7655d445e83db990cc5924d9a5a9dcd85de48191b921d7fdbf",
+      "bytes": 5298973,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/104_KXL_web_en.pdf",
+      "pages": 45,
+      "alphanumeric_chars": 78048,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/105_Mo-CR_web_en.pdf",
+      "sha256": "e252869d2cb708f40efe1bfdc3f4069983f2a2778ce501eeab81ac9fd135489d",
+      "bytes": 5701219,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/105_Mo-CR_web_en.pdf",
+      "pages": 32,
+      "alphanumeric_chars": 50986,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 54
+    },
+    {
+      "path": "suruga-seiki/106_KXS_web_en.pdf",
+      "sha256": "de7fa811567d8229b7c848cf8eb81974db8eb84d63cc8ca4ef4dd3129e2f93b9",
+      "bytes": 2874113,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/106_KXS_web_en.pdf",
+      "pages": 18,
+      "alphanumeric_chars": 26712,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 38
+    },
+    {
+      "path": "suruga-seiki/107_Mo-HZ_web_en.pdf",
+      "sha256": "5115db946d4cd731cb0a820e9b77025199d2969aa7da8d86e88159d905f4a5a5",
+      "bytes": 857005,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/107_Mo-HZ_web_en.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 11938,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 6
+    },
+    {
+      "path": "suruga-seiki/108_Mo-Gonio_web_en.pdf",
+      "sha256": "abca6ab0e4d5a63947b52e94f64f17babd79f0fa48fa62692e0cbcc409d69012",
+      "bytes": 6428381,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/108_Mo-Gonio_web_en.pdf",
+      "pages": 48,
+      "alphanumeric_chars": 80492,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 40
+    },
+    {
+      "path": "suruga-seiki/109_Mo-Rotary_web_en.pdf",
+      "sha256": "ee47ea41740c333dada8b4b86ee254e785768613b55754a90251ceba89f3cea5",
+      "bytes": 3917596,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/109_Mo-Rotary_web_en.pdf",
+      "pages": 38,
+      "alphanumeric_chars": 59297,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 15
+    },
+    {
+      "path": "suruga-seiki/110_Mo-Unit_web_en.pdf",
+      "sha256": "454e0d7b36a8c8e77bd7a6177e9c99ac70f9fe009f3d82d9b07d56a92c805e76",
+      "bytes": 1598028,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/110_Mo-Unit_web_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 1764,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/112_motorless-linear_web_en.pdf",
+      "sha256": "274c6ba69dd145c73eee0aa2a9f84f6043045e7072008cf1727b3d69be49ea6e",
+      "bytes": 5017135,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/112_motorless-linear_web_en.pdf",
+      "pages": 44,
+      "alphanumeric_chars": 57311,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 25
+    },
+    {
+      "path": "suruga-seiki/113_motorless-gonio_web_en.pdf",
+      "sha256": "20dddcbef2938380fbeab4b1902b3cf3d6d34981a7a7f44c19300abb450c6f7f",
+      "bytes": 3080588,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/113_motorless-gonio_web_en.pdf",
+      "pages": 16,
+      "alphanumeric_chars": 25707,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 40
+    },
+    {
+      "path": "suruga-seiki/114_motorless_rotary_web_en.pdf",
+      "sha256": "477da87347858714409f6f98340c7e0e16baa6c967811347b1f636f11ff03f56",
+      "bytes": 1706977,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/114_motorless_rotary_web_en.pdf",
+      "pages": 12,
+      "alphanumeric_chars": 15187,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/202_BXT_web_en.pdf",
+      "sha256": "b2634781929ab1502e155474f807c2176dc92c40ab96aed9b81a388adf397f2c",
+      "bytes": 1434278,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/202_BXT_web_en.pdf",
+      "pages": 6,
+      "alphanumeric_chars": 4469,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/203_BSS_BSB_web_en.pdf",
+      "sha256": "b9cbd6be9e490f8cbf97c33c2dedcf67d1f6321f9881bf520611cbab48e5710a",
+      "bytes": 15965845,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/203_BSS_BSB_web_en.pdf",
+      "pages": 40,
+      "alphanumeric_chars": 62632,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 188
+    },
+    {
+      "path": "suruga-seiki/204_Ma-CR_web_en.pdf",
+      "sha256": "2136d8b890fffd55559533d13b0edf49d2f0b54e7ed53be2ab98bc34d07b2328",
+      "bytes": 11480563,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/204_Ma-CR_web_en.pdf",
+      "pages": 25,
+      "alphanumeric_chars": 31704,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 48
+    },
+    {
+      "path": "suruga-seiki/205_Ma-HZ_web_en.pdf",
+      "sha256": "efbffbfb17b052bc23f56e64c57088bdaba2876a6a2218cdd7815b4f0e9b273a",
+      "bytes": 2659584,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/205_Ma-HZ_web_en.pdf",
+      "pages": 7,
+      "alphanumeric_chars": 10193,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 2
+    },
+    {
+      "path": "suruga-seiki/206_Dovetail_web_en.pdf",
+      "sha256": "6dd3a79aafa4d49d97c14a604b35a6d762d16ce0c58a7e7d74dd3dec9cc49e9b",
+      "bytes": 10007663,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/206_Dovetail_web_en.pdf",
+      "pages": 40,
+      "alphanumeric_chars": 37656,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 8
+    },
+    {
+      "path": "suruga-seiki/207_Ma-Gonio_web_en.pdf",
+      "sha256": "8d9868f25e17035ecdbe5fdc117db7b460413759f01207501f32ae6241dc92cd",
+      "bytes": 12504623,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/207_Ma-Gonio_web_en.pdf",
+      "pages": 32,
+      "alphanumeric_chars": 38256,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 116
+    },
+    {
+      "path": "suruga-seiki/208_Ma-Rotary_web_en.pdf",
+      "sha256": "335f079ba0eef5d4b266a413892c3bfe2e671fc74561237a240d3e8b99568f12",
+      "bytes": 2143535,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/208_Ma-Rotary_web_en.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 8440,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 18
+    },
+    {
+      "path": "suruga-seiki/209_Ma-Unit_Accesory_web_en.pdf",
+      "sha256": "32b3ff313ac4732ee3cd429d537d27aa2c8c6d28c5c4dbc0a1397ad2282625e1",
+      "bytes": 7325707,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/209_Ma-Unit_Accesory_web_en.pdf",
+      "pages": 14,
+      "alphanumeric_chars": 15404,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 2
+    },
+    {
+      "path": "suruga-seiki/303_SX_web_en.pdf",
+      "sha256": "f6193600efa74f5b3947993cd935e60dd309e16cdf7a5d4e418c4fb31080ffa3",
+      "bytes": 5378045,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/303_SX_web_en.pdf",
+      "pages": 18,
+      "alphanumeric_chars": 45207,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/304_SXR_web_en.pdf",
+      "sha256": "862feb3a68f602281fb30608cc7df19ac53960829f96462ba2387fc450d7bc89",
+      "bytes": 750343,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/304_SXR_web_en.pdf",
+      "pages": 4,
+      "alphanumeric_chars": 8810,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/305_SX-attachment_web_en.pdf",
+      "sha256": "46db6fd9d61fc61007b8bc73eb58ff4bd7a99b23ac6a4816b5c24cda4f88205f",
+      "bytes": 632234,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/305_SX-attachment_web_en.pdf",
+      "pages": 2,
+      "alphanumeric_chars": 4392,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/306_SXM_web_en.pdf",
+      "sha256": "92c0f29c70fee925ae4c4bd59e6d0ce787b8fa3fd1c15a812ac6cd2e1ead1065",
+      "bytes": 1371972,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/306_SXM_web_en.pdf",
+      "pages": 10,
+      "alphanumeric_chars": 20145,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/501_Alignment_web_en.pdf",
+      "sha256": "1aa3f4f5eaa8baef9cb1a316997fe7cc466a57c83f4a58b5ec4e621df5dd478e",
+      "bytes": 4125949,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/501_Alignment_web_en.pdf",
+      "pages": 8,
+      "alphanumeric_chars": 8109,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/502_Alignment-Component_web_en.pdf",
+      "sha256": "63f7f4c8555153dce8cff7ac7724aac11b20736e381229be78fe17b7c899a193",
+      "bytes": 22126156,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/502_Alignment-Component_web_en.pdf",
+      "pages": 31,
+      "alphanumeric_chars": 53184,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/503_Alignment-Accessory_web_en.pdf",
+      "sha256": "f0a927155e2484ea028d14ab02f9c6568a0e97cdfafccc8477e7a7c2aa8493d2",
+      "bytes": 6538463,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/503_Alignment-Accessory_web_en.pdf",
+      "pages": 15,
+      "alphanumeric_chars": 22651,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "suruga-seiki/504_Alignment-System_web_en.pdf",
+      "sha256": "f2b531ebda68571aa05ef609128afb4f605ca5d4cb4b7a39a35418c113bc28dc",
+      "bytes": 5841928,
+      "source": "https://eng.surugaseiki.com/dcms_media/other/504_Alignment-System_web_en.pdf",
+      "pages": 12,
+      "alphanumeric_chars": 15468,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "tmc/TMC_Resource_Guide_15.pdf",
+      "sha256": "f63ea1a671bd95dbf1c07a1e830c3f0f0b39845713b86ba140e2cf7e4dbc55af",
+      "bytes": 19139475,
+      "source": "https://www.gmp.ch/pdf/catalogues/TMC_Resource_Guide_15.pdf",
+      "pages": 124,
+      "alphanumeric_chars": 263908,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "tower-optical/Optics-Cookbook-9-HLD-for-all-Waveplates.pdf",
+      "sha256": "f8641fab18e47112b0ce4f0f28f47b81df8704c441c255d40feaa01515955002",
+      "bytes": 10667916,
+      "source": "https://toweroptical.com/wp-content/uploads/2024/05/Optics-Cookbook-9-HLD-for-all-Waveplates.pdf",
+      "pages": 37,
+      "alphanumeric_chars": 55559,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    },
+    {
+      "path": "union-optic/UO_Optical_Element_EN.pdf",
+      "sha256": "15e7b4d142c8a76db708ce31a1a31f8806116b98a7cc1e6b5cac95e75c811aad",
+      "bytes": 23845924,
+      "source": "https://www.u-optic.com/uoptic/catalog/UO_Optical_Element_EN.pdf",
+      "pages": 41,
+      "alphanumeric_chars": 0,
+      "likely_needs_ocr": true,
+      "records_citing_pdf": 115
+    },
+    {
+      "path": "union-optic/UO_Polarizing_Optic_EN.pdf",
+      "sha256": "974d1685753c4559079bc36e424194219e2f256e2accaab2d3beec8b4fb15b23",
+      "bytes": 13753137,
+      "source": "https://www.u-optic.com/uoptic/catalog/UO_Polarizing_Optic_EN.pdf",
+      "pages": 22,
+      "alphanumeric_chars": 0,
+      "likely_needs_ocr": true,
+      "records_citing_pdf": 99
+    },
+    {
+      "path": "zolix/TLS-03-Manual-Stage-Zolix.pdf",
+      "sha256": "0a6c4a0bc35369203f86eb5020ff42e4ca0c85b97cc55c5ab8702b77e695745e",
+      "bytes": 9643953,
+      "source": "https://www.tlsbv.nl/wp-content/uploads/2017/08/TLS-03-Manual-Stage-Zolix.pdf",
+      "pages": 76,
+      "alphanumeric_chars": 38559,
+      "likely_needs_ocr": false,
+      "records_citing_pdf": 0
+    }
+  ]
+}

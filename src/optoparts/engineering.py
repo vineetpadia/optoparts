@@ -25,7 +25,16 @@ _OPTICS = {
     "focal_length_min_mm": "Lower endpoint of a focal length range (mm).",
     "focal_length_max_mm": "Upper endpoint of a focal length range (mm).",
 }
+_GRATING = {
+    "grooves_per_mm": "Grating groove density (grooves/mm).",
+    "blaze_wavelength_nm": "Grating blaze wavelength (nm), not inferred from center wavelength.",
+    "blaze_angle_deg": "Grating blaze angle (degrees).",
+    "incidence_angle_deg": "Catalog angle of incidence (degrees).",
+}
 _MECHANICS = {
+    "table_width_mm": "Stage platform width (mm), not the body width.",
+    "table_length_mm": "Stage platform length (mm), not the body length.",
+    "load_capacity_n": "Stated load capacity (N), not necessarily a centered load.",
     "post_diameter_mm": "Accepted post diameter of a holder, clamp or collar (mm), not its body size.",
     "post_hole_depth_mm": "Post holder bore depth (mm), not a rated insertion range.",
     "centerline_height_mm": "Catalog mount centerline height (mm), not installed height above a breadboard.",
@@ -52,7 +61,7 @@ _FILTER = {
     "cut_wavelength_nm": "Filter cut wavelength (nm); check subtype for edge direction.",
 }
 _FIELDS = {
-    **_COMMON, **_OPTICS, **_MECHANICS, **_FILTER,
+    **_COMMON, **_OPTICS, **_MECHANICS, **_FILTER, **_GRATING,
     "repeatability_upper_um": "Strict upper limit X in repeatability < X µm. Bounds filter X, not a measurement.",
     "repeatability_upper_deg": "Strict upper limit X in repeatability < X degrees. Bounds filter X.",
     "nominal_bandwidth_nm": "Nominal filter bandwidth (nm), not necessarily FWHM.",
@@ -139,6 +148,8 @@ def normalize(part: dict) -> dict:
         out.update(_mechanics(attrs, part.get("vendor")))
     elif category in ("lens", "catalog-lens", "asphere", "cylindrical-lens", "imaging-lens", "objective"):
         out.update(_read(spec if category == "lens" else attrs, _OPTICS))
+    elif category in ('grating', 'beamsplitter'):
+        out.update(_read(attrs, _GRATING))
     elif category == "filter":
         out.update(_read(spec, _FILTER))
         out["nominal_bandwidth_nm"] = _number(attrs.get("nominal_bandwidth_nm"))

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KYS18300-N5-J",
+  "vendor": "suruga-seiki",
+  "part_number": "KYS18300-N5-J",
+  "title": "KYS18300-N5-J motorized xy stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "xy-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "XY",
+      "travel_mm": 300.0,
+      "operation": "motorized",
+      "guide": "slide guide",
+      "covered": false,
+      "table_width_mm": 180,
+      "table_length_mm": 180,
+      "load_capacity_n": 186.2,
+      "provided_screw_count": 8,
+      "provided_screw_thread": "M6",
+      "provided_screw_length_mm": 20
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "106_KXS_web_en.pdf, PDF page 11",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/106_KXS_web_en.pdf#page=11",
+      "retrieved_at": "2026-12-14T19:01:28Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

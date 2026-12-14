@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KGW06125TV-RP28",
+  "vendor": "suruga-seiki",
+  "part_number": "KGW06125TV-RP28",
+  "title": "KGW06125TV-RP28 motorless goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axis_count": 1,
+      "travel_deg": "±5",
+      "stage_height_mm": 25.0,
+      "stage_height_tolerance_mm": 0.2,
+      "rotation_center_height_mm": 125.0,
+      "rotation_center_height_tolerance_mm": 0.2,
+      "operation": "motorless",
+      "guide": "cross roller guide",
+      "mirror_configuration": true,
+      "motor_option": "P28",
+      "table_width_mm": 60,
+      "table_length_mm": 60,
+      "load_capacity_n": 49.0,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M4",
+      "provided_screw_length_mm": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "113_motorless-gonio_web_en.pdf, PDF page 11",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/113_motorless-gonio_web_en.pdf#page=11",
+      "retrieved_at": "2026-12-14T19:01:51Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 11
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:3-9930",
+  "vendor": "optometrics",
+  "part_number": "3-9930",
+  "title": "Visible transmission grating, 1200 g/mm, 36.9°, 25 x 50 mm AR",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "transmission",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 3.0,
+    "clear_aperture_mm": null,
+    "material": "Schott B270",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grooves_per_mm": 1200,
+      "blaze_angle_deg": 36.9,
+      "spectral_region": "Visible",
+      "dimensional_tolerance_mm": 0.5,
+      "thickness_tolerance_mm": 0.5,
+      "coating": "AR"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 24",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=24",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 23, shared specifications",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=23",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 24
+  }
+}

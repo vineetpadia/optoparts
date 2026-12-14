@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:3-5110",
+  "vendor": "optometrics",
+  "part_number": "3-5110",
+  "title": "Optometrics standard ruled, 1200 grooves/mm, 50 x 50 mm",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ruled",
+    "diameter_mm": null,
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "series": "standard",
+      "grooves_per_mm": 1200,
+      "blaze_wavelength_nm": 1000,
+      "blaze_angle_deg": 36.866667,
+      "dispersion_nm_per_mrad": 0.67
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 10",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=10",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 10
+  }
+}

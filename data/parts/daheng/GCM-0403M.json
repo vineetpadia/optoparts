@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCM-0403M",
+  "vendor": "daheng",
+  "part_number": "GCM-0403M",
+  "title": "GCM-0403M Self-centering lens holder, 5-80 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "adjustable-lens-holder",
+    "diameter_mm": 150.0,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 52.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "optic_diameter_min_mm": 5.0,
+      "optic_diameter_max_mm": 80.0,
+      "optical_axis_height_mm": 75.0,
+      "post_thread": "M6",
+      "post_thread_gender": "female",
+      "weight_g": 450.0
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 170",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=170",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 170
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF149",
+  "vendor": "omega",
+  "part_number": "XF149",
+  "title": "Omega Optical XF149 single-band fluorescence filter set 365WB50 / 410DRLP / 465AF30",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1005",
+      "excitation_description": "365WB50",
+      "dichroic_sku": "XF2004",
+      "dichroic_description": "410DRLP",
+      "emission_sku": "XF3078",
+      "emission_description": "465AF30"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 5",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=5",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 5
+  }
+}

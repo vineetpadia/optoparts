@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:3-4649",
+  "vendor": "optometrics",
+  "part_number": "3-4649",
+  "title": "Optometrics high-resolution ruled, 600 grooves/mm, 12.7 x 12.7 mm",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ruled",
+    "diameter_mm": null,
+    "width_mm": 12.7,
+    "height_mm": 12.7,
+    "length_mm": null,
+    "thickness_mm": 6.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "series": "high-resolution",
+      "grooves_per_mm": 600,
+      "blaze_wavelength_nm": 400,
+      "blaze_angle_deg": 6.883333,
+      "dispersion_nm_per_mrad": 1.66
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 14",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=14",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

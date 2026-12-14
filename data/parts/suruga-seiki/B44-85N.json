@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:B44-85N",
+  "vendor": "suruga-seiki",
+  "part_number": "B44-85N",
+  "title": "B44-85N manual rotation stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "rotation-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "coarse_travel_deg": 360,
+      "fine_travel_deg": "±5",
+      "operation": "manual",
+      "guide": "cross roller bearing",
+      "table_diameter_mm": 85,
+      "load_capacity_n": 58.8,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M4",
+      "provided_screw_length_mm": 8
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "208_Ma-Rotary_web_en.pdf, PDF page 7",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/208_Ma-Rotary_web_en.pdf#page=7",
+      "retrieved_at": "2026-12-14T19:02:26Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 7
+  }
+}

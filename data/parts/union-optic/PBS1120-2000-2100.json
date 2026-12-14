@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "union-optic:PBS1120-2000-2100",
+  "vendor": "union-optic",
+  "part_number": "PBS1120-2000-2100",
+  "title": "PBS1120-2000-2100 Polarizing beamsplitter cube, 20 mm, 2000-2100 nm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube-polarizing",
+    "diameter_mm": null,
+    "width_mm": 20.0,
+    "height_mm": 20.0,
+    "length_mm": 20.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "UVFS",
+    "wavelength_range_nm": [
+      2000.0,
+      2100.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "Tp/Ts": ">1000:1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UO_Polarizing_Optic_EN.pdf, PDF page 17",
+      "url": "https://www.u-optic.com/uoptic/catalog/UO_Polarizing_Optic_EN.pdf#page=17",
+      "retrieved_at": "2026-12-14T18:55:42Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 17
+  }
+}

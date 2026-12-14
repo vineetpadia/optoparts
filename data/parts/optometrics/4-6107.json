@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:4-6107",
+  "vendor": "optometrics",
+  "part_number": "4-6107",
+  "title": "Polka dot beamsplitter, 60/40 R/T, B270 glass, 12.7 Dia. mm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "polka-dot",
+    "diameter_mm": 12.7,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": 1.5,
+    "clear_aperture_mm": null,
+    "material": "B270 glass",
+    "wavelength_range_nm": [
+      400.0,
+      2000.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "split_ratio_R:T": "60:40",
+      "AOI_deg": 45,
+      "coating": "Aluminum",
+      "coating_pattern": "Square coated apertures",
+      "split_ratio_tolerance": "±5%",
+      "minimum_beam_diameter_mm": 2,
+      "size_tolerance_mm": "+0.0/-0.5"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 29",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=29",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 28, shared specifications",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=28",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 29
+  }
+}

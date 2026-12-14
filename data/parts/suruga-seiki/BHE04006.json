@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:BHE04006",
+  "vendor": "suruga-seiki",
+  "part_number": "BHE04006",
+  "title": "BHE04006 manual vertical stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "vertical-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "Z",
+      "travel_mm": "±3",
+      "operation": "manual",
+      "guide": "linear ball guide",
+      "horizontal_z": true,
+      "table_width_mm": 40,
+      "table_length_mm": 40,
+      "load_capacity_n": 29.4,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M3",
+      "provided_screw_length_mm": 10
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "205_Ma-HZ_web_en.pdf, PDF page 1",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/205_Ma-HZ_web_en.pdf#page=1",
+      "retrieved_at": "2026-12-14T19:02:13Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 1
+  }
+}

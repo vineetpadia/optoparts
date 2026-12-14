@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KXS18200-C10-J",
+  "vendor": "suruga-seiki",
+  "part_number": "KXS18200-C10-J",
+  "title": "KXS18200-C10-J motorized linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X",
+      "travel_mm": 200.0,
+      "operation": "motorized",
+      "guide": "slide guide",
+      "covered": true,
+      "table_width_mm": 180,
+      "table_length_mm": 180,
+      "load_capacity_n": 294.0,
+      "provided_screw_count": 8,
+      "provided_screw_thread": "M6",
+      "provided_screw_length_mm": 20
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "106_KXS_web_en.pdf, PDF page 3",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/106_KXS_web_en.pdf#page=3",
+      "retrieved_at": "2026-12-14T19:01:28Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 3
+  }
+}

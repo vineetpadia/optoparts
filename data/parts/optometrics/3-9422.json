@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:3-9422",
+  "vendor": "optometrics",
+  "part_number": "3-9422",
+  "title": "UV transmission grating, 600 g/mm, 17.5°, 25 x 25 mm",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "transmission",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": 2.0,
+    "clear_aperture_mm": null,
+    "material": "UV grade fused silica",
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "grooves_per_mm": 600,
+      "blaze_angle_deg": 17.5,
+      "spectral_region": "UV",
+      "dimensional_tolerance_mm": 0.5,
+      "thickness_tolerance_mm": 0.2
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 25",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=25",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 25
+  }
+}

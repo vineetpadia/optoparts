@@ -155,8 +155,7 @@ def test_rebuild_drops_stale_chunks_and_assets(project):
     ("edmund/49-211", dict(design_wavelength_nm=632.8)),
     ("edmund/39-037", {}),  # only a range; the model uses its midpoint
     ("edmund/84-341", dict(design_wavelength_nm=587.6, thickness_mm=19.5)),
-    ("edmund/16-860", dict(width_mm=24, height_mm=14.9, thickness_mm=0.95,
-                           grooves_per_mm=1398.6, incidence_angle_deg=34)),
+    ("edmund/16-860", dict(width_mm=24, height_mm=14.9, thickness_mm=0.95)),
     ("hamamatsu/G12180-110A", dict(photosensitive_diameter_mm=1)),
     ("hamamatsu/S2044", dict(photosensitive_width_mm=4.7, photosensitive_height_mm=4.7)),
     ("hamamatsu/S13241-1107S", dict(effective_pixels_horizontal=2048, effective_pixels_vertical=122)),
@@ -178,6 +177,8 @@ def test_extra_specs_from_catalog(name, extra):
 
 
 def test_grating_uses_explicit_numeric_attributes_only():
+    grating = engineering.normalize(read(ROOT / 'data/parts/edmund/16-860.json'))
+    assert grating['grooves_per_mm'] == 1398.6 and grating['incidence_angle_deg'] == 34
     raw = read(ROOT / "data/parts/edmund/43-852.json")
     row = explorer._row(explorer.Part.model_validate(raw), raw, "detail", False)
     assert row["coating"] == "Bare Gold"

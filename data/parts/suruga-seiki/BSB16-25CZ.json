@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:BSB16-25CZ",
+  "vendor": "suruga-seiki",
+  "part_number": "BSB16-25CZ",
+  "title": "BSB16-25CZ manual linear stage",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "linear-stage",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axes": "X",
+      "travel_mm": "±3.2",
+      "operation": "manual",
+      "guide": "linear ball guide",
+      "table_width_mm": 25,
+      "table_length_mm": 25,
+      "load_capacity_n": 39.2,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M2",
+      "provided_screw_length_mm": 4
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "203_BSS_BSB_web_en.pdf, PDF page 3",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/203_BSS_BSB_web_en.pdf#page=3",
+      "retrieved_at": "2026-12-14T19:02:03Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 3
+  }
+}

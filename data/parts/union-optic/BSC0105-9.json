@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "union-optic:BSC0105-9",
+  "vendor": "union-optic",
+  "part_number": "BSC0105-9",
+  "title": "BSC0105-9 Average polarization beamsplitter cube, 5.0 mm, 900-1200 nm",
+  "category": "beamsplitter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "cube",
+    "diameter_mm": null,
+    "width_mm": 5.0,
+    "height_mm": 5.0,
+    "length_mm": 5.0,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": "BK7",
+    "wavelength_range_nm": [
+      900.0,
+      1200.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "T/R": "50:50±5%",
+      "polarization": "Avg"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "UO_Optical_Element_EN.pdf, PDF page 31",
+      "url": "https://www.u-optic.com/uoptic/catalog/UO_Optical_Element_EN.pdf#page=31",
+      "retrieved_at": "2026-12-14T18:57:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 31
+  }
+}

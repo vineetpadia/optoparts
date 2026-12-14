@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:3-7889",
+  "vendor": "optometrics",
+  "part_number": "3-7889",
+  "title": "Optometrics high-resolution ruled, 830 grooves/mm, 25 x 50 mm",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "ruled",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 50.0,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "series": "high-resolution",
+      "grooves_per_mm": 830,
+      "blaze_wavelength_nm": 800,
+      "blaze_angle_deg": 19.383333,
+      "dispersion_nm_per_mrad": 1.14
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 14",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=14",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 14
+  }
+}

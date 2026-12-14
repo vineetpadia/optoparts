@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "omega:XF23",
+  "vendor": "omega",
+  "part_number": "XF23",
+  "title": "Omega Optical XF23 single-band fluorescence filter set 485DF22 / 505DRLP / 535DF35",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "fluorescence-set",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "excitation_sku": "XF1015",
+      "excitation_description": "485DF22",
+      "dichroic_sku": "XF2010",
+      "dichroic_description": "505DRLP",
+      "emission_sku": "XF3007",
+      "emission_description": "535DF35"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "fluorescence-filters.pdf, PDF page 6",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/fluorescence-filters.pdf#page=6",
+      "retrieved_at": "2026-12-14T18:51:39Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 6
+  }
+}

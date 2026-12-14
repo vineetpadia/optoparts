@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "omega:XLK20",
+  "vendor": "omega",
+  "part_number": "XLK20",
+  "title": "Omega Optical XLK20 standard laser line (fully blocked)",
+  "category": "filter",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "bandpass",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": 875.0,
+    "bandwidth_nm": 25.0,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "center_tolerance_plus_nm": 3.7,
+      "center_tolerance_minus_nm": 2.5,
+      "FWHM_tolerance_nm": 5.0,
+      "blocking_range": "UV - 2500 nm",
+      "description": "875WB25",
+      "unblocked_min_peak_transmission_%": 85,
+      "blocking_peak_transmission_reduction_%": 20,
+      "available_diameter_mm": 25
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "laser-line-filters.pdf, PDF page 4",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/omega/laser-line-filters.pdf#page=4",
+      "retrieved_at": "2026-12-14T18:54:04Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 4
+  }
+}

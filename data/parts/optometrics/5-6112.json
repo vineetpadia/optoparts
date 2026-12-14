@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "optometrics:5-6112",
+  "vendor": "optometrics",
+  "part_number": "5-6112",
+  "title": "Optometrics ML-601 ruled grating replica 5-6112",
+  "category": "grating",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "molecular-laser",
+    "diameter_mm": null,
+    "width_mm": 25.0,
+    "height_mm": 25.0,
+    "length_mm": null,
+    "thickness_mm": 9.5,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "model": "ML-601",
+      "grooves_per_mm": 300,
+      "min_polarized_absolute_efficiency_pct": 80,
+      "optimum_min_nm": 2500.0,
+      "optimum_max_nm": 4000.0,
+      "angular_dispersion_nm_per_mrad": 0.35,
+      "clear_aperture_pct": 90
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "diffraction-gratings.pdf, PDF page 21",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=21",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "PDF page 20, ML family specifications",
+      "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/optometrics/diffraction-gratings.pdf#page=20",
+      "retrieved_at": "2026-12-14T19:30:00Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 21
+  }
+}

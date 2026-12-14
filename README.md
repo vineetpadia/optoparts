@@ -121,6 +121,19 @@ optoparts import thorlabs_zmf       # .cache/catalogs/thorlabs/zemaxcatalog.zip 
 optoparts search --category detector --vendor hamamatsu --wavelength 850
 ```
 
+[Discovery batch 05](data/reports/catalog-discovery-05.json) indexes 64 new PDFs and 2,935 pages by URL, SHA-256 and local path. It distinguishes the 25 documents used for 2,523 records from the remaining source material. The PDFs are not redistributed. Use the exact cache paths in the manifest, including `omega-new/` for Omega Optical.
+
+```sh
+python scripts/import_optometrics.py --dry-run   # gratings, dividers and beamsplitters
+python scripts/import_suruga.py --dry-run        # Suruga Seiki stages
+python scripts/import_omega.py --dry-run         # filters and fluorescence sets
+python scripts/import_union_optic.py --dry-run   # beamsplitters and prisms
+python scripts/import_daheng.py --dry-run        # polarization, beamsplitters and mechanics
+python scripts/import_asahi.py --dry-run         # Asahi Spectra XBPA bandpass filters
+```
+
+Grating groove density, blaze angle and blaze wavelength are separate search parameters. A dispersion reference wavelength is not a blaze wavelength. Stage platform dimensions are not housing dimensions; supplied screws do not establish a mating interface. Filter-glass grades in the HOYA and SCHOTT documents are material references, not finished filter SKUs.
+
 These parsers cover selected tables and model designations, not every variant or accessory.
 MidOpt listings use base numbers. Confirm configuration with the supplier.
 Zemax records are stock model identifiers, not proof of availability. The reader verifies

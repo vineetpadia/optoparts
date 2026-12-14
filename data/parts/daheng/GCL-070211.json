@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCL-070211",
+  "vendor": "daheng",
+  "part_number": "GCL-070211",
+  "title": "GCL-070211 Glan-Taylor prism, 8 mm aperture",
+  "category": "polarizer",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "glan-taylor",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": 8.0,
+    "material": null,
+    "wavelength_range_nm": [
+      220.0,
+      2500.0
+    ],
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "approx_dimensions_mm": "10x10x11",
+      "extinction_ratio": ">100000:1"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 71",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=71",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 70: series drawing/specifications",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=70",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 71
+  }
+}

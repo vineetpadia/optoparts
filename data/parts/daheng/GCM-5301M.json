@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "daheng:GCM-5301M",
+  "vendor": "daheng",
+  "part_number": "GCM-5301M",
+  "title": "GCM-5301M Post base, 84x32 mm",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "base",
+    "diameter_mm": null,
+    "width_mm": 32.0,
+    "height_mm": null,
+    "length_mm": 84.0,
+    "thickness_mm": 8.0,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "weight_g": 55.0,
+      "top_thread": "M6",
+      "top_thread_gender": "female"
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 281",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=281",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    },
+    {
+      "kind": "catalog-pdf",
+      "note": "China%20Daheng%20Optics%20catalog%202012.pdf, PDF page 279: series drawing/specifications",
+      "url": "https://www.eot.it/pdf/China%20Daheng%20Optics%20catalog%202012.pdf#page=279",
+      "retrieved_at": "2026-12-14T19:00:46Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 281
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "suruga-seiki:KGW04060T-RC",
+  "vendor": "suruga-seiki",
+  "part_number": "KGW04060T-RC",
+  "title": "KGW04060T-RC motorized goniometer",
+  "category": "optomechanics",
+  "family": null,
+  "offer": null,
+  "coating": null,
+  "lens": null,
+  "mirror": null,
+  "waveplate": null,
+  "component": {
+    "subtype": "goniometer",
+    "diameter_mm": null,
+    "width_mm": null,
+    "height_mm": null,
+    "length_mm": null,
+    "thickness_mm": null,
+    "clear_aperture_mm": null,
+    "material": null,
+    "wavelength_range_nm": null,
+    "center_wavelength_nm": null,
+    "bandwidth_nm": null,
+    "cut_wavelength_nm": null,
+    "optical_density": null,
+    "efl_mm": null,
+    "attributes": {
+      "axis_count": 1,
+      "travel_deg": "±6",
+      "stage_height_mm": 20.0,
+      "stage_height_tolerance_mm": 0.2,
+      "rotation_center_height_mm": 60.0,
+      "rotation_center_height_tolerance_mm": 0.2,
+      "operation": "motorized",
+      "guide": "cross roller guide",
+      "mirror_configuration": true,
+      "table_width_mm": 40,
+      "table_length_mm": 40,
+      "load_capacity_n": 29.4,
+      "provided_screw_count": 4,
+      "provided_screw_thread": "M3",
+      "provided_screw_length_mm": 6
+    }
+  },
+  "sources": [
+    {
+      "kind": "catalog-pdf",
+      "note": "108_Mo-Gonio_web_en.pdf, PDF page 20",
+      "url": "https://eng.surugaseiki.com/dcms_media/other/108_Mo-Gonio_web_en.pdf#page=20",
+      "retrieved_at": "2026-12-14T19:01:35Z"
+    }
+  ],
+  "checks": {
+    "pdf_page": 20
+  }
+}
