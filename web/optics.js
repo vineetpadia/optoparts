@@ -1,3 +1,23 @@
+// Shared illustrative palette, not a colorimetric transform. UV and IR use false color.
+const wavelengthColor = (() => {
+  const colors = [
+    [380, '#8050ad'], [405, '#733cf0'], [450, '#2663f6'], [485, '#04b4e2'],
+    [510, '#00ba8a'], [532, '#18b746'], [560, '#a5cb18'], [580, '#ffd000'],
+    [600, '#ff9223'], [630, '#ef382a'], [700, '#bf1734'], [780, '#872448'],
+  ];
+  return (nm) => {
+    const i = colors.findIndex(([n]) => n >= nm);
+    if (i < 0) return colors.at(-1)[1];
+    if (!i || colors[i][0] === nm) return colors[i][1];
+    const [a, from] = colors[i - 1], [b, to] = colors[i];
+    return '#' + [1, 3, 5].map((k) => {
+      const lo = parseInt(from.slice(k, k + 2), 16);
+      const hi = parseInt(to.slice(k, k + 2), 16);
+      return Math.round(lo + (hi - lo) * (nm - a) / (b - a)).toString(16).padStart(2, '0');
+    }).join('');
+  };
+})();
+
 // Only used for catalog lenses without a drawable prescription.
 function schematicLensProfile(subtype, f) {
   const hasF = Number.isFinite(f) && f !== 0;

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Component symbol samples · Optoparts</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="samples.css" />
+    <script defer src="optics.js"></script>
+    <script defer src="lens-symbol.js"></script>
+    <script defer src="shared.js"></script>
+    <script defer src="sample-symbols.js"></script>
+    <script defer src="samples.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="./"><img src="mark.svg" width="27" height="27" alt="" />Optoparts</a
+        ><a href="./">Parts catalog ↗</a>
+      </nav>
+    </header>
+    <main>
+      <div class="title">
+        <h1>Component symbols</h1>
+        <button id="size" aria-pressed="false">Catalog size</button>
+      </div>
+      <p>Preview · Select a symbol to open its catalog record. Dimensions in mm.</p>
+      <div id="groups">Loading catalog samples…</div>
+      <footer>
+        Illustrative paths, not ray traces. Colors represent listed wavelengths, with false color for UV and
+        IR. Profiles are scaled independently. Check the source record for exact specifications.
+      </footer>
+    </main>
+  </body>
+</html>

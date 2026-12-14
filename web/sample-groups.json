@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mirrors", "name": "Mirrors",
+    "note": "The return beam narrows on a concave surface and spreads on a convex one. R is radius of curvature.",
+    "parts": ["edmund:11-073", "edmund:11-075", "edmund:43-536", "eksma:092-3225FR+50"]
+  },
+  {
+    "id": "splitters", "name": "Beamsplitters",
+    "note": "Reflected light goes up, transmitted light goes right. Branch widths show the nominal R:T split.",
+    "parts": ["edmund:13-417", "edmund:11-287", "edmund:13-432", "edmund:13-829"]
+  },
+  {
+    "id": "filters", "name": "Filters",
+    "note": "MidOpt reference curves, 0–100% over 350–1100 nm. Labels give the sampled peak and listed useful bands in nm.",
+    "parts": ["midopt:BP525", "midopt:LP530", "midopt:NF550", "midopt:DB475/850"]
+  },
+  {
+    "id": "polarization", "name": "Polarization",
+    "note": "Polarizers show extinction ratio. Waveplates show example states for linear input at 45° to the fast axis.",
+    "parts": ["edmund:85-919", "edmund:13-617", "edmund:26-736", "edmund:26-732"]
+  },
+  {
+    "id": "gratings", "name": "Gratings",
+    "note": "Grooves per mm set the hatch spacing. Color marks the blaze wavelength, not a spectral range.",
+    "parts": ["optometrics:3-4350", "optometrics:3-4650", "optometrics:3-4150", "optometrics:3-4110"]
+  },
+  {
+    "id": "prisms", "name": "Prisms",
+    "note": "Example paths. The wedge’s 1° deviation is specified at 632.8 nm and exaggerated in the drawing.",
+    "parts": ["edmund:26-765", "edmund:26-964", "edmund:47-281", "edmund:35-786"]
+  },
+  {
+    "id": "mechanics", "name": "Optomechanics",
+    "note": "Mount and holder labels identify accepted diameters. The stage shows travel and platform size. No fit implied.",
+    "parts": ["edmund:13-787", "edmund:72-761", "edmund:58-970", "optosigma:TSD-401C"]
+  },
+  {
+    "id": "lenses", "name": "Lenses · live in catalog",
+    "note": "Each profile is scaled from its prescription. The signed number is effective focal length.",
+    "parts": ["thorlabs:LA4306-405", "thorlabs:LC4252-532", "thorlabs:LA4306-633", "thorlabs:AC254-050-A"]
+  }
+]

@@ -187,6 +187,11 @@ def _catalog(root: Path, site: Path) -> dict:
     chunks = []
     latest = ""
     details, rows = {}, []
+    # The standalone gallery needs only a few public records, not a 60k-row index.
+    sample_config = site / 'sample-groups.json'
+    groups = json.loads(sample_config.read_bytes()) if sample_config.exists() else []
+    sample_ids = {pid for group in groups for pid in group['parts']}
+    samples = {}
     relationships = RelationshipIndex()
     hardware = HardwareIndex()
     for i, path in enumerate(paths):
@@ -208,6 +213,8 @@ def _catalog(root: Path, site: Path) -> dict:
         row = _row(part, raw, chunk, curve is not None)
         rows.append(_compact(row))
         details[part.id] = _compact({**raw, "spectrum": curve})
+        if part.id in sample_ids:
+            samples[part.id] = details[part.id]
         latest = max(latest, row["date"] or "", *(s.retrieved_at.date().isoformat() for s in part.sources))
         if curve and (stamp := curve["source"].get("retrieved_at")):
             latest = max(latest, datetime.fromisoformat(stamp.replace("Z", "+00:00")).date().isoformat())
@@ -222,6 +229,10 @@ def _catalog(root: Path, site: Path) -> dict:
 
     if curves:
         raise ValueError(f"Spectrum without a matching part: {next(iter(curves))}")
+    if groups:
+        if missing := sample_ids - samples.keys():
+            raise ValueError(f'Missing symbol samples: {sorted(missing)}')
+        _write(site / 'data/symbol-samples.json', dict(groups=groups, parts=samples))
     hardware_file = site / 'data/hardware.json'
     _write(hardware_file, hardware.build())
     graph = site / 'data/relationships.json'

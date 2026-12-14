@@ -60,6 +60,25 @@ def project(tmp_path, monkeypatch):
     return tmp_path
 
 
+def test_sample_gallery_uses_only_selected_public_details(project):
+    site = project / 'out'
+    sample = read(project / 'data/parts/midopt/TB550_660_850.json')['id']
+    config = project / 'web/sample-groups.json'
+    groups = [{'id': 'filters', 'parts': [sample]}]
+    config.write_text(json.dumps(groups))
+    explorer.build(site, project)
+    gallery = read(site / 'data/symbol-samples.json')
+    assert gallery['groups'] == groups
+    assert set(gallery['parts']) == {sample}
+    record = gallery['parts'][sample]
+    assert record['spectrum']['kind'] == 'vendor_reference_curve'
+    assert record['component']['wavelength_range_nm'] == [500, 900]
+    config.write_text(json.dumps([{'parts': ['absent:sku']}]))
+    with pytest.raises(ValueError, match='Missing symbol samples'):
+        explorer.build(site, project)
+    assert read(site / 'data/symbol-samples.json') == gallery
+
+
 def test_public_format_and_provenance(project):
     site = project / "out"
     explorer.build(site, project)

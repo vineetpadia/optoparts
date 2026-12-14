@@ -24,6 +24,12 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
    itself, caches everything, and never touches paths disallowed by robots.txt.
 5. **Open**: code Apache-2.0, data CC-BY-4.0, glass data CC0 (refractiveindex.info).
 
+## Component symbols
+
+[Preview 32 component symbols](https://vineetpadia.github.io/optoparts/samples.html) at enlarged or catalog size. Select a symbol to inspect the underlying part. Only the lens designs are enabled in the main catalog; the other families are previews.
+
+Lens thumbnails show outside diameter and signed effective focal length in mm. Solid sections use the prescription radii, center thicknesses and diameter with equal axial and transverse scales. Dashed sections are schematic. Beam taper is a relative cue, not a ray trace. Color indicates listed bands, not transmission; gray means no listed band, and UV/IR use false color. The filter previews plot public MidOpt reference samples, not lot measurements.
+
 ## Current coverage
 
 In addition to lenses and mirrors, search covers waveplates, filters, beamsplitters,
