@@ -9,6 +9,7 @@ on:
       - 'data/vendor_spectra/**'
       - 'src/optoparts/**'
       - 'scripts/build_explorer.py'
+      - 'scripts/check_symbols.js'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -38,6 +39,7 @@ jobs:
           node --test tests/*.test.js
           python -m pytest -q tests/test_build_explorer.py tests/test_relationships.py tests/test_hardware.py
           python scripts/build_explorer.py
+          node scripts/check_symbols.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

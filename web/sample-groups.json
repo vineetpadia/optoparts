@@ -11,7 +11,7 @@
   },
   {
     "id": "filters", "name": "Filters",
-    "note": "MidOpt reference curves, 0–100% over 350–1100 nm. Labels give the sampled peak and listed useful bands in nm.",
+    "note": "MidOpt reference curves, 0–100% over each sampled span. Labels give the sampled peak and listed useful bands in nm.",
     "parts": ["midopt:BP525", "midopt:LP530", "midopt:NF550", "midopt:DB475/850"]
   },
   {
@@ -31,12 +31,22 @@
   },
   {
     "id": "mechanics", "name": "Optomechanics",
-    "note": "Mount and holder labels identify accepted diameters. The stage shows travel and platform size. No fit implied.",
+    "note": "Mount and holder labels identify accepted diameters. The stage shows the specified travel. No fit implied.",
     "parts": ["edmund:13-787", "edmund:72-761", "edmund:58-970", "optosigma:TSD-401C"]
   },
   {
-    "id": "lenses", "name": "Lenses · live in catalog",
+    "id": "lenses", "name": "Lenses",
     "note": "Each profile is scaled from its prescription. The signed number is effective focal length.",
     "parts": ["thorlabs:LA4306-405", "thorlabs:LC4252-532", "thorlabs:LA4306-633", "thorlabs:AC254-050-A"]
+  },
+  {
+    "id": "specialty", "name": "Specialty optics",
+    "note": "Dashed outlines are schematic. The cylindrical lens shows its two orthogonal sections. OAP is an off-axis parabolic mirror.",
+    "parts": ["edmund:13-289", "edmund:25-484", "edmund:16-951", "edmund:34-520"]
+  },
+  {
+    "id": "imaging", "name": "Imaging and detection",
+    "note": "Gray indicates no listed band. Detector dimensions refer to the photosensitive area, not the package.",
+    "parts": ["mitutoyo:378-005", "edmund:11-318", "edmund:17-567", "hamamatsu:G10899-01K"]
   }
 ]

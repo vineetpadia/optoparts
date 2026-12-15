@@ -5,10 +5,18 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const read = (file) => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
-const code = ['optics', 'lens-symbol', 'shared', 'sample-symbols']
+const code = [
+  'optics',
+  'lens-symbol',
+  'shared',
+  'filter-symbol',
+  'mechanics-symbol',
+  'instrument-symbol',
+  'component-symbol',
+]
   .map((name) => read(`web/${name}.js`))
   .join('\n');
-const draw = vm.runInNewContext(code + '\n;sampleSymbol', { document: { querySelectorAll: () => [] } });
+const draw = vm.runInNewContext(code + '\n;componentSymbol', { document: { querySelectorAll: () => [] } });
 const groups = JSON.parse(read('web/sample-groups.json'));
 function part(id) {
   const [vendor, sku] = id.split(':');
@@ -18,7 +26,7 @@ function part(id) {
   return p;
 }
 
-test('all preview tiles are backed by distinct, renderable catalog records', () => {
+test('all gallery tiles are backed by distinct, renderable catalog records', () => {
   const ids = groups.flatMap((group) => group.parts);
   assert.equal(new Set(ids).size, ids.length);
   for (const id of ids) {
@@ -29,6 +37,45 @@ test('all preview tiles are backed by distinct, renderable catalog records', () 
     assert.doesNotMatch(svg, /NaN|undefined|Infinity|null/);
     for (const [, key] of svg.matchAll(/url\(#([^)]+)\)/g)) assert.ok(svg.includes(`id="${key}"`));
   }
+});
+
+test('symbol selection falls back on missing dimensions or ambiguous component roles', () => {
+  const p = part('edmund:13-417');
+  p.component.subtype = 'plate';
+  p.component.attributes = { 'transmission_%': 50 };
+  assert.equal(draw(p), ''); // never infer reflection
+  p.component.subtype = 'cube-polarizing';
+  p.component.attributes = { 'split_ratio_R:T': '50:50' };
+  assert.doesNotMatch(draw(p), /50R/);
+  const m = part('edmund:11-073');
+  m.mirror.outline = 'rectangular';
+  assert.equal(draw(m), ''); // diagonal isn't a diameter
+  Object.assign(m.mirror, { width_mm: 10, height_mm: 20 });
+  assert.match(draw(m), /10 × 20/);
+  m.coating.bands.push({ min_nm: 1064, max_nm: 1064 });
+  assert.match(draw(m), /2 bands/);
+  assert.doesNotMatch(draw(m), /532–1064/);
+  assert.equal(
+    draw({ category: 'window', component: { subtype: 'curved', diameter_mm: 20, thickness_mm: 2 } }),
+    '',
+  );
+});
+
+test('a waveplate operating range beats the modeling midpoint; do not invent retardance', () => {
+  const p = part('edmund:26-736');
+  p.waveplate.wavelength_range_nm = [400, 700];
+  assert.match(draw(p), /λ\/4 · 400–700 nm/);
+  delete p.waveplate.retardation;
+  assert.equal(draw(p), '');
+});
+
+test('catalog text is escaped in standalone SVGs, no scripts or bitmaps', () => {
+  const p = part('edmund:11-318');
+  p.component.attributes.mount = '<svg onload=>';
+  const svg = draw(p);
+  assert.match(svg, /&lt;svg /);
+  assert.equal((svg.match(/<svg/g) || []).length, 1);
+  assert.doesNotMatch(svg, /<script|<image|<canvas/);
 });
 
 test('the wider branch changes with the R:T ratio', () => {

@@ -94,13 +94,25 @@ async function detail(id) {
   url();
   showPanel(
     'Part details',
-    `<div class="product">${p.category === 'lens' ? '<div class="thumb lens-symbol"></div>' : art(p)}<div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}${p.links ? `<button class="primary" data-mount="${esc(p.id)}">${icon('link')} Mounting links (${fmt(p.links)})</button>` : ''}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
+    `<div class="product"><div class="thumb part-symbol"></div><div>${badge(p)}<h2>${esc(p.sku)}</h2>${esc(vendor(p.vendor))}</div></div><p>${esc(p.title || p.sku)}</p><div class="actions">${saveButton(p)}${p.links ? `<button class="primary" data-mount="${esc(p.id)}">${icon('link')} Mounting links (${fmt(p.links)})</button>` : ''}<button class="secondary" data-toggle="${esc(id)}">${icon('compare')} ${compared.has(id) ? 'Remove from compare' : 'Add to compare'}</button></div><div id="details">Loading specifications…</div>`,
     true,
   );
+  const details = $('details');
   try {
     const d = await readPart(p);
-    if (opened !== id || !$('details')) return;
-    if (p.category === 'lens') panel.querySelector('.product .thumb').outerHTML = art(p, d.lens);
+    if (opened !== id || !details.isConnected) return;
+    panel.querySelector('.product .thumb').outerHTML = art(p, d);
+    const thumb = panel.querySelector('.product .thumb');
+    const save = document.createElement('button');
+    save.className = 'link';
+    save.dataset.svg = '';
+    save.title = thumb.classList.contains('part-symbol')
+      ? 'Download vector symbol (SVG)'
+      : 'Download generic category illustration (SVG)';
+    save.setAttribute('aria-label', save.title);
+    save.innerHTML = `${icon('download')} SVG`;
+    save.onclick = () => downloadSvg(thumb, p.id);
+    panel.querySelector('.product').append(save);
     const sources = (d.sources || [])
       .map(
         (s) =>
@@ -118,10 +130,12 @@ async function detail(id) {
       )
       .join('');
     const { spectrum, ...record } = d;
-    $('details').innerHTML =
+    details.innerHTML =
       `${offer}${spectrum ? chart(spectrum) : ''}<h3>Specifications</h3>${specsTable(properties(p, d))}${surfaces ? `<h3>Lens prescription</h3><table class="specTable"><thead><tr><td>#</td><td>Radius (mm)</td><td>Thickness (mm)</td><td>Medium</td></tr></thead><tbody>${surfaces}</tbody></table>` : ''}<h3>Sources</h3>${sources || 'Not listed'}<details><summary>Catalog record</summary><pre>${esc(JSON.stringify(record, null, 2))}</pre></details>`;
   } catch {
-    $('details') && ($('details').textContent = 'Unable to load this record. Refresh to retry.');
+    if (opened !== id || !details.isConnected) return;
+    panel.querySelector('.product .thumb').outerHTML = art(p);
+    details.textContent = 'Unable to load this record. Refresh to retry.';
   }
 }
 async function comparison() {
@@ -150,13 +164,29 @@ async function comparison() {
     showPanel(
       `Compare parts (${ids.length}/4)`,
       `<div class="actions"><button class="secondary" data-close>Add more parts</button><button class="secondary" data-csv>Export CSV</button><button class="link" data-empty>Clear all</button></div>
-      <div class="compareWrap"><table class="specTable comparison"><thead><tr><th>Component</th>${rows.map((p, i) => `<td>${art(p, raw[i].lens)}<button class="part" data-part="${esc(p.id)}">${esc(p.sku)}</button><button class="link" data-remove="${esc(p.id)}">Remove</button></td>`).join('')}</tr></thead><tbody>${keys.map((k) => `<tr class="${new Set(data.map((d) => d[k])).size > 1 ? 'different' : ''}"><th>${esc(human(k))}</th>${data.map((d) => `<td>${esc(d[k] ?? '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p>Shaded rows differ. Missing data is not a match. Always check mechanical fit and current pricing.</p>`,
+      <div class="compareWrap"><table class="specTable comparison"><thead><tr><th>Component</th>${rows.map((p, i) => `<td>${art(p, raw[i])}<button class="part" data-part="${esc(p.id)}">${esc(p.sku)}</button><button class="link" data-remove="${esc(p.id)}">Remove</button></td>`).join('')}</tr></thead><tbody>${keys.map((k) => `<tr class="${new Set(data.map((d) => d[k])).size > 1 ? 'different' : ''}"><th>${esc(human(k))}</th>${data.map((d) => `<td>${esc(d[k] ?? '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p>Shaded rows differ. Missing data is not a match. Always check mechanical fit and current pricing.</p>`,
     );
     panel.querySelector('[data-csv]').onclick = () =>
       csv('comparison', [['field', ...ids], ...keys.map((k) => [k, ...data.map((d) => d[k])])]);
   } catch {
     if (panel.open && !opened) showPanel('Compare parts', 'Unable to load these records. Please retry.');
   }
+}
+// Keep gradients, paths and labels editable. Export only the isolated thumbnail,
+// never the drawer, unrelated page markup or a rasterized browser screenshot.
+function downloadSvg(thumb, id) {
+  const svg = thumb.querySelector('svg').cloneNode(true);
+  const artType = thumb.classList.contains('part-symbol') ? 'symbol' : 'illustration';
+  svg.removeAttribute('aria-hidden');
+  const box = svg.viewBox.baseVal;
+  svg.setAttribute('width', box.width * 4);
+  svg.setAttribute('height', box.height * 4);
+  const title = svg.querySelector('title') || document.createElementNS(svg.namespaceURI, 'title');
+  title.textContent = id + ' · ' + (title.textContent || 'Generic category illustration');
+  svg.prepend(title);
+  const source = new XMLSerializer().serializeToString(svg);
+  const file = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+  downloadFile(file, `optoparts-${id.replace(/[^a-zA-Z0-9_.-]/g, '_')}-${artType}.svg`);
 }
 function csv(name, rows) {
   function quote(v) {
@@ -167,9 +197,12 @@ function csv(name, rows) {
   const file = new Blob(['\ufeff', ...rows.map((row) => row.map(quote).join(',') + '\r\n')], {
     type: 'text/csv;charset=utf-8',
   });
+  downloadFile(file, 'optoparts-' + name + '.csv');
+}
+function downloadFile(file, name) {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(file);
-  a.download = 'optoparts-' + name + '.csv';
+  a.download = name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }

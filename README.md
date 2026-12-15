@@ -26,9 +26,12 @@ agent ──MCP──▶ search_parts ─▶ get_part ─▶ simulate_system ─
 
 ## Component symbols
 
-[Preview 32 component symbols](https://vineetpadia.github.io/optoparts/samples.html) at enlarged or catalog size. Select a symbol to inspect the underlying part. Only the lens designs are enabled in the main catalog; the other families are previews.
+[Explore 40 examples](https://vineetpadia.github.io/optoparts/samples.html) or [open the vector sheet](https://vineetpadia.github.io/optoparts/samples.svg). Part details and comparisons use inline SVGs. Choose **SVG** beside a part number to download the editable drawing. If the record lacks suitable specifications, the download is labeled as a generic illustration instead of a part-specific symbol.
 
-Lens thumbnails show outside diameter and signed effective focal length in mm. Solid sections use the prescription radii, center thicknesses and diameter with equal axial and transverse scales. Dashed sections are schematic. Beam taper is a relative cue, not a ray trace. Color indicates listed bands, not transmission; gray means no listed band, and UV/IR use false color. The filter previews plot public MidOpt reference samples, not lot measurements.
+- Spherical lens profiles use prescription radii, center thicknesses and diameter at equal axial and transverse scales. Dashed lens sections are schematic. Dimensions and signed effective focal lengths are in mm.
+- Beam paths illustrate behavior, not ray traces. Color indicates listed wavelengths, with false color for UV/IR. Splitter branch widths encode a ratio only when R and T are both specified.
+- Filter plots use public vendor reference samples or digitized estimates (marked **Est.**), not lot measurements. Without a curve, nominal filter symbols show specifications rather than guessed transmission.
+- Mechanical silhouettes show selected dimensions, interfaces or travel, not verified fit.
 
 ## Current coverage
 
@@ -199,6 +202,7 @@ To preview after installing the project, run from a Git checkout:
 
 ```bash
 python scripts/build_explorer.py
+node scripts/check_symbols.js  # audit all thumbnails and generate _site/samples.svg
 python -m http.server 8000 --directory _site
 ```
 

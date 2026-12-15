@@ -815,6 +815,11 @@ dialog::backdrop,
 .product {
   gap: 16px;
 }
+.product [data-svg] {
+  margin-left: auto;
+  flex: none;
+  white-space: nowrap;
+}
 .product .thumb {
   width: 87px;
   height: 72px;
@@ -849,6 +854,7 @@ dialog::backdrop,
   overflow-wrap: anywhere;
 }
 .actions {
+  flex-wrap: wrap;
   gap: 9px;
   margin: 10px 0 16px;
 }
@@ -898,8 +904,8 @@ dialog::backdrop,
 .comparison .thumb {
   height: 70px;
 }
-.product .lens-symbol,
-.comparison .lens-symbol {
+.product .part-symbol,
+.comparison .part-symbol {
   height: 82px;
 }
 .comparison .part {

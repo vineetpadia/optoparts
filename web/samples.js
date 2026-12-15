@@ -4,12 +4,16 @@ function sampleTile(part) {
   const name =
     {
       'cube-nonpolarizing': 'Nonpolarizing cube',
+      '90deg': 'Off-axis mirror',
+      'fiber-optic': 'Fiber collimator',
+      'fixed-focal-length': 'Imaging lens',
+      'plano-convex': part.category === 'cylindrical-lens' ? 'Cylindrical lens' : 'Plano-convex',
       'linear-film': 'Linear film',
       'linear-glass': 'Linear glass',
       ruled: 'Ruled grating',
     }[type] || human(type);
   return `<a href="./?part=${encodeURIComponent(part.id)}" title="${esc(vendor(part.vendor))} · ${esc(part.title || part.part_number)}">
-    ${sampleSymbol(part)}<b>${esc(part.part_number)}</b><small>${esc(name)}</small></a>`;
+    ${componentSymbol(part)}<b>${esc(part.part_number)}</b><small>${esc(name)}</small></a>`;
 }
 async function showSamples() {
   const response = await fetch('data/symbol-samples.json');

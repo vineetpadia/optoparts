@@ -170,6 +170,8 @@ function wire() {
     }
   });
   panel.onclose = () => {
+    // A queued close event may arrive after another part has been opened.
+    if (panel.open) return;
     opened = null;
     url();
   };
